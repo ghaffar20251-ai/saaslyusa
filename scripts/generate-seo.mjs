@@ -63,6 +63,7 @@ const routes = [
   "/youtube-seo-services",
   "/affordable-seo-services-for-small-businesses",
   "/seo-services-consultant",
+  "/seo-services-small-business",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",

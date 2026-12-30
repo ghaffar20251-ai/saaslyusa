@@ -52,6 +52,7 @@ import { Route as SeoCopywritingServicesRouteImport } from './routes/seo-copywri
 import { Route as SeoPpcToolsRouteImport } from './routes/seo-ppc-tools'
 import { Route as SeoServicesConsultantRouteImport } from './routes/seo-services-consultant'
 import { Route as SeoServicesNearMeRouteImport } from './routes/seo-services-near-me'
+import { Route as SeoServicesSmallBusinessRouteImport } from './routes/seo-services-small-business'
 import { Route as ServicesSeoRouteImport } from './routes/services-seo'
 import { Route as SmallSeoToolsRouteImport } from './routes/small-seo-tools'
 import { Route as SmallToolsSeoRouteImport } from './routes/small-tools-seo'
@@ -309,6 +310,12 @@ const SeoServicesNearMeRoute = SeoServicesNearMeRouteImport.update({
   path: '/seo-services-near-me',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SeoServicesSmallBusinessRoute =
+  SeoServicesSmallBusinessRouteImport.update({
+    id: '/seo-services-small-business',
+    path: '/seo-services-small-business',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServicesSeoRoute = ServicesSeoRouteImport.update({
   id: '/services-seo',
   path: '/services-seo',
@@ -505,6 +512,7 @@ export interface FileRoutesByFullPath {
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-consultant': typeof SeoServicesConsultantRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
+  '/seo-services-small-business': typeof SeoServicesSmallBusinessRoute
   '/services-seo': typeof ServicesSeoRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
@@ -579,6 +587,7 @@ export interface FileRoutesByTo {
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-consultant': typeof SeoServicesConsultantRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
+  '/seo-services-small-business': typeof SeoServicesSmallBusinessRoute
   '/services-seo': typeof ServicesSeoRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
@@ -654,6 +663,7 @@ export interface FileRoutesById {
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-consultant': typeof SeoServicesConsultantRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
+  '/seo-services-small-business': typeof SeoServicesSmallBusinessRoute
   '/services-seo': typeof ServicesSeoRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
@@ -730,6 +740,7 @@ export interface FileRouteTypes {
     | '/seo-ppc-tools'
     | '/seo-services-consultant'
     | '/seo-services-near-me'
+    | '/seo-services-small-business'
     | '/services-seo'
     | '/small-seo-tools'
     | '/small-tools-seo'
@@ -804,6 +815,7 @@ export interface FileRouteTypes {
     | '/seo-ppc-tools'
     | '/seo-services-consultant'
     | '/seo-services-near-me'
+    | '/seo-services-small-business'
     | '/services-seo'
     | '/small-seo-tools'
     | '/small-tools-seo'
@@ -878,6 +890,7 @@ export interface FileRouteTypes {
     | '/seo-ppc-tools'
     | '/seo-services-consultant'
     | '/seo-services-near-me'
+    | '/seo-services-small-business'
     | '/services-seo'
     | '/small-seo-tools'
     | '/small-tools-seo'
@@ -953,6 +966,7 @@ export interface RootRouteChildren {
   SeoPpcToolsRoute: typeof SeoPpcToolsRoute
   SeoServicesConsultantRoute: typeof SeoServicesConsultantRoute
   SeoServicesNearMeRoute: typeof SeoServicesNearMeRoute
+  SeoServicesSmallBusinessRoute: typeof SeoServicesSmallBusinessRoute
   ServicesSeoRoute: typeof ServicesSeoRoute
   SmallSeoToolsRoute: typeof SmallSeoToolsRoute
   SmallToolsSeoRoute: typeof SmallToolsSeoRoute
@@ -1287,6 +1301,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeoServicesNearMeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/seo-services-small-business': {
+      id: '/seo-services-small-business'
+      path: '/seo-services-small-business'
+      fullPath: '/seo-services-small-business'
+      preLoaderRoute: typeof SeoServicesSmallBusinessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services-seo': {
       id: '/services-seo'
       path: '/services-seo'
@@ -1542,6 +1563,7 @@ const rootRouteChildren: RootRouteChildren = {
   SeoPpcToolsRoute: SeoPpcToolsRoute,
   SeoServicesConsultantRoute: SeoServicesConsultantRoute,
   SeoServicesNearMeRoute: SeoServicesNearMeRoute,
+  SeoServicesSmallBusinessRoute: SeoServicesSmallBusinessRoute,
   ServicesSeoRoute: ServicesSeoRoute,
   SmallSeoToolsRoute: SmallSeoToolsRoute,
   SmallToolsSeoRoute: SmallToolsSeoRoute,
