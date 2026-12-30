@@ -395,13 +395,13 @@ function AffordableLocalSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Start with the hub, then compare nearby providers and cheapest plans.</p>
+          <p>Start with the hub, then compare nearby providers and medical plans.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work, published per location cost, reviews, citations and red flags compared.</p><span className="text-link">Compare local providers <ArrowRight size={15} /></span></Link>
           <Link to="/seo-services-near-me" className="glass hub-related-card"><Building2 size={24} /><h3>SEO Services Near Me</h3><p>Nearby providers compared by type, published cost and exact monthly work.</p><span className="text-link">Compare nearby providers <ArrowRight size={15} /></span></Link>
-          <Link to="/cheapest-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Cheapest SEO Services</h3><p>Lowest published plans compared by exact monthly work, contract terms and red flags.</p><span className="text-link">Compare cheapest plans <ArrowRight size={15} /></span></Link>
+          <Link to="/medical-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Medical SEO Services</h3><p>Medical providers compared by published cost, HIPAA tracking and review checks.</p><span className="text-link">Compare medical providers <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

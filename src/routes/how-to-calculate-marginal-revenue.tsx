@@ -181,7 +181,7 @@ function HowToCalculateMarginalRevenue() {
           <h2>How to Calculate Marginal Revenue <span>With Example</span></h2>
           <p>
             Use this when you have before and after sales numbers: last
-            month against this month, or one price against another. Four
+            month against this month, or one price against another. Five
             steps, in order, every time.
           </p>
         </div></div>

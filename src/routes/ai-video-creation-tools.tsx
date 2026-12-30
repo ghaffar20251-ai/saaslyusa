@@ -105,7 +105,7 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>Best <span>AI Video Creation Tools</span> by Lane</h2>
-          <p className="hub-direct-answer">AI video creation tools in 2027 split into three lanes. Google Veo in Flow and Runway generate scenes, Synthesia and HeyGen turn scripts into avatar presenter video, invideo AI assembles fast social clips, and Descript and OpusClip edit footage you already recorded. Buy the lane your format needs. Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+          <p className="hub-direct-answer">AI video creation tools in 2027 split into three lanes. Google Veo in Flow and Runway generate scenes, Synthesia and HeyGen turn scripts into avatar presenter video, invideo AI assembles fast social clips, and Descript and OpusClip edit footage you already recorded. Buy the lane your format needs. Entry plans read from $4.99 to $29 a month, and credits per finished second decide real cost.</p>
         </div></div>
         <ImageBand src="/pages/ai-video-creation-tools.webp" alt="Glowing film strip frames with abstract scenes and a play button over a twilight background" title="One generator plus one editor" text="Generated clips still need cutting, captions, sound and disclosure. The steady stack is one creation lane plus one editor, not five subscriptions." chips={["Pay per attempt", "Credits expire", "Models retire"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#best">Tools by Lane</a><a href="#free">Free Tools</a><a href="#cost">Cost</a><a href="#helper">Credit Helper</a><a href="#workflow">Workflow</a><a href="#choose">How to Choose</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
@@ -256,12 +256,12 @@ function Page() {
       </section>
 
       <section className="container section hv-light hv-light-sky" id="related" aria-label="Related guides">
-        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Generator picks, photo restoration, HR tools and the SaaS home guide.</p></div></div>
+        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Generator picks, photo restoration, HR tools and YouTube SEO services.</p></div></div>
         <div className="tool-related-grid">
           <Link to="/best-ai-video-generator-tools" className="glass hub-related-card"><Zap size={24} /><h3>Best AI Video Generator Tools 2027</h3><p>Generators, avatars and editors compared by job with credit costs.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/best-ai-photo-restoration-tools" className="glass hub-related-card"><Camera size={24} /><h3>Best AI Photo Restoration Tools 2027</h3><p>Desktop, web and credit tools compared by damage type.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ai-tools-for-hr" className="glass hub-related-card"><Bot size={24} /><h3>AI Tools for HR</h3><p>Recruiting, service agents and assistants compared with privacy checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/" className="glass hub-related-card"><Scale size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how products are built.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/youtube-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>YouTube SEO Services</h3><p>YouTube plans compared by published price, counted videos, thumbnails and term.</p><span className="text-link">Compare YouTube plans <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

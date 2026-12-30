@@ -191,6 +191,7 @@ function SmallToolsSeo() {
               <tr><td>Keyword volume</td><td>Rough only</td><td>Limited keyword data</td><td>Ahrefs, Semrush, Mangools</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Backlink totals</td><td>Rough only</td><td>Small crawl index</td><td>Ahrefs free for verified sites</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Your own rankings</td><td>No</td><td>Third party estimate</td><td>Google Search Console, free</td><td>Google, checked Dec 2026</td></tr>
+              <tr><td>Alexa rank checker</td><td>Skip it</td><td>Alexa retired in May 2022, so any Alexa rank shown now is stale</td><td>Search Console and Bing Webmaster Tools for your own traffic</td><td>DigitalVidya guide read 30 Dec 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -331,6 +332,8 @@ function SmallToolsSeo() {
             <thead><tr><th>Tool</th><th>Free option</th><th>Paid entry</th><th>Best job</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>Google Search Console</td><td>Fully free</td><td>No paid tier</td><td>Your queries, clicks, indexing</td><td>Google, checked Dec 2026</td></tr>
+              <tr><td>Google PageSpeed Insights</td><td>Fully free</td><td>No paid tier</td><td>Field and lab speed data for any page</td><td>Google, checked Dec 2026</td></tr>
+              <tr><td>Bing Webmaster Tools</td><td>Fully free</td><td>No paid tier</td><td>Bing queries, indexing and site checks</td><td>Microsoft, checked Dec 2026</td></tr>
               <tr><td>Ahrefs free tools</td><td>Verified sites</td><td>Starter $29 a month</td><td>Backlinks and audit for your site</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Mangools</td><td>5 lookups a day</td><td>Basic $37.70 a month annual</td><td>Keyword research, simple interface</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Screaming Frog</td><td>500 URLs</td><td>Licence per user, check vendor</td><td>Technical crawl of your site</td><td>Guides checked Dec 2026</td></tr>

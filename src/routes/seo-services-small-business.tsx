@@ -11,13 +11,13 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Primary keyword: seo services small business. Independent buying guide.
 // Prices named source checked December 2026. No price from AI Overview.
 const faqs = [
-  { question: "What do SEO services small business include?", answer: "Counted work: Business Profile and listings, service page fixes, technical cleanup, content, internal links, review process, ethical links and reporting against calls and forms. Ask for monthly counts, because vague optimization is not a deliverable." },
-  { question: "How much do SEO services small business cost?", answer: "Published entry points run $99 to $2,900 a month, but scope differs wildly. The most common retainer band is $501 to $1,000, local averages sit near $1,000 to $1,557, and full agency plans start near $2,900 with commitments." },
-  { question: "How do I choose SEO services small business providers?", answer: "Match budget tier to your business model first: one location, metro, ecommerce or multi-channel. Then compare counted deliverables, total commitment, ownership and recent reviews. Interview two or three and start read-only." },
-  { question: "How long do SEO services small business take?", answer: "Google says changes take hours to several months to reflect. Owners usually judge shipped work monthly and enquiries over three to six months. A four months to a year line comes from a 2017 Google video, not current guidance." },
-  { question: "Is SEO services small business worth it?", answer: "Worth it when customer profit covers the commitment. At $1,000 a month and $250 profit per customer you need four customers a month. At an $80 budget, do the profile and review basics yourself first." },
-  { question: "What are the best SEO services small business options?", answer: "Best depends on tier. Budget local starters from $299, month-to-month agencies from $500, published local averages near $1,000, and named agency plans from $2,900. Beware best lists that rank their own company first." },
-  { question: "What is professional SEO services small business work?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call and form tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
+  { question: "What do SEO services for small business include?", answer: "Counted work: Business Profile and listings, service page fixes, technical cleanup, content, internal links, review process, ethical links and reporting against calls and forms. Ask for monthly counts, because vague optimization is not a deliverable." },
+  { question: "How much do SEO services for small business cost?", answer: "Published entry points run $99 to $2,900 a month, but scope differs wildly. The most common retainer band is $501 to $1,000, local averages sit near $1,000 to $1,557, and full agency plans start near $2,900 with commitments." },
+  { question: "How do I choose an SEO provider for a small business?", answer: "Match budget tier to your business model first: one location, metro, ecommerce or multi-channel. Then compare counted deliverables, total commitment, ownership and recent reviews. Interview two or three and start read-only." },
+  { question: "How long do SEO services for small business take?", answer: "Google says changes take hours to several months to reflect. Owners usually judge shipped work monthly and enquiries over three to six months. A four months to a year line comes from a 2017 Google video, not current guidance." },
+  { question: "Are SEO services for small business worth it?", answer: "Worth it when customer profit covers the commitment. At $1,000 a month and $250 profit per customer you need four customers a month. At an $80 budget, do the profile and review basics yourself first." },
+  { question: "What are the best SEO service options for small business?", answer: "Best depends on tier. Budget local starters from $299, month-to-month agencies from $500, published local averages near $1,000, and named agency plans from $2,900. Beware best lists that rank their own company first." },
+  { question: "What does professional SEO work for a small business look like?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call and form tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
   { question: "Is $99 SEO worth it for a small business?", answer: "One $99 campaign advertises unlimited keywords and a do not rank do not pay guarantee, details apply, with no page, link or hour count published. Cheap is fine only when scope and guarantee terms are written down." },
   { question: "Local or national SEO: which does a small business need?", answer: "One location needs local: profile, reviews, service pages and local links. Ecommerce and multi-location businesses need broader content and authority work, which is why published averages jump from $1,000 local to $3,800 ecommerce." },
   { question: "What should a $500 to $1,000 package include?", answer: "Profile and listings care, service page fixes, a few content pieces, internal linking, review process and monthly reporting. Ask who edits the website, because some managed plans leave site changes to you." },
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/seo-services-small-business")({
     scripts: [
       jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "SEO Services", path: "/category/seo-services" }, { name: "SEO Services Small Business", path: "/seo-services-small-business" }])),
       jsonLdScript(faqSchema(faqs)),
-      jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "SEO services small business tiers by published cost", itemListElement: ["Ultra-cheap campaigns $99 a month, scope uncounted", "Budget local starter from $299 a month", "Month-to-month agency entry from $500 a month", "Neighbourhood local average $1,000 a month", "Metro local average $2,000 a month", "Named agency plans from $2,900 a month, six-month commitment", "Ecommerce average $3,800 a month"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
+      jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "SEO service tiers for small business by published cost", itemListElement: ["Ultra-cheap campaigns $99 a month, scope uncounted", "Budget local starter from $299 a month", "Month-to-month agency entry from $500 a month", "Neighbourhood local average $1,000 a month", "Metro local average $2,000 a month", "Named agency plans from $2,900 a month, six-month commitment", "Ecommerce average $3,800 a month"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
   }),
   component: SeoServicesSmallBusiness,
@@ -89,7 +89,7 @@ function SeoServicesSmallBusiness() {
       <section className="container section" aria-label="The short answer">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
-          <h2>What Are <span>SEO Services Small Business</span> Packages?</h2>
+          <h2>What Are <span>SEO Service Packages for Small Business</span>?</h2>
           <p className="hub-direct-answer">Seo services small business packages buy counted local and website work: Business Profile care, listings, service page fixes, technical cleanup, content, internal links, review process, ethical links and reporting against calls and forms. Published prices run $99 to $2,900 monthly, with most retainers at $501 to $1,000, neighbourhood local averages near $1,000, metro near $2,000 and ecommerce near $3,800.</p>
         </div></div>
         <ImageBand src="/pages/seo-services-small-business.webp" alt="Small business owner reviewing local search results and customer calls" title="Tier follows your business model" text="One location, a metro market and an online store are three different purchases. Match the tier before you compare prices." chips={["Most common $501-$1,000", "Local average about $1,000", "Agency plans from $2,900"]} />
@@ -105,7 +105,7 @@ function SeoServicesSmallBusiness() {
       <section className="container section hv-light hv-light-cream" id="tiers">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">COMPARE BEFORE YOU BUY</span>
-          <h2>Best <span>SEO Services Small Business</span> Tiers by Business Model</h2>
+          <h2>Best <span>SEO Service Tiers for Small Business</span> by Business Model</h2>
           <p>Best seo services small business lists mix $99 campaigns, local starters and full agency plans as one market. They are different purchases. Seo services for small business near me fits one location; ecommerce and multi-location work costs more because content and authority scope grows. SaaSly USA has not hired these providers and earns nothing from naming tiers.</p>
         </div></div>
         <VividCarousel title="Small business SEO tiers on this page" caption="Prices checked December 2026 from named vendor pages and guides. Confirm counted scope and notice period before you sign." items={[
@@ -130,7 +130,7 @@ function SeoServicesSmallBusiness() {
             <tr><td>Growth package</td><td>Launch $3,000, Growth $5,500/mo</td><td>2 to 4 content pieces, links extra</td><td>Content-led growth</td><td>Percepture, updated 29 Nov 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
-          { question: "What are the best SEO services small business options?", answer: "Best depends on tier: $299 starters, $500 month-to-month, $1,000 local averages, $2,900 agency plans." },
+          { question: "What are the best SEO service options for small business?", answer: "Best depends on tier: $299 starters, $500 month-to-month, $1,000 local averages, $2,900 agency plans." },
           { question: "Local or national SEO: which does a small business need?", answer: "One location needs local first. Ecommerce averages $3,800 because scope is bigger." },
           { question: "Is $99 SEO worth it for a small business?", answer: "Only with counted scope and guarantee terms in writing. Unlimited keywords is not a deliverable." },
         ]} />
@@ -139,7 +139,7 @@ function SeoServicesSmallBusiness() {
       <section className="container section" id="cost">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED PRICES</span>
-          <h2>How Much Does <span>SEO Services Small Business</span> Cost?</h2>
+          <h2>How Much Do <span>SEO Services for Small Business</span> Cost?</h2>
           <p>Sources disagree because tiers differ. A $99 campaign, a $299 starter and a $2,900 agency plan are not the same product at different prices. The disagreement is shown, not averaged away. Professional seo services small business pricing starts where deliverables are counted.</p>
         </div></div>
         <BarChart title="Published small business SEO prices checked December 2026" note="Dollars per month, named vendor prices and published averages" rows={[
@@ -163,15 +163,15 @@ function SeoServicesSmallBusiness() {
           </tbody></table></div>
         <p className="copy-body">Owners with about $80 a month ask for recommendations and get told plainly that no agency can staff real work at that price. That honesty helps: below a few hundred dollars, spend your own time on the Business Profile, reviews and service pages, then buy help when customer profit covers a counted package.</p>
         <InlineQuestions items={[
-          { question: "How much do SEO services small business cost?", answer: "Entry points $99 to $2,900. Most retainers $501 to $1,000, local averages near $1,000." },
-          { question: "Is SEO services small business worth it?", answer: "When customer profit covers the commitment. Count customers needed before you sign." },
+          { question: "How much do SEO services for small business cost?", answer: "Entry points $99 to $2,900. Most retainers $501 to $1,000, local averages near $1,000." },
+          { question: "Are SEO services for small business worth it?", answer: "When customer profit covers the commitment. Count customers needed before you sign." },
         ]} />
       </section>
 
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE WORK</span>
-          <h2>What Does <span>SEO Services Small Business</span> Include?</h2>
+          <h2>What Do <span>SEO Services for Small Business</span> Include?</h2>
           <p>Ask for exact monthly counts: pages or posts, technical tickets, profile updates and links. A package that cannot count its work cannot be judged, renewed or cancelled on evidence.</p>
         </div></div>
         <GradientCards cols={4} items={[
@@ -203,7 +203,7 @@ function SeoServicesSmallBusiness() {
       <section className="container section hv-light hv-light-cream" id="choose">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">CHOOSE WELL</span>
-          <h2>How to Choose <span>SEO Services Small Business</span> Providers</h2>
+          <h2>How to Choose <span>an SEO Provider for a Small Business</span></h2>
           <p>Ask every candidate the same questions and compare written answers. Local seo services for small business should show recent reviews, counted scope and enquiry reporting before any long commitment.</p>
         </div></div>
         <ChecklistPanel title="Questions to ask before you sign" items={["Which tier fits my business model, and why?", "What ships each month, counted how?", "Who edits the website and profile?", "What is the total commitment and notice period?", "Which accounts do I own, and how is access removed?", "What calls and forms appear in the monthly report?", "What does your guarantee actually promise, in writing?", "What do your most recent reviews complain about?"]} />
@@ -223,11 +223,11 @@ function SeoServicesSmallBusiness() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Small Business SEO Guides</span></h2>
-          <p>Compare affordable routes, monthly terms and local packages next.</p>
+          <p>Compare affordable routes, monthly terms and Amazon plans next.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services for Small Business</h3><p>Budget reality, DIY floor and break-even by job value.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Scale size={24} /><h3>Affordable SEO Services for Small Businesses</h3><p>Shortlist by buying route with first-year totals.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/amazon-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Amazon SEO Services</h3><p>Amazon listing SEO compared by per ASIN cost, monthly plans and ownership checks.</p><span className="text-link">Compare Amazon plans <ArrowRight size={15} /></span></Link>
           <Link to="/monthly-seo-services" className="glass hub-related-card"><CalendarClock size={24} /><h3>Monthly SEO Services</h3><p>Retainer scope, contract length and cancellation terms.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/category/seo-services" className="glass hub-related-card"><FileText size={24} /><h3>SEO Services Hub</h3><p>Every SEO service guide in one place.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>

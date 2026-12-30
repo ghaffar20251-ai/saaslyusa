@@ -385,7 +385,7 @@ function AiInvoiceGenerator() {
           <Link to="/ai-automation-services" className="glass hub-related-card"><Sparkles size={24} /><h3>AI Automation Services</h3><p>Workflow automation compared by published cost, scope and payback maths.</p><span className="text-link">Compare automation <ArrowRight size={15} /></span></Link>
           <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Scale size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find tools without blowing the context window, with a cost estimator.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/best-ai-video-generator-tools" className="glass hub-related-card"><FileText size={24} /><h3>Best AI Video Generator Tools</h3><p>Video generators compared by job, credit maths and published plan prices.</p><span className="text-link">Compare video tools <ArrowRight size={15} /></span></Link>
-          <Link to="/seo-ppc-tools" className="glass hub-related-card"><Calculator size={24} /><h3>SEO PPC Tools</h3><p>SEO and paid search tools compared with a working budget split calculator.</p><span className="text-link">Compare SEO tools <ArrowRight size={15} /></span></Link>
+          <Link to="/one-pager-template" className="glass hub-related-card"><Calculator size={24} /><h3>One Pager Template</h3><p>Free outline and builder for business, sales, startup and project one pagers.</p><span className="text-link">Use the template <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

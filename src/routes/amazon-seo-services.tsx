@@ -30,7 +30,7 @@ const faqs = [
   { question: "Is AI replacing SEO?", answer: "AI shopping assistants change how shoppers ask, not whether listings must be accurate. Structured attributes, clear bullets and A+ Content help both Amazon search and AI answers describe your product correctly." },
   { question: "Can ChatGPT do my SEO?", answer: "AI can draft copy, but unchecked drafts stuff keywords, invent claims and break title and bullet rules. A human must check every field against Amazon limits, your product facts and prohibited claims before publishing." },
   { question: "How much does Amazon take from a $100 sale?", answer: "It depends on category referral fee, FBA fulfilment, storage and advertising. There is no single percentage. Model your own ASIN in Seller Central revenue calculator before judging whether an SEO retainer can pay." },
-  { question: "How do Affordable Amazon SEO services and professional Amazon SEO services compare?", answer: "Affordable usually means per product copy for a few ASINs. Professional retainers add keyword tracking, testing, PPC handoff and catalog monitoring. Compare cost per ASIN per month and counted deliverables, not the label." },
+  { question: "How do affordable Amazon SEO services and professional Amazon SEO services compare?", answer: "Affordable usually means per product copy for a few ASINs. Professional retainers add keyword tracking, testing, PPC handoff and catalog monitoring. Compare cost per ASIN per month and counted deliverables, not the label." },
   { question: "What should an Amazon SEO report show?", answer: "Impressions, clicks, cart adds and purchases by query from Search Query Performance, organic rank for target terms, conversion by ASIN, indexing fixes, work completed and next tests. Screenshots of rank alone prove very little." },
 ];
 
@@ -144,7 +144,7 @@ function AmazonSeo() {
             A+ Content and backend search terms, fix indexing and
             catalog errors, and report query level impressions,
             clicks and purchases from Seller Central data.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Listing copy starts at $99 a product, while full-service monthly management starts at $2,000 at Olifant Digital.</p>
         </div></div>
         <ImageBand
           src="/pages/amazon-seo-services.webp"
@@ -198,7 +198,7 @@ function AmazonSeo() {
             <caption className="hub-table-caption">Companies by published price and watch outs</caption>
             <thead><tr><th>Company</th><th>Published price</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>WebFX</td><td>$1,350 to $4,775/mo plus $1,875 to $6,025 initial</td><td>Full tier table by ASIN count</td><td>General agency, ask for Amazon cases</td><td>Vendor pricing reads, Dec 2026</td></tr>
+              <tr><td>WebFX</td><td>$1,350 to $4,775/mo plus $1,875 to $6,025 initial</td><td>Full tier table by ASIN count</td><td>General agency, ask for Amazon cases</td><td><a href="https://www.webfx.com/amazon/services/amazon-seo-listing-optimization-service/" className="text-link">WebFX Amazon SEO service page</a>, checked 30 Dec 2026</td></tr>
               <tr><td>Olifant Digital</td><td>Full service from $2,000/mo; consulting $250/hr</td><td>Amazon only, month to month</td><td>SEO bundled, no cheap SEO only plan</td><td>Vendor pricing, Nov 2026</td></tr>
               <tr><td>Thrive Agency</td><td>Projects from $1,000; hourly $100 to $149</td><td>Amazon plus web program</td><td>$500/mo figure is general SEO, not Amazon</td><td>Directory reads, Dec 2026</td></tr>
               <tr><td>eStore Factory</td><td>$99 per product</td><td>Clear per product copy price</td><td>Research and testing depth unclear</td><td>Guide reads, Sep to Dec 2026</td></tr>
@@ -242,7 +242,7 @@ function AmazonSeo() {
             <caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>WebFX pricing reads, Dec 2026</td><td>Bronze $1,875 initial then $1,350/mo; Gold $6,025 then $4,775/mo</td><td>One guide reads Silver at $2,925 and Gold initial at $8,025</td></tr>
+              <tr><td><a href="https://www.webfx.com/amazon/services/amazon-seo-listing-optimization-service/" className="text-link">WebFX Amazon SEO pricing</a>, checked 30 Dec 2026</td><td>Bronze $1,875 initial then $1,350/mo; Gold $6,025 then $4,775/mo</td><td>One guide reads Silver at $2,925 and Gold initial at $8,025</td></tr>
               <tr><td>Olifant Digital pricing, Nov 2026</td><td>From $2,000/mo; consulting $250/hr</td><td>Month to month, no percent of ad spend</td></tr>
               <tr><td>Per product guides, Dec 2026</td><td>Copy $99 to $500; full package $1,000 to $3,000</td><td>Images and A+ Content move the price</td></tr>
               <tr><td>SupplyKick via 595 Agency, Dec 2026</td><td>Freelancers $2,000 to $8,000/mo; agencies $3,000 to $15,000+</td><td>Hourly consultants $75 to $200, audits $500 to $5,000</td></tr>
@@ -251,9 +251,9 @@ function AmazonSeo() {
           </table>
         </div>
         <p className="copy-body">
-          Affordable amazon seo services for small businesses
+          Affordable Amazon SEO services for small businesses
           usually means per product copy on hero ASINs plus your
-          own weekly checks. Professional amazon seo services add
+          own weekly checks. Professional Amazon SEO services add
           tracking, testing and PPC handoff across the catalog.
           Cheap copy that breaks title rules or invents claims is
           not affordable. It is a suppression waiting to happen.
@@ -267,7 +267,7 @@ function AmazonSeo() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE PLAYBOOK</span>
-          <h2>What Does <span>Amazon SEO Services</span> Include?</h2>
+          <h2>What Do <span>Amazon SEO Services</span> Include?</h2>
           <p>
             Amazon search rewards relevance and conversion together.
             Strong work therefore pairs keyword placement with

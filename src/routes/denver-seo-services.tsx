@@ -19,7 +19,7 @@ const faqs = [
   { question: "How long do Denver SEO services take?", answer: "Google says changes take hours to several months to reflect. Denver guides often quote 90 to 120 days for early movement. Judge shipped work monthly and enquiries over three to six months." },
   { question: "Are Denver SEO services worth it?", answer: "Worth it when customer profit covers the commitment. At $2,000 a month and $500 profit per customer you need four customers a month. Below that, fix your profile, reviews and service pages first." },
   { question: "What are affordable Denver SEO services?", answer: "Affordable Denver plans print from $250 to $999 a month, but scope is thin and counts matter. A $500 plan with counted profile and page work beats a $250 plan with vague optimisation promises." },
-  { question: "What is professional Denver SEO services work?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
+  { question: "What does professional Denver SEO work look like?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
   { question: "Local or national SEO: which does a Denver business need?", answer: "One Denver location needs local first: profile, reviews, neighbourhood pages and local links. Multi-location and national brands need broader content and authority work, which is why prices climb past $2,500." },
   { question: "Why do most Denver SEO companies print no price?", answer: "A December 2026 census of 99 Denver companies found only 24 showing a price. Quote-only pricing is common, so ask every candidate for the same counted scope and compare written totals." },
   { question: "What contract length is fair in Denver?", answer: "Month-to-month or six months then monthly suits most local businesses. Twelve-month terms need a clear discount, because $1,500 a month for a year is an $18,000 decision." },
@@ -140,7 +140,7 @@ function DenverSeoServices() {
       <section className="container section" id="cost">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED PRICES</span>
-          <h2>How Much Does <span>Denver SEO Services</span> Cost?</h2>
+          <h2>How Much Do <span>Denver SEO Services</span> Cost?</h2>
           <p>Sources disagree because scope and contract length differ, and some reads conflict on the same company. The disagreement is shown, not averaged away. Affordable denver seo services exist, but counted deliverables decide value.</p>
         </div></div>
         <BarChart title="Published Denver SEO entry prices checked December 2026" note="Dollars per month, named vendor prices and Denver censuses" rows={[
@@ -172,7 +172,7 @@ function DenverSeoServices() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE WORK</span>
-          <h2>What Does <span>Denver SEO Services</span> Include?</h2>
+          <h2>What Do <span>Denver SEO Services</span> Include?</h2>
           <p>Ask for exact monthly counts: pages or posts, technical tickets, profile updates and links. Professional denver seo services work can be counted, reported and judged.</p>
         </div></div>
         <GradientCards cols={4} items={[
@@ -224,12 +224,12 @@ function DenverSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Local SEO Guides</span></h2>
-          <p>Compare near-me, home services and monthly terms next.</p>
+          <p>Compare near-me, home services and Houston costs next.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map-pack scope, prices and vetting for one location.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-for-home-services" className="glass hub-related-card"><Store size={24} /><h3>Home Services SEO</h3><p>Trade pages, reviews and booked-job maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/monthly-seo-services" className="glass hub-related-card"><CalendarClock size={24} /><h3>Monthly SEO Services</h3><p>Retainer scope, contract length and cancellation terms.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/houston-seo-services" className="glass hub-related-card"><CalendarClock size={24} /><h3>Houston SEO Services</h3><p>Houston providers compared by published monthly cost, contract terms and break even jobs.</p><span className="text-link">Compare Houston providers <ArrowRight size={15} /></span></Link>
           <Link to="/category/seo-services" className="glass hub-related-card"><FileText size={24} /><h3>SEO Services Hub</h3><p>Every SEO service guide in one place.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>
       </section>

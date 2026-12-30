@@ -32,7 +32,7 @@ const faqs = [
 export const Route = createFileRoute("/one-pager-template")({
   head: () => ({
     ...pageHead(
-      "One Pager Template: Free Outline and Builder 2027",
+      "One Pager Template: Free Outline 2027",
       "Use this free one pager template outline and builder for business, sales, startup, project and student pages, with formats and word budget.",
       "/one-pager-template",
     ),

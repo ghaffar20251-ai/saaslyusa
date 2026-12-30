@@ -375,13 +375,13 @@ function WhiteHatSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Compare the hub, budget tiers and agency reseller model before you hire.</p>
+          <p>Compare the hub, budget tiers and guarantee terms before you hire.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/white-label-local-seo-services" className="glass hub-related-card"><Building2 size={24} /><h3>White Label Local SEO Services</h3><p>Agency reseller model compared by per client cost, margin and branded reports.</p><span className="text-link">Compare reseller plans <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-local-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable Local SEO Services</h3><p>Budget tiers compared by published monthly cost, exact work and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
-          <Link to="/cheapest-seo-services" className="glass hub-related-card"><ShieldCheck size={24} /><h3>Cheapest SEO Services</h3><p>Lowest published plans compared, with what cheap tiers can and cannot buy.</p><span className="text-link">Compare cheap plans <ArrowRight size={15} /></span></Link>
+          <Link to="/guaranteed-seo-services" className="glass hub-related-card"><ShieldCheck size={24} /><h3>Guaranteed SEO Services</h3><p>Guarantee terms compared, including refund windows and what Google actually says.</p><span className="text-link">Check the guarantee terms <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

@@ -397,11 +397,11 @@ function CheapestSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Start with the hub, then compare service types, tools and copywriting.</p>
+          <p>Start with the hub, then compare service types, tools and guarantee terms.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
-          <Link to="/seo-copywriting-services" className="glass hub-related-card"><FileText size={24} /><h3>SEO Copywriting Services</h3><p>Provider models, attributed prices and the brief that prevents generic pages.</p><span className="text-link">Compare copywriting <ArrowRight size={15} /></span></Link>
+          <Link to="/guaranteed-seo-services" className="glass hub-related-card"><FileText size={24} /><h3>Guaranteed SEO Services</h3><p>Guarantee terms compared, including refund windows and what Google actually says.</p><span className="text-link">Check the guarantee terms <ArrowRight size={15} /></span></Link>
           <Link to="/seo-ppc-tools" className="glass hub-related-card"><Wrench size={24} /><h3>SEO PPC Tools</h3><p>Paid and organic search tools compared, with a free calculator to split your budget.</p><span className="text-link">Compare tools <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card"><Sparkles size={24} /><h3>SaaSly USA Home</h3><p>Built guides only: SaaS, the SEO services hub, cheapest SEO services, SEO PPC tools, SEO copywriting services and the marginal revenue formula guide.</p><span className="text-link">Back to home <ArrowRight size={15} /></span></Link>
         </div>

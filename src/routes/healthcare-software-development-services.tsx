@@ -37,7 +37,7 @@ const faqs = [
 export const Route = createFileRoute("/healthcare-software-development-services")({
   head: () => ({
     ...pageHead(
-      "Healthcare Software Development Services Cost 2027",
+      "Healthcare Software Development Services",
       "Healthcare software development services compared by company, hourly rate, HIPAA and FDA checks, build cost and questions to ask before you hire.",
       "/healthcare-software-development-services",
     ),
@@ -366,7 +366,7 @@ function HealthcareSoftware() {
           <Link to="/ai-automation-services" className="glass hub-related-card"><Compass size={24} /><h3>AI Automation Services</h3><p>Automation companies compared by cost, workflow scope and human checking.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/swiss-fadp-vs-eu-gdpr-ai-services-comparison" className="glass hub-related-card"><Scale size={24} /><h3>Swiss FADP vs EU GDPR</h3><p>Privacy duties compared article by article for AI services.</p><span className="text-link">Compare privacy rules <ArrowRight size={15} /></span></Link>
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Search size={24} /><h3>SEO Consultant Services</h3><p>Consultants compared by cost, scope and who actually ships work.</p><span className="text-link">Compare consultants <ArrowRight size={15} /></span></Link>
-          <Link to="/category/seo-services" className="glass hub-related-card"><ClipboardList size={24} /><h3>SEO Services Hub</h3><p>Service types, sourced costs, red flags and hiring questions.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/medical-seo-services" className="glass hub-related-card"><ClipboardList size={24} /><h3>Medical SEO Services</h3><p>Medical providers compared by published cost, HIPAA tracking and review checks.</p><span className="text-link">Compare medical providers <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

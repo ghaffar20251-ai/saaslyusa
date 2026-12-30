@@ -5,7 +5,8 @@ import { guides, guideSources } from "@/lib/guides";
 
 // Value stack for the 5 sample pages (Master 50-Point Formula point 42):
 // free PDF download, share, print, listen, and the SaaSly mascot chatbot.
-// Answers come only from the page FAQ data passed in. No external API.
+// Answers come only from this page: its FAQ data, headed sections and
+// table rows. No external API.
 
 export type PageFaq = { question: string; answer: string };
 
@@ -124,30 +125,122 @@ type ChatMessage = { from: "mascot" | "visitor"; text: string };
 const stopWords = new Set([
   "what", "when", "where", "which", "does", "with", "from", "that", "this",
   "your", "have", "will", "about", "into", "than", "then", "them", "they",
+  "the", "and", "for", "are", "how", "much", "many", "can", "you", "tell",
+  "please", "give", "show", "any", "per", "near",
 ]);
 
-function matchFaq(input: string, faqs: PageFaq[]): PageFaq | null {
-  const words = input
-    .toLowerCase()
-    .replace(/[^a-z0-9 ]/g, " ")
-    .split(/\s+/)
-    .filter((w) => w.length > 2 && !stopWords.has(w));
+// One entry the chatbot can answer from: a page FAQ, a table row, or a
+// headed section. Title matches outweigh body matches, so a single keyword
+// such as "cost", "worth it" or "reviews" lands on the right entry, and a
+// named row such as "Footbridge price" lands on its table row.
+export type PageEntry = {
+  kind: "faq" | "table" | "section";
+  title: string;
+  text: string;
+  answer: string;
+  parts?: string[];
+};
+
+function stem(word: string): string {
+  if (word.length > 4 && word.endsWith("ies")) return `${word.slice(0, -3)}y`;
+  if (word.length > 3 && word.endsWith("s") && !word.endsWith("ss")) return word.slice(0, -1);
+  return word;
+}
+function tokens(text: string): Set<string> {
+  return new Set(
+    text.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/)
+      .filter((w) => w.length > 2).map(stem),
+  );
+}
+const synonyms: Record<string, string[]> = {
+  cost: ["price", "pricing", "fee", "charge", "monthly", "rate"],
+  price: ["cost", "pricing", "fee", "charge", "monthly", "rate"],
+  worth: ["value", "benefit", "return", "roi"],
+  review: ["rating", "proof", "testimonial"],
+  include: ["cover", "scope", "deliverable"],
+  choose: ["compare", "comparison", "best"],
+};
+
+export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntry[] = []): string | null {
+  const query = input.trim().toLowerCase();
+  const exact = faqs.find((f) => f.question.toLowerCase() === query);
+  if (exact) return exact.answer;
+  const words = [...new Set(
+    query.replace(/[^a-z0-9 ]/g, " ").split(/\s+/)
+      .filter((w) => w.length > 2 && !stopWords.has(w)).map(stem),
+  )];
+  if (/\bhow much\b/.test(query) && !words.includes("cost")) words.push("cost");
   if (!words.length) return null;
-  let best: PageFaq | null = null;
+  const all: PageEntry[] = [
+    ...faqs.map((f) => ({ kind: "faq" as const, title: f.question, text: f.answer, answer: f.answer })),
+    ...entries,
+  ];
+  let best: PageEntry | null = null;
   let bestScore = 0;
-  let bestQuestionScore = 0;
-  for (const faq of faqs) {
-    const question = faq.question.toLowerCase();
-    const haystack = `${faq.question} ${faq.answer}`.toLowerCase();
-    const score = words.filter((w) => haystack.includes(w)).length;
-    const questionScore = words.filter((w) => question.includes(w)).length;
-    if (score + questionScore * 2 > bestScore + bestQuestionScore * 2) {
-      bestScore = score; bestQuestionScore = questionScore; best = faq;
+  let bestCoverage = 0;
+  for (const entry of all) {
+    const titleTokens = tokens(entry.title);
+    const textTokens = tokens(entry.text);
+    let score = entry.kind === "faq" ? 1.5 : 0;
+    let matched = 0;
+    for (const word of words) {
+      const syns = synonyms[word] ?? [];
+      if (titleTokens.has(word)) { score += 6; matched += 1; }
+      else if (textTokens.has(word)) { score += 2; matched += 1; }
+      else if (syns.some((s) => titleTokens.has(s))) { score += 3; matched += 1; }
+      else if (syns.some((s) => textTokens.has(s))) { score += 1; matched += 1; }
+      else if ((word === "cost" || word === "price") && entry.text.includes("$")) { score += 2; matched += 1; }
     }
+    const coverage = matched / words.length;
+    if (score > bestScore) { best = entry; bestScore = score; bestCoverage = coverage; }
   }
-  const exact = faqs.some((f) => f.question.toLowerCase() === input.trim().toLowerCase());
-  if (exact) return best;
-  return bestQuestionScore >= 2 && bestScore / words.length >= 0.5 ? best : null;
+  if (!best) return null;
+  // Single keywords answer on any real match; longer questions must match
+  // at least half their meaningful words, so off-topic questions still refuse.
+  const accepted = words.length === 1 ? bestScore >= 2 : bestCoverage >= 0.5 && bestScore >= 4;
+  if (!accepted) return null;
+  if (best.kind === "section" && best.parts?.length) {
+    const part = best.parts
+      .map((p) => ({ p, hits: words.filter((w) => tokens(p).has(w)).length }))
+      .sort((a, b) => b.hits - a.hits)[0]?.p ?? best.parts[0];
+    return truncate(`${best.title}: ${part}`);
+  }
+  return truncate(best.answer);
+}
+function truncate(text: string): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  return clean.length <= 460 ? clean : `${clean.slice(0, 457).replace(/\s+\S*$/, "")}...`;
+}
+function cleanText(el: Element | null | undefined): string {
+  return (el?.textContent ?? "").replace(/\s+/g, " ").trim();
+}
+
+// Read the rendered page itself: headed sections and table rows, so answers
+// are not limited to the FAQ list. Runs in the browser at ask time only.
+export function collectPageEntries(root: ParentNode): PageEntry[] {
+  const main = root.querySelector("main") ?? root;
+  const entries: PageEntry[] = [];
+  main.querySelectorAll("section").forEach((section) => {
+    if (section.closest(".mascot-wrap, .related-guides")) return;
+    const heading = cleanText(section.querySelector("h2, h3"));
+    if (!heading) return;
+    const parts = Array.from(section.querySelectorAll("p"))
+      .filter((p) => !p.closest(".copy-widget, .mascot-wrap, .related-guides, .hub-table-wrap"))
+      .map((p) => cleanText(p)).filter((p) => p.length > 40).slice(0, 6);
+    if (parts.length) entries.push({ kind: "section", title: heading, text: parts.join(" "), answer: parts[0] ?? "", parts });
+  });
+  main.querySelectorAll("table").forEach((table) => {
+    if (table.closest(".mascot-wrap")) return;
+    const caption = cleanText(table.querySelector("caption"));
+    const headers = Array.from(table.querySelectorAll("thead th")).map((th) => cleanText(th));
+    table.querySelectorAll("tbody tr").forEach((row) => {
+      const cells = Array.from(row.querySelectorAll("td, th")).map((c) => cleanText(c)).filter(Boolean);
+      if (!cells.length) return;
+      const answer = cells.map((c, i) => (headers[i] && i > 0 ? `${headers[i]}: ${c}` : c)).join(" · ");
+      entries.push({ kind: "table", title: `${caption} ${cells[0]}`, text: `${caption} ${cells.join(" ")}`, answer });
+    });
+  });
+  return entries;
 }
 
 // SaaSly mascot: a small twilight cloud with a smile. SaaSly only.
@@ -191,10 +284,8 @@ export function MascotChat({
   function ask(question: string) {
     const q = question.trim();
     if (!q) return;
-    const hit = matchFaq(q, faqs);
-    const answer = hit
-      ? hit.answer
-      : `I do not know that from this page. I do not have that on this page yet. This page covers: ${summary} Try one of the suggested questions, or read the FAQ section below.`;
+    const hit = answerQuestion(q, faqs, typeof document === "undefined" ? [] : collectPageEntries(document));
+    const answer = hit ?? `I do not have that on this page yet; this page covers ${summary.replace(/\.$/, "")}, so try one of the suggested questions or read the FAQ section below.`;
     setMessages((m) => [...m, { from: "visitor", text: q }, { from: "mascot", text: answer }]);
     setInput("");
   }

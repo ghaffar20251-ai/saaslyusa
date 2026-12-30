@@ -18,7 +18,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // integration work. Independent buying guide. Prices are named vendor
 // and directory figures checked December 2026.
 const faqs = [
-  { question: "What is AI integration service?", answer: "AI integration services connect AI models, agents and data pipelines into the software you already run, such as a CRM, ERP, ticketing system or data warehouse. The work covers data access, APIs, permissions, evaluation, human approval and monitoring, so AI acts inside real workflows instead of sitting in a demo." },
+  { question: "What is an AI integration service?", answer: "AI integration services connect AI models, agents and data pipelines into the software you already run, such as a CRM, ERP, ticketing system or data warehouse. The work covers data access, APIs, permissions, evaluation, human approval and monitoring, so AI acts inside real workflows instead of sitting in a demo." },
   { question: "What do AI integration services include?", answer: "Readiness and data audit, architecture, model and retrieval setup, API and middleware connections, identity and permission rules, guardrails and human approval, evaluation testing, launch, monitoring and tuning. Good scope names each system, each action the AI may take, and who owns code, prompts, logs and data." },
   { question: "How much do AI integration services cost?", answer: "Published ranges disagree by systems count. One modern system reads $20,000 to $80,000 depending on source, several systems $40,000 to $250,000, plus care at 15 to 25 percent of build cost a year. A legacy system with no API can add far more than the AI itself." },
   { question: "How long do AI integration services take?", answer: "Teamvoy publishes 8 to 12 weeks for a single system with defined requirements and 16 to 20 weeks for multi system work. A paid discovery sprint of about two weeks comes first in strong offers, because data access and permissions decide the real timeline." },
@@ -141,7 +141,7 @@ function AiIntegration() {
             The work covers data access, APIs, permissions, evaluation,
             human approval and monitoring, so AI acts on real records
             safely instead of performing in a demo.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           One modern system reads $20,000 to $80,000, with yearly care at 15 to 25 percent of build cost.</p>
         </div></div>
         <ImageBand
           src="/pages/ai-integration-services.webp"
@@ -263,7 +263,7 @@ function AiIntegration() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE PLAYBOOK</span>
-          <h2>What Does <span>AI Integration Services</span> Include?</h2>
+          <h2>What Do <span>AI Integration Services</span> Include?</h2>
           <p>
             Strong scope starts with systems of record, allowed actions
             and forbidden data, then earns autonomy. Weak scope starts
@@ -371,7 +371,7 @@ function AiIntegration() {
         <div className="tool-related-grid">
           <Link to="/ai-chatbot-development-services" className="glass hub-related-card"><MessagesSquare size={24} /><h3>AI Chatbot Development Services</h3><p>Chatbot companies compared by build cost, grounding and handoff.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ai-automation-services" className="glass hub-related-card"><Compass size={24} /><h3>AI Automation Services</h3><p>Automation companies compared by cost, workflow scope and human checking.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Bot size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find and call tools safely, with limits and checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-tools-for-high-fidelity-ui-to-code-conversion" className="glass hub-related-card"><Bot size={24} /><h3>AI Tools for High Fidelity UI to Code Conversion</h3><p>Figma to code tools compared by free tier, credit cost and cleanup work.</p><span className="text-link">Compare UI to code tools <ArrowRight size={15} /></span></Link>
           <Link to="/swiss-fadp-vs-eu-gdpr-ai-services-comparison" className="glass hub-related-card"><Scale size={24} /><h3>Swiss FADP vs EU GDPR</h3><p>Privacy duties compared article by article for AI services.</p><span className="text-link">Compare privacy rules <ArrowRight size={15} /></span></Link>
         </div>
       </section>

@@ -151,7 +151,7 @@ function MonthlySeo() {
             technical fixes, pages and content, local profile work,
             authority links and reporting. Published plans run
             from $199 basic to $2,900 full-service and up.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Counted local plans run $595 to $995, and the most common retainer band is $501 to $1,000.</p>
         </div></div>
         <ImageBand
           src="/pages/monthly-seo-services.webp"
@@ -383,13 +383,13 @@ function MonthlySeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Buying Guides</span></h2>
-          <p>Compare freelance, affordable and service-type routes next.</p>
+          <p>Compare freelance, affordable and marketing bundle routes next.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/freelance-seo-services" className="glass hub-related-card"><Compass size={24} /><h3>Freelance SEO Services</h3><p>One specialist, marketplace fees and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services</h3><p>Counted scope per tier, not the cheapest ticket.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/seo-consultant-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Consultant Services</h3><p>Consultant, agency and fractional routes compared.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/marketing-and-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Marketing and SEO Services</h3><p>Full service bundle vs specialist, agency prices and fee vs ad spend maths.</p><span className="text-link">Compare bundle vs specialist <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

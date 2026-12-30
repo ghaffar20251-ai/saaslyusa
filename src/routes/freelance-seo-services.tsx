@@ -155,7 +155,7 @@ function FreelanceSeo() {
             and links. You pay hourly, per project or monthly,
             usually below agency retainers, with scope counted in
             writing.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Marketplace rates mostly list $15 to $35 an hour, while established freelancers averaged $71.59 an hour in survey data.</p>
         </div></div>
         <ImageBand
           src="/pages/freelance-seo-services.webp"
@@ -388,13 +388,13 @@ function FreelanceSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Buying Guides</span></h2>
-          <p>Compare consultant routes, small business budgets and service types next.</p>
+          <p>Compare consultant routes, small business budgets and marketing bundles next.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Compass size={24} /><h3>SEO Consultant Services</h3><p>Consultant, agency and fractional routes compared by cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even maths and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/cheapest-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Cheapest SEO Services</h3><p>Lowest ticket routes and what the cheap price leaves out.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/marketing-and-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Marketing and SEO Services</h3><p>Full service bundle vs specialist, agency prices and fee vs ad spend maths.</p><span className="text-link">Compare bundle vs specialist <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

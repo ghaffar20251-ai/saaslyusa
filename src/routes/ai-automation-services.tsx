@@ -244,7 +244,7 @@ function AiAutomationServices() {
           <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Bot size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find and load tools at runtime, with permissions and context cost compared.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card"><Network size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how SaaS products are built and sold.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
-          <Link to="/seo-ppc-tools" className="glass hub-related-card"><Search size={24} /><h3>SEO PPC Tools</h3><p>Platforms compared by job with a budget split calculator and competitor workflow.</p><span className="text-link">Compare tools <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-tools-for-high-fidelity-ui-to-code-conversion" className="glass hub-related-card"><Search size={24} /><h3>AI Tools for High Fidelity UI to Code Conversion</h3><p>Figma to code tools compared by free tier, credit cost and cleanup work.</p><span className="text-link">Compare UI to code tools <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

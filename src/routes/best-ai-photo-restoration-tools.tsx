@@ -25,7 +25,7 @@ const faqs = [
   { question: "Is ChatGPT still the best AI?", answer: "For writing and planning it remains a leading assistant, but photo restoration has specialist winners. Use ChatGPT for prompts and archive notes, Gemini for prompt based color repair, and Topaz, ON1, MyHeritage or Remini depending on damage, batch size and print target." },
   { question: "What AI is absolutely free?", answer: "No serious restorer is unlimited and free. The honest free routes are capped: a few MyHeritage repairs, 10 credit trials at VanceAI or LetsEnhance, one Palette.fm trial photo, ImageColorizer monthly credits with ads, and Remini daily enhancements. Budget credits for a full album." },
   { question: "What is the best app to restore old photos free on iPhone or Android?", answer: "Remini is the fastest one tap face fix on phones, MyHeritage suits family archives, and ImageColorizer has app pricing that differs from its website. Watch weekly billing: a weekly plan left running can cost several times the annual price." },
-  { question: "How much does AI photo restoration cost per photo?", answer: "Credit tools run from about $0.06 to $0.30 a photo in December 2026 reads: ImageColorizer about $0.06 at V2 rates, Palette.fm about $0.15, VanceAI about $0.23 to $0.30 depending on pack use. Desktop subscriptions suit large batches and print work." },
+  { question: "How much does AI photo restoration cost per photo?", answer: "Credit tools run from about $0.06 to $0.30 a photo in December 2026 reads: ImageColorizer about $0.06 at V2 rates, Palette.fm about $0.15, VanceAI about $0.23 a photo inside one 260 credit month at $15 billed annually, or $0.30 across two monthly allocations for 100 photos, with unused credits rolling over while subscribed. Desktop subscriptions suit large batches and print work." },
 ];
 
 export const Route = createFileRoute("/best-ai-photo-restoration-tools")({
@@ -48,7 +48,7 @@ function CreditHelper() {
   const [photos, setPhotos] = useState(100);
   const [perPhoto, setPerPhoto] = useState(4);
   const [packCredits, setPackCredits] = useState(260);
-  const [packPrice, setPackPrice] = useState(20);
+  const [packPrice, setPackPrice] = useState(15);
   const r = useMemo(() => {
     const p = Math.max(0, photos); const c = Math.max(0, perPhoto);
     const needed = p * c;
@@ -60,7 +60,7 @@ function CreditHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Restoration Credit Helper</h3>
-      <p>Estimate only. Enter photos to restore, credits charged per photo, and one pack or monthly plan with its credits. Defaults use VanceAI reads from December 2026: 4 credits a restoration and a 260 credit Starter month at $20 month to month, or $15 a month billed annually at $180 upfront.</p>
+      <p>Estimate only. Enter photos to restore, credits charged per photo, and one pack or monthly plan with its credits. Defaults use VanceAI pricing checked 30 December 2026: 4 credits a restoration and a 260 credit Starter month at $15 a month billed annually, $180 upfront. Unused subscription credits roll over while you stay subscribed, so the helper shows monthly equivalent cost, not the upfront annual payment.</p>
       <label>Photos to restore<input type="number" min={0} max={100000} value={photos} onChange={(e) => setPhotos(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
       <label>Credits per photo<input type="number" min={0} max={1000} value={perPhoto} onChange={(e) => setPerPhoto(Math.min(1000, Math.max(0, Number(e.target.value) || 0)))} /></label>
       <label>Credits in one pack or month<input type="number" min={1} max={1000000} value={packCredits} onChange={(e) => setPackCredits(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} /></label>
@@ -74,7 +74,7 @@ function CreditHelper() {
           <tr><td>Total cost</td><td>{money(r.cost)}</td></tr>
           <tr><td>Cost per restored photo</td><td>{money(r.each)}</td></tr>
         </tbody></table></div>
-      <p className="tool-note">Worked check: 100 photos times 4 credits is 400 credits. One 260 credit month covers 65 photos, so 2 months month to month at $20 cost $40, which is $0.40 per photo; the $15 rate needs $180 paid upfront for a year if unused credits expire.</p>
+      <p className="tool-note">Worked check: 100 photos times 4 credits is 400 credits. One 260 credit month covers 65 photos, so 2 monthly allocations at $15 cost $30, which is $0.30 per photo. That $15 rate is billed annually at $180 upfront, and unused credits roll over while you stay subscribed.</p>
     </div>
   );
 }
@@ -101,7 +101,7 @@ function Page() {
           <h2>Best <span>AI Photo Restoration Tools</span> by Job</h2>
           <p className="hub-direct-answer">The best AI photo restoration tools in 2027 split by damage. Topaz Photo leads desktop repair and print enlargements, ON1 Photo RAW MAX suits buyers who want owned software, Gemini is strong for prompt based color and faces, MyHeritage fits family archives, Remini fixes phone faces fast, and Palette.fm colorizes black and white prints.</p>
         </div></div>
-        <ImageBand src="/pages/best-ai-photo-restoration-tools.webp" alt="Glowing glass photo frames showing a faded family portrait becoming clear and colorized under a twilight sky" title="Scan first, restore a copy" text="Generative restoration invents detail. A restored face is the model best guess, not a record, so keep the untouched scan and label every AI version." chips={["Faces can be invented", "Credits expire", "Weekly billing traps"]} />
+        <ImageBand src="/pages/best-ai-photo-restoration-tools.webp" alt="Glowing glass photo frames showing a faded family portrait becoming clear and colorized under a twilight sky" title="Scan first, restore a copy" text="Generative restoration invents detail. A restored face is the model best guess, not a record, so keep the untouched scan and label every AI version." chips={["Faces can be invented", "Credits roll over while subscribed", "Weekly billing traps"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#best">Tools by Job</a><a href="#free">Free Tools</a><a href="#cost">Cost</a><a href="#helper">Credit Helper</a><a href="#scan">Scan Workflow</a><a href="#choose">How to Choose</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
         <div className="hub-problem-strip glass">
           <div><Camera size={22} /><strong>Stranger faces</strong><span>Tiny faces can be rebuilt wrong.</span></div>
@@ -136,7 +136,7 @@ function Page() {
             <tr><td>MyHeritage</td><td>Family archive repair and color</td><td>Genealogy bundle pricing confusion</td></tr>
             <tr><td>Remini</td><td>Blurry phone faces</td><td>Weekly billing, billing complaints</td></tr>
             <tr><td>Palette.fm</td><td>Colorizing black and white</td><td>No scratch or tear repair</td></tr>
-            <tr><td>VanceAI</td><td>Album batches on the web</td><td>4 credits a photo, credits expire</td></tr>
+            <tr><td>VanceAI</td><td>Album batches on the web</td><td>4 credits a photo; unused credits roll over while subscribed</td></tr>
             <tr><td>ImageColorizer</td><td>Cheap repair and color batches</td><td>App and web pricing differ</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
@@ -189,7 +189,7 @@ function Page() {
             <tr><td>ON1 Photo RAW MAX</td><td>$169.99 one time, or $79.99 to $89.99/yr</td><td>Restore AI in MAX only; base $99.99 licence excludes it; sale prices varied</td><td>ON1 pricing reads, Nov to Dec 2026</td></tr>
             <tr><td>MyHeritage</td><td>Reimagine $49.99/yr; Complete $299/yr</td><td>A few free repairs; unlimited photo tools in Complete; two products, do not mix prices</td><td>Cysoro and WPLegible reads, Nov to Dec 2026</td></tr>
             <tr><td>Remini</td><td>$179.99/yr web; weekly reads $6.99 to $9.99</td><td>Web Personal read $17.99/mo with weekly cap; weekly billing is the trap</td><td>App Store and review reads, Dec 2026</td></tr>
-            <tr><td>VanceAI</td><td>$15/mo billed annually</td><td>260 Starter credits, 4 credits a photo, about 65 restorations; 10 free credits</td><td>GoodListicle and Cysoro reads, Dec 2026</td></tr>
+            <tr><td>VanceAI</td><td>$15/mo billed annually, $180 upfront</td><td>260 Starter credits a month, 4 credits a photo, about 65 restorations; unused credits roll over while subscribed; 10 free credits</td><td><a href="https://vanceai.com/pricing/" className="text-link">VanceAI pricing page</a>, checked 30 Dec 2026</td></tr>
             <tr><td>Palette.fm</td><td>$72/yr for 480 credits</td><td>About $0.15 a photo; Hobby reads $10/mo annual for 80 photos; one time packs also sold</td><td>Colorizer pricing reads, Oct to Dec 2026</td></tr>
             <tr><td>ImageColorizer</td><td>$6.90/mo for 500 credits</td><td>V2 uses 4 credits a photo, about 125 photos; 50 free credits monthly with ads; iOS prices differ</td><td>Colorizer pricing reads, Oct to Dec 2026</td></tr>
             <tr><td>LetsEnhance</td><td>$9/mo Starter</td><td>100 credits at 1 credit an image; 10 free credits watermarked</td><td>GoodListicle read, 8 Dec 2026</td></tr>
@@ -208,7 +208,7 @@ function Page() {
         </div></div>
         <CreditHelper />
         <div className="hub-two-cards copy-gap">
-          <article className="glass hub-check-card"><h3>Worked Example: Family Album</h3><p>Example only. A 200 photo album at Palette.fm annual rates costs about $30 at $0.15 a photo for colorization, while VanceAI repair at 4 credits a photo needs 800 credits, about four 260 credit months if credits expire monthly. Repair and colorize are separate jobs.</p></article>
+          <article className="glass hub-check-card"><h3>Worked Example: Family Album</h3><p>Example only. A 200 photo album at Palette.fm annual rates costs about $30 at $0.15 a photo for colorization, while VanceAI repair at 4 credits a photo needs 800 credits, about four 260 credit monthly allocations, with unused credits rolling over while you stay subscribed. Repair and colorize are separate jobs.</p></article>
           <article className="glass hub-check-card"><h3>When Desktop Wins</h3><p>If you restore every week, print large, or cannot upload family photos to web tools, Topaz Photo or ON1 MAX on your own computer beats credit tools on privacy, output size and batch control.</p></article>
         </div>
       </section>
@@ -241,7 +241,7 @@ function Page() {
         <ChecklistPanel title="Questions to ask before you subscribe" items={[
           "Which damage: scratches and tears, faded color, blurry faces, or black and white colorization?",
           "Did your hardest photo keep the same face at 100 percent zoom?",
-          "How many credits does one photo cost, and do unused credits expire?",
+          "How many credits does one photo cost, and do unused credits roll over or expire?",
           "What output size do free and paid exports give, in pixels?",
           "Are family uploads stored, used for training, or deletable?",
           "Is billing weekly, monthly, annual or one time, and how do you cancel?",

@@ -24,7 +24,7 @@ const faqs = [
   { question: "What is the best AI chatbot development company?", answer: "Best depends on route. BotsCrew is chatbot focused at a $50 to $99 guide rate, Itransition suits regulated and enterprise work at $25 to $49 with a $25,000 minimum, Cleveroad fits tighter budgets, and Toptal suits high stakes hiring at $100 to $149. SaaSly USA has not bought these services." },
   { question: "How do I choose AI chatbot development services?", answer: "Ask for named chatbot launches, retrieval and citation method, evaluation test set, hallucination and fallback handling, data retention terms, integration proof, rate card and minimum, ownership of code prompts and logs, and monthly token, hosting and tuning cost in writing." },
   { question: "What are custom AI chatbot development services?", answer: "A chatbot built around your content, channels and systems instead of a rented platform widget. Custom buys grounding, actions, data control and ownership, and it also buys hosting, model fees, evaluation and maintenance duty every month after launch." },
-  { question: "What is AI chatbot app development services?", answer: "Chatbot development inside a mobile or web app, with app authentication, push and in app actions beside the conversation. The same grounding, guardrail and handoff rules apply, plus app store, accessibility and release testing." },
+  { question: "What are AI chatbot app development services?", answer: "Chatbot development inside a mobile or web app, with app authentication, push and in app actions beside the conversation. The same grounding, guardrail and handoff rules apply, plus app store, accessibility and release testing." },
   { question: "Will an AI chatbot hallucinate wrong answers?", answer: "It can. Grounding in approved sources, live system calls for prices and order status, citations, an allowed I do not know answer and human handoff make wrong answers rarer, never impossible. Test real questions before launch and review conversations after it." },
   { question: "Does my data train the AI model?", answer: "With the OpenAI API, data is not used to train models unless you explicitly opt in, and abuse monitoring logs are kept up to 30 days by default. Zero data retention needs prior approval. Every provider differs, so get retention terms in writing." },
   { question: "Platform chatbot or custom build, which is better?", answer: "Start on a platform for standard website FAQs and lead capture, where entry plans run about $20 to $400 a month. Build custom when you need private data grounding, system actions, strict retention, voice, or volume that makes per conversation fees dwarf build cost." },
@@ -37,7 +37,7 @@ const faqs = [
 export const Route = createFileRoute("/ai-chatbot-development-services")({
   head: () => ({
     ...pageHead(
-      "AI Chatbot Development Services Cost and Companies 2027",
+      "AI Chatbot Development Services 2027",
       "AI chatbot development services compared by company, build cost, platform vs custom route, data rules, hallucination checks and hiring questions.",
       "/ai-chatbot-development-services",
     ),
@@ -146,7 +146,7 @@ function AiChatbot() {
             model setup, system actions, guardrails, human handoff and
             evaluation, so the bot answers from your approved content
             instead of guessing in your name.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Published builds run $5,000 to $15,000 scripted and $15,000 to $120,000 for AI answering from your content.</p>
         </div></div>
         <ImageBand
           src="/pages/ai-chatbot-development-services.webp"
@@ -267,7 +267,7 @@ function AiChatbot() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE PLAYBOOK</span>
-          <h2>What Does <span>AI Chatbot Development Services</span> Include?</h2>
+          <h2>What Do <span>AI Chatbot Development Services</span> Include?</h2>
           <p>
             Strong scope starts with questions, approved answers and
             forbidden actions, then earns features. Weak scope starts

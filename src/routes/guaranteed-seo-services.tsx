@@ -18,7 +18,7 @@ const faqs = [
   { question: "How long do guaranteed SEO services take?", answer: "Refund windows run 30 days, but SEO itself usually needs three to six months to judge. A 30-day guarantee protects one month of fees, not your quarter." },
   { question: "Are guaranteed SEO services worth it?", answer: "Only when the remedy is real money, the targets carry real search demand, and scope is counted. A refund on worthless keywords is worth nothing, however large the badge." },
   { question: "What are affordable guaranteed SEO services?", answer: "SearchBerg prints from $199 a month with a 30-day ranking-improvement refund. Read its terms first: conditions apply and refunds stop at 90 days from payment." },
-  { question: "What is professional guaranteed SEO services work?", answer: "Written scope, KPIs, review date and remedy agreed before work starts, reported in Search Console and analytics you own. Professional shows in terms, not guarantee badges." },
+  { question: "What does professional guaranteed SEO work look like?", answer: "Written scope, KPIs, review date and remedy agreed before work starts, reported in Search Console and analytics you own. Professional shows in terms, not guarantee badges." },
   { question: "What is a money-back SEO guarantee?", answer: "A promise to refund fees if a defined result misses by a defined date. Check whether the refund is cash or credit, full or partial, and what conditions can void it." },
   { question: "Why do guaranteed keywords bring no customers?", answer: "Providers remove their risk by picking phrases almost nobody searches, or your own brand name you already rank for. Ask for search demand on every guaranteed keyword." },
   { question: "Does a money-back guarantee prove the claim?", answer: "No. FTC advertising guidance says a money-back guarantee is not a substitute for substantiation. The seller still needs proof before the claim runs." },
@@ -136,7 +136,7 @@ function GuaranteedSeoServices() {
       <section className="container section" id="cost">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED PRICES</span>
-          <h2>How Much Does <span>Guaranteed SEO Services</span> Cost?</h2>
+          <h2>How Much Do <span>Guaranteed SEO Services</span> Cost?</h2>
           <p>Sources disagree because the guarantee itself differs: a 30-day refund window, a written-result refund and no guarantee at all are different products. The disagreement is shown, not averaged away. Euro prices stay in euros.</p>
         </div></div>
         <BarChart title="Published entry prices checked December 2026" note="Monthly entry price in US dollars where printed in dollars" rows={[
@@ -163,7 +163,7 @@ function GuaranteedSeoServices() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE COVER</span>
-          <h2>What Does <span>Guaranteed SEO Services</span> Include?</h2>
+          <h2>What Do <span>Guaranteed SEO Services</span> Include?</h2>
           <p>Ask what the guarantee covers in one sentence, then find that sentence in the contract. If the two differ, the contract wins.</p>
         </div></div>
         <GradientCards cols={4} items={[

@@ -37,7 +37,7 @@ const faqs = [
 export const Route = createFileRoute("/is-deferred-revenue-a-liability")({
   head: () => ({
     ...pageHead(
-      "Is Deferred Revenue a Liability? Yes, Explained 2027",
+      "Is Deferred Revenue a Liability? 2027",
       "Is deferred revenue a liability? Yes. Why prepaid cash is owed delivery, the journal entries, current vs noncurrent split and a free helper.",
       "/is-deferred-revenue-a-liability",
     ),
@@ -394,10 +394,10 @@ function IsDeferredRevenueALiability() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Revenue Guides</span></h2>
-          <p>Revenue maths and invoicing guides that sit next to this one.</p>
+          <p>The current liability test, revenue maths and invoicing guides next to this one.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/marginal-revenue-formula" className="glass hub-related-card"><Sigma size={24} /><h3>Marginal Revenue Formula</h3><p>The formula explained with elasticity, marginal revenue product and a working calculator.</p><span className="text-link">Read the formula guide <ArrowRight size={15} /></span></Link>
+          <Link to="/is-deferred-revenue-a-current-liability" className="glass hub-related-card"><Sigma size={24} /><h3>Is Deferred Revenue a Current Liability?</h3><p>The 12 month test, current vs noncurrent split and reclassification, with a helper.</p><span className="text-link">Run the 12 month test <ArrowRight size={15} /></span></Link>
           <Link to="/how-to-calculate-marginal-revenue" className="glass hub-related-card"><Calculator size={24} /><h3>How to Calculate Marginal Revenue</h3><p>Step by step from two periods, a table, a demand function and Excel, with examples.</p><span className="text-link">Read the steps <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><FileText size={24} /><h3>AI Invoice Generator</h3><p>Invoice tools compared, with totals worked out and the traps in fluent but wrong drafts.</p><span className="text-link">Compare invoice tools <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card"><Wallet size={24} /><h3>SaaS Revenue Metrics</h3><p>Monthly recurring revenue, annual recurring revenue, churn and deferred revenue in plain words.</p><span className="text-link">Read the SaaS guide <ArrowRight size={15} /></span></Link>

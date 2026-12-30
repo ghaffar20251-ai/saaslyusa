@@ -2397,3 +2397,22 @@ details p {
 /* Audit fix: tables scroll, related guides */
 .page-vivid .hub-table-wrap,.home-vivid .hub-table-wrap{overflow-x:auto!important;overflow-y:hidden!important}
 .related-guides{margin:48px auto}.related-guides-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.related-guide-card{display:block;padding:20px;border-radius:18px}.related-guide-card h3{margin:0 0 8px}.source-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.source-links a{text-decoration:underline}
+
+/* Re-audit R1/R2/R3 (30 Dec 2026): captions, helper fields, home panel width */
+/* R1: dark caption on light (hv-light) table panels; dark sections keep near-white */
+.hv-light .hub-table-caption{color:#241a4d}
+/* R2: helper/calculator labels and fields */
+.copy-widget label{display:block;margin:0 0 14px;font-size:13px;font-weight:650;line-height:1.55}
+.hv-light .copy-widget label{color:#241a4d}
+.copy-widget input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),.copy-widget select{display:block;width:100%;max-width:100%;min-height:44px;box-sizing:border-box;margin-top:6px;padding:10px 12px;border:1px solid oklch(0.55 0.05 290);border-radius:10px;background:#fff;color:#241a4d;font:inherit;font-size:14px}
+.copy-widget select{text-overflow:ellipsis}
+.copy-widget .copy-checks label{display:flex;margin:0}
+.copy-widget .copy-brief-label{display:grid;margin:0}
+/* R3: home SaaS Metrics panel can shrink inside its grid column */
+.hv-alt>*,.hv-alt-flip>*{min-width:0}
+.hv-dash{min-width:0;max-width:100%}
+.hv-dash-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hv-dash-card{min-width:0}
+.hv-dash-card strong{overflow-wrap:anywhere}
+@media(max-width:900px){.hv-alt,.hv-alt-flip{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.hv-dash{padding:20px}.hv-dash-card{padding:12px}.hv-dash-card strong{font-size:22px}}

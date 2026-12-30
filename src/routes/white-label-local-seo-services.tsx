@@ -375,12 +375,12 @@ function WhiteLabelLocalSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Start with the hub, then compare local and affordable plans your clients may buy direct.</p>
+          <p>Start with the hub, then compare local and automotive plans your clients may buy direct.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work, published per location cost, reviews, citations and red flags compared.</p><span className="text-link">Compare local providers <ArrowRight size={15} /></span></Link>
-          <Link to="/affordable-local-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable Local SEO Services</h3><p>Budget tiers compared by published monthly cost, exact work and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
+          <Link to="/automotive-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Automotive SEO Services</h3><p>Dealership and repair shop SEO compared by cost per rooftop and work included.</p><span className="text-link">Compare automotive plans <ArrowRight size={15} /></span></Link>
           <Link to="/seo-services-near-me" className="glass hub-related-card"><Building2 size={24} /><h3>SEO Services Near Me</h3><p>Local providers compared by published cost, contract terms and customers needed.</p><span className="text-link">Compare nearby providers <ArrowRight size={15} /></span></Link>
         </div>
       </section>

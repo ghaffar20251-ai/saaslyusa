@@ -37,7 +37,7 @@ const faqs = [
 export const Route = createFileRoute("/services-seo")({
   head: () => ({
     ...pageHead(
-      "Services SEO: Types, Cost and What Is Included 2027",
+      "Services SEO: Types and Cost 2027",
       "Services SEO explained: types of SEO services, what is included, sourced monthly cost, DIY versus agency and vetting questions before you hire.",
       "/services-seo",
     ),
@@ -246,14 +246,14 @@ function ServicesSeo() {
             { label: "Agency average, Ahrefs survey", value: 3209, display: "$3,209" },
             { label: "Coalition ecommerce average", value: 3800, display: "$3,800" },
           ]}
-          caption="Ahrefs survey of 439 providers, published December 2023, page updated August 2026, re-read December 2026; treat figures as survey data from publication, not a 2026 poll. Coalition Technologies figures are published campaign averages, not quotes."
+          caption="Ahrefs survey of 439 providers, published December 2023, article updated August 2024, re-read December 2026; treat figures as survey data from publication, not a 2026 poll. Coalition Technologies figures are published campaign averages, not quotes."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
             <caption className="hub-table-caption">What named sources say, with disagreement shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>Ahrefs survey, 439 providers, updated Aug 2026</td><td>Average $2,917/mo; most common $501 to $1,000; hourly average $111; project $2,501 to $5,000</td><td>Sellers reporting their own prices, averages pulled up by large agencies</td></tr>
+              <tr><td>Ahrefs survey, 439 providers, updated Aug 2024</td><td>Average $2,917/mo; most common $501 to $1,000; hourly average $111; project $2,501 to $5,000</td><td>Sellers reporting their own prices, averages pulled up by large agencies</td></tr>
               <tr><td>Backlinko survey, 300+ professionals, updated 29 Dec 2025</td><td>Average retainer $1,000 to $2,500/mo; largest US/UK/Australia tier $2,501 to $5,000 at 34 percent</td><td>Scope differs by sample; both ranges shown</td></tr>
               <tr><td>Coalition Technologies pricing page, Dec 2026</td><td>Averages $1,000 local to $4,700 restricted industries</td><td>Campaign averages by type, final scope quoted</td></tr>
               <tr><td>Thrive and Boostability, checked Dec 2026</td><td>From $500 month to month; local starter $299</td><td>Packaged entry scope, counted deliverables decide value</td></tr>
@@ -344,10 +344,10 @@ function ServicesSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Service Guides</span></h2>
-          <p>Compare affordable scope, consultants and the full hub next.</p>
+          <p>Compare affordable scope, consultants and website design next.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/category/seo-services" className="glass hub-related-card"><ClipboardList size={24} /><h3>SEO Services Hub</h3><p>Service types, sourced costs, red flags and hiring questions.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/website-design-and-seo-services" className="glass hub-related-card"><ClipboardList size={24} /><h3>Website Design and SEO Services</h3><p>Build cost, monthly packages, ownership and redesign safety compared before you hire.</p><span className="text-link">Compare design and SEO <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services</h3><p>Counted scope per tier compared by monthly price.</p><span className="text-link">Compare tiers <ArrowRight size={15} /></span></Link>
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Compass size={24} /><h3>SEO Consultant Services</h3><p>Consultants compared by cost, scope and who ships work.</p><span className="text-link">Compare consultants <ArrowRight size={15} /></span></Link>
           <Link to="/white-hat-seo-services" className="glass hub-related-card"><ShieldCheck size={24} /><h3>White Hat SEO Services</h3><p>Safe methods, risky shortcuts and how to tell them apart.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>

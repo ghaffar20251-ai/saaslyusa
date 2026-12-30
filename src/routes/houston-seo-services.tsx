@@ -191,8 +191,9 @@ function HoustonSeoServices() {
             <tbody>
               <tr><td>Greener SEO</td><td>Local $395 to $3,000+ a month</td><td>Profile, citations, reviews, content, local links</td><td>Wide range; entry scope must be written</td><td>Vendor pricing page, December 2026</td></tr>
               <tr><td>Spade Design</td><td>$800 / $1,500 / $2,500 a month</td><td>Hosting, profile, content and map pack tiers</td><td>Confirm exit ownership of site and hosting</td><td>Houston cost guide checked 3 Dec 2026</td></tr>
-              <tr><td>ASTOUNDZ</td><td>Foundation $1,495, Growth $2,495</td><td>One then two locations, technical, profile, citations, reporting</td><td>Confirm any strategy fee before budgeting</td><td>Vendor Houston page, December 2026; OuterBox acquisition announced June 2024</td></tr>
+              <tr><td>ASTOUNDZ</td><td>Foundation $1,495, Growth $2,495</td><td>One then two locations, technical, profile, citations, reporting</td><td>Confirm any strategy fee before budgeting</td><td>Vendor Houston page, December 2026</td></tr>
               <tr><td>FOG Digital Marketing</td><td>$1,500 / $3,000 / $5,000 a month</td><td>Foundation to market leader local programs</td><td>Top tier needs call volume to justify</td><td>Houston cost guide checked 3 Dec 2026</td></tr>
+              <tr><td>OuterBox</td><td>Essentials $2,000, Pro $3,000, Enterprise $7,000 a month; audit from $5,000</td><td>Houston office, integrated SEO, paid media and reporting for commercial and industrial firms</td><td>Term reads disagree: six-month minimum in some reads, month to month in others; confirm in writing</td><td>OuterBox reads, Dec 2026</td></tr>
               <tr><td>TopSpot</td><td>Custom quote, no starting price</td><td>B2B and industrial SEO with work journal</td><td>Total cost unknown until proposal</td><td>Vendor Houston page, December 2026; OuterBox acquisition announced June 2024</td></tr>
             </tbody>
           </table>
@@ -235,6 +236,7 @@ function HoustonSeoServices() {
               <tr><td>Houston cost guide, prices checked 3 Dec 2026</td><td>Single location $800 to $2,000, competitive $2,000 to $5,000</td><td>Law, dental, HVAC, roofing and med spa need more</td></tr>
               <tr><td>Vendor rate cards, December 2026</td><td>$395 entry range to $5,000 top tier</td><td>Different scope at each level; compare exact work</td></tr>
               <tr><td>Coalition guide read, December 2026</td><td>Metropolitan local average $2,000 a month</td><td>An average, not a package price for your firm</td></tr>
+              <tr><td>SEOchat Houston census, end Dec 2026</td><td>126 Houston companies listed, 37 show a price, middle price $1,300 a month</td><td>Most Houston firms quote privately; printed floors in the census ran from Greener SEO at $395 to EWR at $4,000</td></tr>
             </tbody>
           </table>
         </div>
@@ -374,12 +376,12 @@ function HoustonSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Start with the hub, then compare local and affordable plans.</p>
+          <p>Start with the hub, then compare local and Denver plans.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work, published per location cost, reviews, citations and red flags compared.</p><span className="text-link">Compare local providers <ArrowRight size={15} /></span></Link>
-          <Link to="/affordable-local-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable Local SEO Services</h3><p>Budget tiers compared by published monthly cost, exact work and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
+          <Link to="/denver-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Denver SEO Services</h3><p>Denver providers compared by entry tier, contract totals and exact monthly work.</p><span className="text-link">Compare Denver providers <ArrowRight size={15} /></span></Link>
           <Link to="/plumber-seo-services" className="glass hub-related-card"><Building2 size={24} /><h3>Plumber SEO Services</h3><p>Trade SEO compared by published cost, setup fees, contract terms and jobs needed.</p><span className="text-link">Compare trade plans <ArrowRight size={15} /></span></Link>
         </div>
       </section>

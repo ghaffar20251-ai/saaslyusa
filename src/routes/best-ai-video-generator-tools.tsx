@@ -251,10 +251,10 @@ function Page() {
       </section>
 
       <section className="container section hv-light hv-light-sky" id="related" aria-label="Related guides">
-        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Automation services, agent tool discovery and the SaaS home guide.</p></div></div>
+        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Automation services, AI video creation tools and the SaaS home guide.</p></div></div>
         <div className="tool-related-grid">
           <Link to="/ai-automation-services" className="glass hub-related-card"><Bot size={24} /><h3>AI Automation Services</h3><p>Providers, pilot and retainer costs, platforms and a payback helper compared.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Network size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find and load tools at runtime, with permissions and context cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-video-creation-tools" className="glass hub-related-card"><Network size={24} /><h3>AI Video Creation Tools 2027</h3><p>Veo, Runway, Synthesia, HeyGen and editors compared by job, free tier and credits.</p><span className="text-link">Compare video tools <ArrowRight size={15} /></span></Link>
           <Link to="/top-ai-agentic-tools-twitter-discussions" className="glass hub-related-card"><Zap size={24} /><h3>Top AI Agentic Tools Twitter Discussions</h3><p>Builders, schedulers and publishing tools compared with X automation rules.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card"><Scale size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how products are built.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>

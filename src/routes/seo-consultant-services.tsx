@@ -37,7 +37,7 @@ const faqs = [
 export const Route = createFileRoute("/seo-consultant-services")({
   head: () => ({
     ...pageHead(
-      "SEO Consultant Services Cost and How to Choose 2027",
+      "SEO Consultant Services Cost 2027",
       "SEO consultant services compared by company, hourly and retainer cost, what is included and who ships the work, before you sign.",
       "/seo-consultant-services",
     ),
@@ -213,7 +213,7 @@ function SeoConsultantServices() {
         <InlineQuestions items={[
           { question: "How much does an SEO consultant cost?", answer: "Published tiers from $300, survey average retainer $3,250, fractional advisors from $5,000 a month, checked December 2026." },
           { question: "Are SEO consultant services worth it?", answer: "At $500 profit per customer, $1,500 needs three extra customers a month. Only if the fixes actually ship." },
-          { question: "How long do SEO consultant services take?", answer: "Audit in days to weeks, early movement three to six months after fixes, up to a year by Google guidance." },
+          { question: "How long do SEO consultant services take?", answer: "Audit in days to weeks, early movement three to six months after fixes. Google gives no fixed timeframe." },
         ]} />
       </section>
 
@@ -250,6 +250,7 @@ function SeoConsultantServices() {
             <tbody>
               <tr><td>Ahrefs survey, 439 providers</td><td>Consultants $171.18/hr, $3,250/mo; agencies $98.90/hr, $3,209/mo; freelancers $71.59/hr, $1,348/mo</td><td>Senior hours cost more; averages assume top of bracket</td></tr>
               <tr><td>Ahrefs survey, same sample</td><td>Most common hourly $75 to $100; most common retainer $501 to $1,000</td><td>Most of the market is cheaper than the consultant mean</td></tr>
+              <tr><td>Semrush survey, nearly 400 respondents</td><td>US consultants $144.68/hr; US agencies $147.93/hr; half require under $3,000/mo</td><td>US hourly rates sit close together here, unlike the Ahrefs consultant and agency gap; sample and method differ</td></tr>
               <tr><td>Backlinko survey, 300+ SEOs</td><td>Senior about $130/hr, expert about $180/hr</td><td>Lower than Ahrefs mean; different sample and method</td></tr>
               <tr><td>Coalition Technologies pricing page</td><td>Averages $1,000 to $4,200 by campaign type</td><td>Budget bands, not fixed packages</td></tr>
               <tr><td>Bruce Clay prices page</td><td>Audit starts $20,000; training $149/mo</td><td>Large site senior work vs self-serve learning</td></tr>
@@ -272,7 +273,7 @@ function SeoConsultantServices() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE PLAYBOOK</span>
-          <h2>What Does <span>SEO Consultant Services</span> Include?</h2>
+          <h2>What Do <span>SEO Consultant Services</span> Include?</h2>
           <p>
             Good consulting names the problem in your data, ranks the
             fixes by revenue impact, and assigns every fix an owner and

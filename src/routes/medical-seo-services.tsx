@@ -31,7 +31,7 @@ const faqs = [
   { question: "Can ChatGPT do SEO?", answer: "AI tools can draft outlines and summaries, but unchecked AI condition pages risk wrong medical claims and scaled content problems. A clinician must review patient facing content, and listings, reviews and tracking still need human ownership." },
   { question: "Is AI replacing SEO?", answer: "AI answers change where patients start, not whether accurate pages and profiles matter. Practices now need citable service pages, clean provider entities and strong local profiles so both Google and AI answers can name them correctly." },
   { question: "Can medical SEO violate HIPAA?", answer: "Yes. Tracking pixels on booking, intake or portal pages, forms sending patient details to ad platforms, and review replies confirming someone is a patient can all create risk. HHS guidance expects a business associate agreement when a vendor receives protected health information." },
-  { question: "How do Medical spa SEO services and medical SEO services compare?", answer: "Medical spa SEO targets elective, cash pay searches with heavy review and before and after content rules. General medical SEO covers insurance and referral driven specialties too. The privacy, review and claims checks apply to both." },
+  { question: "How do medical spa SEO services and medical SEO services compare?", answer: "Medical spa SEO targets elective, cash pay searches with heavy review and before and after content rules. General medical SEO covers insurance and referral driven specialties too. The privacy, review and claims checks apply to both." },
   { question: "What should a medical SEO report show?", answer: "Calls, form enquiries and booked new patients by service and location, profile actions, ranking movement for patient searches, work completed, and next month plan. Traffic and impressions alone do not prove the retainer paid." },
 ];
 
@@ -145,7 +145,7 @@ function MedicalSeo() {
             pairs accurate profiles and medically reviewed pages with
             privacy safe tracking, lawful reviews and reporting on
             booked patients, not traffic alone.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Published starters run from $750 a month for solo physicians to $4,200 average for regulated fields.</p>
         </div></div>
         <ImageBand
           src="/pages/medical-seo-services.webp"
@@ -268,7 +268,7 @@ function MedicalSeo() {
       <section className="container section hv-light hv-light-sky" id="included">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE PLAYBOOK</span>
-          <h2>What Does <span>Medical SEO Services</span> Include?</h2>
+          <h2>What Do <span>Medical SEO Services</span> Include?</h2>
           <p>
             Google local results rest on relevance, distance and
             prominence, and there is no way to pay for a better local

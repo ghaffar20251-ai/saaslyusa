@@ -1237,7 +1237,7 @@ function SeoCopywritingServices() {
             <h2>
               Related <span>SEO Services Guides</span>
             </h2>
-            <p>Start with the hub, then the tools and metric guides.</p>
+            <p>Start with the hub, then the one pager and website design guides.</p>
           </div>
         </div>
         <div className="tool-related-grid">
@@ -1247,18 +1247,8 @@ function SeoCopywritingServices() {
             <p>Service types compared, red flags and questions to ask before you hire any provider.</p>
             <span className="text-link">Read the hub <ArrowRight size={15} /></span>
           </Link>
-          <Link to="/seo-ppc-tools" className="glass hub-related-card">
-            <Wrench size={24} />
-            <h3>SEO PPC Tools</h3>
-            <p>Paid and organic search tools compared, with a free calculator to split your budget.</p>
-            <span className="text-link">Compare tools <ArrowRight size={15} /></span>
-          </Link>
-          <Link to="/marginal-revenue-formula" className="glass hub-related-card">
-            <Calculator size={24} />
-            <h3>Marginal Revenue Formula</h3>
-            <p>What one more sale actually adds, with a free calculator and worked examples.</p>
-            <span className="text-link">Learn the formula <ArrowRight size={15} /></span>
-          </Link>
+          <Link to="/one-pager-template" className="glass hub-related-card"><Wrench size={24} /><h3>One Pager Template</h3><p>Free outline and builder for business, sales, startup and project one pagers.</p><span className="text-link">Use the template <ArrowRight size={15} /></span></Link>
+          <Link to="/website-design-and-seo-services" className="glass hub-related-card"><Calculator size={24} /><h3>Website Design and SEO Services</h3><p>Build cost, monthly packages, ownership and redesign safety compared before you hire.</p><span className="text-link">Compare design and SEO <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card">
             <Sparkles size={24} />
             <h3>SaaSly USA Home</h3>

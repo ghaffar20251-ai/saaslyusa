@@ -144,7 +144,7 @@ function InternationalSeoServices() {
             links. Published late 2026 figures run from a $3,783 setup
             package to programs from $4,000 a month. SaaSly USA does not
             sell SEO.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Most SeoProfy programs run $8,000 to $10,000, and each added market repeats research, content and links.</p>
         </div></div>
         <ImageBand
           src="/pages/international-seo-services.webp"

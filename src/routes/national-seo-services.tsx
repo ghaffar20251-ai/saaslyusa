@@ -137,7 +137,7 @@ function NationalSeoServices() {
             technical health, content hubs, earned links and AI answer
             visibility. Published floors read in late 2026 run $500 to
             $5,000 a month by scope. SaaSly USA does not sell SEO.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           WebFX packages were $2,900 to $9,200, so judge floors by counted pages, links and reporting.</p>
         </div></div>
         <ImageBand
           src="/pages/national-seo-services.webp"
@@ -373,10 +373,10 @@ function NationalSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Compare the hub, local scope and clean methods before you hire.</p>
+          <p>Compare Denver, local scope and clean methods before you hire.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/denver-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Denver SEO Services</h3><p>Denver providers compared by entry tier, contract totals and exact monthly work.</p><span className="text-link">Compare Denver providers <ArrowRight size={15} /></span></Link>
           <Link to="/seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>SEO Services Near Me</h3><p>Local provider choice compared by map pack, published cost and contract terms.</p><span className="text-link">Compare local options <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-local-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable Local SEO Services</h3><p>Budget tiers compared by published monthly cost, exact work and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
           <Link to="/white-hat-seo-services" className="glass hub-related-card"><ShieldCheck size={24} /><h3>White Hat SEO Services</h3><p>Clean techniques compared by published cost, contract terms and red flags.</p><span className="text-link">Compare clean methods <ArrowRight size={15} /></span></Link>

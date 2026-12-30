@@ -262,7 +262,7 @@ function EbayFeeCalculator() {
             The same $450 item pays about $61.60 in most categories
             and about $30.55 as a guitar. Category selection is a
             pricing decision. Rates below are US, without a Store,
-            from eBay official seller fee pages checked 30
+            from the <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" className="text-link">eBay selling fees page</a> checked 30
             December 2026.
           </p>
         </div></div>
@@ -451,7 +451,7 @@ function EbayFeeCalculator() {
         </div></div>
         <div className="tool-related-grid">
           <Link to="/bottleneck-calculator" className="glass hub-related-card"><Gauge size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent ceiling maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/marginal-revenue-formula" className="glass hub-related-card"><Calculator size={24} /><h3>Marginal Revenue Formula</h3><p>Formula, worked schedule and calculator recomputed.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/amazon-seo-services" className="glass hub-related-card"><Calculator size={24} /><h3>Amazon SEO Services</h3><p>Amazon listing SEO compared by per ASIN cost, monthly plans and ownership checks.</p><span className="text-link">Compare Amazon plans <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><ClipboardList size={24} /><h3>AI Invoice Generator</h3><p>Free tools compared with an invoice total helper.</p><span className="text-link">Compare tools <ArrowRight size={15} /></span></Link>
           <Link to="/small-tools-seo" className="glass hub-related-card"><Scale size={24} /><h3>Small Tools SEO</h3><p>Lightweight SEO tools compared by job and free limits.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>

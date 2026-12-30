@@ -588,7 +588,7 @@ function SeoServicesHub() {
                 Ahrefs survey of 439 SEO providers
               </a>{" "}
               is a global survey, published 17 December 2023, page updated
-              12 August 2026, checked 29 December 2026. It found an average
+              August 2024, checked 29 December 2026. It found an average
               of $2,917 per month, a most common retainer of $501 to $1,000,
               and 63 percent of businesses paying $500 to $5,000 per month.
               Treat every figure as a yardstick for comparing quotes, not as

@@ -29,7 +29,7 @@ const faqs = [
   { question: "Are HR jobs in danger from AI?", answer: "Routine drafting, scheduling and ticket answers automate first. Judgement work, employee relations, investigations and hiring decisions still need people, and employers stay legally responsible for AI screening outcomes." },
   { question: "What are the best AI solutions for HR recruitment?", answer: "Fetcher and SeekOut cover sourcing from about $115 to $149 a month in published reads. Eightfold and Phenom cover enterprise matching and candidate experience by quote. Any screening tool needs bias testing before use." },
   { question: "What AI tools for HR features matter most?", answer: "Data retention controls, integrations with your HR system, audit trails, bias testing evidence, human approval steps and clear per-employee pricing. Features that touch hiring decisions need the strongest proof." },
-  { question: "Are AI tools for HR for small businesses worth it?", answer: "Yes at assistant level: five seats at $20 is $100 a month and saves drafting hours weekly. Enterprise per-employee platforms rarely pay back under a few hundred employees." },
+  { question: "Are AI tools for HR worth it for small businesses?", answer: "Yes at assistant level: five seats at $20 is $100 a month and saves drafting hours weekly. Enterprise per-employee platforms rarely pay back under a few hundred employees." },
   { question: "Can AI screen resumes safely?", answer: "Only with validation. Under Title VII, a neutral tool that disproportionately excludes a protected group must be job-related and consistent with business necessity, and the employer can be liable even when a vendor built the tool." },
   { question: "How do I choose AI tools for HR professionals?", answer: "Name the bottleneck first, hiring, policy questions, onboarding or reviews. Trial an assistant for drafting, measure hours saved, then buy specialist platforms only when volume proves the per-employee maths." },
 ];
@@ -157,7 +157,7 @@ function AiToolsHr() {
             service agents for policy questions and tickets.
             Assistants cost about $20 a user a month. Enterprise
             platforms quote per employee and need volume to pay.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Sourcing tools start near $115 a month, so headcount and hiring volume decide whether platforms pay.</p>
         </div></div>
         <ImageBand
           src="/pages/ai-tools-for-hr.webp"
@@ -280,7 +280,7 @@ function AiToolsHr() {
         </p>
         <InlineQuestions items={[
           { question: "Are AI tools for HR free?", answer: "Assistants can start free. Recruiting and service platforms quote by headcount." },
-          { question: "Are AI tools for HR for small businesses worth it?", answer: "Yes at seat level. Per-employee platforms need a few hundred staff to pay back." },
+          { question: "Are AI tools for HR worth it for small businesses?", answer: "Yes at seat level. Per-employee platforms need a few hundred staff to pay back." },
         ]} />
       </section>
 

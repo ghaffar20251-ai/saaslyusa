@@ -149,7 +149,7 @@ function WebsiteDesignSeo() {
             designs pages around your services and searches, sets
             up titles, speed, Analytics and Search Console, then
             keeps improving rankings and enquiries each month.
-           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+           Published small builds run $499 to $2,997, with SEO at $300 to $1,497 a month.</p>
         </div></div>
         <ImageBand
           src="/pages/website-design-and-seo-services.webp"

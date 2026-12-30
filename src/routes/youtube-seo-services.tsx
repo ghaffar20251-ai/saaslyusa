@@ -90,7 +90,7 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>YouTube SEO Services?</span></h2>
-          <p className="hub-direct-answer">YouTube SEO services help videos get found in YouTube search, suggested videos and Google: topic research, titles, thumbnails, descriptions, chapters and reporting. Published retainers run from $529 metadata plans to $2,900 agency management and up, depending on videos covered and production. Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
+          <p className="hub-direct-answer">YouTube SEO services help videos get found in YouTube search, suggested videos and Google: topic research, titles, thumbnails, descriptions, chapters and reporting. Published retainers run from $529 metadata plans to $2,900 agency management and up, depending on videos covered and production. Channel management starts near $1,490 a month, so videos covered each month decide value.</p>
         </div></div>
         <ImageBand src="/pages/youtube-seo-services.webp" alt="Video play button over search charts and thumbnail frames" title="Metadata gets you considered. Watch time keeps you there" text="YouTube search weighs relevance, engagement and channel quality. Buy the whole chain, not tags alone." chips={["Metadata plans from $529/mo", "Channel management from $1,490/mo", "Agency plans from $2,900/mo"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#company">Compare Plans</a><a href="#cost">Cost</a><a href="#included">What Is Included</a><a href="#risk">Risk and Ownership</a><a href="#choose">How to Choose</a><a href="#budget">Commitment Helper</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
@@ -222,13 +222,13 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Buying Guides</span></h2>
-          <p>Compare monthly, freelance and service-type routes next.</p>
+          <p>Compare monthly, freelance and AI video creation routes next.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/monthly-seo-services" className="glass hub-related-card"><CalendarClock size={24} /><h3>Monthly SEO Services</h3><p>Retainer scope, contract length and cancellation terms.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/freelance-seo-services" className="glass hub-related-card"><Compass size={24} /><h3>Freelance SEO Services</h3><p>One specialist, marketplace fees and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/category/seo-services" className="glass hub-related-card"><FileText size={24} /><h3>SEO Services Hub</h3><p>Every SEO service guide in one place.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-video-creation-tools" className="glass hub-related-card"><FileText size={24} /><h3>AI Video Creation Tools 2027</h3><p>Veo, Runway, Synthesia, HeyGen and editors compared by job, free tier and credits.</p><span className="text-link">Compare video tools <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

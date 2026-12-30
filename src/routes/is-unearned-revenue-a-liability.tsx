@@ -399,11 +399,11 @@ function IsUnearnedRevenueALiability() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Revenue Guides</span></h2>
-          <p>The deferred revenue twin of this page, plus revenue maths and invoicing guides.</p>
+          <p>The deferred revenue twin, its current liability test, plus revenue maths and invoicing.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/is-deferred-revenue-a-liability" className="glass hub-related-card"><Scale size={24} /><h3>Is Deferred Revenue a Liability</h3><p>The same balance under its other name, with the current and noncurrent split helper.</p><span className="text-link">Read the deferred guide <ArrowRight size={15} /></span></Link>
-          <Link to="/marginal-revenue-formula" className="glass hub-related-card"><Sigma size={24} /><h3>Marginal Revenue Formula</h3><p>The formula explained with elasticity, marginal revenue product and a working calculator.</p><span className="text-link">Read the formula guide <ArrowRight size={15} /></span></Link>
+          <Link to="/is-deferred-revenue-a-current-liability" className="glass hub-related-card"><Sigma size={24} /><h3>Is Deferred Revenue a Current Liability?</h3><p>The 12 month test, current vs noncurrent split and reclassification, with a helper.</p><span className="text-link">Run the 12 month test <ArrowRight size={15} /></span></Link>
           <Link to="/how-to-calculate-marginal-revenue" className="glass hub-related-card"><Calculator size={24} /><h3>How to Calculate Marginal Revenue</h3><p>Step by step from two periods, a table, a demand function and Excel, with examples.</p><span className="text-link">Read the steps <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><FileText size={24} /><h3>AI Invoice Generator</h3><p>Invoice tools compared, with totals worked out and the traps in fluent but wrong drafts.</p><span className="text-link">Compare invoice tools <ArrowRight size={15} /></span></Link>
         </div>

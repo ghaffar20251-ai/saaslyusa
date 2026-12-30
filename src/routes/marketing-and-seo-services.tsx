@@ -30,7 +30,7 @@ const faqs = [
 
 export const Route = createFileRoute("/marketing-and-seo-services")({
   head: () => ({
-    ...pageHead("Marketing and SEO Services: Bundle or Specialist", "Marketing and SEO services compared: full service bundle vs specialist, real agency prices, fee vs ad spend maths and ownership checks.", "/marketing-and-seo-services"),
+    ...pageHead("Marketing and SEO Services 2027", "Marketing and SEO services compared: full service bundle vs specialist, real agency prices, fee vs ad spend maths and ownership checks.", "/marketing-and-seo-services"),
     scripts: [
       jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "SEO Services", path: "/category/seo-services" }, { name: "Marketing and SEO Services", path: "/marketing-and-seo-services" }])),
       jsonLdScript(faqSchema(faqs)),
@@ -247,10 +247,10 @@ function Page() {
       </section>
 
       <section className="container section hv-light hv-light-sky" id="related" aria-label="Related guides">
-        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>Marketing Guides</span></h2><p>Service types, monthly contract maths, small business tiers and the SEO services hub.</p></div></div>
+        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>Marketing Guides</span></h2><p>Service types, YouTube plans, small business tiers and the SEO services hub.</p></div></div>
         <div className="tool-related-grid">
           <Link to="/services-seo" className="glass hub-related-card"><Search size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/monthly-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Monthly SEO Services</h3><p>Retainer tiers, commitment maths and cancellation terms.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/youtube-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>YouTube SEO Services</h3><p>YouTube plans compared by published price, counted videos, thumbnails and term.</p><span className="text-link">Compare YouTube plans <ArrowRight size={15} /></span></Link>
           <Link to="/seo-services-small-business" className="glass hub-related-card"><Zap size={24} /><h3>SEO Services Small Business</h3><p>Budget tiers by business model with real prices.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services</h3><p>The hub guide to service types, costs and hiring checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>

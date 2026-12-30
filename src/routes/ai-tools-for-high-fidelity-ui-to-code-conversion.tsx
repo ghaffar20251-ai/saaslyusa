@@ -30,7 +30,7 @@ const faqs = [
 
 export const Route = createFileRoute("/ai-tools-for-high-fidelity-ui-to-code-conversion")({
   head: () => ({
-    ...pageHead("AI Tools for High Fidelity UI to Code Conversion", "AI tools for high fidelity UI to code conversion compared: Figma MCP, Builder.io, Anima, Locofy, v0, free tiers, costs and a cleanup helper.", "/ai-tools-for-high-fidelity-ui-to-code-conversion"),
+    ...pageHead("AI Tools for UI to Code Conversion 2027", "AI tools for high fidelity UI to code conversion compared: Figma MCP, Builder.io, Anima, Locofy, v0, free tiers, costs and a cleanup helper.", "/ai-tools-for-high-fidelity-ui-to-code-conversion"),
     scripts: [
       jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "AI Tools for High Fidelity UI to Code Conversion", path: "/ai-tools-for-high-fidelity-ui-to-code-conversion" }])),
       jsonLdScript(faqSchema(faqs)),

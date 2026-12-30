@@ -12,10 +12,10 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // SEO services. Independent comparison guide. Prices are named published
 // figures read November to December 2026, never a quote.
 const faqs = [
-  { question: "What do local SEO for home services include?", answer: "A complete program covers your Google Business Profile with the right categories and service area, a steady flow of real reviews with replies, one strong page per core service and town you truly serve, consistent name, address and phone citations, trade schema, and reporting on calls and booked jobs." },
+  { question: "What does local SEO for home services include?", answer: "A complete program covers your Google Business Profile with the right categories and service area, a steady flow of real reviews with replies, one strong page per core service and town you truly serve, consistent name, address and phone citations, trade schema, and reporting on calls and booked jobs." },
   { question: "How much should I pay for local SEO?", answer: "Published managed tiers read in late 2026 run from $399 a month at BizIQ plus setup, to $499 per location at BrightLocal Essentials and $1,299 fully managed. Doing it yourself with BrightLocal software runs $41 to $65 a month plus your time. Match price to exact monthly work." },
   { question: "What is the average cost of local SEO?", answer: "There is no single average worth trusting, because floors buy different scope. Published entry points cluster near $500 a month per location, fully managed work near $1,299, and wider retainer ranges run $501 to $3,000. Compare deliverables, term and ownership, not the headline number." },
-  { question: "How much do local SEO for home services cost in 2027?", answer: "Budget from published late 2026 figures: DIY tools $41 to $65 a month, managed profile and local work $399 to $575 a month per location, fully managed with pages written for you about $1,299. Confirm current price, setup fees and contract term before you sign." },
+  { question: "How much does local SEO for home services cost in 2027?", answer: "Budget from published late 2026 figures: DIY tools $41 to $65 a month, managed profile and local work $399 to $575 a month per location, fully managed with pages written for you about $1,299. Confirm current price, setup fees and contract term before you sign." },
   { question: "Can I do local SEO myself?", answer: "Yes, the foundations are owner friendly: complete your Google Business Profile, hide your home address and set your service area, ask every customer for a review, reply to each one, and publish one solid page per core service. Hire help when content, citations and tracking outgrow your week." },
   { question: "Is doing local SEO worth it?", answer: "It is worth it when the maths works: at $750 a month and $450 profit per booked job, you need about 1.7 extra jobs a month to break even. Homeowners search on phones for urgent trades, so map pack visibility turns into calls when reviews and pages back it up." },
   { question: "Is it worth paying for SEO services?", answer: "Pay when a provider names exact monthly work, shows trade examples, lets you own your profile and data, and reports calls and booked jobs. Walk away from guaranteed number one rankings; Google says nobody can guarantee that." },
@@ -195,12 +195,16 @@ function LocalSeoHomeServices() {
               <tr><td>BrightLocal Essentials</td><td>$499 per location a month</td><td>Profile, plan, schema, listings</td><td>Your team builds the pages</td><td>Guides checked 1 to 25 Dec 2026</td></tr>
               <tr><td>WebFX</td><td>From $575 per location a month</td><td>Profile, citations, reporting</td><td>One guide said from $725; confirm</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>BrightLocal Fully Managed</td><td>$1,299 per location a month</td><td>Pages written and built for you</td><td>Page count differs by page; confirm</td><td>Guides checked 1 to 25 Dec 2026</td></tr>
+              <tr><td>Built-Right Digital</td><td>Local SEO $499 a month one city; Essentials $1,499; SEO Plus $3,499; full service $1,499 to $4,999</td><td>Home services agency, month to month, ad spend separate</td><td>Local-only floor is not full service; one guide put the range at $1,000 to $5,000</td><td>Built-Right pricing reads 7 to 16 Dec 2026</td></tr>
+              <tr><td>Local Legends</td><td>Own plans from $2,500 a month</td><td>Home services plans; its market range read $1,000 to $5,000 and up</td><td>Confirm counted pages, profile work and term at the floor</td><td>Local Legends read, Nov 2026</td></tr>
+              <tr><td>Blue Corona</td><td>Audit $2,500 to $3,500; ongoing SEO $2,000 to $10,000+ a month</td><td>Home services agency program</td><td>Full packages read $3,500 to $10,000 at the floor in another read; now under the RYNO brand, confirm the team</td><td>Blue Corona reads, Dec 2026</td></tr>
+              <tr><td>Hook Agency</td><td>Local SEO + AEO $3,750 a month; most clients $5,000 to $8,000 total</td><td>Contractor agency program; website $1,000 a month for 12 months if taken</td><td>12 month start, then month to month; cancelling inside 12 months owes the balance; a roofing page read to $4,800</td><td>Hook Agency pricing reads, Dec 2026</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
           { question: "How much should I pay for local SEO?", answer: "Published managed tiers run $399 to $1,299 a month per location; owner software runs $41 to $65. Match price to exact monthly work." },
-          { question: "What do local SEO for home services include?", answer: "Profile and categories, service area, reviews with replies, service and town pages, citations, trade schema and booked job reporting." },
+          { question: "What does local SEO for home services include?", answer: "Profile and categories, service area, reviews with replies, service and town pages, citations, trade schema and booked job reporting." },
           { question: "Can I do local SEO myself?", answer: "Yes, foundations are owner friendly. Hire when content, citations and tracking outgrow your week." },
         ]} />
       </section>
@@ -378,7 +382,7 @@ function LocalSeoHomeServices() {
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack mechanics compared by published cost, profile work and contract terms.</p><span className="text-link">Compare local options <ArrowRight size={15} /></span></Link>
           <Link to="/plumber-seo-services" className="glass hub-related-card"><Wrench size={24} /><h3>Plumber SEO Services</h3><p>Trade specific local SEO compared by published cost, emergency intent and red flags.</p><span className="text-link">Compare plumber options <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-local-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable Local SEO Services</h3><p>Budget tiers compared by published monthly cost, exact work and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/automotive-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Automotive SEO Services</h3><p>Dealership and repair shop SEO compared by cost per rooftop and work included.</p><span className="text-link">Compare automotive plans <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 
