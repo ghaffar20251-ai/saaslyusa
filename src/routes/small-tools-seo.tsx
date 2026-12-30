@@ -26,7 +26,7 @@ const faqs = [
   { question: "Does SmallSEOTools have an app?", answer: "The service is mainly web based in your browser. App store listings exist under the Small SEO Tools name, but the full tool set and paid allowances live on the website. Check the publisher name before installing anything, and never enter payment details in an unverified app." },
   { question: "Can I check plagiarism in other languages?", answer: "The vendor states the plagiarism checker supports more than 25 languages with a language selector, and the site itself offers Spanish and Portuguese versions. Accuracy still depends on how much of that language web the index covers, so spot check matched sources yourself." },
   { question: "Is the AI detector or humanizer reliable?", answer: "AI detection scores are probabilities, not proof, and every detector produces false positives on human writing. Never accuse a student or writer from one score. Humanizer output also needs a human edit for meaning, facts and tone before publishing." },
-  { question: "Should I pay for SmallSEOTools in 2027?", answer: "Pay only when free caps block real weekly work, mainly plagiarism or paraphraser word volume, and the allowance maths beats alternatives. A weekly plan at $11.99 costs more than the $9.99 monthly plan listed in December 2026, so monthly or yearly is usually the sane billing choice." },
+  { question: "Should I pay for SmallSEOTools in 2027?", answer: "Pay only when free caps block real weekly work, mainly plagiarism or paraphraser word volume, and the allowance math beats alternatives. A weekly plan at $11.99 costs more than the $9.99 monthly plan listed in December 2026, so monthly or yearly is usually the sane billing choice." },
 ];
 
 export const Route = createFileRoute("/small-tools-seo")({
@@ -176,7 +176,7 @@ function SmallToolsSeo() {
             { name: "Plagiarism checker", tag: "Free to 1,000 words a scan", text: "Exact and partial match panels with source links and PDF or Word reports. A first pass for public web copying, not academic proof." },
             { name: "Paraphraser and rewriter", tag: "Paid allowances raise caps", text: "Sentence rewrites with tone modes. Always edit for meaning and facts, because fluent output can still be wrong or copied in structure." },
             { name: "AI detector and humanizer", tag: "Probability, not proof", text: "Scores flag patterns, with false positives on human writing. Never judge a person from one percentage." },
-            { name: "Keyword density and position", tag: "Counts yes, volume no", text: "Density maths is exact because it counts your text. Search volume and difficulty figures are estimates from limited data." },
+            { name: "Keyword density and position", tag: "Counts yes, volume no", text: "Density math is exact because it counts your text. Search volume and difficulty figures are estimates from limited data." },
             { name: "Backlink and DA checkers", tag: "Spot checks only", text: "Useful to confirm a known link exists. Totals miss much of the web, and authority scores are not Google metrics." },
             { name: "Image, PDF and meta tools", tag: "Contained and verifiable", text: "Compression, conversion, sitemap, robots and meta tag generators do one clear job you can inspect before publishing." },
           ]}
@@ -186,7 +186,7 @@ function SmallToolsSeo() {
             <caption className="hub-table-caption">Small tools SEO jobs, trust level and better source</caption>
             <thead><tr><th>Job</th><th>Trust the result?</th><th>Why</th><th>Better source</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Word count, density, case</td><td>Yes</td><td>Maths on your own text</td><td>Any editor</td><td>Vendor tool list, 30 Dec 2026</td></tr>
+              <tr><td>Word count, density, case</td><td>Yes</td><td>Math on your own text</td><td>Any editor</td><td>Vendor tool list, 30 Dec 2026</td></tr>
               <tr><td>Plagiarism first pass</td><td>Partly</td><td>Public web index only</td><td>Turnitin or Copyscape for stakes</td><td>Vendor page and Oct 2026 tests</td></tr>
               <tr><td>Keyword volume</td><td>Rough only</td><td>Limited keyword data</td><td>Ahrefs, Semrush, Mangools</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Backlink totals</td><td>Rough only</td><td>Small crawl index</td><td>Ahrefs free for verified sites</td><td>Guides checked Dec 2026</td></tr>
@@ -246,7 +246,7 @@ function SmallToolsSeo() {
         </p>
         <InlineQuestions items={[
           { question: "Is SmallSEOTools free?", answer: "Most tools open free with fair usage caps. Plagiarism is up to 1,000 words a scan free. Paid raises allowances." },
-          { question: "Should I pay for SmallSEOTools in 2027?", answer: "Only when caps block weekly work and allowance maths wins. Weekly at $11.99 versus monthly $9.99 rarely makes sense." },
+          { question: "Should I pay for SmallSEOTools in 2027?", answer: "Only when caps block weekly work and allowance math wins. Weekly at $11.99 versus monthly $9.99 rarely makes sense." },
         ]} />
       </section>
 
@@ -258,7 +258,7 @@ function SmallToolsSeo() {
             A checker can only match against sources in its index.
             Public web pages yes, paywalled journals, books and other
             students work no. Published tests by competing checker
-            companies, labelled as such, show the ceiling clearly.
+            companies, labeled as such, show the ceiling clearly.
           </p>
         </div></div>
         <GradientCards cols={4} items={[
@@ -336,7 +336,7 @@ function SmallToolsSeo() {
               <tr><td>Bing Webmaster Tools</td><td>Fully free</td><td>No paid tier</td><td>Bing queries, indexing and site checks</td><td>Microsoft, checked Dec 2026</td></tr>
               <tr><td>Ahrefs free tools</td><td>Verified sites</td><td>Starter $29 a month</td><td>Backlinks and audit for your site</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Mangools</td><td>5 lookups a day</td><td>Basic $37.70 a month annual</td><td>Keyword research, simple interface</td><td>Guides checked Dec 2026</td></tr>
-              <tr><td>Screaming Frog</td><td>500 URLs</td><td>Licence per user, check vendor</td><td>Technical crawl of your site</td><td>Guides checked Dec 2026</td></tr>
+              <tr><td>Screaming Frog</td><td>500 URLs</td><td>License per user, check vendor</td><td>Technical crawl of your site</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>SmallSEOTools</td><td>Fair usage caps</td><td>All in One $9.99 a month</td><td>Plagiarism and text utilities</td><td>Vendor pricing, 30 Dec 2026</td></tr>
             </tbody>
           </table>

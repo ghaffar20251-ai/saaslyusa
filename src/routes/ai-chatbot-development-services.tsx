@@ -17,7 +17,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // build chatbots. Independent buying guide. Rates are named vendor,
 // directory and compilation figures checked December 2026.
 const faqs = [
-  { question: "What do AI chatbot development services include?", answer: "Discovery, conversation design, knowledge base preparation, model and retrieval setup, channel and system integration, guardrails, human handoff, evaluation testing, launch and ongoing tuning. Good scope names data sources, actions the bot may take, fallback behaviour and who owns code, prompts and logs." },
+  { question: "What do AI chatbot development services include?", answer: "Discovery, conversation design, knowledge base preparation, model and retrieval setup, channel and system integration, guardrails, human handoff, evaluation testing, launch and ongoing tuning. Good scope names data sources, actions the bot may take, fallback behavior and who owns code, prompts and logs." },
   { question: "How much do AI chatbot development services cost?", answer: "Published estimates disagree by route. A scripted bot is commonly put at $5,000 to $15,000, an AI chatbot answering from your own content at $15,000 to $120,000 depending on source, and an enterprise agent that takes actions at $80,000 to $250,000, plus 15 to 20 percent of build cost a year for upkeep." },
   { question: "How long do AI chatbot development services take?", answer: "A focused pilot can take one to a few weeks. A production bot with retrieval, integrations, evaluation and handoff commonly takes 4 to 12 weeks in published timelines, and regulated or multi system work takes longer. Content readiness decides more than coding speed." },
   { question: "Are AI chatbot development services worth it?", answer: "Yes when repeat questions are frequent, answers live in documents you control, and a human handoff protects exceptions. It is not worth it when volume is low, content is stale, or a $33 a month platform bot already answers the same questions well." },
@@ -98,7 +98,7 @@ function CostHelper() {
         <input type="number" min={10} max={100000} value={hours}
           onChange={(e) => setHours(Math.min(100000, Math.max(10, Number(e.target.value) || 10)))} />
       </label>
-      <label>Build price for upkeep maths ($)
+      <label>Build price for upkeep math ($)
         <input type="number" min={1000} max={1000000} value={build}
           onChange={(e) => setBuild(Math.min(1000000, Math.max(1000, Number(e.target.value) || 1000)))} />
       </label>
@@ -114,7 +114,7 @@ function CostHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Worked check: 300 hours costs $15,000 to $29,700 in the mid band, and the lower band hourly maths is $7,500 to $14,700 before any company minimum, such as Cleveroad at $10,000 or Itransition at $25,000. Upkeep at 15 to 20 percent of a ${build.toLocaleString("en-US")} build is ${Math.round(build * 0.15).toLocaleString("en-US")} to ${Math.round(build * 0.2).toLocaleString("en-US")} a year, before model and hosting fees.</p>
+      <p className="tool-note">Worked check: 300 hours costs $15,000 to $29,700 in the mid band, and the lower band hourly math is $7,500 to $14,700 before any company minimum, such as Cleveroad at $10,000 or Itransition at $25,000. Upkeep at 15 to 20 percent of a ${build.toLocaleString("en-US")} build is ${Math.round(build * 0.15).toLocaleString("en-US")} to ${Math.round(build * 0.2).toLocaleString("en-US")} a year, before model and hosting fees.</p>
     </div>
   );
 }
@@ -128,7 +128,7 @@ function AiChatbot() {
         title="AI Chatbot Development Services"
         subcopy="Companies, build cost and the platform vs custom decision compared, with grounding, handoff and data rules checked before your bot speaks for you."
         primary={{ label: "Compare Companies", href: "#company" }}
-        secondary={{ label: "Check Build Maths", href: "#budget" }}
+        secondary={{ label: "Check Build Math", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not build chatbots", "No affiliate links on this page"]}
         caption="Grounded answers, human handoff, owned logs."
         chip={{ label: "Rates checked", detail: "Named sources, Dec 2026" }}
@@ -200,7 +200,7 @@ function AiChatbot() {
             <thead><tr><th>Company</th><th>Guide rate</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>BotsCrew</td><td>$50 to $99 an hour, $10,000 minimum</td><td>Chatbot specialist</td><td>Specialist rate needs counted scope</td><td>DevOpsFirm Clutch check, 25 Dec 2026</td></tr>
-              <tr><td>Itransition</td><td>$25 to $49, $25,000 minimum</td><td>Regulated, retrieval, voice, omnichannel</td><td>Minimum overrides cheap hourly maths</td><td>Tidio comparison, Nov 2026</td></tr>
+              <tr><td>Itransition</td><td>$25 to $49, $25,000 minimum</td><td>Regulated, retrieval, voice, omnichannel</td><td>Minimum overrides cheap hourly math</td><td>Tidio comparison, Nov 2026</td></tr>
               <tr><td>Cleveroad</td><td>$25 to $49, $10,000 minimum</td><td>Budget custom builds</td><td>Prove evaluation and handoff depth</td><td>DevOpsFirm Clutch check, 25 Dec 2026</td></tr>
               <tr><td>ScienceSoft</td><td>$50 to $99, $5,000 minimum</td><td>Enterprise and regulated assistants</td><td>FAQ bot sample $20,000 to $70,000</td><td>DevOpsFirm, 25 Dec 2026</td></tr>
               <tr><td>Toptal</td><td>$100 to $149 an hour</td><td>Senior vetted engineers</td><td>You manage product and quality</td><td>DevOpsFirm platform check, 24 Dec 2026</td></tr>
@@ -277,7 +277,7 @@ function AiChatbot() {
         <GradientCards cols={4} items={[
           [Bot, "Grounded Answers", "Retrieval over approved documents with citations, live system calls for prices and order status."],
           [MessagesSquare, "Channels and Voice", "Website, app, WhatsApp, Slack and phone voice, each with consent and handoff rules."],
-          [ShieldCheck, "Guardrails and Handoff", "Allowed actions, refusal behaviour, escalation triggers and transcript context for people."],
+          [ShieldCheck, "Guardrails and Handoff", "Allowed actions, refusal behavior, escalation triggers and transcript context for people."],
           [ClipboardList, "Evaluation and Tuning", "Real question test set, wrong answer tracking, content fixes and model change checks."],
         ]} />
         <SplitPanel
@@ -397,7 +397,7 @@ function AiChatbot() {
           <span className="eyebrow">GROUND IT, TEST IT, HAND OFF WELL</span>
           <h2>AI Chatbot Development Services<br /><span>Company, Cost and Route Comparison</span></h2>
           <p>Start with the smallest safe route, prove correct answers on real questions, and fund upkeep before scale.</p>
-          <a href="#budget" className="button primary">Check Build Maths <ArrowRight size={18} /></a>
+          <a href="#budget" className="button primary">Check Build Math <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>
         <DisclosureNote />

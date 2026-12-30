@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 3496 >>
@@ -110,12 +110,12 @@ BT /F1 10.5 Tf 48 74 Td (balance sheet until the goods or services are delivered
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4383 >>
 stream
-BT /F1 10.5 Tf 48 770 Td (as recognised revenue.) Tj ET
+BT /F1 10.5 Tf 48 770 Td (as recognized revenue.) Tj ET
 BT /F1 10.5 Tf 48 755 Td () Tj ET
 BT /F1 10.5 Tf 48 740 Td (What type of account is deferred revenue? A balance sheet liability account with a normal) Tj ET
 BT /F1 10.5 Tf 48 725 Td (credit balance. Most of it is usually current, because most prepayments run a year or less.) Tj ET
@@ -136,15 +136,15 @@ BT /F1 10.5 Tf 48 515 Td (next 12 months of a multi year balance from noncurrent
 BT /F1 10.5 Tf 48 500 Td () Tj ET
 BT /F1 10.5 Tf 48 485 Td (Does deferred revenue show up on a cash flow statement? Yes, inside operating activities. An) Tj ET
 BT /F1 10.5 Tf 48 470 Td (increase in deferred revenue is added back to net income because cash arrived before revenue) Tj ET
-BT /F1 10.5 Tf 48 455 Td (was recognised. A decrease is subtracted, because revenue was recognised without new cash.) Tj ET
+BT /F1 10.5 Tf 48 455 Td (was recognized. A decrease is subtracted, because revenue was recognized without new cash.) Tj ET
 BT /F1 10.5 Tf 48 440 Td () Tj ET
 BT /F1 10.5 Tf 48 425 Td (How to pass entry for deferred revenue? Same two entries: debit Cash and credit Deferred) Tj ET
 BT /F1 10.5 Tf 48 410 Td (Revenue when paid in advance, then debit Deferred Revenue and credit Revenue as you deliver.) Tj ET
 BT /F1 10.5 Tf 48 395 Td (If the customer cancels, debit Deferred Revenue and credit Cash for the refunded unearned) Tj ET
 BT /F1 10.5 Tf 48 380 Td (part.) Tj ET
 BT /F1 10.5 Tf 48 365 Td () Tj ET
-BT /F1 10.5 Tf 48 350 Td (Does deferred revenue get amortized? People say amortised, but strictly it is recognised as) Tj ET
-BT /F1 10.5 Tf 48 335 Td (revenue over the delivery period. A two year prepayment delivered evenly is recognised in 24) Tj ET
+BT /F1 10.5 Tf 48 350 Td (Does deferred revenue get amortized? People say amortized, but strictly it is recognized as) Tj ET
+BT /F1 10.5 Tf 48 335 Td (revenue over the delivery period. A two year prepayment delivered evenly is recognized in 24) Tj ET
 BT /F1 10.5 Tf 48 320 Td (equal monthly slices, and the liability drains to zero.) Tj ET
 BT /F1 10.5 Tf 48 305 Td () Tj ET
 BT /F1 10.5 Tf 48 290 Td (What is the difference between revenue and deferred revenue? Revenue is earned and sits on) Tj ET
@@ -166,28 +166,48 @@ BT /F1 10.5 Tf 48 65 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 382 >>
+<< /Length 1259 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (What are deferred revenues classified as? Current liability for the part expected to be) Tj ET
 BT /F1 10.5 Tf 48 755 Td (earned within 12 months or one operating cycle, and noncurrent liability for the part beyond) Tj ET
 BT /F1 10.5 Tf 48 740 Td (that. The split is reviewed and reclassified every reporting period.) Tj ET
 BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F2 14 Tf 48 710 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 688 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 673 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 658 Td () Tj ET
+BT /F1 10.5 Tf 48 643 Td (1. FASB ASC 606) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 628 Td (https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary) Tj ET 0 0 0.75 RG 0.6 w 48 626 m 502 626 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 613 Td () Tj ET
+BT /F1 10.5 Tf 48 598 Td (2. IFRS 15) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 583 Td (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-w) Tj ET 0 0 0.75 RG 0.6 w 48 581 m 541 581 l S 0 0 0 rg
+0 0 0.75 rg BT /F1 10.5 Tf 48 568 Td (ith-customers/) Tj ET 0 0 0.75 RG 0.6 w 48 566 m 126 566 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 553 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 625 502 639] /Border [0 0 0] /A << /S /URI /URI (https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 580 541 594] /Border [0 0 0] /A << /S /URI /URI (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 565 126 579] /Border [0 0 0] /A << /S /URI /URI (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 13
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -198,11 +218,14 @@ xref
 0000007235 00000 n 
 0000011670 00000 n 
 0000011803 00000 n 
-0000012236 00000 n 
-0000012370 00000 n 
-0000012447 00000 n 
+0000013114 00000 n 
+0000013309 00000 n 
+0000013525 00000 n 
+0000013741 00000 n 
+0000013906 00000 n 
+0000013983 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-12498
+14034
 %%EOF

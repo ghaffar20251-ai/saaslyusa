@@ -26,7 +26,7 @@ const faqs = [
   { question: "What are custom healthcare software development services?", answer: "Software designed around your workflow instead of a generic product: patient portals, telehealth, remote monitoring, revenue cycle tools, analytics or EHR modules. Custom buys fit and ownership, and it also buys maintenance, security and compliance duty for years." },
   { question: "What is medical software development services?", answer: "Development for clinical and medical device software, where intended use may make the product a regulated medical device. That path can require a quality management system, IEC 62304 software lifecycle work, risk management and FDA premarket review." },
   { question: "Does a developer need to sign a HIPAA business associate agreement?", answer: "If the developer creates, receives, maintains or transmits protected health information for a covered entity, yes. HHS guidance treats even a cloud provider storing encrypted electronic protected health information as a business associate. Confirm your facts with counsel." },
-  { question: "Is HIPAA compliance a certificate a vendor can sell me?", answer: "No. HIPAA has no official vendor certificate. A vendor can support safeguards and sign a business associate agreement, but compliance belongs to your organisation, your risk analysis, contracts, training and day to day operation. This page is not legal advice." },
+  { question: "Is HIPAA compliance a certificate a vendor can sell me?", answer: "No. HIPAA has no official vendor certificate. A vendor can support safeguards and sign a business associate agreement, but compliance belongs to your organization, your risk analysis, contracts, training and day to day operation. This page is not legal advice." },
   { question: "When is healthcare software a medical device?", answer: "Software intended to diagnose, treat, monitor or drive clinical decisions may be a device, and marketing claims count. Some clinical decision support stays outside the device definition only when strict FDA criteria all hold. Get a regulatory opinion near the line." },
   { question: "What is the most used software in healthcare?", answer: "Electronic health record systems are the core record layer in hospitals and clinics, surrounded by billing, scheduling, imaging, laboratory and patient engagement tools. New software usually must integrate with that record instead of replacing it on day one." },
   { question: "What are the top EHR systems in healthcare?", answer: "Large hospital systems commonly run enterprise EHR platforms such as Epic or Oracle Health, while clinics use many specialty and ambulatory systems. For a build, the exact EHR, version, interface engine and sandbox access matter more than league tables." },
@@ -121,7 +121,7 @@ function HealthcareSoftware() {
         title="Healthcare Software Development Services"
         subcopy="Companies, hourly rates, HIPAA and FDA checks and build cost compared before patient data, EHR integration or a device claim locks you in."
         primary={{ label: "Compare Companies", href: "#company" }}
-        secondary={{ label: "Check Build Maths", href: "#budget" }}
+        secondary={{ label: "Check Build Math", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not build healthcare software", "No affiliate links on this page"]}
         caption="EHR integration, privacy, clinical workflow."
         chip={{ label: "Rates checked", detail: "Named sources, Dec 2026" }}
@@ -179,7 +179,7 @@ function HealthcareSoftware() {
           caption="Guide rates checked December 2026 from named directory and vendor sources. Confirm team, rate card, minimum, agreement and support before you pay."
           items={[
             { name: "ScienceSoft", tag: "$50 to $99 an hour", text: "Enterprise EHR, analytics and medical device software, ISO 13485, 27001 and 9001, minimum project $5,000 listed." },
-            { name: "Itransition", tag: "$25 to $49 guide band", text: "Large modernisation and integration programmes. One guide lists $50 to $99, so confirm the assigned team rate." },
+            { name: "Itransition", tag: "$25 to $49 guide band", text: "Large modernization and integration programs. One guide lists $50 to $99, so confirm the assigned team rate." },
             { name: "Chetu", tag: "$25 to $49 an hour", text: "Broad custom development and staffing across many industries. Confirm dedicated healthcare and HIPAA team depth." },
             { name: "HTD Health", tag: "$100 to $149 an hour", text: "United States provider side regulated platforms at studio rates, suited to product work close to clinical users." },
             { name: "Star and Abstracta", tag: "Quote on request", text: "Custom healthcare builds including EHR, telemedicine and AI. No public rate to test until scoping." },
@@ -194,7 +194,7 @@ function HealthcareSoftware() {
             <thead><tr><th>Company</th><th>Guide rate</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>ScienceSoft</td><td>$50 to $99 an hour, $5,000 minimum listed</td><td>Healthcare depth, device software, certifications</td><td>Heavy process can slow small fast jobs</td><td>Directory guides checked Dec 2026</td></tr>
-              <tr><td>Itransition</td><td>$25 to $49, one guide $50 to $99; $25,000 minimum listed</td><td>Modernisation, data layers, large programmes</td><td>Guide disagreement, confirm team rate in writing</td><td>Directory guides checked Dec 2026</td></tr>
+              <tr><td>Itransition</td><td>$25 to $49, one guide $50 to $99; $25,000 minimum listed</td><td>Modernization, data layers, large programs</td><td>Guide disagreement, confirm team rate in writing</td><td>Directory guides checked Dec 2026</td></tr>
               <tr><td>Chetu</td><td>$25 to $49, $10,000 minimum listed</td><td>Staffing speed, many verticals</td><td>Generalist, prove healthcare team assigned</td><td>Directory guides checked Dec 2026</td></tr>
               <tr><td>HTD Health</td><td>$100 to $149 an hour</td><td>Regulated provider platforms</td><td>Studio rate needs tight scope</td><td>MindStack guide, Dec 2026</td></tr>
               <tr><td>Dogtown Media</td><td>$100 to $149 an hour</td><td>HIPAA aware mobile products</td><td>Mobile strength is not EHR depth</td><td>Softaims guide, Dec 2026</td></tr>
@@ -389,7 +389,7 @@ function HealthcareSoftware() {
           <span className="eyebrow">RULES FIRST, RECORD SECOND, SCREENS THIRD</span>
           <h2>Healthcare Software Development Services<br /><span>Company, Cost and Compliance Comparison</span></h2>
           <p>Sign the agreement, prove the integration, pilot with clinical users, and fund support before scale.</p>
-          <a href="#budget" className="button primary">Check Build Maths <ArrowRight size={18} /></a>
+          <a href="#budget" className="button primary">Check Build Math <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>
         <DisclosureNote />

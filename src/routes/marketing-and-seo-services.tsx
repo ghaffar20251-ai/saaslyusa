@@ -11,7 +11,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Primary keyword: marketing and seo services. Independent guide.
 // Prices from named sources checked December 2026, none from AI Overview.
 const faqs = [
-  { question: "What are marketing and SEO services?", answer: "Marketing and SEO services combine search engine optimisation with wider digital marketing such as paid ads, social media, email and content under one provider. The promise is one team and one report. The risk is thin work in every channel, so each channel needs counted monthly deliverables, not a bundle label." },
+  { question: "What are marketing and SEO services?", answer: "Marketing and SEO services combine search engine optimization with wider digital marketing such as paid ads, social media, email and content under one provider. The promise is one team and one report. The risk is thin work in every channel, so each channel needs counted monthly deliverables, not a bundle label." },
   { question: "How much do marketing and SEO services cost?", answer: "Published reads in late 2026 run from LYFE Marketing SEO at $600 to $2,400 a month and Coalition Technologies local SEO averages of $1,000, to Spork Marketing multi channel bundles at $2,999 to $7,999 a month. Ad spend paid to Google or Meta sits on top of every fee." },
   { question: "Is a full service bundle better than separate specialists?", answer: "A bundle wins on coordination and one accountable team, especially when web development, ads and SEO must ship together. Specialists win on depth in one channel. Many small businesses do best with one strong channel first, then add the next when the first pays for itself." },
   { question: "What should marketing and SEO services include?", answer: "Counted scope per channel: SEO pages, technical fixes and links; ad campaigns with budgets and conversion tracking; social posts counted by platform; email sends counted; and reporting by channel on leads and revenue. If a quote cannot count the work, it is not a plan." },
@@ -19,7 +19,7 @@ const faqs = [
   { question: "What is a percentage of ad spend fee?", answer: "Some agencies charge 10 to 20 percent of media spend instead of, or on top of, a flat fee, often with a minimum floor. At 15 percent, $10,000 of spend means a $1,500 management fee. The model rewards higher spend, so agree efficiency targets alongside it." },
   { question: "How long do marketing and SEO services take to work?", answer: "Paid ads can produce leads in days once tracking is right. SEO pages and authority build over months. Social and email compound with list and audience growth. Judge ads monthly, SEO quarterly, and never accept a guaranteed number one ranking by a date." },
   { question: "Can I do marketing and SEO on my own?", answer: "Yes, starting with your Google Business Profile, service pages, reviews and one ad campaign you can measure. Hire help when a channel needs depth you cannot staff, when technical fixes stall, or when your time selling earns more than the retainer costs." },
-  { question: "Is it worth paying for marketing and SEO services?", answer: "It is worth it when the maths clears: divide fee plus ad spend by profit per customer to get customers needed a month. A $2,999 bundle plus $3,000 spend at $500 profit a customer needs about 12 customers a month before it pays." },
+  { question: "Is it worth paying for marketing and SEO services?", answer: "It is worth it when the math clears: divide fee plus ad spend by profit per customer to get customers needed a month. A $2,999 bundle plus $3,000 spend at $500 profit a customer needs about 12 customers a month before it pays." },
   { question: "What are the best marketing and SEO services?", answer: "The best fit matches your bottleneck. Local firms need profile, reviews and local pages. Ecommerce needs product SEO, feeds and paid search. B2B needs content and LinkedIn. Coalition publishes campaign averages from $1,000 local to $3,800 ecommerce, which shows how scope moves price." },
   { question: "Should one agency own my ad accounts and analytics?", answer: "No. Ad accounts, analytics, domain, website, profiles and tracking numbers belong in your business name, with the agency granted access. If the agency owns the accounts, leaving means losing campaign history, audiences and data you paid to build." },
   { question: "Why do bundle reports look good while sales stay flat?", answer: "Blended reporting hides weak channels behind strong ones: impressions, reach and rankings rise while calls and orders do not. Demand per channel reporting on leads, cost per lead and revenue, with ad spend shown separately from fees every month." },
@@ -30,7 +30,7 @@ const faqs = [
 
 export const Route = createFileRoute("/marketing-and-seo-services")({
   head: () => ({
-    ...pageHead("Marketing and SEO Services 2027", "Marketing and SEO services compared: full service bundle vs specialist, real agency prices, fee vs ad spend maths and ownership checks.", "/marketing-and-seo-services"),
+    ...pageHead("Marketing and SEO Services 2027", "Marketing and SEO services compared: full service bundle vs specialist, real agency prices, fee vs ad spend math and ownership checks.", "/marketing-and-seo-services"),
     scripts: [
       jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "SEO Services", path: "/category/seo-services" }, { name: "Marketing and SEO Services", path: "/marketing-and-seo-services" }])),
       jsonLdScript(faqSchema(faqs)),
@@ -88,14 +88,14 @@ function Page() {
         breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/category/seo-services">SEO Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Marketing and SEO Services</span></nav>}
         eyebrow="SEO Services Guide"
         title="Marketing and SEO Services"
-        subcopy="One full service bundle or separate specialists? Real agency prices, fee versus ad spend maths, counted scope per channel and ownership checks."
+        subcopy="One full service bundle or separate specialists? Real agency prices, fee versus ad spend math, counted scope per channel and ownership checks."
         primary={{ label: "See the Routes", href: "#best" }}
-        secondary={{ label: "Run the Budget Maths", href: "#helper" }}
+        secondary={{ label: "Run the Budget Math", href: "#helper" }}
         trust={["Independent guide", "Sources named and dated", "No affiliate links on this page"]}
         caption="A bundle is only as good as its weakest channel."
         chip={{ label: "Sources checked", detail: "Agency pricing reads, December 2026" }}
       />
-      <PageTools title="Marketing and SEO Services" summary="Marketing and SEO services compared: bundle vs specialist, agency prices, fee vs ad spend maths and ownership checks." pdfHref="/pdf/marketing-and-seo-services-guide.pdf" pdfLabel="Free PDF: Marketing and SEO Guide" />
+      <PageTools title="Marketing and SEO Services" summary="Marketing and SEO services compared: bundle vs specialist, agency prices, fee vs ad spend math and ownership checks." pdfHref="/pdf/marketing-and-seo-services-guide.pdf" pdfLabel="Free PDF: Marketing and SEO Guide" />
 
       <section className="container section" aria-label="The short answer">
         <div className="hub-section-head"><div>
@@ -124,7 +124,7 @@ function Page() {
           { name: "SEO Specialist", tag: "Depth in search", text: "Technical fixes, pages and links from a search only team. Best when organic visibility is the clear bottleneck." },
           { name: "Paid Media Specialist", tag: "Leads this month", text: "Google and Meta ads managed against cost per lead. Best when you need pipeline now and can fund real ad spend." },
           { name: "Local First", tag: "Profile and reviews", text: "Map pack, reviews and local pages before national content. Best for firms that sell within a drive time." },
-          { name: "Ecommerce Route", tag: "Products and feeds", text: "Product SEO, shopping feeds and paid search together, because catalogue and ads share the same data." },
+          { name: "Ecommerce Route", tag: "Products and feeds", text: "Product SEO, shopping feeds and paid search together, because catalog and ads share the same data." },
           { name: "Marketplace Gigs", tag: "Small tasks, low price", text: "Fiverr style gigs for audits, copy or setup tasks. Cheap for defined jobs, risky as a whole strategy." },
           { name: "In-House Hire", tag: "One marketer, your payroll", text: "A generalist marketer plus specialist help for technical SEO or ads. Best when daily marketing work is constant." },
           { name: "DIY Plus Tools", tag: "Owner led start", text: "Profile, service pages, reviews and one measured ad campaign yourself, then buy depth where results stall." },
@@ -168,9 +168,9 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">PRICED HONESTLY</span>
           <h2>Marketing and SEO Services <span>Cost</span> Compared</h2>
-          <p>Prices below come from named agency pricing reads in November and December 2026. Averages, entry plans and guide ranges are labelled as what they are, and ad spend always sits on top.</p>
+          <p>Prices below come from named agency pricing reads in November and December 2026. Averages, entry plans and guide ranges are labeled as what they are, and ad spend always sits on top.</p>
         </div></div>
-        <BarChart title="Published monthly prices by route" note="US dollars a month, route as labelled, ad spend extra" rows={[
+        <BarChart title="Published monthly prices by route" note="US dollars a month, route as labeled, ad spend extra" rows={[
           { label: "LYFE Marketing SEO entry", value: 600, display: "$600/mo" },
           { label: "Coalition local SEO average", value: 1000, display: "$1,000/mo" },
           { label: "Coalition metro local average", value: 2000, display: "$2,000/mo" },
@@ -222,7 +222,7 @@ function Page() {
         ]} />
         <GradientCards cols={4} items={[
           [TriangleAlert, "Guarantee Pitches", "Nobody can guarantee number one on Google. Guarantees usually hide easy keywords or refund fine print."],
-          [Wallet, "Lock-In Maths", "Multiply fee plus spend by contract months. Twelve months at $5,999 outlay is a $71,988 decision."],
+          [Wallet, "Lock-In Math", "Multiply fee plus spend by contract months. Twelve months at $5,999 outlay is a $71,988 decision."],
           [Bot, "Unchecked AI Output", "Generated pages and ads with invented claims damage trust. A human reviews anything customer facing."],
           [Star, "Review Shortcuts", "Bought or gated reviews break platform rules and mislead buyers. Earn reviews and reply to all of them."],
         ]} />
@@ -262,10 +262,10 @@ function Page() {
       </section>
 
       <section className="container">
-        <div className="final-cta"><span className="eyebrow">ONE TEAM, COUNTED CHANNELS</span><h2>Marketing and SEO Services<br /><span>Judged Channel by Channel</span></h2><p>Count the scope, separate fee from spend, own the accounts, and make every report answer one question: what did each channel return?</p><a href="#helper" className="button primary">Run the Budget Maths <ArrowRight size={18} /></a><div className="cta-orbit" aria-hidden="true" /></div>
+        <div className="final-cta"><span className="eyebrow">ONE TEAM, COUNTED CHANNELS</span><h2>Marketing and SEO Services<br /><span>Judged Channel by Channel</span></h2><p>Count the scope, separate fee from spend, own the accounts, and make every report answer one question: what did each channel return?</p><a href="#helper" className="button primary">Run the Budget Math <ArrowRight size={18} /></a><div className="cta-orbit" aria-hidden="true" /></div>
         <DisclosureNote />
       </section>
-      <MascotChat pageTitle="Marketing and SEO Services" summary="Marketing and SEO services compared: bundle vs specialist, agency prices, fee vs ad spend maths and ownership checks." faqs={faqs} />
+      <MascotChat pageTitle="Marketing and SEO Services" summary="Marketing and SEO services compared: bundle vs specialist, agency prices, fee vs ad spend math and ownership checks." faqs={faqs} />
     </main>
   );
 }

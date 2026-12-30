@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4194 >>
@@ -66,7 +66,7 @@ BT /F1 10.5 Tf 48 755 Td () Tj ET
 BT /F1 10.5 Tf 48 740 Td (What happened first | The work was delivered, payment comes later | Cash arrived, delivery) Tj ET
 BT /F1 10.5 Tf 48 725 Td (comes later) Tj ET
 BT /F1 10.5 Tf 48 710 Td () Tj ET
-BT /F1 10.5 Tf 48 695 Td (Revenue recognised | Before cash is received, when earned | After cash is received, as) Tj ET
+BT /F1 10.5 Tf 48 695 Td (Revenue recognized | Before cash is received, when earned | After cash is received, as) Tj ET
 BT /F1 10.5 Tf 48 680 Td (service is delivered) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
 BT /F1 10.5 Tf 48 650 Td (Balance sheet | Current asset, a receivable | Current liability, unearned revenue) Tj ET
@@ -111,7 +111,7 @@ BT /F1 10.5 Tf 48 66 Td () Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4919 >>
@@ -123,7 +123,7 @@ BT /F1 10.5 Tf 48 725 Td (it comes out below the price charged.) Tj ET
 BT /F1 10.5 Tf 48 710 Td () Tj ET
 BT /F1 10.5 Tf 48 695 Td (When is marginal revenue negative? Marginal revenue is negative when cutting the price to) Tj ET
 BT /F1 10.5 Tf 48 680 Td (sell more lowers total revenue. The revenue lost on earlier units is bigger than the price) Tj ET
-BT /F1 10.5 Tf 48 665 Td (of the extra unit. A profit maximising firm with positive marginal cost never chooses that) Tj ET
+BT /F1 10.5 Tf 48 665 Td (of the extra unit. A profit maximizing firm with positive marginal cost never chooses that) Tj ET
 BT /F1 10.5 Tf 48 650 Td (output, because the unit adds cost while subtracting revenue.) Tj ET
 BT /F1 10.5 Tf 48 635 Td () Tj ET
 BT /F1 10.5 Tf 48 620 Td (Can marginal revenue be higher than price? Not under a single price with downward sloping) Tj ET
@@ -167,10 +167,10 @@ BT /F1 10.5 Tf 48 65 Td (and marginal revenue is $8 per unit, MRP is $80. Hire w
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 676 >>
+<< /Length 1790 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (the worker.) Tj ET
 BT /F1 10.5 Tf 48 755 Td () Tj ET
@@ -180,19 +180,45 @@ BT /F1 10.5 Tf 48 710 Td (Deferred revenue is paid before the service is deliver
 BT /F1 10.5 Tf 48 695 Td (because you owe the customer the service. One is work done and not yet paid for, the other) Tj ET
 BT /F1 10.5 Tf 48 680 Td (is cash received and not yet earned.) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F2 14 Tf 48 650 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 628 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 613 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 598 Td () Tj ET
+BT /F1 10.5 Tf 48 583 Td (1. Investopedia) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 568 Td (https://www.investopedia.com/terms/m/marginal-revenue-mr.asp) Tj ET 0 0 0.75 RG 0.6 w 48 566 m 384 566 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 553 Td () Tj ET
+BT /F1 10.5 Tf 48 538 Td (2. CORE Econ) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 523 Td (https://books.core-econ.org/the-economy-south-asia/book/text/leibniz-07-06-01.html) Tj ET 0 0 0.75 RG 0.6 w 48 521 m 507 521 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 508 Td () Tj ET
+BT /F1 10.5 Tf 48 493 Td (3. Stripe source) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 478 Td (https://stripe.com/resources/more/accrued-revenue-vs-deferred-revenue-what-businesses-ne) Tj ET 0 0 0.75 RG 0.6 w 48 476 m 541 476 l S 0 0 0 rg
+0 0 0.75 rg BT /F1 10.5 Tf 48 463 Td (ed-to-know) Tj ET 0 0 0.75 RG 0.6 w 48 461 m 104 461 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 448 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 565 384 579] /Border [0 0 0] /A << /S /URI /URI (https://www.investopedia.com/terms/m/marginal-revenue-mr.asp) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 520 507 534] /Border [0 0 0] /A << /S /URI /URI (https://books.core-econ.org/the-economy-south-asia/book/text/leibniz-07-06-01.html) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 475 541 489] /Border [0 0 0] /A << /S /URI /URI (https://stripe.com/resources/more/accrued-revenue-vs-deferred-revenue-what-businesses-need-to-know) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 460 104 474] /Border [0 0 0] /A << /S /URI /URI (https://stripe.com/resources/more/accrued-revenue-vs-deferred-revenue-what-businesses-need-to-know) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+15 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 14 0 R] /Count 4 >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 15 0 R >>
 endobj
 xref
-0 13
+0 17
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -203,11 +229,15 @@ xref
 0000008242 00000 n 
 0000013213 00000 n 
 0000013346 00000 n 
-0000014073 00000 n 
-0000014207 00000 n 
-0000014284 00000 n 
+0000015188 00000 n 
+0000015362 00000 n 
+0000015558 00000 n 
+0000015770 00000 n 
+0000015982 00000 n 
+0000016154 00000 n 
+0000016231 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 17 /Root 16 0 R >>
 startxref
-14335
+16282
 %%EOF

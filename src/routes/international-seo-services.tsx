@@ -237,7 +237,7 @@ function InternationalSeoServices() {
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Range guides and annual maths, shown with limits</caption>
+            <caption className="hub-table-caption">Range guides and annual math, shown with limits</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it measures</th><th>Limit</th></tr></thead>
             <tbody>
               <tr><td>Upraise guide, Nov 2026</td><td>1 to 3 markets $1,500 to $10,000 a month, setup $5,000 to $25,000</td><td>Agency retainer ranges by market count</td><td>Guide ranges, not a quote</td></tr>
@@ -360,7 +360,7 @@ function InternationalSeoServices() {
           "How do you validate search intent natively in each country?",
           "Who implements hreflang, redirects and canonicals, you or my developers?",
           "Are localization and native review inside the fee, counted how?",
-          "How are regional links earned, with anonymised examples per market?",
+          "How are regional links earned, with anonymized examples per market?",
           "Which search engines are covered: Google only, or Baidu, Naver, Yandex too?",
           "Is reporting split by country and language, tied to pipeline?",
           "Who owns domains, analytics, Search Console and localized content?",

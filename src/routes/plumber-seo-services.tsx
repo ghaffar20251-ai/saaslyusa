@@ -20,15 +20,15 @@ const faqs = [
   { question: "How much do plumber SEO services cost?", answer: "December 2026 rate cards span a wide ladder: Footbridge Media at $249 monthly with a website bundled and no contract, Plumbing and HVAC SEO at $2,495 plus $5,000 setup, Hook Agency at $3,750. Most plumbing firms are guided to $500 to $3,000 monthly. Judge year-one totals, never the headline figure." },
   { question: "What do plumber SEO services include?", answer: "Expect Business Profile management with correct categories and services, a review routine, a page for each job type from drain cleaning to water heater repair, town pages carrying local proof, citations, technical repairs and call reporting. Insist on counted monthly items in writing." },
   { question: "Are plumber SEO services worth it?", answer: "Yes, when emergency and planned searches across your towns turn into profitable work. At $250 profit per job, a $450 plan covers itself with roughly two extra jobs monthly. Reporting that shows rankings but never calls or bookings means it is not paying." },
-  { question: "How long do plumber SEO services take to work?", answer: "Early movement can follow profile, category and citation repairs within weeks. Job pages, reviews and local proof need three to six months before judgement, longer in big metros. Fast map pack guarantees are a warning sign; Google says the top spot cannot be guaranteed." },
+  { question: "How long do plumber SEO services take to work?", answer: "Early movement can follow profile, category and citation repairs within weeks. Job pages, reviews and local proof need three to six months before judgment, longer in big metros. Fast map pack guarantees are a warning sign; Google says the top spot cannot be guaranteed." },
   { question: "What are the best plumber SEO services?", answer: "Starting point decides. A small shop without a website should weigh the $249 Footbridge bundle; a shop with a sound site can weigh MarketKeep from $450 rolling monthly; an established firm can weigh Plumbing and HVAC SEO at $2,495 plus setup. SaaSly USA has bought none of them." },
   { question: "Are there free plumber SEO services?", answer: "The strongest start costs nothing: finish the Business Profile with categories, services, hours and job photos, request a review from every happy customer, and give each job its own clear page. No honest agency works free, and free audits are sales routes, so compare paid scope afterwards." },
   { question: "How do I choose plumber SEO services?", answer: "Line up published price, setup fee, minimum term, notice period, counted monthly deliverables, locations covered, ownership of site and profile, and the method for counting calls. Guaranteed rankings, bought reviews, fake locations and secret methods end the talks." },
   { question: "What is plumbing and HVAC SEO?", answer: "One provider covering both trades, usually sharing local systems for profile, reviews and service pages. Combined shops may suit it; plumbing-only shops should confirm the fee buys plumbing pages and towns rather than generic home services content." },
   { question: "Do plumber SEO services help with Google Maps?", answer: "That is the central task. Relevance, distance and prominence order local results, and categories, services, reviews, photos, citations and matching job pages lift relevance and prominence. Distance rests with the searcher, outside any provider's control." },
   { question: "Should a small plumbing business hire SEO help?", answer: "Begin free with profile, reviews and job pages. Hire budget help when rivals hold the map pack, your towns need more pages than you can write, or citations and reporting eat owner time. Rolling monthly terms keep the test honest." },
-  { question: "What results should plumber SEO report?", answer: "Calls, booked jobs, profile actions, direction requests, enquiries per service page and the items delivered that month. Rankings and traffic only support the story; a report that never links work to calls makes renewal guesswork." },
-  { question: "Can AI replace plumber SEO services?", answer: "AI drafts pages and summarises reviews well enough. It cannot own the profile, earn genuine reviews, photograph jobs, repair citations or answer emergency calls. Ask what is automated and who verifies local facts before publishing." },
+  { question: "What results should plumber SEO report?", answer: "Calls, booked jobs, profile actions, direction requests, inquiries per service page and the items delivered that month. Rankings and traffic only support the story; a report that never links work to calls makes renewal guesswork." },
+  { question: "Can AI replace plumber SEO services?", answer: "AI drafts pages and summarizes reviews well enough. It cannot own the profile, earn genuine reviews, photograph jobs, repair citations or answer emergency calls. Ask what is automated and who verifies local facts before publishing." },
   { question: "Why do plumber SEO prices differ so much?", answer: "Scope explains the spread: a $249 website bundle, a $450 local plan with pages and a $2,495 core program with setup are different products. Towns, locations, content volume, links and term length move price, so compare exact work and year-one total." },
   { question: "What should I own if I cancel plumber SEO?", answer: "Domain, website, Business Profile, Analytics, Search Console, call tracking numbers, pages, citations and reports should all remain yours. Confirm that in writing before signing, above all where a bundle includes the site or releases it only after a term." },
   { question: "How many extra jobs must plumber SEO win?", answer: "Monthly fee divided by profit per job gives the answer. At $250 profit, $249 needs roughly one extra job monthly, $450 about two and $2,495 about ten. Spread setup fees across year one before judging any quote." },
@@ -291,7 +291,7 @@ function PlumberSeoServices() {
         </div>
         <InlineQuestions items={[
           { question: "What is plumbing and HVAC SEO?", answer: "A single provider for both trades sharing local systems; plumbing-only shops should confirm the fee buys plumbing pages and towns." },
-          { question: "Can AI replace plumber SEO services?", answer: "Drafting and summarising, yes. Owning the profile, earning reviews, photographing jobs or answering emergency calls, no." },
+          { question: "Can AI replace plumber SEO services?", answer: "Drafting and summarizing, yes. Owning the profile, earning reviews, photographing jobs or answering emergency calls, no." },
         ]} />
       </section>
 
@@ -300,7 +300,7 @@ function PlumberSeoServices() {
           <span className="section-eyebrow">REVIEWS AND PROOF</span>
           <h2>Plumber SEO Services <span>Reviews</span> and Local Proof</h2>
           <p>
-            Once you reach the map pack, reviews settle the choice. Recent, detailed and answered beats a large ageing pile, and a site that merely proves you are a plumber falls short locally; show jobs, towns, prices and people.
+            Once you reach the map pack, reviews settle the choice. Recent, detailed and answered beats a large aging pile, and a site that merely proves you are a plumber falls short locally; show jobs, towns, prices and people.
           </p>
         </div></div>
         <FlowSteps

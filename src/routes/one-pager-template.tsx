@@ -12,14 +12,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // prices from named December 2026 sources with disagreement shown,
 // checked 30 Dec 2026. No figure taken from a search summary.
 const faqs = [
-  { question: "What is a one pager template?", answer: "A one pager template is a ready made single page layout that summarises a business, product, project or topic so a busy reader gets the point without a presenter. The usual spine is a headline, a short overview, the problem, the solution, three to five benefits, proof, and one call to action with contact details. You replace the placeholder text, keep the structure, and export it as a PDF." },
+  { question: "What is a one pager template?", answer: "A one pager template is a ready made single page layout that summarizes a business, product, project or topic so a busy reader gets the point without a presenter. The usual spine is a headline, a short overview, the problem, the solution, three to five benefits, proof, and one call to action with contact details. You replace the placeholder text, keep the structure, and export it as a PDF." },
   { question: "Is a one pager template free?", answer: "Yes, genuinely free options exist. HubSpot offers its nine section business one pager in Google Docs, Word and PDF at no cost, and Canva, Visme and Figma all have free plans with one page templates. The catch is limits: some free plans watermark exports, block downloads or lock the best designs behind a paid plan, so test the export before you build your page." },
   { question: "What should a business one pager include?", answer: "HubSpot nine section version covers company overview, product or service, target market, value proposition, business model, key team members, achievements, financial summary and contact information. Visme business version is shorter: headline, mission, problem, solution, value proposition, social proof, call to action and contact. Pick the shorter spine for sales, the nine sections for investors." },
   { question: "How many words fit on a one pager?", answer: "For a business or startup one pager, about 300 to 450 words plus one small chart or proof strip is the practical target. That keeps body text near 10 to 11 point with generous margins. Near 900 words forces tiny type that readers abandon on a phone. Use the builder above: it counts your words and flags when the page is over budget." },
-  { question: "What size is a one pager template?", answer: "In the United States use US Letter, 8.5 by 11 inches, which is 93.5 square inches. In most other regions use A4, 210 by 297 millimetres. If you sell in both, make one version per size rather than stretching one file, because margins and line breaks shift. Keep at least 0.75 inch margins if the page will be printed." },
+  { question: "What size is a one pager template?", answer: "In the United States use US Letter, 8.5 by 11 inches, which is 93.5 square inches. In most other regions use A4, 210 by 297 millimeters. If you sell in both, make one version per size rather than stretching one file, because margins and line breaks shift. Keep at least 0.75 inch margins if the page will be printed." },
   { question: "One pager template Word, PDF or PowerPoint: which format?", answer: "Edit in Word, Google Docs or Slides, then send a PDF so layout, fonts and page breaks cannot move. Word suits text heavy business pages, PowerPoint or Google Slides suit visual sales sheets, and Canva or Figma suit designed pages. The file you send should almost always be the PDF, never the editable original." },
-  { question: "How do I make a one pager in Canva?", answer: "Search Canva one page templates, pick a free layout that matches your job, replace the headline, problem, solution, benefits and proof with your own words, set your brand colours and one or two fonts, then download as PDF. Watch for Pro marked elements: they need a paid plan or they export with a watermark." },
-  { question: "What is a one pager template for students?", answer: "A student one pager summarises a book, topic or project on one page: title, key ideas or quotations, analysis, visuals and a conclusion, often with a decorative border. It is a school assignment format, not a business pitch, so the sections differ. Search results mix both intents, which is why this page separates them." },
+  { question: "How do I make a one pager in Canva?", answer: "Search Canva one page templates, pick a free layout that matches your job, replace the headline, problem, solution, benefits and proof with your own words, set your brand colors and one or two fonts, then download as PDF. Watch for Pro marked elements: they need a paid plan or they export with a watermark." },
+  { question: "What is a one pager template for students?", answer: "A student one pager summarizes a book, topic or project on one page: title, key ideas or quotations, analysis, visuals and a conclusion, often with a decorative border. It is a school assignment format, not a business pitch, so the sections differ. Search results mix both intents, which is why this page separates them." },
   { question: "What is a one pager template for a project?", answer: "A project one pager gives stakeholders the snapshot: project title and goal, scope, timeline and milestones, team roles, budget summary and success metrics. Visme lists exactly those elements for project pages. It replaces status meetings when it is dated, owned by one person and refreshed when milestones move." },
   { question: "How is a one pager different from a pitch deck or business plan?", answer: "Length and job. A one pager is one page and about two minutes of reading, used for forwards, cold outreach and leave behinds. A pitch deck is a presented story of ten or more slides. A business plan is the full operating document. The one pager earns the meeting; the other two support it." },
   { question: "Why does my one pager look crowded?", answer: "Too many words, too many font sizes and margins squeezed to fit. The fix is editorial, not cosmetic: cut to one ask, three to five benefits, one proof strip, one typeface in about three sizes, and white space between sections. If content only fits at 8 point, the content is too long, not the page too small." },
@@ -131,7 +131,7 @@ function OnePagerTemplate() {
           <h2>What Is a <span>One Pager Template?</span></h2>
           <p className="hub-direct-answer">
             A one pager template is a ready made single page layout
-            that summarises a business, product, project or topic
+            that summarizes a business, product, project or topic
             for a busy reader. The spine is a headline, short
             overview, problem, solution, three to five benefits,
             proof, and one call to action with contact details.
@@ -142,7 +142,7 @@ function OnePagerTemplate() {
         </div></div>
         <ImageBand
           src="/pages/one-pager-template.webp"
-          alt="Single page document with coloured sections and a call to action button in twilight light"
+          alt="Single page document with colored sections and a call to action button in twilight light"
           title="One page that earns the meeting"
           text="Headline, problem, solution, benefits, proof, next step. If a section does not serve the one ask, it belongs in a follow up document."
           chips={["300 to 450 words", "US Letter or A4", "Send PDF, edit anywhere"]}
@@ -179,7 +179,7 @@ function OnePagerTemplate() {
         <InlineQuestions items={[
           { question: "Is a one pager template free?", answer: "Yes. HubSpot nine section template is free in Google Docs, Word and PDF, and Canva, Visme and Figma have free plans. Test the export for watermarks first." },
           { question: "How many words fit on a one pager?", answer: "About 300 to 450 words plus one small chart. Near 900 words forces tiny type readers abandon on phones." },
-          { question: "What size is a one pager template?", answer: "US Letter 8.5 by 11 inches in the United States, A4 210 by 297 millimetres elsewhere. Make one version per size." },
+          { question: "What size is a one pager template?", answer: "US Letter 8.5 by 11 inches in the United States, A4 210 by 297 millimeters elsewhere. Make one version per size." },
         ]} />
       </section>
 
@@ -335,7 +335,7 @@ function OnePagerTemplate() {
           bad={["Watermark appears on the export", "Downloads blocked on the free plan", "Brand kit and locked team template needed", "Premium template is the one you want", "Monthly pages for sales or investors"]}
         />
         <InlineQuestions items={[
-          { question: "How do I make a one pager in Canva?", answer: "Pick a free one page layout, replace headline, problem, solution, benefits and proof, set brand colours and fonts, download PDF. Avoid Pro marked elements on free." },
+          { question: "How do I make a one pager in Canva?", answer: "Pick a free one page layout, replace headline, problem, solution, benefits and proof, set brand colors and fonts, download PDF. Avoid Pro marked elements on free." },
           { question: "One pager template Word, PDF or PowerPoint: which format?", answer: "Edit in Word, Docs or Slides for the job, then send PDF so layout cannot move. Visual sheets suit Slides, text pages suit Docs." },
         ]} />
       </section>
@@ -346,10 +346,10 @@ function OnePagerTemplate() {
           <h2>One Pager Template <span>Design Rules</span></h2>
           <p>
             White space is confidence. A packed page signals you
-            could not prioritise; a page with margins and
+            could not prioritize; a page with margins and
             breathing room signals you know what matters. One
             typeface, about three sizes, one or two fonts at
-            most, and a single accent colour used sparingly.
+            most, and a single accent color used sparingly.
           </p>
         </div></div>
         <FlowSteps
@@ -371,7 +371,7 @@ function OnePagerTemplate() {
           <span className="section-eyebrow">THE OTHER INTENT</span>
           <h2>One Pager Template <span>for Students</span></h2>
           <p>
-            School one pagers summarise a book or topic: title,
+            School one pagers summarize a book or topic: title,
             key ideas or quotations around a border, analysis in
             the middle, visuals that earn their space, and a
             conclusion in your own words. Teachers grade
@@ -382,7 +382,7 @@ function OnePagerTemplate() {
           </p>
         </div></div>
         <GradientCards cols={3} items={[
-          [GraduationCap, "Book report one pager", "Title and author, three key quotations with page references, theme analysis, one visual that represents the conflict, closing judgement."],
+          [GraduationCap, "Book report one pager", "Title and author, three key quotations with page references, theme analysis, one visual that represents the conflict, closing judgment."],
           [Briefcase, "Business one pager", "Outcome headline, problem, solution, benefits, proof and one ask. No border art, no quotations, contact details mandatory."],
           [Scale, "Same discipline", "Both fail the same way: cramming. One page forces selection, and selection is the skill being judged in both rooms."],
         ]} />
@@ -429,7 +429,7 @@ function OnePagerTemplate() {
           <Link to="/cpm-calculator" className="glass hub-related-card"><Coins size={24} /><h3>CPM Calculator</h3><p>Cost per 1,000 impressions with benchmarks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ebay-fee-calculator" className="glass hub-related-card"><Calculator size={24} /><h3>eBay Fee Calculator</h3><p>Category fees, payout and profit before you list.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><FileText size={24} /><h3>AI Invoice Generator</h3><p>Invoice tools compared with free limits shown.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/bottleneck-calculator" className="glass hub-related-card"><Gauge size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/bottleneck-calculator" className="glass hub-related-card"><Gauge size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent math.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

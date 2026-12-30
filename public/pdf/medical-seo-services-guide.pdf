@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4175 >>
@@ -110,7 +110,7 @@ BT /F1 10.5 Tf 48 74 Td (your profiles and pages are weak, and new patient value
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4557 >>
@@ -161,32 +161,54 @@ BT /F1 10.5 Tf 48 140 Td (elective, cash pay searches with heavy review and befo
 BT /F1 10.5 Tf 48 125 Td (medical SEO covers insurance and referral driven specialties too. The privacy, review and) Tj ET
 BT /F1 10.5 Tf 48 110 Td (claims checks apply to both.) Tj ET
 BT /F1 10.5 Tf 48 95 Td () Tj ET
-BT /F1 10.5 Tf 48 80 Td (What should a medical SEO report show? Calls, form enquiries and booked new patients by) Tj ET
+BT /F1 10.5 Tf 48 80 Td (What should a medical SEO report show? Calls, form inquiries and booked new patients by) Tj ET
 BT /F1 10.5 Tf 48 65 Td (service and location, profile actions, ranking movement for patient searches, work) Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 193 >>
+<< /Length 1093 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (completed, and next month plan. Traffic and impressions alone do not prove the retainer) Tj ET
 BT /F1 10.5 Tf 48 755 Td (paid.) Tj ET
 BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F2 14 Tf 48 725 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 703 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 688 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 673 Td () Tj ET
+BT /F1 10.5 Tf 48 658 Td (1. Coalition Technologies) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 643 Td (https://coalitiontechnologies.com/seo-prices) Tj ET 0 0 0.75 RG 0.6 w 48 641 m 294 641 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F1 10.5 Tf 48 613 Td (2. WebFX) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 598 Td (https://www.webfx.com/seo/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 596 m 238 596 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 583 Td () Tj ET
+BT /F1 10.5 Tf 48 568 Td (3. Ahrefs survey) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 553 Td (https://ahrefs.com/blog/seo-pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 551 m 250 551 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 538 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 640 294 654] /Border [0 0 0] /A << /S /URI /URI (https://coalitiontechnologies.com/seo-prices) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 595 238 609] /Border [0 0 0] /A << /S /URI /URI (https://www.webfx.com/seo/pricing/) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 550 250 564] /Border [0 0 0] /A << /S /URI /URI (https://ahrefs.com/blog/seo-pricing/) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 13
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -197,11 +219,14 @@ xref
 0000008276 00000 n 
 0000012885 00000 n 
 0000013018 00000 n 
-0000013262 00000 n 
-0000013396 00000 n 
-0000013473 00000 n 
+0000014163 00000 n 
+0000014321 00000 n 
+0000014469 00000 n 
+0000014619 00000 n 
+0000014784 00000 n 
+0000014861 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-13524
+14912
 %%EOF

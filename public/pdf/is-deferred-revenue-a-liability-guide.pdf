@@ -14,7 +14,7 @@ BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
 BT /F1 10.5 Tf 48 703 Td (Yes, deferred revenue is a liability on the balance sheet until you deliver the goods or) Tj ET
 BT /F1 10.5 Tf 48 688 Td (services the customer paid for in advance. The standards call it a contract liability, and) Tj ET
 BT /F1 10.5 Tf 48 673 Td (many businesses label it unearned revenue. As you deliver, the liability shrinks and the) Tj ET
-BT /F1 10.5 Tf 48 658 Td (same amount becomes recognised revenue on the income statement.) Tj ET
+BT /F1 10.5 Tf 48 658 Td (same amount becomes recognized revenue on the income statement.) Tj ET
 BT /F1 10.5 Tf 48 643 Td () Tj ET
 BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
 BT /F1 10.5 Tf 48 606 Td (Is Deferred Revenue a Liability?. Why Is Deferred Revenue a Liability?. Is Deferred Revenue) Tj ET
@@ -38,7 +38,7 @@ BT /F1 10.5 Tf 48 344 Td (Customer pays upfront | Cash | Deferred Revenue | $12,
 BT /F1 10.5 Tf 48 329 Td () Tj ET
 BT /F1 10.5 Tf 48 314 Td (Each month delivered | Deferred Revenue | Revenue | $1,000) Tj ET
 BT /F1 10.5 Tf 48 299 Td () Tj ET
-BT /F1 10.5 Tf 48 284 Td (After 12 months | Deferred balance is $0, revenue recognised in full | $12,000) Tj ET
+BT /F1 10.5 Tf 48 284 Td (After 12 months | Deferred balance is $0, revenue recognized in full | $12,000) Tj ET
 BT /F1 10.5 Tf 48 269 Td () Tj ET
 BT /F1 10.5 Tf 48 254 Td (Cancel after 4 months, refund rest | Deferred Revenue | Cash | $8,000) Tj ET
 BT /F1 10.5 Tf 48 239 Td () Tj ET
@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (Term | What happened first | Balance sheet side) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4098 >>
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (When should you record deferred revenue? When the custo
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 3800 >>
+<< /Length 4304 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (under an unconditional right, whichever is earlier, if that happens before you transfer the) Tj ET
 BT /F1 10.5 Tf 48 755 Td (goods or services. That timing rule is ASC 606-10-45-2 and IFRS 15 paragraph 106.) Tj ET
@@ -132,7 +132,7 @@ BT /F1 10.5 Tf 48 575 Td (expected, refunds pile up, or the cash was spent and t
 BT /F1 10.5 Tf 48 560 Td () Tj ET
 BT /F1 10.5 Tf 48 545 Td (What exactly is deferred revenue? Money received, or due, from a customer for goods or) Tj ET
 BT /F1 10.5 Tf 48 530 Td (services not yet delivered. Because the business still owes delivery, accounting treats it) Tj ET
-BT /F1 10.5 Tf 48 515 Td (as a liability until it is earned, then recognises it as revenue.) Tj ET
+BT /F1 10.5 Tf 48 515 Td (as a liability until it is earned, then recognizes it as revenue.) Tj ET
 BT /F1 10.5 Tf 48 500 Td () Tj ET
 BT /F1 10.5 Tf 48 485 Td (What is the opposite of deferred revenue? Accrued revenue, also called a contract asset in) Tj ET
 BT /F1 10.5 Tf 48 470 Td (the standards: you delivered first and bill or collect later. Deferred revenue is paid) Tj ET
@@ -147,40 +147,73 @@ BT /F1 10.5 Tf 48 350 Td (Deferred Revenue. On delivery each period: debit Defer
 BT /F1 10.5 Tf 48 335 Td (customer cancels and you refund the unearned part: debit Deferred Revenue, credit Cash.) Tj ET
 BT /F1 10.5 Tf 48 320 Td () Tj ET
 BT /F1 10.5 Tf 48 305 Td (Does deferred revenue get amortized? People use that word loosely. Strictly, deferred) Tj ET
-BT /F1 10.5 Tf 48 290 Td (revenue is recognised as revenue over the delivery period, not amortised like an intangible) Tj ET
-BT /F1 10.5 Tf 48 275 Td (asset. A 12 month plan paid upfront is recognised in 12 equal monthly slices if access is) Tj ET
+BT /F1 10.5 Tf 48 290 Td (revenue is recognized as revenue over the delivery period, not amortized like an intangible) Tj ET
+BT /F1 10.5 Tf 48 275 Td (asset. A 12 month plan paid upfront is recognized in 12 equal monthly slices if access is) Tj ET
 BT /F1 10.5 Tf 48 260 Td (even.) Tj ET
 BT /F1 10.5 Tf 48 245 Td () Tj ET
 BT /F1 10.5 Tf 48 230 Td (Where to show deferred revenue in balance sheet? Under liabilities. The part to be earned) Tj ET
-BT /F1 10.5 Tf 48 215 Td (within 12 months goes in current liabilities, often labelled deferred revenue, unearned) Tj ET
+BT /F1 10.5 Tf 48 215 Td (within 12 months goes in current liabilities, often labeled deferred revenue, unearned) Tj ET
 BT /F1 10.5 Tf 48 200 Td (revenue or contract liabilities. Any part beyond 12 months goes in noncurrent liabilities.) Tj ET
 BT /F1 10.5 Tf 48 185 Td () Tj ET
+BT /F2 14 Tf 48 170 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 148 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 133 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 118 Td () Tj ET
+BT /F1 10.5 Tf 48 103 Td (1. FASB ASC 606) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 88 Td (https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary) Tj ET 0 0 0.75 RG 0.6 w 48 86 m 502 86 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 73 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 85 502 99] /Border [0 0 0] /A << /S /URI /URI (https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary) >> >>
 endobj
 9 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Annots [8 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 10 0 obj
-<< /Type /Catalog /Pages 9 0 R >>
+<< /Length 367 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (2. IFRS 15) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 755 Td (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-w) Tj ET 0 0 0.75 RG 0.6 w 48 753 m 541 753 l S 0 0 0 rg
+0 0 0.75 rg BT /F1 10.5 Tf 48 740 Td (ith-customers/) Tj ET 0 0 0.75 RG 0.6 w 48 738 m 126 738 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 752 541 766] /Border [0 0 0] /A << /S /URI /URI (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 737 126 751] /Border [0 0 0] /A << /S /URI /URI (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 10 0 R /Annots [11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 9 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 11
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
 0000003507 00000 n 
-0000003639 00000 n 
-0000007789 00000 n 
-0000007921 00000 n 
-0000011773 00000 n 
-0000011905 00000 n 
-0000011974 00000 n 
+0000003640 00000 n 
+0000007790 00000 n 
+0000007923 00000 n 
+0000012279 00000 n 
+0000012471 00000 n 
+0000012620 00000 n 
+0000013039 00000 n 
+0000013255 00000 n 
+0000013471 00000 n 
+0000013630 00000 n 
+0000013707 00000 n 
 trailer
-<< /Size 11 /Root 10 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-12024
+13758
 %%EOF

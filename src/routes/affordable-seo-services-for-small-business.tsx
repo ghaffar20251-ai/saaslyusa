@@ -21,16 +21,16 @@ const faqs = [
   { question: "Is SEO still worth it in 2027?", answer: "Yes, when buyers search nearby or online for what you sell. Searching splits across Google, Maps and AI assistants now, raising the value of an accurate profile, reviews and clear service pages. Needing customers next week, or a plan promising guaranteed rankings, changes that answer." },
   { question: "Can ChatGPT do my SEO?", answer: "Drafting pages, outlines and review replies suits ChatGPT. Owning the Business Profile, verifying business facts, publishing fixes, earning reviews and carrying responsibility do not. Automated $97 plans publish at volume, so ask who reads every article before it reaches your site." },
   { question: "What is the cheapest SEO tool available?", answer: "Search Console and Business Profile cost nothing and cover the highest-value basics: indexing, queries, profile accuracy and reviews. Paid tools help later; master the free Google pair before buying any subscription." },
-  { question: "Is it worth paying for SEO services?", answer: "Yes, when a new customer carries real value and three to six months of patience is possible. At $250 per customer, a $299 starter plan covers itself with about two extra customers monthly. Renewal should follow calls and enquiries, never ranking screenshots." },
+  { question: "Is it worth paying for SEO services?", answer: "Yes, when a new customer carries real value and three to six months of patience is possible. At $250 per customer, a $299 starter plan covers itself with about two extra customers monthly. Renewal should follow calls and inquiries, never ranking screenshots." },
   { question: "Can I do SEO on my own?", answer: "Yes. Below roughly $300 monthly, do it yourself first: finish the Business Profile, request reviews from happy customers, write clear service pages, fix titles and check Search Console monthly. That routine beats a thin retainer sending only reports." },
   { question: "What is replacing SEO?", answer: "Nothing has replaced being findable and trustworthy where buyers look. AI answers changed the surface, so accurate business data, genuine reviews and helpful pages matter more. Secret-replacement pitches are stories, not services." },
   { question: "Can a beginner do SEO?", answer: "Yes. Profile, reviews, service pages, titles, internal links and Search Console form the beginner routine. Hire budget help when competition, technical problems or your time outgrow it, keeping ownership of every account." },
   { question: "Is SEO being phased out?", answer: "No. Thin, trick-based SEO is disappearing: bought reviews, spam links, spun pages, guaranteed rankings. Helpful pages, accurate local data and genuine proof are what Google and AI assistants reward." },
   { question: "Is AI replacing SEO?", answer: "Thin SEO is being replaced, genuine proof is not. AI drafts and automates, yet cannot earn reviews, repair your site, build trust or measure calls. Ask automated plans what a human checks before content and links go live." },
-  { question: "What are the top 3 SEO tools?", answer: "Search Console for queries and indexing, Business Profile for Maps and reviews, Analytics for enquiries: all three free. Add a paid keyword or audit tool only when that trio stops answering your questions." },
+  { question: "What are the top 3 SEO tools?", answer: "Search Console for queries and indexing, Business Profile for Maps and reviews, Analytics for inquiries: all three free. Add a paid keyword or audit tool only when that trio stops answering your questions." },
   { question: "Is SEO difficult to learn?", answer: "Basics take weeks to learn: search intent, titles, headings, internal links, profile, reviews and reading Search Console. Budget help makes sense when the market is competitive or your time outvalues the fee." },
   { question: "What are the best low-cost SEO services for small businesses?", answer: "Your bottleneck decides: listings from $49, automated content from $97, counted starter tiers at $299, profile management at $499, agency help from $500 monthly, checked December 2026. SaaSly USA has bought none of these and earns no affiliate fee here." },
-  { question: "What's better than SEO?", answer: "Ads and referrals deliver customers faster. Compounding free enquiries come from SEO and the Google profile over time. Most small firms need reviews and referrals now, with affordable SEO building underneath." },
+  { question: "What's better than SEO?", answer: "Ads and referrals deliver customers faster. Compounding free inquiries come from SEO and the Google profile over time. Most small firms need reviews and referrals now, with affordable SEO building underneath." },
   { question: "What is the simplest SEO tool?", answer: "The Business Profile. Free, driving Maps calls, and keeping categories, services, photos, hours and reviews accurate is the simplest high-value weekly SEO work a small firm can do." },
 ];
 
@@ -142,7 +142,7 @@ function AffordableSeoSmallBusiness() {
         primary={{ label: "Compare Published Tiers", href: "#best" }}
         secondary={{ label: "Check Break-Even", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO", "No affiliate links on this page"]}
-        caption="Small budget, honest maths, counted work."
+        caption="Small budget, honest math, counted work."
         chip={{ label: "Prices checked", detail: "Named vendors, Nov to Dec 2026" }}
       />
       <PageTools title="Affordable SEO Services for Small Business" summary="Affordable SEO services for small business compared by monthly price, exact work included, break-even customers and contract terms, with a budget helper." pdfHref="/pdf/affordable-seo-services-for-small-business-guide.pdf" pdfLabel="Free PDF: Small Business SEO Guide" />
@@ -164,7 +164,7 @@ function AffordableSeoSmallBusiness() {
           alt="Small American main street shops at twilight with glowing windows and rising map pins"
           title="Start local, then widen"
           text="Profile, reviews and service pages come first; content and links earn budget once local basics stop leaking calls."
-          chips={["Profile and reviews first", "Break-even maths", "Accounts you own"]}
+          chips={["Profile and reviews first", "Break-even math", "Accounts you own"]}
         />
         <nav className="hub-toc" aria-label="On this page">
           <a href="#best">Tiers Compared</a><a href="#cost">Cost</a>
@@ -196,7 +196,7 @@ function AffordableSeoSmallBusiness() {
             { name: "Boostability Listings", tag: "From $49 a month", text: "Directory listings for a single location: useful hygiene, not SEO alone, with no written pages, links or strategist included." },
             { name: "Distribb Pro", tag: "$97 a month", text: "Automated articles plus backlink exchange at volume. Ask who reads each piece and whether exchange links belong on your main site." },
             { name: "Ranked AI", tag: "$99 a month", text: "25 focus keywords, weekly articles, on-page work and roughly four backlinks monthly. Inspect recent articles and links first." },
-            { name: "Boostability Starter", tag: "$299 to $499 a month", text: "Standardised local programme covering listings, audit, on-page basics and reporting; written pages and earned links stay excluded." },
+            { name: "Boostability Starter", tag: "$299 to $499 a month", text: "Standardized local program covering listings, audit, on-page basics and reporting; written pages and earned links stay excluded." },
             { name: "Affordable SEO Starter", tag: "$299 a month", text: "Audit, 5 to 8 keywords and on-page work across up to 5 pages, rolling monthly with 30 days notice; no new content listed." },
             { name: "Whitespark Profile Plan", tag: "$499 a month", text: "Complete Business Profile management: posts, reviews and profile care, strong when Maps calls are the lifeline." },
             { name: "Thrive Small Business", tag: "From $500 a month", text: "Agency help on rolling terms, local SEO $500 to $1,500: the step up when strategy and content must be included." },
@@ -258,12 +258,12 @@ function AffordableSeoSmallBusiness() {
               <tr><td>Vendor pages read 23 to 28 Dec 2026</td><td>Affordable plans from $49 to $1,000 monthly</td><td>Listings, automation, starter tiers, profile care, managed help</td></tr>
               <tr><td>Ahrefs poll reported Nov 2026</td><td>Agency local average about $1,819, freelancers about $1,150, 42% charging $250 to $1,000</td><td>Provider poll rather than a quote; fuller scope than starter tiers</td></tr>
               <tr><td>Boostability own pages, Dec 2026</td><td>Professional from $600 on the price card yet $1,200 in its FAQ</td><td>One vendor contradicting itself; confirm before budgeting</td></tr>
-              <tr><td>Agency rate cards read 22 Nov 2026</td><td>WebFX from $2,900 and Searchbloom from $3,000</td><td>Full agency programmes: a different product from affordable tiers</td></tr>
+              <tr><td>Agency rate cards read 22 Nov 2026</td><td>WebFX from $2,900 and Searchbloom from $3,000</td><td>Full agency programs: a different product from affordable tiers</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
-          Disagreement reflects different products: a $49 listings plan, a $299 starter tier and a $2,900 agency programme are not interchangeable. Compare counted monthly deliverables, term length, setup fees, notice period and what stays yours on exit, then compare price.
+          Disagreement reflects different products: a $49 listings plan, a $299 starter tier and a $2,900 agency program are not interchangeable. Compare counted monthly deliverables, term length, setup fees, notice period and what stays yours on exit, then compare price.
         </p>
         <InlineQuestions items={[
           { question: "Can ChatGPT do my SEO?", answer: "Drafting and outlining, yes; owning the profile, checking facts, publishing fixes or earning reviews, no. Ask who reviews automated work." },
@@ -283,11 +283,11 @@ function AffordableSeoSmallBusiness() {
           [Wallet, "Under $100 a month", "Listings or automation alone; handle profile, reviews and service pages yourself and inspect every automated article and link."],
           [MapPin, "$100 to $300 a month", "Starter fixes covering audit, key pages, tracked keywords and profile basics; new content usually sits outside this level."],
           [FileText, "$300 to $600 a month", "Profile care or the first counted content and links; check authorship, review process and link sources."],
-          [BadgeCheck, "$600 to $1,000 a month", "Ongoing fixes, regular content and clear reporting, with a written monthly plan and enquiry tracking expected."],
+          [BadgeCheck, "$600 to $1,000 a month", "Ongoing fixes, regular content and clear reporting, with a written monthly plan and inquiry tracking expected."],
         ]} />
         <SplitPanel
           goodTitle="Affordable and useful signs"
-          good={["Published price and counted monthly deliverables", "Month to month or short notice to cancel", "Work reported from accounts you own", "Recent articles and links you can inspect", "Calls and enquiries in the report"]}
+          good={["Published price and counted monthly deliverables", "Month to month or short notice to cancel", "Work reported from accounts you own", "Recent articles and links you can inspect", "Calls and inquiries in the report"]}
           badTitle="Cheap and harmful signs"
           bad={["Guaranteed number one rankings or secret methods", "Backlink exchange or hundreds of submission links", "Unlimited keywords with no page or link counts", "Long contract with vague monthly activity", "Your profile, site or data held hostage"]}
         />
@@ -325,20 +325,20 @@ function AffordableSeoSmallBusiness() {
           <span className="section-eyebrow">WHEN TO STEP UP</span>
           <h2>Professional SEO Services <span>for Small Business</span></h2>
           <p>
-            Professional help earns its fee once strategy, content and links must move together: agency help from $500, counted standard tiers at $599, managed programmes from $1,000. Step up when break-even maths shows two or three extra monthly customers covering the tier.
+            Professional help earns its fee once strategy, content and links must move together: agency help from $500, counted standard tiers at $599, managed programs from $1,000. Step up when break-even math shows two or three extra monthly customers covering the tier.
           </p>
         </div></div>
         <FlowSteps
           title="A safe affordable test"
-          note="Ninety days, judged on enquiries"
+          note="Ninety days, judged on inquiries"
           steps={[
             [ClipboardList, "Name the bottleneck", "Profile, pages, content, links or reporting"],
             [Wallet, "Pick the tier", "Fit budget to counted scope, not the promise"],
-            [Search, "Baseline first", "Calls, enquiries, Search Console and Analytics"],
+            [Search, "Baseline first", "Calls, inquiries, Search Console and Analytics"],
             [BadgeCheck, "Check monthly work", "Pages, articles and links actually delivered"],
-            [Compass, "Renew or stop", "Compare enquiries with cost before month four"],
+            [Compass, "Renew or stop", "Compare inquiries with cost before month four"],
           ]}
-          caption="Renewal follows delivered work and enquiries, never ranking screenshots alone."
+          caption="Renewal follows delivered work and inquiries, never ranking screenshots alone."
         />
         <GradientCards cols={3} items={[
           [ShieldCheck, "Best Affordable SEO Services", "Best means the tier fixing your bottleneck with counted deliverables and a short exit."],
@@ -361,7 +361,7 @@ function AffordableSeoSmallBusiness() {
           "Show recent articles and links produced for a business like mine.",
           "State the minimum term, notice period and every setup or add-on charge.",
           "Will domain, website, Analytics, Search Console and Business Profile sit in my name?",
-          "How are calls, enquiries and bookings reported each month?",
+          "How are calls, inquiries and bookings reported each month?",
           "On cancellation, which pages, content and reports remain mine?",
           "What will you not do at this price?",
         ]} />
@@ -380,10 +380,10 @@ function AffordableSeoSmallBusiness() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Begin at the hub, then weigh affordable tiers and local plans.</p>
+          <p>Weigh affordable tiers, local plans and small business packages.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Every service type with sourced costs, red flags and pre-hire questions.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/seo-services-small-business" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Small Business</h3><p>Small business tiers compared by monthly cost, counted work and contract length.</p><span className="text-link">Compare small business tiers <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services</h3><p>Affordable tiers compared by counted pages, keywords, first year total and contract terms.</p><span className="text-link">Compare affordable tiers <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-local-seo-services" className="glass hub-related-card"><MapPin size={24} /><h3>Affordable Local SEO Services</h3><p>Local budget tiers judged on published cost, counted work and terms.</p><span className="text-link">Compare local tiers <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-for-home-services" className="glass hub-related-card"><Wrench size={24} /><h3>Local SEO for Home Services</h3><p>Map pack work for trades compared by cost per booked job and service area rules.</p><span className="text-link">Read the home services guide <ArrowRight size={15} /></span></Link>
@@ -408,7 +408,7 @@ function AffordableSeoSmallBusiness() {
         <div className="final-cta">
           <span className="eyebrow">START AFFORDABLE, MEASURE HONESTLY</span>
           <h2>Affordable SEO Services for Small Business<br /><span>Tier and Break-Even Comparison</span></h2>
-          <p>Pin down the bottleneck, choose the tier fixing it, and let delivered work plus enquiries decide renewal.</p>
+          <p>Pin down the bottleneck, choose the tier fixing it, and let delivered work plus inquiries decide renewal.</p>
           <a href="#budget" className="button primary">Check Break-Even <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>

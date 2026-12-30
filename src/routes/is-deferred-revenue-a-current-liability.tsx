@@ -19,14 +19,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "Where does deferred revenue go on a balance sheet?", answer: "Under liabilities. The part you expect to earn within the next 12 months, or one operating cycle if that is longer, goes in current liabilities. Any part to be earned after that goes in noncurrent liabilities, often on its own deferred revenue line." },
   { question: "How do I record deferred revenue?", answer: "When the customer pays in advance, debit Cash and credit Deferred Revenue. If payment is due before delivery under an unconditional right, debit Accounts Receivable and credit Deferred Revenue instead. As you deliver, debit Deferred Revenue and credit Revenue for the part earned." },
-  { question: "How is deferred revenue treated in accounting?", answer: "Under accrual accounting it is a contract liability under ASC 606 in the United States and IFRS 15 internationally. It stays on the balance sheet until the goods or services are delivered, then moves to the income statement as recognised revenue." },
+  { question: "How is deferred revenue treated in accounting?", answer: "Under accrual accounting it is a contract liability under ASC 606 in the United States and IFRS 15 internationally. It stays on the balance sheet until the goods or services are delivered, then moves to the income statement as recognized revenue." },
   { question: "What type of account is deferred revenue?", answer: "A balance sheet liability account with a normal credit balance. Most of it is usually current, because most prepayments run a year or less. Multi year prepayments split between current and noncurrent." },
   { question: "Is deferred revenue a liability or an asset?", answer: "A liability. The cash, or the receivable when payment is due, is the asset. Deferred revenue is the delivery you still owe against that cash, so it sits on the liability side until earned." },
   { question: "What is the double entry for deferred revenue?", answer: "Two entries. On prepayment: debit Cash, credit Deferred Revenue. On delivery each period: debit Deferred Revenue, credit Revenue. Example only: $24,000 for 24 months is $1,000 a month, so $1,000 moves from liability to revenue every month." },
   { question: "What is the adjusting entry for deferred revenue?", answer: "At period end, debit Deferred Revenue and credit Revenue for the amount earned in the period. A second adjusting step reclassifies the next 12 months of a multi year balance from noncurrent to current as delivery gets closer." },
-  { question: "Does deferred revenue show up on a cash flow statement?", answer: "Yes, inside operating activities. An increase in deferred revenue is added back to net income because cash arrived before revenue was recognised. A decrease is subtracted, because revenue was recognised without new cash." },
+  { question: "Does deferred revenue show up on a cash flow statement?", answer: "Yes, inside operating activities. An increase in deferred revenue is added back to net income because cash arrived before revenue was recognized. A decrease is subtracted, because revenue was recognized without new cash." },
   { question: "How to pass entry for deferred revenue?", answer: "Same two entries: debit Cash and credit Deferred Revenue when paid in advance, then debit Deferred Revenue and credit Revenue as you deliver. If the customer cancels, debit Deferred Revenue and credit Cash for the refunded unearned part." },
-  { question: "Does deferred revenue get amortized?", answer: "People say amortised, but strictly it is recognised as revenue over the delivery period. A two year prepayment delivered evenly is recognised in 24 equal monthly slices, and the liability drains to zero." },
+  { question: "Does deferred revenue get amortized?", answer: "People say amortized, but strictly it is recognized as revenue over the delivery period. A two year prepayment delivered evenly is recognized in 24 equal monthly slices, and the liability drains to zero." },
   { question: "What is the difference between revenue and deferred revenue?", answer: "Revenue is earned and sits on the income statement. Deferred revenue is not yet earned and sits on the balance sheet as a liability. The same dollars move from deferred revenue to revenue as delivery happens." },
   { question: "Is deferred revenue expenditure an asset or liability?", answer: "A liability, not an asset and not expenditure. The cash received is the asset. Deferred revenue is the obligation to deliver, or to refund if you cannot deliver." },
   { question: "When should you record deferred revenue?", answer: "When the customer pays, or when payment becomes due under an unconditional right, whichever is earlier, if that is before you transfer the goods or services. That is ASC 606-10-45-2 and IFRS 15 paragraph 106." },
@@ -76,11 +76,11 @@ function CurrentSplitHelper() {
     const months = Math.max(1, term);
     const delivered = Math.min(months, Math.max(0, done));
     const monthly = amount / months;
-    const recognised = monthly * delivered;
-    const remaining = amount - recognised;
+    const recognized = monthly * delivered;
+    const remaining = amount - recognized;
     const current = Math.min(remaining, monthly * 12);
     const noncurrent = remaining - current;
-    return { monthly, recognised, remaining, current, noncurrent };
+    return { monthly, recognized, remaining, current, noncurrent };
   }, [amount, term, done]);
   const field = (label: string, value: number, set: (n: number) => void, max: number) => (
     <label>{label}
@@ -99,8 +99,8 @@ function CurrentSplitHelper() {
         <table className="hub-table">
           <caption className="hub-table-caption">Your current and noncurrent split</caption>
           <tbody>
-            <tr><td>Revenue recognised per month</td><td>{money(r.monthly)}</td></tr>
-            <tr><td>Already earned and moved to revenue</td><td>{money(r.recognised)}</td></tr>
+            <tr><td>Revenue recognized per month</td><td>{money(r.monthly)}</td></tr>
+            <tr><td>Already earned and moved to revenue</td><td>{money(r.recognized)}</td></tr>
             <tr><td>Total deferred revenue remaining</td><td>{money(r.remaining)}</td></tr>
             <tr><td>Current liability, next 12 months</td><td>{money(r.current)}</td></tr>
             <tr><td>Noncurrent liability, beyond 12 months</td><td>{money(r.noncurrent)}</td></tr>
@@ -171,7 +171,7 @@ function IsDeferredRevenueACurrentLiability() {
             Current means settled within one year, or within the normal
             operating cycle if that cycle is longer than a year. That is
             the ASC 210 balance sheet rule. For deferred revenue,
-            settled means delivered and recognised as revenue, not paid
+            settled means delivered and recognized as revenue, not paid
             back in cash.
           </p>
         </div></div>
@@ -225,7 +225,7 @@ function IsDeferredRevenueACurrentLiability() {
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Example only: $24,000 prepaid for two years, $1,000 recognised a month</caption>
+            <caption className="hub-table-caption">Example only: $24,000 prepaid for two years, $1,000 recognized a month</caption>
             <thead><tr><th>Date</th><th>Total deferred</th><th>Current, next 12 months</th><th>Noncurrent</th></tr></thead>
             <tbody>
               <tr><td>Day one</td><td>$24,000</td><td>$12,000</td><td>$12,000</td></tr>
@@ -258,7 +258,7 @@ function IsDeferredRevenueACurrentLiability() {
           <h2>Deferred Revenue on the <span>Balance Sheet</span></h2>
           <p>
             Public companies often show two lines, deferred revenue
-            current and deferred revenue noncurrent, sometimes labelled
+            current and deferred revenue noncurrent, sometimes labeled
             contract liabilities. Smaller businesses usually show one
             current line, because annual terms dominate and the whole
             balance clears inside a year.
@@ -277,7 +277,7 @@ function IsDeferredRevenueACurrentLiability() {
           </table>
         </div>
         <GradientCards cols={3} items={[
-          [Wallet, "Settled by Service, Not Cash", "Unlike a loan or a payable, current deferred revenue is normally cleared by delivering, not by writing a cheque. Lenders who miss that misread the balance sheet."],
+          [Wallet, "Settled by Service, Not Cash", "Unlike a loan or a payable, current deferred revenue is normally cleared by delivering, not by writing a check. Lenders who miss that misread the balance sheet."],
           [ClipboardList, "Billed but Not Paid Yet", "If payment is due before delivery, a receivable and the contract liability are recorded together, and the same current split applies."],
           [TriangleAlert, "Refundable Changes the Story", "If customers can cancel for cash refunds, part of the balance may really be repaid in cash. Contract terms decide, so read them before classifying."],
         ]} />
@@ -316,7 +316,7 @@ function IsDeferredRevenueACurrentLiability() {
         </p>
         <InlineQuestions items={[
           { question: "What is the adjusting entry for deferred revenue?", answer: "Debit Deferred Revenue, credit Revenue for the earned part, and reclassify the next 12 months from noncurrent to current." },
-          { question: "Does deferred revenue get amortized?", answer: "Strictly it is recognised as revenue over the delivery period, in monthly slices when delivery is even." },
+          { question: "Does deferred revenue get amortized?", answer: "Strictly it is recognized as revenue over the delivery period, in monthly slices when delivery is even." },
         ]} />
       </section>
 
@@ -400,7 +400,7 @@ function IsDeferredRevenueACurrentLiability() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Revenue Guides</span></h2>
-          <p>The liability question itself, its unearned twin, and the revenue maths next to them.</p>
+          <p>The liability question itself, its unearned twin, and the revenue math next to them.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/is-deferred-revenue-a-liability" className="glass hub-related-card"><Scale size={24} /><h3>Is Deferred Revenue a Liability</h3><p>Why prepaid cash is owed delivery, the journal entries and the asset or liability answer.</p><span className="text-link">Read the liability guide <ArrowRight size={15} /></span></Link>

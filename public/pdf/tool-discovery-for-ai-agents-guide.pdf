@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4378 >>
@@ -99,7 +99,7 @@ BT /F1 10.5 Tf 48 239 Td (crowding the context window.) Tj ET
 BT /F1 10.5 Tf 48 224 Td () Tj ET
 BT /F1 10.5 Tf 48 209 Td (Who has the best AI agent discovery capabilities? There is no single verified winner.) Tj ET
 BT /F1 10.5 Tf 48 194 Td (Anthropic publishes a Tool Search Tool with measured token savings on its own evaluations,) Tj ET
-BT /F1 10.5 Tf 48 179 Td (MCP standardises listing and calling tools across servers, and vendors such as StackOne sell) Tj ET
+BT /F1 10.5 Tf 48 179 Td (MCP standardizes listing and calling tools across servers, and vendors such as StackOne sell) Tj ET
 BT /F1 10.5 Tf 48 164 Td (semantic tool search across enterprise apps. Judge any claim on your own catalog: selection) Tj ET
 BT /F1 10.5 Tf 48 149 Td (accuracy, tokens loaded, latency and permission control.) Tj ET
 BT /F1 10.5 Tf 48 134 Td () Tj ET
@@ -110,7 +110,7 @@ BT /F1 10.5 Tf 48 74 Td (logging decide whether a discovered tool may actually r
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4725 >>
@@ -166,10 +166,10 @@ BT /F1 10.5 Tf 48 65 Td (review. Tool definitions loaded on every turn are a sil
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 770 >>
+<< /Length 1730 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (85 percent token reduction in its Tool Search example, checked 30 December 2026. Estimate) Tj ET
 BT /F1 10.5 Tf 48 755 Td (your own catalog with the context estimator on this page before scaling.) Tj ET
@@ -179,19 +179,41 @@ BT /F1 10.5 Tf 48 710 Td (clear tool descriptions and schemas, add permission ch
 BT /F1 10.5 Tf 48 695 Td (cases. Add tool discovery when the catalog outgrows a short static list, not before. A small) Tj ET
 BT /F1 10.5 Tf 48 680 Td (agent that finishes tasks beats a broad one that misroutes calls.) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F2 14 Tf 48 650 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 628 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 613 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 598 Td () Tj ET
+BT /F1 10.5 Tf 48 583 Td (1. Anthropic) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 568 Td (https://www.anthropic.com/research/advanced-tool-use) Tj ET 0 0 0.75 RG 0.6 w 48 566 m 339 566 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 553 Td () Tj ET
+BT /F1 10.5 Tf 48 538 Td (2. Model Context Protocol) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 523 Td (https://modelcontextprotocol.io/specification/2025-06-18/server/tools) Tj ET 0 0 0.75 RG 0.6 w 48 521 m 434 521 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 508 Td () Tj ET
+BT /F1 10.5 Tf 48 493 Td (3. StackOne docs) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 478 Td (https://docs.stackone.com/features/tool-discovery) Tj ET 0 0 0.75 RG 0.6 w 48 476 m 322 476 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 463 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 565 339 579] /Border [0 0 0] /A << /S /URI /URI (https://www.anthropic.com/research/advanced-tool-use) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 520 434 534] /Border [0 0 0] /A << /S /URI /URI (https://modelcontextprotocol.io/specification/2025-06-18/server/tools) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 475 322 489] /Border [0 0 0] /A << /S /URI /URI (https://docs.stackone.com/features/tool-discovery) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 13
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -202,11 +224,14 @@ xref
 0000008667 00000 n 
 0000013444 00000 n 
 0000013577 00000 n 
-0000014398 00000 n 
-0000014532 00000 n 
-0000014609 00000 n 
+0000015359 00000 n 
+0000015525 00000 n 
+0000015708 00000 n 
+0000015871 00000 n 
+0000016036 00000 n 
+0000016113 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-14660
+16164
 %%EOF

@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4200 >>
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (Subframe generate interfaces closer to code. If the des
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 4481 >>
+<< /Length 4479 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (component reuse and cleanup time, not demo screens.) Tj ET
 BT /F1 10.5 Tf 48 755 Td () Tj ET
@@ -135,7 +135,7 @@ BT /F1 10.5 Tf 48 530 Td () Tj ET
 BT /F1 10.5 Tf 48 515 Td (Can ChatGPT create a code? Yes, it writes front-end code from prompts and screenshots. The) Tj ET
 BT /F1 10.5 Tf 48 500 Td (limit is fidelity: without design tokens, component mappings and breakpoint rules, output) Tj ET
 BT /F1 10.5 Tf 48 485 Td (looks close at one width and drifts at others. Review accessibility, semantics and) Tj ET
-BT /F1 10.5 Tf 48 470 Td (responsive behaviour before shipping.) Tj ET
+BT /F1 10.5 Tf 48 470 Td (responsive behavior before shipping.) Tj ET
 BT /F1 10.5 Tf 48 455 Td () Tj ET
 BT /F1 10.5 Tf 48 440 Td (How to make Claude Code better at UI design? Give it structure, not pictures. Connect Figma) Tj ET
 BT /F1 10.5 Tf 48 425 Td (MCP, map components with Code Connect, share design tokens, name layers clearly, use auto) Tj ET
@@ -143,7 +143,7 @@ BT /F1 10.5 Tf 48 410 Td (layout everywhere, and instruct it to reuse existing c
 BT /F1 10.5 Tf 48 395 Td (not map. Then compare screenshots at mobile and desktop widths.) Tj ET
 BT /F1 10.5 Tf 48 380 Td () Tj ET
 BT /F1 10.5 Tf 48 365 Td (Is AI replacing UI designers? It is replacing some production handoff work, not design) Tj ET
-BT /F1 10.5 Tf 48 350 Td (judgement. Tools convert frames faster, but someone still decides hierarchy, states, edge) Tj ET
+BT /F1 10.5 Tf 48 350 Td (judgment. Tools convert frames faster, but someone still decides hierarchy, states, edge) Tj ET
 BT /F1 10.5 Tf 48 335 Td (cases, accessibility and whether the screen solves the user problem. Designers who learn the) Tj ET
 BT /F1 10.5 Tf 48 320 Td (conversion workflow gain speed rather than lose relevance.) Tj ET
 BT /F1 10.5 Tf 48 305 Td () Tj ET
@@ -166,10 +166,10 @@ BT /F1 10.5 Tf 48 65 Td (What is the best Figma to code plugin? Anima is the com
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 1279 >>
+<< /Length 2339 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (structured multi-framework output, and Builder.io Visual Copilot when output must reuse your) Tj ET
 BT /F1 10.5 Tf 48 755 Td (components. Run the same three screens through each and measure cleanup minutes, because) Tj ET
@@ -185,19 +185,47 @@ BT /F1 10.5 Tf 48 620 Td (Figma Dev seat for MCP access to $40 a month for Locof
 BT /F1 10.5 Tf 48 605 Td (Builder.io and Subframe at $20 to $24, and Lovable Pro at $25. Credits and seats decide the) Tj ET
 BT /F1 10.5 Tf 48 590 Td (real bill.) Tj ET
 BT /F1 10.5 Tf 48 575 Td () Tj ET
+BT /F2 14 Tf 48 560 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 538 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 523 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 508 Td () Tj ET
+BT /F1 10.5 Tf 48 493 Td (1. Figma) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 478 Td (https://www.figma.com/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 476 m 216 476 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 463 Td () Tj ET
+BT /F1 10.5 Tf 48 448 Td (2. Builder.io) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 433 Td (https://www.builder.io/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 431 m 216 431 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 418 Td () Tj ET
+BT /F1 10.5 Tf 48 403 Td (3. Anima) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 388 Td (https://www.animaapp.com/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 386 m 233 386 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 373 Td () Tj ET
+BT /F1 10.5 Tf 48 358 Td (4. Locofy) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 343 Td (https://www.locofy.ai/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 341 m 216 341 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 328 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 475 216 489] /Border [0 0 0] /A << /S /URI /URI (https://www.figma.com/pricing/) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 430 216 444] /Border [0 0 0] /A << /S /URI /URI (https://www.builder.io/pricing) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 385 233 399] /Border [0 0 0] /A << /S /URI /URI (https://www.animaapp.com/pricing/) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 340 216 354] /Border [0 0 0] /A << /S /URI /URI (https://www.locofy.ai/pricing/) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+15 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 14 0 R] /Count 4 >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 15 0 R >>
 endobj
 xref
-0 13
+0 17
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -206,13 +234,17 @@ xref
 0000003967 00000 n 
 0000008219 00000 n 
 0000008352 00000 n 
-0000012885 00000 n 
-0000013018 00000 n 
-0000014349 00000 n 
-0000014483 00000 n 
-0000014560 00000 n 
+0000012883 00000 n 
+0000013016 00000 n 
+0000015407 00000 n 
+0000015551 00000 n 
+0000015695 00000 n 
+0000015842 00000 n 
+0000015986 00000 n 
+0000016158 00000 n 
+0000016235 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 17 /Root 16 0 R >>
 startxref
-14611
+16286
 %%EOF

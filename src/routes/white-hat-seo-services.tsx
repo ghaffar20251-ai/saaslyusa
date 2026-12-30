@@ -21,12 +21,12 @@ const faqs = [
   { question: "Is a black hat or white hat better?", answer: "White hat is better for any business that plans to keep its brand and domain. Black hat trades short term movement for penalty risk and cleanup cost. If a provider will not explain methods in writing, treat the service as black hat whatever the label says." },
   { question: "What are some examples of white hat SEO techniques?", answer: "Fixing crawl and indexation problems, writing pages that answer buyer questions better than rivals, earning links through original data and digital PR, improving Google Business Profile accuracy, earning real reviews, and strengthening internal links to money pages." },
   { question: "What are four types of SEO?", answer: "People usually split SEO into technical SEO, on-page SEO, off-page SEO and local SEO. White hat is not a fifth channel; it describes doing all four inside search engine rules instead of manipulating them." },
-  { question: "How long do white hat SEO services take to show results?", answer: "Technical and profile fixes can show early signals in weeks. Content, earned links and competitive keywords usually need three to six months to judge, longer in hard markets. Judge progress monthly on work done, qualified traffic and enquiries." },
+  { question: "How long do white hat SEO services take to show results?", answer: "Technical and profile fixes can show early signals in weeks. Content, earned links and competitive keywords usually need three to six months to judge, longer in hard markets. Judge progress monthly on work done, qualified traffic and inquiries." },
   { question: "Is SEO worth it for a small business?", answer: "It can be when customers search before they buy and one customer is worth enough to cover the retainer. At $1,500 a month and $500 profit per customer, you need three extra customers a month to break even. Run your own numbers before signing." },
   { question: "Can I do SEO on my own?", answer: "Yes, especially profile accuracy, reviews, service pages and helpful answers to customer questions. Hire help when technical problems, content volume or link earning exceed your time, and keep ownership of your site, analytics and profiles either way." },
-  { question: "Can ChatGPT do SEO?", answer: "AI tools can draft, summarise and spot patterns, but they cannot own your strategy, verify facts or earn trust for you. Google scaled content policy targets many pages made mainly to manipulate rankings, however they are created. Human review and real value are the safeguard." },
+  { question: "Can ChatGPT do SEO?", answer: "AI tools can draft, summarize and spot patterns, but they cannot own your strategy, verify facts or earn trust for you. Google scaled content policy targets many pages made mainly to manipulate rankings, however they are created. Human review and real value are the safeguard." },
   { question: "Is AI replacing SEO?", answer: "AI answers are changing how search results look, so clear entities, sourced facts and genuinely helpful pages matter more, not less. Businesses still need to be found, cited and chosen. White hat work now covers classic rankings and AI visibility together." },
-  { question: "How do I choose a white hat SEO provider?", answer: "Ask for anonymised link examples from relevant sites with real traffic, exact monthly deliverables, who owns accounts and data, contract term and exit terms. Walk away from guaranteed number one rankings, secret private link networks or refusal to explain technical changes." },
+  { question: "How do I choose a white hat SEO provider?", answer: "Ask for anonymized link examples from relevant sites with real traffic, exact monthly deliverables, who owns accounts and data, contract term and exit terms. Walk away from guaranteed number one rankings, secret private link networks or refusal to explain technical changes." },
 ];
 
 export const Route = createFileRoute("/white-hat-seo-services")({
@@ -200,7 +200,7 @@ function WhiteHatSeoServices() {
         </div>
         <InlineQuestions items={[
           { question: "How much do white hat SEO services cost?", answer: "Published late 2026 figures run $399 local to $9,200 large packages. Most small businesses compare $500 to $1,500 entry plans by exact scope." },
-          { question: "What do white hat SEO services include?", answer: "Technical fixes, intent-led content, internal linking, earned links and digital PR, local profile work and reporting tied to enquiries." },
+          { question: "What do white hat SEO services include?", answer: "Technical fixes, intent-led content, internal linking, earned links and digital PR, local profile work and reporting tied to inquiries." },
           { question: "How long do white hat SEO services take?", answer: "Early signals in weeks from fixes; judge content and links over three to six months, longer in competitive markets." },
         ]} />
       </section>
@@ -329,7 +329,7 @@ function WhiteHatSeoServices() {
         <GradientCards cols={3} items={[
           [BadgeCheck, "Weeks: foundations", "Indexation, profile accuracy, speed and page fixes. Early signals, not proof yet."],
           [Building2, "Months 2 to 3: content", "Buyer intent pages indexed, internal links strengthened, first earned citations."],
-          [PhoneCall, "Months 3 to 6: customers", "Qualified traffic and enquiries judged against break even customers, then scale or stop."],
+          [PhoneCall, "Months 3 to 6: customers", "Qualified traffic and inquiries judged against break even customers, then scale or stop."],
         ]} />
         <p className="copy-body">
           AI search does not change the standard. Clear entities, sourced
@@ -351,7 +351,7 @@ function WhiteHatSeoServices() {
           </p>
         </div></div>
         <ChecklistPanel title="Questions to ask before you sign" items={[
-          "Can I see anonymised link examples from relevant sites with real traffic?",
+          "Can I see anonymized link examples from relevant sites with real traffic?",
           "What exact work happens each month, counted in pages, fixes and outreach?",
           "Who owns the website, analytics, Search Console and Google Business Profile?",
           "How do you earn links, and what will you never do on my domain?",
@@ -366,7 +366,7 @@ function WhiteHatSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">FREE WORKING HELPER</span>
           <h2>White Hat SEO <span>Budget Helper</span></h2>
-          <p>Match retainer, judgement period and customer profit before you sign.</p>
+          <p>Match retainer, judgment period and customer profit before you sign.</p>
         </div></div>
         <BudgetHelper />
       </section>

@@ -56,10 +56,10 @@ BT /F1 10.5 Tf 48 74 Td (Pricing trackers and vendor pages checked Dec 2026; con
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
-<< /Length 3942 >>
+<< /Length 3941 >>
 stream
 BT /F1 10.5 Tf 48 770 Td ($20/mo, team seats $25 | Small teams start near $100/mo) Tj ET
 BT /F1 10.5 Tf 48 755 Td () Tj ET
@@ -97,7 +97,7 @@ BT /F1 10.5 Tf 48 269 Td (hiring. Employee service agents like Leena AI fit larg
 BT /F1 10.5 Tf 48 254 Td () Tj ET
 BT /F1 10.5 Tf 48 239 Td (Is ChatGPT good for HR? Yes for drafting job descriptions, interview questions, policy) Tj ET
 BT /F1 10.5 Tf 48 224 Td (outlines and summaries. Keep employee names, pay data and disciplinary notes out of consumer) Tj ET
-BT /F1 10.5 Tf 48 209 Td (chats, check every fact, and treat screening or levelling output as a draft for a human) Tj ET
+BT /F1 10.5 Tf 48 209 Td (chats, check every fact, and treat screening or leveling output as a draft for a human) Tj ET
 BT /F1 10.5 Tf 48 194 Td (decision.) Tj ET
 BT /F1 10.5 Tf 48 179 Td () Tj ET
 BT /F1 10.5 Tf 48 164 Td (Is Claude better than ChatGPT for HR? Claude often suits long policy documents and careful) Tj ET
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (limit usage and may lack enterprise retention controls,
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 4437 >>
+<< /Length 4435 >>
 stream
 BT /F1 10.5 Tf 48 770 Td () Tj ET
 BT /F1 10.5 Tf 48 755 Td (What AI is used in HR? Three kinds: general assistants for writing and analysis, recruiting) Tj ET
@@ -139,7 +139,7 @@ BT /F1 10.5 Tf 48 470 Td (facts and identical phrasing give it away. Use AI for 
 BT /F1 10.5 Tf 48 455 Td (check facts, and follow your employer policy on AI use and employee data.) Tj ET
 BT /F1 10.5 Tf 48 440 Td () Tj ET
 BT /F1 10.5 Tf 48 425 Td (Are HR jobs in danger from AI? Routine drafting, scheduling and ticket answers automate) Tj ET
-BT /F1 10.5 Tf 48 410 Td (first. Judgement work, employee relations, investigations and hiring decisions still need) Tj ET
+BT /F1 10.5 Tf 48 410 Td (first. Judgment work, employee relations, investigations and hiring decisions still need) Tj ET
 BT /F1 10.5 Tf 48 395 Td (people, and employers stay legally responsible for AI screening outcomes.) Tj ET
 BT /F1 10.5 Tf 48 380 Td () Tj ET
 BT /F1 10.5 Tf 48 365 Td (What are the best AI solutions for HR recruitment? Fetcher and SeekOut cover sourcing from) Tj ET
@@ -161,34 +161,76 @@ BT /F1 10.5 Tf 48 140 Td (business necessity, and the employer can be liable eve
 BT /F1 10.5 Tf 48 125 Td () Tj ET
 BT /F1 10.5 Tf 48 110 Td (How do I choose AI tools for HR professionals? Name the bottleneck first, hiring, policy) Tj ET
 BT /F1 10.5 Tf 48 95 Td (questions, onboarding or reviews. Trial an assistant for drafting, measure hours saved, then) Tj ET
-BT /F1 10.5 Tf 48 80 Td (buy specialist platforms only when volume proves the per-employee maths.) Tj ET
+BT /F1 10.5 Tf 48 80 Td (buy specialist platforms only when volume proves the per-employee math.) Tj ET
 BT /F1 10.5 Tf 48 65 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+<< /Length 1048 >>
+stream
+BT /F2 14 Tf 48 770 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 748 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 733 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 718 Td () Tj ET
+BT /F1 10.5 Tf 48 703 Td (1. ChatGPT) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 688 Td (https://chatgpt.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 686 m 199 686 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 673 Td () Tj ET
+BT /F1 10.5 Tf 48 658 Td (2. Claude) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 643 Td (https://claude.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 641 m 194 641 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F1 10.5 Tf 48 613 Td (3. Fetcher) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 598 Td (https://fetcher.ai/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 596 m 194 596 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 583 Td () Tj ET
+BT /F1 10.5 Tf 48 568 Td (4. SeekOut) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 553 Td (https://www.seekout.com/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 551 m 227 551 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 538 Td () Tj ET
+endstream
 endobj
 10 0 obj
-<< /Type /Catalog /Pages 9 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 685 199 699] /Border [0 0 0] /A << /S /URI /URI (https://chatgpt.com/pricing) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 640 194 654] /Border [0 0 0] /A << /S /URI /URI (https://claude.com/pricing) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 595 194 609] /Border [0 0 0] /A << /S /URI /URI (https://fetcher.ai/pricing) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 550 227 564] /Border [0 0 0] /A << /S /URI /URI (https://www.seekout.com/pricing/) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+15 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 14 0 R] /Count 4 >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 15 0 R >>
 endobj
 xref
-0 11
+0 17
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
 0000003801 00000 n 
-0000003933 00000 n 
+0000003934 00000 n 
 0000007927 00000 n 
-0000008059 00000 n 
-0000012548 00000 n 
+0000008060 00000 n 
+0000012547 00000 n 
 0000012680 00000 n 
-0000012749 00000 n 
+0000013780 00000 n 
+0000013921 00000 n 
+0000014061 00000 n 
+0000014201 00000 n 
+0000014347 00000 n 
+0000014519 00000 n 
+0000014596 00000 n 
 trailer
-<< /Size 11 /Root 10 0 R >>
+<< /Size 17 /Root 16 0 R >>
 startxref
-12799
+14647
 %%EOF

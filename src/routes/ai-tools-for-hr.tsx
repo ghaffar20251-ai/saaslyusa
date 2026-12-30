@@ -18,7 +18,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // figures checked December 2026.
 const faqs = [
   { question: "What are the best AI tools for HR?", answer: "For most teams the best start is a general assistant such as ChatGPT, Claude, Gemini or Microsoft Copilot for drafting and analysis, plus Perplexity for cited research. Recruiting platforms like Eightfold, Phenom and Fetcher fit high-volume hiring. Employee service agents like Leena AI fit large companies with heavy ticket volume." },
-  { question: "Is ChatGPT good for HR?", answer: "Yes for drafting job descriptions, interview questions, policy outlines and summaries. Keep employee names, pay data and disciplinary notes out of consumer chats, check every fact, and treat screening or levelling output as a draft for a human decision." },
+  { question: "Is ChatGPT good for HR?", answer: "Yes for drafting job descriptions, interview questions, policy outlines and summaries. Keep employee names, pay data and disciplinary notes out of consumer chats, check every fact, and treat screening or leveling output as a draft for a human decision." },
   { question: "Is Claude better than ChatGPT for HR?", answer: "Claude often suits long policy documents and careful rewriting, while ChatGPT suits varied drafting and analysis. Both cost $20 a month for the main paid plan, checked December 2026. Pick by the documents your team handles most." },
   { question: "What are some free AI tools for HR professionals?", answer: "ChatGPT, Claude, Gemini, Microsoft Copilot and Perplexity all have free tiers that cover drafting, summaries and research. Free tiers limit usage and may lack enterprise retention controls, so keep personal employee data out." },
   { question: "What AI is used in HR?", answer: "Three kinds: general assistants for writing and analysis, recruiting platforms for sourcing, matching and scheduling, and HR service agents that answer employee questions inside chat tools. Each kind carries different cost and risk." },
@@ -26,12 +26,12 @@ const faqs = [
   { question: "How much do AI tools for HR cost?", answer: "General assistants run about $20 per user a month, team plans $25 a seat. Sourcing tools start near $115 a month. Enterprise platforms quote per employee, with estimates of $7 to $10 per employee a month for Eightfold and about $150 per employee a year reported for Leena AI." },
   { question: "Are AI tools for HR free?", answer: "The assistant layer can start free, and paid plans near $20 a month cover most small teams. Recruiting and service desk platforms are rarely free and usually quote by headcount, so budget before a demo." },
   { question: "Can my boss tell if I use ChatGPT?", answer: "Detectors are unreliable, but generic wording, invented facts and identical phrasing give it away. Use AI for drafts, add your company specifics, check facts, and follow your employer policy on AI use and employee data." },
-  { question: "Are HR jobs in danger from AI?", answer: "Routine drafting, scheduling and ticket answers automate first. Judgement work, employee relations, investigations and hiring decisions still need people, and employers stay legally responsible for AI screening outcomes." },
+  { question: "Are HR jobs in danger from AI?", answer: "Routine drafting, scheduling and ticket answers automate first. Judgment work, employee relations, investigations and hiring decisions still need people, and employers stay legally responsible for AI screening outcomes." },
   { question: "What are the best AI solutions for HR recruitment?", answer: "Fetcher and SeekOut cover sourcing from about $115 to $149 a month in published reads. Eightfold and Phenom cover enterprise matching and candidate experience by quote. Any screening tool needs bias testing before use." },
   { question: "What AI tools for HR features matter most?", answer: "Data retention controls, integrations with your HR system, audit trails, bias testing evidence, human approval steps and clear per-employee pricing. Features that touch hiring decisions need the strongest proof." },
   { question: "Are AI tools for HR worth it for small businesses?", answer: "Yes at assistant level: five seats at $20 is $100 a month and saves drafting hours weekly. Enterprise per-employee platforms rarely pay back under a few hundred employees." },
   { question: "Can AI screen resumes safely?", answer: "Only with validation. Under Title VII, a neutral tool that disproportionately excludes a protected group must be job-related and consistent with business necessity, and the employer can be liable even when a vendor built the tool." },
-  { question: "How do I choose AI tools for HR professionals?", answer: "Name the bottleneck first, hiring, policy questions, onboarding or reviews. Trial an assistant for drafting, measure hours saved, then buy specialist platforms only when volume proves the per-employee maths." },
+  { question: "How do I choose AI tools for HR professionals?", answer: "Name the bottleneck first, hiring, policy questions, onboarding or reviews. Trial an assistant for drafting, measure hours saved, then buy specialist platforms only when volume proves the per-employee math." },
 ];
 
 export const Route = createFileRoute("/ai-tools-for-hr")({
@@ -118,8 +118,8 @@ function CostHelper() {
           <caption className="hub-table-caption">Your cost estimate</caption>
           <thead><tr><th>Line</th><th>Estimate</th></tr></thead>
           <tbody>
-            <tr><td>Monthly licence cost</td><td>{money(rows.monthlyCost)}</td></tr>
-            <tr><td>Yearly licence cost</td><td>{money(rows.yearlyCost)}</td></tr>
+            <tr><td>Monthly license cost</td><td>{money(rows.monthlyCost)}</td></tr>
+            <tr><td>Yearly license cost</td><td>{money(rows.yearlyCost)}</td></tr>
             <tr><td>Monthly value of hours saved</td><td>{money(rows.monthlyValue)}</td></tr>
             <tr><td>Net over a year</td><td>{money(rows.netYear)}</td></tr>
           </tbody>
@@ -176,7 +176,7 @@ function AiToolsHr() {
           <div><Bot size={22} /><strong>Tool overload</strong><span>68-tool lists, no starting point.</span></div>
           <div><KeyRound size={22} /><strong>Employee data in chats</strong><span>Pay and discipline notes leak.</span></div>
           <div><Scale size={22} /><strong>Biased screening</strong><span>Employer carries the liability.</span></div>
-          <div><Wallet size={22} /><strong>Per-employee pricing</strong><span>Headcount maths surprises.</span></div>
+          <div><Wallet size={22} /><strong>Per-employee pricing</strong><span>Headcount math surprises.</span></div>
         </div>
       </section>
 
@@ -290,7 +290,7 @@ function AiToolsHr() {
           <h2>Which <span>AI Tools for HR Features</span> Matter?</h2>
           <p>
             Features split by risk. Drafting features save hours.
-            Decision features, screening, ranking and levelling,
+            Decision features, screening, ranking and leveling,
             need validation, audit trails and a human who can
             overrule the output.
           </p>
@@ -303,7 +303,7 @@ function AiToolsHr() {
         ]} />
         <SplitPanel
           goodTitle="A rollout that earns trust"
-          good={["Assistant seats first, hours saved measured", "Employee data rules written before launch", "Screening tools bias-tested on your applicants", "Human approval on hiring and pay decisions", "Per-employee maths checked against ticket volume"]}
+          good={["Assistant seats first, hours saved measured", "Employee data rules written before launch", "Screening tools bias-tested on your applicants", "Human approval on hiring and pay decisions", "Per-employee math checked against ticket volume"]}
           badTitle="A rollout that creates risk"
           bad={["Pay files pasted into consumer chats", "Vendor bias claims accepted without data", "AI ranks candidates with no audit trail", "Platform bought for headcount you do not have", "No owner for wrong answers to employees"]}
         />

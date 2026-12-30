@@ -9,7 +9,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: white label local seo services. SaaSly USA does not sell
-// white label fulfilment. Independent comparison guide for agencies.
+// white label fulfillment. Independent comparison guide for agencies.
 // Prices are named published figures read in December 2026, never a quote.
 const faqs = [
   { question: "What are white label local SEO services?", answer: "White label local SEO services are local search work done by a specialist provider and resold by your agency under your own brand. The provider runs Google Business Profile work, citations, reviews and reporting behind the scenes. You own the client relationship, set the retail price and present every report as yours." },
@@ -17,14 +17,14 @@ const faqs = [
   { question: "What should agencies charge for white label local SEO?", answer: "Published resale guidance read in December 2026 ranges from 1.7 to 3 times wholesale in one guide and 2 to 4 times in another. At $299 wholesale and $799 retail you keep $500 per client before your own account management time. Price for the work and support you add, not only the markup." },
   { question: "What do white label local SEO services include?", answer: "A complete service covers Google Business Profile optimization, citation building and cleanup, review requests and replies, local content or location pages, map rank tracking and a monthly report under your brand. Entry tiers are narrower, so ask for exact monthly counts in writing." },
   { question: "Which white label local SEO provider is best for agencies?", answer: "There is no single best. Map Ranking suits agencies wanting done-for-you Maps work with branded reports from $299. SEOReseller suits simple per-client packages at $499 local. Local Owl suits per-location work from $399 with no client minimum. SaaSly USA has not bought these services; test one client first." },
-  { question: "Are white label local SEO services worth it?", answer: "They can be when you can sell local SEO but cannot hire fulfilment yet. At $299 wholesale, $799 retail and ten clients, gross margin is $5,000 a month before your time. It is not worth it if reports are templated, work needs rewriting or the provider ever contacts your client." },
-  { question: "Do white label reports carry my agency brand?", answer: "They should. Check that reports, dashboards, client logins, review request emails and report links all carry your logo, colours and domain, not only a logo swapped on a PDF. Some software only white labels on pricier plans, so confirm the exact plan." },
+  { question: "Are white label local SEO services worth it?", answer: "They can be when you can sell local SEO but cannot hire fulfillment yet. At $299 wholesale, $799 retail and ten clients, gross margin is $5,000 a month before your time. It is not worth it if reports are templated, work needs rewriting or the provider ever contacts your client." },
+  { question: "Do white label reports carry my agency brand?", answer: "They should. Check that reports, dashboards, client logins, review request emails and report links all carry your logo, colors and domain, not only a logo swapped on a PDF. Some software only white labels on pricier plans, so confirm the exact plan." },
   { question: "Will the provider contact my client directly?", answer: "A true white label partner never contacts your end client without your written approval. Put it in the agreement, including review replies, profile edits and any client-facing app or email. Every number in the report must make sense when you relay it." },
-  { question: "Who owns the Google Business Profile in white label local SEO?", answer: "Your client must keep ownership or co-ownership at all times. Google third-party policy says agencies should be invited as manager, not owner, and must return exclusive control within seven business days of notice. Never hand a fulfilment partner primary ownership." },
-  { question: "What is the difference between white label software and fulfilment?", answer: "Software gives you tracking, grids and branded reports while your team does the work. Fulfilment means the provider team does profile, citation, review and content work for you. Software is cheaper per client; fulfilment buys back your delivery time." },
+  { question: "Who owns the Google Business Profile in white label local SEO?", answer: "Your client must keep ownership or co-ownership at all times. Google third-party policy says agencies should be invited as manager, not owner, and must return exclusive control within seven business days of notice. Never hand a fulfillment partner primary ownership." },
+  { question: "What is the difference between white label software and fulfillment?", answer: "Software gives you tracking, grids and branded reports while your team does the work. Fulfillment means the provider team does profile, citation, review and content work for you. Software is cheaper per client; fulfillment buys back your delivery time." },
   { question: "How long do white label local SEO services take to show results?", answer: "Profile, category and citation fixes can show early signals in weeks. Reviews, location pages and map visibility usually need three to six months to judge, longer in competitive trades and metros. Any provider guaranteeing rankings is a red flag." },
   { question: "What are premium white label SEO services?", answer: "Premium tiers add website alignment, schema, citations, content, link work and AI search optimization on top of profile and Maps work. Map Ranking tiers read in December 2026 run $699, $899 and $1,099 per account above its $299 entry plan." },
-  { question: "Can I resell local SEO without hiring a team?", answer: "Yes, that is the model. You sell, manage the client and present reports; the partner fulfils. Keep pricing, contracts, strategy and quality checks in your agency, and test one real client before moving your whole book." },
+  { question: "Can I resell local SEO without hiring a team?", answer: "Yes, that is the model. You sell, manage the client and present reports; the partner fulfills. Keep pricing, contracts, strategy and quality checks in your agency, and test one real client before moving your whole book." },
   { question: "What should a white label local SEO report show?", answer: "Calls, direction requests and profile actions first, then map visibility across the service area, review movement and exact work done that month. A single ranking position from one point cannot describe a service area." },
   { question: "What happens if I cancel a white label local SEO provider?", answer: "Month to month plans let you cancel an account without a long contract; some providers ask thirty days notice. Confirm you keep reports, citations, pages, profile access and client data, and that the provider removes its access promptly." },
 ];
@@ -120,10 +120,10 @@ function WhiteLabelLocalSeoServices() {
         breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/category/seo-services">SEO Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">White Label Local SEO Services</span></nav>}
         eyebrow="Agency Guide · 2027"
         title="White Label Local SEO Services"
-        subcopy="White label local SEO compared by published per client cost, margin, branded reports and exact monthly work, so your agency can resell local SEO without hiring a fulfilment team first."
+        subcopy="White label local SEO compared by published per client cost, margin, branded reports and exact monthly work, so your agency can resell local SEO without hiring a fulfillment team first."
         primary={{ label: "Compare Providers", href: "#best" }}
         secondary={{ label: "Margin Helper", href: "#margin" }}
-        trust={["Independent guide", "SaaSly USA does not sell fulfilment", "No affiliate links on this page"]}
+        trust={["Independent guide", "SaaSly USA does not sell fulfillment", "No affiliate links on this page"]}
         caption="Your brand on every report. Their team behind the work. Your client, your margin."
         chip={{ label: "Prices read", detail: "Named providers, December 2026" }}
       />
@@ -138,7 +138,7 @@ function WhiteLabelLocalSeoServices() {
             specialist provider and resold by your agency under your own
             brand. Published prices read in December 2026 start at $299 a
             month per client for done-for-you plans. SaaSly USA does not
-            sell fulfilment; this guide helps agencies choose well.
+            sell fulfillment; this guide helps agencies choose well.
           </p>
         </div></div>
         <ImageBand
@@ -158,7 +158,7 @@ function WhiteLabelLocalSeoServices() {
         <div className="hub-problem-strip glass">
           <div><Wallet size={22} /><strong>Wholesale from $178 to $499</strong><span>Compare scope, setup and membership fees.</span></div>
           <div><TriangleAlert size={22} /><strong>Templated reports</strong><span>Your name is on work you did not do.</span></div>
-          <div><MapPin size={22} /><strong>Software or fulfilment</strong><span>Know who actually does the monthly work.</span></div>
+          <div><MapPin size={22} /><strong>Software or fulfillment</strong><span>Know who actually does the monthly work.</span></div>
           <div><PhoneCall size={22} /><strong>Provider contacts client</strong><span>Ban it in writing before you share a client.</span></div>
         </div>
       </section>
@@ -193,7 +193,7 @@ function WhiteLabelLocalSeoServices() {
             <tbody>
               <tr><td>AgencyPlatform</td><td>Local $178 a month, Gold rate</td><td>Per-client local plan at member pricing</td><td>$50 membership billed separately</td><td>Pricing guide checked 28 Dec 2026</td></tr>
               <tr><td>Map Ranking</td><td>$299 / $699 / $899 / $1,099 per account</td><td>Profile, geogrid, reviews, content, branded reports</td><td>Higher tiers needed for website and citation depth</td><td>Vendor pricing page, December 2026</td></tr>
-              <tr><td>DashClicks</td><td>$299 / $399 / $499 plus $199 setup</td><td>Tiered per-client fulfilment packages</td><td>Setup fee on every client account</td><td>Comparison checked 21 Nov 2026</td></tr>
+              <tr><td>DashClicks</td><td>$299 / $399 / $499 plus $199 setup</td><td>Tiered per-client fulfillment packages</td><td>Setup fee on every client account</td><td>Comparison checked 21 Nov 2026</td></tr>
               <tr><td>Local Owl</td><td>From $399 per location</td><td>Profile, listings, reviews, location pages, portal</td><td>Exact price agreed on a call</td><td>Vendor agency page, December 2026</td></tr>
               <tr><td>SEOReseller</td><td>Profile $299, local $499, national $699</td><td>Packaged per-client local and national plans</td><td>Deliverables must be listed in writing</td><td>Guides checked 18 to 21 Nov and Dec 2026</td></tr>
             </tbody>
@@ -328,7 +328,7 @@ function WhiteLabelLocalSeoServices() {
             [ClipboardList, "Baseline first", "Calls, profile actions, reviews and map visibility"],
             [Wallet, "Place one client", "Month to month plan, exact deliverables in writing"],
             [Search, "Check the work", "Profile edits, citations, replies and report quality"],
-            [BadgeCheck, "Count the calls", "Which actions produced enquiries and booked work"],
+            [BadgeCheck, "Count the calls", "Which actions produced inquiries and booked work"],
             [Compass, "Scale or stop", "Compare margin and quality with doing it in house"],
           ]}
           caption="A white label partner earns your book with client-ready work and booked customers, not with ranking screenshots alone."
@@ -336,7 +336,7 @@ function WhiteLabelLocalSeoServices() {
         <GradientCards cols={3} items={[
           [ShieldCheck, "Local SEO White Label Services", "The same model with words swapped: specialist delivery, your brand, your client, your price. Judge the work, not the label."],
           [Building2, "Private White Label SEO Services", "Private means the provider stays invisible in reports, logins, emails and calls. Confirm every client touchpoint."],
-          [FileText, "White Label SEO Tools", "Tools give tracking and branded reports while your team works. Fulfilment buys back delivery time at a higher per client cost."],
+          [FileText, "White Label SEO Tools", "Tools give tracking and branded reports while your team works. Fulfillment buys back delivery time at a higher per client cost."],
         ]} />
       </section>
 

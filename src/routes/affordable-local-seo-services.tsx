@@ -18,21 +18,21 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // figure checked 30 December 2026, never a quote and never from a search
 // summary.
 const faqs = [
-  { question: "How much should I pay for local SEO?", answer: "Published plans checked 30 December 2026 run from $49 a month for listings only at Boostability and $195 a month for SEO Bubbles Starter, to $499 a month per location for BrightLocal Essentials. WebFX puts local retainers at $500 to $3,000. Pay for named monthly work, and model the first year total before signing." },
-  { question: "What is the average cost of local SEO?", answer: "No single average settles it, because sources measure different things: a $195 published starter plan, a $499 per location managed plan, and a WebFX guide range of $500 to $3,000 a month with small businesses often around $1,000, all checked 30 December 2026. Use tiers, not an average, to judge a quote." },
-  { question: "How much does SEO cost for a small business?", answer: "A small single-location business can start with free Google tools, a $49 listings plan, or a $195 to $299 starter plan, checked 30 December 2026. Managed local work is usually $499 a month per location and up. The right tier depends on competition, locations and whether pages and links are included." },
-  { question: "Is doing local SEO worth it?", answer: "Yes when nearby customers search for what you sell and one customer is worth real money. Google ranks local results on relevance, distance and prominence. Affordable work improves profile, reviews, citations and service pages. It is not worth it if the plan is vague activity or guaranteed rankings." },
-  { question: "Why does local SEO matter in 2027?", answer: "Nearby buyers still search, open Maps, read reviews and ask AI assistants who to call. Every surface uses the same foundations: complete Google Business Profile, real reviews, accurate listings and clear service pages. Affordable local SEO keeps those foundations correct every month." },
-  { question: "Is SEO still a thing in 2027?", answer: "Yes. Search is splitting across Google, Maps, AI assistants and marketplaces, which makes accurate local data more valuable. The obsolete part is trick based SEO: bought reviews, fake locations, spun city pages and spam links." },
-  { question: "What is replacing SEO?", answer: "Nothing has replaced being findable and trustworthy where buyers look. Maps and AI answers changed the surface, so profile accuracy, reviews and local proof matter more. A provider selling a secret replacement for local SEO is selling a story." },
-  { question: "Is AI replacing SEO?", answer: "AI replaces thin local SEO, not local proof. It can draft pages and summarise reviews, but it cannot own your profile, earn real reviews, fix citations or measure calls. Ask any provider what is automated and who checks local facts." },
-  { question: "Is SEO becoming obsolete?", answer: "No. Businesses with complete profiles, steady reviews and useful local pages are visible in Search, Maps and AI answers. What is obsolete is paying for vague monthly activity with no delivered work you can inspect." },
-  { question: "Is SEO hard to do?", answer: "The basics are learnable: complete your Google Business Profile, earn and answer reviews, publish service pages with areas served, keep listings consistent, and check calls monthly. Hire affordable help when competition or your time outgrows that routine." },
-  { question: "Why is SEO so expensive?", answer: "Because real work takes skilled hours: strategy, pages, technical fixes, citations, reviews and reporting, repeated per location. WebFX lists hourly consulting at $75 to $200 or more, checked 30 December 2026. Very cheap plans cut scope, automate, or cut corners. Ask what is not included." },
-  { question: "How much should I expect to pay for SEO?", answer: "For one location, expect $195 to $499 a month for an affordable published plan and $500 to $3,000 for fuller managed local work, based on vendor pages and the WebFX guide checked 30 December 2026. Per location pricing multiplies across profiles." },
-  { question: "What do affordable local SEO services include?", answer: "A real affordable plan includes Google Business Profile work, categories and services, citation consistency, review routine, basic service page fixes and reporting on calls. It should not include guaranteed rankings, bought reviews, fake locations or a profile you do not own. Get monthly deliverables in writing." },
-  { question: "How long does affordable local SEO take?", answer: "Profile and citation fixes can show early signals in weeks, while reviews, pages and local proof usually need three to six months to judge. Any provider promising fast guaranteed map pack rankings is a red flag. Google says no one can guarantee a number one ranking." },
-  { question: "Are affordable local SEO services worth it for small businesses?", answer: "They can be, if the tier matches the bottleneck: listings only for inconsistent data, a starter plan for profile and basics, managed essentials when pages and reporting matter. Judge renewal on delivered work and enquiries, not ranking screenshots." },
+  { question: "How much should I pay for local SEO?", answer: "For one location, the December 30, 2026 rate cards on this page run $49 a month for Boostability listings alone, $195 for SEO Bubbles Starter and $499 per location for BrightLocal Essentials. WebFX puts fuller local retainers at $500 to $3,000. Price the first twelve months, setup included, before you commit." },
+  { question: "What is the average cost of local SEO?", answer: "Averages hide the map pack work being bought. A $195 starter plan, a $499 managed essentials plan for each profile and a $500 to $3,000 WebFX retainer range describe different amounts of profile, citation and page work. Compare your town, your category and the deliverables counted each month instead." },
+  { question: "How much does SEO cost for a small business?", answer: "A single storefront or service area can begin with the free profile tools, $49 listings cleanup, or a $195 to $299 starter tier, based on December 30, 2026 prices. Once reviews, service pages and monthly reporting need an owner, managed local help usually starts near $499 for each location." },
+  { question: "Is doing local SEO worth it?", answer: "It pays when searchers nearby are ready to call, book or visit and each won customer carries real margin. Google weighs relevance, distance and prominence, so accurate categories, fresh reviews, matching citations and town-level service pages are the levers a modest budget can actually move." },
+  { question: "Why does local SEO matter in 2027?", answer: "Buyers still start with Search and Maps, check the review count, then ask an AI assistant who to call. Each of those surfaces reads the same signals: a complete Business Profile, believable reviews, consistent listings and pages that name the services and places you cover." },
+  { question: "Is SEO still a thing in 2027?", answer: "Yes, and for nearby intent it is more fragmented than before: Google, Maps, AI answers and marketplaces all shortlist local firms. What no longer works is the shortcut shelf of purchased reviews, invented addresses, spun city pages and spam links." },
+  { question: "What is replacing SEO?", answer: "Nothing has replaced being the obvious nearby choice. Maps and AI answers changed where the shortlist appears, which raises the value of correct hours, categories, photos, reviews and service-area proof. Anyone pitching a secret replacement for that groundwork is selling a story." },
+  { question: "Is AI replacing SEO?", answer: "AI can draft a service page or summarize review themes, but it cannot claim your profile, earn a genuine review, correct a wrong phone number across directories or count the calls. On a small budget, use it for drafts and keep a human checking every local fact." },
+  { question: "Is SEO becoming obsolete?", answer: "No. A business with a complete profile, a steady review rhythm and useful pages for each service stays visible in Search, Maps and AI answers. The obsolete purchase is a vague monthly activity report with no fixes, pages or calls you can point to." },
+  { question: "Is SEO hard to do?", answer: "The weekly basics are learnable: keep the profile current, ask for and answer reviews, publish a page for each core service, fix mismatched listings and check calls once a month. Bring in budget help when competitors, extra locations or your calendar make that routine slip." },
+  { question: "Why is SEO so expensive?", answer: "Skilled time repeats for every profile: strategy, page writing, technical repairs, citation cleanup, review work and reporting. WebFX listed hourly consulting at $75 to $200 or more on December 30, 2026. A very low fee usually means narrower scope, automation or corners cut, so ask what is excluded." },
+  { question: "How much should I expect to pay for SEO?", answer: "Budget $195 to $499 a month for a published affordable tier covering one location, and $500 to $3,000 for fuller managed local work, going by the vendor pages and WebFX guide checked December 30, 2026. Every extra profile multiplies per-location pricing." },
+  { question: "What do affordable local SEO services include?", answer: "Expect Business Profile categories and services set correctly, citations made consistent, a review request routine, basic repairs to service pages and a report that shows calls. Excluded should be guaranteed positions, bought reviews, fake addresses and any profile held in the provider name." },
+  { question: "How long does affordable local SEO take?", answer: "Correcting categories, hours and listings can register within weeks. Reviews, new service pages and local proof normally need a three to six month window before you judge them. A promise of fast, guaranteed map pack placement is a warning sign; Google says nobody can guarantee a number one ranking." },
+  { question: "Are affordable local SEO services worth it for small businesses?", answer: "They are when the tier matches the fault: listings cleanup for mismatched data, a starter plan for profile basics, managed essentials when pages and reporting are the gap. Renew on work delivered and inquiries received, not on a screenshot of one keyword." },
 ];
 
 export const Route = createFileRoute("/affordable-local-seo-services")({
@@ -99,7 +99,7 @@ function BudgetHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Affordable Local SEO Services Budget Helper</h3>
-      <p>Enter your monthly budget and what one new customer is worth. The helper shows each published tier, its first year total, and how many extra customers a month would cover it. Figures checked 30 December 2026; confirm scope and current price with each provider.</p>
+      <p>Type in the amount you can spend each month and the margin one new local customer brings. Each published tier is then shown with its twelve-month cost and the extra customers needed to carry it. Prices were checked December 30, 2026; confirm scope and current price with each provider.</p>
       <label>Monthly budget in dollars
         <input type="number" min={0} max={10000} value={budget}
           onChange={(e) => setBudget(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} />
@@ -110,7 +110,7 @@ function BudgetHelper() {
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
-          <caption className="hub-table-caption">Published tiers against your budget and customer value</caption>
+          <caption className="hub-table-caption">Local tiers measured against your monthly budget</caption>
           <thead><tr><th>Published tier</th><th>Monthly</th><th>First year</th><th>Customers to cover it</th><th>Fits budget</th></tr></thead>
           <tbody>
             {rows.map((r) => (
@@ -121,7 +121,7 @@ function BudgetHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Worked check: at $150 per customer, a $300 budget needs 2 extra customers a month to break even. A $195 plan is $2,340 in a year and a $499 plan is $5,988, before setup fees and add-ons.</p>
+      <p className="tool-note">Check the math: with $150 margin per customer, a $300 monthly tier must add 2 customers a month to pay for itself. Twelve months of the $195 plan total $2,340; the $499 plan totals $5,988, setup and add-ons aside.</p>
     </div>
   );
 }
@@ -133,11 +133,11 @@ function AffordableLocalSeoServices() {
         breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/category/seo-services">SEO Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Affordable Local SEO Services</span></nav>}
         eyebrow="Service Guide · 2027"
         title="Affordable Local SEO Services"
-        subcopy="Affordable local SEO compared by budget tier, so you can see what $49, $195, $299 and $499 a month can realistically buy, and what each tier cannot do."
+        subcopy="What $49, $195, $299 and $499 a month actually buy for one location: listings, profile basics, starter pages or managed essentials, and where each tier stops."
         primary={{ label: "Compare Budget Tiers", href: "#best" }}
         secondary={{ label: "Check Your Budget", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell local SEO", "No affiliate links on this page"]}
-        caption="Affordable means right sized, not cut corners."
+        caption="Right-sized for one location beats cheap and vague."
         chip={{ label: "Prices checked", detail: "Named vendors, 30 December 2026" }}
       />
       <PageTools title="Affordable Local SEO Services" summary="Affordable local SEO services compared by budget tier, published monthly cost, exact work included, contract terms and red flags, with a budget helper." pdfHref="/pdf/affordable-local-seo-services-guide.pdf" pdfLabel="Free PDF: Affordable Local SEO Guide" />
@@ -147,19 +147,19 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>Affordable Local SEO Services?</span></h2>
           <p className="hub-direct-answer">
-            Affordable local SEO services are right sized plans that improve
-            your Google Business Profile, reviews, citations and service
-            pages without enterprise pricing. Published tiers checked 30
-            December 2026 start at $49 a month for listings only and $195 a
-            month for a starter plan. SaaSly USA does not sell these
-            services; this guide helps you choose well.
+            Affordable local SEO services are modest plans that keep one
+            location findable: a correct Google Business Profile, steady
+            reviews, matching citations and service pages for the towns
+            you serve. Published tiers checked December 30, 2026 start
+            at $49 a month for listings only and $195 for starter help.
+            SaaSly USA does not sell local SEO.
           </p>
         </div></div>
         <ImageBand
           src="/pages/affordable-local-seo-services.webp"
           alt="Small local businesses at dusk under a twilight sky with glowing signs and a map pin"
-          title="Buy the tier that fixes your bottleneck"
-          text="Listings only, starter basics, or managed essentials: each tier buys different work. The cheapest plan is only affordable if it does the job you actually need."
+          title="Match the tier to the local fault"
+          text="A listings fix will not write service pages, and managed essentials will not help if your address data is wrong everywhere. Buy the tier that repairs your actual local problem."
           chips={["Exact monthly work", "Month to month first", "Profile you own"]}
         />
         <nav className="hub-toc" aria-label="On this page">
@@ -170,10 +170,10 @@ function AffordableLocalSeoServices() {
           <a href="#faq">FAQ</a>
         </nav>
         <div className="hub-problem-strip glass">
-          <div><Wallet size={22} /><strong>Quotes from $200 to $2,500</strong><span>Compare tiers by exact work, not by promise.</span></div>
-          <div><TriangleAlert size={22} /><strong>Guaranteed ranking offers</strong><span>Google warns no one can guarantee number one.</span></div>
-          <div><MapPin size={22} /><strong>Profile you do not own</strong><span>Keep domain, profile and data in your name.</span></div>
-          <div><Compass size={22} /><strong>Reports with no calls</strong><span>Judge renewal on enquiries and delivered work.</span></div>
+          <div><Wallet size={22} /><strong>Quotes from $200 to $2,500</strong><span>Judge each tier by the local work it names.</span></div>
+          <div><TriangleAlert size={22} /><strong>Guaranteed ranking offers</strong><span>Nobody can promise a map pack position.</span></div>
+          <div><MapPin size={22} /><strong>Profile you do not own</strong><span>Your profile and listings stay in your name.</span></div>
+          <div><Compass size={22} /><strong>Reports with no calls</strong><span>Renew on calls and fixes you can see.</span></div>
         </div>
       </section>
 
@@ -182,28 +182,29 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">COMPARE BEFORE YOU HIRE</span>
           <h2>Best <span>Affordable Local SEO Services</span> Compared</h2>
           <p>
-            Best affordable depends on your bottleneck. Inconsistent
-            listings need a listings plan. A weak profile and no review
-            routine need starter basics. Missing pages and reporting need
-            managed essentials. SaaSly USA has not bought these services
-            and takes no affiliate fee on this page.
+            The right budget tier depends on what is broken locally.
+            Mismatched name, address and phone data needs listings work.
+            A thin profile with few reviews needs starter basics.
+            Missing service pages and no call reporting point to managed
+            essentials. SaaSly USA has not bought these services and
+            takes no affiliate fee here.
           </p>
         </div></div>
         <VividCarousel
-          title="Affordable tiers on this page"
-          caption="Published figures checked 30 December 2026. Confirm current price, scope, contract and cancellation with each provider before you pay."
+          title="Budget tiers for one location"
+          caption="Rate cards checked December 30, 2026. Before paying, confirm the current price, the locations covered, the term and how cancellation works."
           items={[
-            { name: "Boostability Listings", tag: "$49 a month", text: "Listings management only. Good for consistent name, address and phone. It is not a full local SEO plan and will not build pages." },
-            { name: "SEO Bubbles Starter", tag: "$195 a month", text: "Month to month starter tier from a San Diego local agency. Ask exactly which profile, citation and page work happens each month." },
-            { name: "Boostability Starter SEO", tag: "From $299 a month", text: "Starter search plan with listings and on-page basics. Check how much setup is self guided and what writing is excluded." },
-            { name: "SEO Bubbles Pioneer", tag: "$495 a month", text: "Mid tier, month to month. The provider advertises a refund claim if rankings do not improve; ask which rankings, measured where, in writing." },
-            { name: "BrightLocal Essentials", tag: "$499 per location", text: "Managed strategy, profile, listings and reporting. Your own web team builds pages, so budget that time honestly." },
-            { name: "SEO Bubbles Blast Off", tag: "$995 a month", text: "Top published tier, month to month. At this level expect named pages, links and reporting, not only profile work." },
+            { name: "Boostability Listings", tag: "$49 a month", text: "Directory listings only, keeping name, address and phone consistent. Useful groundwork, but it builds no pages and earns no reviews." },
+            { name: "SEO Bubbles Starter", tag: "$195 a month", text: "A month-to-month starter tier from a San Diego agency. Get the monthly profile, citation and page tasks named before you start." },
+            { name: "Boostability Starter SEO", tag: "From $299 a month", text: "Listings plus starter on-page work. Check how much of the setup you do yourself and whether any page writing is included." },
+            { name: "SEO Bubbles Pioneer", tag: "$495 a month", text: "A mid tier on month-to-month terms. It advertises a refund if rankings do not improve; ask which keywords, measured from where, in writing." },
+            { name: "BrightLocal Essentials", tag: "$499 per location", text: "Managed strategy, profile care, listings and reporting for each location. Your web team still builds the pages, so budget that time." },
+            { name: "SEO Bubbles Blast Off", tag: "$995 a month", text: "The top published tier, month to month. At $995 expect named pages, links and call reporting, not profile work alone." },
           ]}
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Affordable local SEO services by published tier, work and watch outs</caption>
+            <caption className="hub-table-caption">Each local tier, what it covers and where it stops</caption>
             <thead><tr><th>Published tier</th><th>Monthly figure</th><th>What it can buy</th><th>What it cannot buy</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>Boostability listings management</td><td>$49</td><td>Consistent business listings across directories</td><td>Pages, reviews strategy, links or ranking work</td><td>Boostability pricing, checked 30 Dec 2026</td></tr>
@@ -216,9 +217,9 @@ function AffordableLocalSeoServices() {
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much should I pay for local SEO?", answer: "Published tiers checked 30 December 2026: $49 listings only, $195 starter, $499 per location managed essentials. Pay for named monthly work." },
-          { question: "Is doing local SEO worth it?", answer: "Yes if nearby customers search for what you sell. Profile, reviews, citations and pages improve relevance and prominence." },
-          { question: "Why is SEO so expensive?", answer: "Skilled hours repeated per location. Hourly consulting is listed at $75 to $200 or more by WebFX, checked 30 December 2026." },
+          { question: "How much should I pay for local SEO?", answer: "December 30, 2026 rate cards: $49 for listings alone, $195 to start, $499 per location for managed essentials. Pay only for local work that is named." },
+          { question: "Is doing local SEO worth it?", answer: "Yes when nearby searchers are ready to call. Categories, reviews, citations and service pages lift relevance and prominence, the two factors you control." },
+          { question: "Why is SEO so expensive?", answer: "The work repeats for every profile. WebFX listed consulting at $75 to $200 an hour or more on December 30, 2026, which is why scope decides the fee." },
         ]} />
       </section>
 
@@ -227,10 +228,10 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">SOURCED COSTS</span>
           <h2>How Much Do <span>Affordable Local SEO Services</span> Cost?</h2>
           <p>
-            Affordable tiers are published, which is their strength: you can
-            compare before a sales call. The chart uses vendor figures
-            checked 30 December 2026. A quote far above these tiers must
-            name the extra work it buys.
+            These local tiers publish their prices, so you can compare
+            them before any sales call. The chart uses vendor rate cards
+            checked December 30, 2026. A quote well above them should
+            explain which extra locations, pages or review work it adds.
           </p>
         </div></div>
         <BarChart
@@ -244,11 +245,11 @@ function AffordableLocalSeoServices() {
             { label: "BrightLocal Essentials per location", value: 499, display: "$499" },
             { label: "SEO Bubbles Blast Off", value: 995, display: "$995" },
           ]}
-          caption="Vendor figures checked 30 December 2026 from Boostability, SEO Bubbles and BrightLocal pricing pages."
+          caption="Boostability, SEO Bubbles and BrightLocal pricing pages, checked December 30, 2026. Per-location fees multiply with each profile."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
+            <caption className="hub-table-caption">Rate cards and guides, disagreements left visible</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
               <tr><td>SEO Bubbles plan page</td><td>$195 Starter, $495 Pioneer, $995 Blast Off, month to month</td><td>One agency rate card; scope per tier must be confirmed in writing</td></tr>
@@ -258,15 +259,15 @@ function AffordableLocalSeoServices() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because they sell different scope. A $195 starter
-          plan and a $1,299 fully managed plan are not the same product.
-          Compare exact monthly deliverables, locations covered, contract
-          length, setup fees, cancellation notice and what you keep if you
-          leave, then compare price.
+          The figures differ because the local scope differs. A $195
+          starter plan and a $1,299 fully managed plan are not the same
+          purchase. Line up deliverables, locations covered, term,
+          setup, cancellation notice and what you keep on exit, and
+          only then weigh the monthly price.
         </p>
         <InlineQuestions items={[
-          { question: "What is the average cost of local SEO?", answer: "Tiers beat averages: $195 starter, $499 managed essentials per location, $500 to $3,000 fuller retainers per WebFX, checked 30 December 2026." },
-          { question: "How much does SEO cost for a small business?", answer: "Free Google tools to $499 a month covers most single-location starts. Competition and locations decide the tier." },
+          { question: "What is the average cost of local SEO?", answer: "Use tiers, not an average: $195 starter, $499 managed essentials per location, $500 to $3,000 for fuller WebFX retainers, checked December 30, 2026." },
+          { question: "How much does SEO cost for a small business?", answer: "Most single-location starts sit between free Google tools and $499 a month. Town competition and extra profiles decide where you land." },
         ]} />
       </section>
 
@@ -275,31 +276,29 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">SMALL BUSINESS ROUTE</span>
           <h2>Affordable Local SEO Services <span>for Small Businesses</span></h2>
           <p>
-            A small business usually needs the local basics done well before
-            advanced work. Google names three local ranking factors:
-            relevance, distance and prominence. You cannot move the
-            searcher, but affordable work improves the other two every
-            month.
+            For a small firm, the nearby basics come first. Google ranks
+            local results on relevance, distance and prominence. You
+            cannot move the searcher closer, but a modest monthly routine
+            can keep improving relevance and prominence.
           </p>
         </div></div>
         <GradientCards cols={4} items={[
-          [MapPin, "Profile and categories", "Accurate primary category, services, hours, photos and service areas."],
-          [Star, "Reviews every week", "Ask happy customers and reply to every review. Never buy reviews."],
-          [FileText, "Service pages", "One clear page per service with prices, areas served and local proof."],
-          [Search, "Citations and calls", "Consistent listings, reviewed monthly against calls and bookings."],
+          [MapPin, "Profile and categories", "The right primary category, every service listed, current hours, real photos and honest service areas."],
+          [Star, "Reviews every week", "Ask each customer, answer every review, and never buy or gate reviews."],
+          [FileText, "Service pages", "A page for each core service, with prices where possible, areas served and local proof."],
+          [Search, "Citations and calls", "Listings that match everywhere, checked monthly against calls and bookings."],
         ]} />
         <SplitPanel
           goodTitle="Affordable and useful signs"
-          good={["Published price and exact monthly deliverables", "Month to month or short notice to cancel", "Work reported from accounts you own", "Local examples you can verify yourself", "Calls and bookings in the report"]}
+          good={["A published price with monthly local tasks named", "Month-to-month terms or short cancellation notice", "Reports drawn from accounts in your name", "Nearby client examples you can check yourself", "Calls, bookings and direction requests reported"]}
           badTitle="Cheap and harmful signs"
-          bad={["Guaranteed number one or map pack rankings", "Bought reviews, fake locations or spam links", "Secret methods and vague monthly activity", "Long contract with no written deliverables", "Your profile, website or data held hostage"]}
+          bad={["A guaranteed map pack or number one position", "Purchased reviews, invented addresses or spam links", "Secret methods behind vague monthly activity", "A long contract with nothing counted in writing", "Your profile, site or data held hostage on exit"]}
         />
         <p className="copy-body">
-          Google is plain about local ranking: there is no way to request
-          or pay for a better local ranking, and no one can guarantee a
-          number one ranking. You are responsible for the actions of
-          companies you hire, so a cheap review or link scheme can cost far
-          more than it saves.
+          Google states there is no way to request or pay for a better
+          local ranking, and nobody can guarantee the top spot. You also
+          carry responsibility for any company you hire, so a cheap
+          review or link scheme can cost far more than the fee saved.
         </p>
       </section>
 
@@ -308,25 +307,25 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">PROFESSIONAL STANDARD</span>
           <h2>Professional Affordable Local SEO <span>Services</span></h2>
           <p>
-            Professional affordable work is a system at a smaller scope:
-            audit, profile and citation fixes, service page repairs, review
-            routine and honest reporting. Ask who does each part, what you
-            approve, and what happens in month one, two and three.
+            Professional work at a budget price is still a system: audit
+            the profile, repair citations and service pages, run the
+            review routine and report calls honestly. Ask who owns each
+            task, what you approve, and what months one to three contain.
           </p>
         </div></div>
         <div className="hub-two-cards copy-gap">
           <article className="glass hub-check-card">
             <h3>Worked Example: Starter Year</h3>
-            <p>Example only. A $195 starter plan is $2,340 in a year. At $150 value per customer, it needs about 16 extra customers in a year, roughly 2 a month, to cover itself before setup fees.</p>
+            <p>Example only. Twelve months at $195 total $2,340. With $150 margin on each new customer, the plan must add about 16 customers across the year, roughly 2 a month, before setup fees.</p>
           </article>
           <article className="glass hub-check-card">
             <h3>Worked Example: Managed Essentials Year</h3>
-            <p>Example only. BrightLocal Essentials at $499 per location is $5,988 a year for one location and $11,976 for two. Per location pricing multiplies, so model every profile before signing.</p>
+            <p>Example only. BrightLocal Essentials at $499 for one location totals $5,988 a year; two locations total $11,976. Model every profile you run before signing, because the fee repeats per location.</p>
           </article>
         </div>
         <InlineQuestions items={[
-          { question: "Can AI replace affordable local SEO?", answer: "AI can draft and summarise. It cannot own your profile, earn reviews, fix citations or measure calls, and local facts need checking." },
-          { question: "Is SEO hard to do myself?", answer: "Basics are learnable: profile, reviews, service pages, citations and monthly call checks. Hire help when time or competition outgrows you." },
+          { question: "Can AI replace affordable local SEO?", answer: "AI drafts and summarizes well. It cannot claim your profile, earn genuine reviews, repair citations or count calls, and every local fact still needs checking." },
+          { question: "Is SEO hard to do myself?", answer: "The basics are learnable: profile upkeep, reviews, service pages, citations and a monthly call check. Hire help when time or town competition outgrows you." },
         ]} />
       </section>
 
@@ -335,28 +334,28 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">LOCAL OR REMOTE</span>
           <h2>Affordable Local SEO Services <span>Near Me</span></h2>
           <p>
-            A nearby provider may know your streets and competitors. A
-            remote published tier may be cheaper and clearer on scope.
-            Either way, verify local examples, exact monthly work and
-            ownership. Nearness is not proof, and distance is not a defect.
+            A provider in your town may know its streets and rivals. A
+            remote rate card may cost less and state its scope more
+            clearly. Either way, check nearby examples, the monthly tasks
+            and who owns the profile. Proximity is not proof.
           </p>
         </div></div>
         <FlowSteps
-          title="A safe affordable test"
-          note="Ninety days, judged on enquiries"
+          title="A ninety-day local test"
+          note="Judged on calls and bookings"
           steps={[
-            [ClipboardList, "Name the bottleneck", "Listings, profile, reviews, pages or reporting"],
-            [Wallet, "Pick the tier", "Match budget to the bottleneck, not the promise"],
-            [Search, "Baseline first", "Calls, bookings, profile actions and Search Console"],
-            [BadgeCheck, "Check monthly work", "Fixes, pages and citations actually delivered"],
-            [Compass, "Renew or stop", "Compare enquiries with cost before month four"],
+            [ClipboardList, "Find the fault", "Listings, profile, reviews, pages or reporting"],
+            [Wallet, "Choose the tier", "Fit the budget to the fault, not the promise"],
+            [Search, "Record the start", "Calls, bookings, profile actions and Search Console"],
+            [BadgeCheck, "Inspect the work", "Fixes, pages and citations actually delivered"],
+            [Compass, "Renew or stop", "Set inquiries against cost before month four"],
           ]}
-          caption="Affordable help earns renewal with delivered work and enquiries, not with ranking screenshots alone."
+          caption="Renewal should rest on local work delivered and inquiries gained, not a ranking screenshot."
         />
         <GradientCards cols={3} items={[
-          [ShieldCheck, "Best Affordable Local SEO Services", "Best is the tier that fixes your bottleneck with written deliverables and a short exit."],
-          [Building2, "Affordable Local SEO Company", "A company adds team depth. Verify local proof instead of trusting office count alone."],
-          [Wrench, "Affordable Local SEO Packages", "Packages should name counts: pages, citations, reviews routine and reports each month."],
+          [ShieldCheck, "Best Affordable Local SEO Services", "The best tier repairs your local fault, names its deliverables and lets you leave quickly."],
+          [Building2, "Affordable Local SEO Company", "An agency adds hands for citations and pages. Verify nearby proof rather than counting its offices."],
+          [Wrench, "Affordable Local SEO Packages", "A package should count its work: pages, citations, review tasks and reports each month."],
         ]} />
       </section>
 
@@ -365,20 +364,20 @@ function AffordableLocalSeoServices() {
           <span className="section-eyebrow">CHOOSE WELL</span>
           <h2>How to Choose <span>Affordable Local SEO Services</span></h2>
           <p>
-            Ask every provider the same questions and compare written
-            answers. Walk away from guaranteed rankings, secret methods and
-            any plan that will not name monthly work.
+            Put the same local questions to each provider and compare
+            the written replies. Leave any pitch built on guaranteed
+            positions, secret methods or monthly work it will not name.
           </p>
         </div></div>
         <ChecklistPanel title="Questions to ask before you hire" items={[
-          "What exact work happens each month, counted in pages, fixes, citations or reviews?",
-          "Which locations and profiles are covered at this price?",
-          "Can I see recent examples for a business like mine?",
-          "What is the minimum term, cancellation notice and every setup or add-on fee?",
-          "Do I own the domain, website, Business Profile, Analytics and Search Console?",
-          "How will calls, bookings and direction requests be reported?",
-          "What do I keep if I cancel, including pages, citations and reports?",
-          "What will you not do at this price?",
+          "Which profile, citation, page and review tasks happen each month, counted how?",
+          "How many locations and Business Profiles does this price cover?",
+          "Can I see recent results for a firm in a town like mine?",
+          "What term, cancellation notice, setup fee and add-ons apply?",
+          "Are the domain, site, Business Profile, Analytics and Search Console in my name?",
+          "How are calls, bookings and direction requests reported to me?",
+          "On exit, do I keep the pages, citations and past reports?",
+          "What local work is excluded at this price?",
         ]} />
       </section>
 
@@ -386,7 +385,7 @@ function AffordableLocalSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">FREE WORKING HELPER</span>
           <h2>Affordable Local SEO Services <span>Budget Helper</span></h2>
-          <p>Match your budget and customer value to each published tier before you talk to a provider.</p>
+          <p>Set your monthly budget and customer margin against each local tier before any sales call.</p>
         </div></div>
         <BudgetHelper />
       </section>
@@ -395,10 +394,10 @@ function AffordableLocalSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Start with the hub, then compare nearby providers and medical plans.</p>
+          <p>Nearby providers, the services hub and medical plans, for the next comparison.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Every service type with sourced costs and pre-hire questions, beyond the local budget tiers.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work, published per location cost, reviews, citations and red flags compared.</p><span className="text-link">Compare local providers <ArrowRight size={15} /></span></Link>
           <Link to="/seo-services-near-me" className="glass hub-related-card"><Building2 size={24} /><h3>SEO Services Near Me</h3><p>Nearby providers compared by type, published cost and exact monthly work.</p><span className="text-link">Compare nearby providers <ArrowRight size={15} /></span></Link>
           <Link to="/medical-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Medical SEO Services</h3><p>Medical providers compared by published cost, HIPAA tracking and review checks.</p><span className="text-link">Compare medical providers <ArrowRight size={15} /></span></Link>
@@ -423,7 +422,7 @@ function AffordableLocalSeoServices() {
         <div className="final-cta">
           <span className="eyebrow">START AFFORDABLE, MEASURE HONESTLY</span>
           <h2>Affordable Local SEO Services<br /><span>Tier and Cost Comparison</span></h2>
-          <p>Name your bottleneck, pick the tier that fixes it, and judge renewal on delivered work and enquiries.</p>
+          <p>Find the local fault, buy the tier that repairs it, and renew on calls and work delivered.</p>
           <a href="#budget" className="button primary">Check Your Budget <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>

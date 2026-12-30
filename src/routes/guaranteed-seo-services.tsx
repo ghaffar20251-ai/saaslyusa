@@ -14,7 +14,7 @@ const faqs = [
   { question: "Can guaranteed SEO services promise first place?", answer: "No. Google hiring guidance says no one can guarantee a number one ranking, and to find someone else if first place is promised. A provider controls its work, not Google, competitors or searcher location." },
   { question: "What do guaranteed SEO services include?", answer: "Honest versions include counted deliverables, a refund window, or a milestone remedy written before payment. Dishonest versions promise page one for keywords the provider picks after you sign." },
   { question: "How much do guaranteed SEO services cost?", answer: "Published offers checked in December 2026 start at $199 a month at SearchBerg and EUR 750 one-time or EUR 1,500 a month at Guaranteed SEO Services. WebFX charges $2,900 to $9,200 monthly with no ranking guarantee." },
-  { question: "How do I choose guaranteed SEO services?", answer: "Choose the written terms, not the headline. Demand target URLs you pick, a miss definition, measurement source and date, cash refund maths, counted scope, link method and accounts in your name." },
+  { question: "How do I choose guaranteed SEO services?", answer: "Choose the written terms, not the headline. Demand target URLs you pick, a miss definition, measurement source and date, cash refund math, counted scope, link method and accounts in your name." },
   { question: "How long do guaranteed SEO services take?", answer: "Refund windows run 30 days, but SEO itself usually needs three to six months to judge. A 30-day guarantee protects one month of fees, not your quarter." },
   { question: "Are guaranteed SEO services worth it?", answer: "Only when the remedy is real money, the targets carry real search demand, and scope is counted. A refund on worthless keywords is worth nothing, however large the badge." },
   { question: "What are affordable guaranteed SEO services?", answer: "SearchBerg prints from $199 a month with a 30-day ranking-improvement refund. Read its terms first: conditions apply and refunds stop at 90 days from payment." },
@@ -80,7 +80,7 @@ function GuaranteedSeoServices() {
       <SampleHero
         breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Guaranteed SEO Services</span></nav>}
         eyebrow="Buying Guide · 2027" title="Guaranteed SEO Services"
-        subcopy="What a guarantee can honestly cover, published refund terms compared, and the maths behind the badge."
+        subcopy="What a guarantee can honestly cover, published refund terms compared, and the math behind the badge."
         primary={{ label: "Compare Terms", href: "#companies" }} secondary={{ label: "Count the Refund", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO services", "No affiliate links on this page"]}
         caption="Google: no one can guarantee number one." chip={{ label: "Terms checked", detail: "Named sources, Dec 2026" }}
@@ -93,12 +93,12 @@ function GuaranteedSeoServices() {
           <h2>What Are <span>Guaranteed SEO Services</span>?</h2>
           <p className="hub-direct-answer">Guaranteed seo services sell SEO with a written promise attached: a refund window, a keyword quota, or pay-on-results terms. No provider can honestly guarantee a ranking, because Google controls results. Published offers checked in December 2026 run from $199 monthly with a 30-day refund to EUR 5,000 monthly with a written-result refund, and the terms decide the value.</p>
         </div></div>
-        <ImageBand src="/pages/guaranteed-seo-services.webp" alt="Shield over a contract, symbolising written SEO guarantee terms" title="The badge is marketing. The clause is the product." text="Read who picks the keywords, what counts as a miss, and whether the refund is cash before you pay." chips={["SearchBerg from $199/mo", "EUR 750 test push", "Google warns on guarantees"]} />
+        <ImageBand src="/pages/guaranteed-seo-services.webp" alt="Shield over a contract, symbolizing written SEO guarantee terms" title="The badge is marketing. The clause is the product." text="Read who picks the keywords, what counts as a miss, and whether the refund is cash before you pay." chips={["SearchBerg from $199/mo", "EUR 750 test push", "Google warns on guarantees"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#companies">Offers Compared</a><a href="#cost">Cost</a><a href="#included">What Is Covered</a><a href="#risk">Risk Checks</a><a href="#choose">How to Choose</a><a href="#budget">Refund Helper</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
         <div className="hub-problem-strip glass">
           <div><ShieldCheck size={22} /><strong>Page-one promises</strong><span>Google says walk away.</span></div>
           <div><Eye size={22} /><strong>Worthless keywords</strong><span>Easy to rank, nobody searches.</span></div>
-          <div><Wallet size={22} /><strong>Credit, not cash</strong><span>Refund maths hides in clauses.</span></div>
+          <div><Wallet size={22} /><strong>Credit, not cash</strong><span>Refund math hides in clauses.</span></div>
           <div><KeyRound size={22} /><strong>Account ownership</strong><span>Your name, removable access.</span></div>
         </div>
       </section>
@@ -168,7 +168,7 @@ function GuaranteedSeoServices() {
         </div></div>
         <GradientCards cols={4} items={[
           [ClipboardList, "Counted Deliverables", "Pages, fixes and links listed monthly."],
-          [CalendarClock, "Refund Window", "Claim deadline and cash maths written."],
+          [CalendarClock, "Refund Window", "Claim deadline and cash math written."],
           [BadgeCheck, "Milestone Remedy", "Miss definition, date and measurement."],
           [KeyRound, "Ownership and Exit", "Accounts yours, access removable."],
         ]} />
@@ -185,7 +185,7 @@ function GuaranteedSeoServices() {
           <article className="glass hub-check-card"><h3>How the Trick Works</h3><p>The keyword list is chosen after signing and fills with phrases nobody searches, or your brand name. The guarantee is met, the phone stays quiet, and no refund is owed.</p></article>
           <article className="glass hub-check-card"><h3>How Fast Results Bite</h3><p>Chasing a 30-day promise on competitive searches invites link schemes and thin pages. Penalties land on your domain long after the refund window closes.</p></article>
         </div>
-        <FlowSteps title="A safe guarantee hire" note="Terms first, payment second" steps={[[Compass, "Pick targets", "Your keywords, demand shown"], [Search, "Read clauses", "Miss, date, remedy"], [ClipboardList, "Count scope", "Written deliverables"], [CalendarClock, "Short start", "Judge shipped work"], [Scale, "Claim or scale", "Cash remedy or exit"]]} caption="Judge work monthly, enquiries over a quarter. Keep the claim deadline diarised." />
+        <FlowSteps title="A safe guarantee hire" note="Terms first, payment second" steps={[[Compass, "Pick targets", "Your keywords, demand shown"], [Search, "Read clauses", "Miss, date, remedy"], [ClipboardList, "Count scope", "Written deliverables"], [CalendarClock, "Short start", "Judge shipped work"], [Scale, "Claim or scale", "Cash remedy or exit"]]} caption="Judge work monthly, inquiries over a quarter. Keep the claim deadline diarized." />
         <InlineQuestions items={[
           { question: "Does a money-back guarantee prove the claim?", answer: "No. FTC guidance says proof is still required." },
           { question: "What if the guarantee needs risky links to work?", answer: "Walk away. Penalties land on your domain." },
@@ -198,8 +198,8 @@ function GuaranteedSeoServices() {
           <h2>How to Choose <span>Guaranteed SEO Services</span></h2>
           <p>Ask every candidate the same questions and compare written answers. Guaranteed seo agency reviews help only beside the clause itself.</p>
         </div></div>
-        <ChecklistPanel title="Questions to ask before you sign" items={["Which exact keywords and URLs are guaranteed, chosen by whom?", "What search demand does each guaranteed keyword carry?", "What counts as a miss, measured where and on what date?", "Is the refund cash or credit, full or partial?", "What is the claim deadline, and what voids the guarantee?", "What ships each month, counted how, with what link method?", "Which accounts do I own, and how is access removed?", "Does cancelling early cancel the guarantee too?"]} />
-        <GradientCards cols={3} items={[[Wallet, "Tight Budget", "$199 refund-window plans, clause read first."], [ShieldCheck, "Written-Result Cover", "EUR 750 test or monthly milestone remedy."], [BadgeCheck, "No Guarantee, Counted Scope", "Month-to-month work judged on enquiries."]]} />
+        <ChecklistPanel title="Questions to ask before you sign" items={["Which exact keywords and URLs are guaranteed, chosen by whom?", "What search demand does each guaranteed keyword carry?", "What counts as a miss, measured where and on what date?", "Is the refund cash or credit, full or partial?", "What is the claim deadline, and what voids the guarantee?", "What ships each month, counted how, with what link method?", "Which accounts do I own, and how is access removed?", "Does canceling early cancel the guarantee too?"]} />
+        <GradientCards cols={3} items={[[Wallet, "Tight Budget", "$199 refund-window plans, clause read first."], [ShieldCheck, "Written-Result Cover", "EUR 750 test or monthly milestone remedy."], [BadgeCheck, "No Guarantee, Counted Scope", "Month-to-month work judged on inquiries."]]} />
       </section>
 
       <section className="container section" id="budget">

@@ -18,18 +18,18 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // are named source figures checked December 2026.
 const faqs = [
   { question: "How much does monthly SEO cost?", answer: "Published entry plans start at $199 a month for basic on-page work, counted local plans run $595 to $995, and full-service agency plans start at $2,900. The Ahrefs survey of 439 providers found the most common retainer was $501 to $1,000 a month." },
-  { question: "What do monthly SEO services include?", answer: "A solid retainer counts monthly work: technical fixes, page and content updates, local profile and review work, authority links and reporting tied to enquiries. If deliverables are not counted in writing, the month can fill with filler tasks." },
+  { question: "What do monthly SEO services include?", answer: "A solid retainer counts monthly work: technical fixes, page and content updates, local profile and review work, authority links and reporting tied to inquiries. If deliverables are not counted in writing, the month can fill with filler tasks." },
   { question: "Is SEO still worth it in 2027?", answer: "Yes, when searches in your market bring buyers and the scope targets those searches. Google results and AI answers both draw on clear, useful pages. Worth it depends on customer profit against the retainer, not on traffic alone." },
   { question: "How much should I expect to pay for SEO?", answer: "Budget by scope. Lean local work sits near $500 to $1,000 a month, growth plans near $995 to $2,500, and enterprise retainers $2,900 and up. Coalition publishes averages from $1,000 local to $3,800 ecommerce a month." },
   { question: "Is it worth paying for SEO services monthly?", answer: "Monthly beats one-off when competitors keep publishing and your pages need steady technical, content and authority work. It is not worth it when scope is vague, reporting shows impressions only, or customer profit cannot cover the fee." },
-  { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can draft and summarise, but it cannot crawl your site, fix indexing, earn links or know your customers. Use AI as an assistant inside a counted plan, with a human checking facts, pages and results." },
+  { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can draft and summarize, but it cannot crawl your site, fix indexing, earn links or know your customers. Use AI as an assistant inside a counted plan, with a human checking facts, pages and results." },
   { question: "Can I do SEO on my own instead of a monthly plan?", answer: "Yes, for a small local site with time to learn: Business Profile, service pages, reviews and Search Console basics. A monthly plan buys specialist hours and consistency when your time earns more elsewhere." },
   { question: "Is AI replacing SEO?", answer: "No. AI answers change where clicks land, but answer engines cite pages that rank and prove expertise. Monthly work now adds AI visibility tracking beside rankings, clicks and conversions." },
   { question: "Why is SEO so expensive?", answer: "You pay for specialist hours across technical work, content, links and reporting, plus tools. Cheap plans cut scope, usually links or senior time. Compare counted deliverables per month, not the headline price." },
   { question: "How long do monthly SEO services take to show results?", answer: "Judge over months, not weeks. Google says changes can take hours to several months to show, and whole-site improvement can take several months to confirm. Technical and local fixes usually move first." },
   { question: "What contract length should monthly SEO have?", answer: "Month-to-month or a short 3-month start protects you while results build. Six-month commitments, like every WebFX SEO plan, need counted scope and a clear exit. Always ask the cancellation notice in writing." },
   { question: "What are affordable monthly SEO services?", answer: "A counted plan near $500 to $995 a month aimed at local pages, reviews and technical basics first. Entry $199 plans cover on-page basics only, with no link building listed, so they suit low-competition niches." },
-  { question: "What should a monthly SEO report show?", answer: "Work shipped with counts, Search Console clicks and queries, rankings for money searches, calls and enquiries, and next month priorities. Impressions and keyword counts alone do not prove the retainer earns." },
+  { question: "What should a monthly SEO report show?", answer: "Work shipped with counts, Search Console clicks and queries, rankings for money searches, calls and inquiries, and next month priorities. Impressions and keyword counts alone do not prove the retainer earns." },
   { question: "Who owns the accounts and content in a monthly plan?", answer: "You should. Analytics, Search Console, Business Profile, content and files stay in your accounts with the provider as a removable user. Confirm ownership before the first payment, not at cancellation." },
   { question: "Are monthly SEO services worth it for a small business?", answer: "Worth it when a few extra customers a month cover the fee and scope targets buying searches. Run the commitment helper below with your price, term and customer profit before you sign." },
 ];
@@ -38,7 +38,7 @@ export const Route = createFileRoute("/monthly-seo-services")({
   head: () => ({
     ...pageHead(
       "Monthly SEO Services Cost and Plans 2027",
-      "Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment maths before you sign.",
+      "Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment math before you sign.",
       "/monthly-seo-services",
     ),
     scripts: [
@@ -139,7 +139,7 @@ function MonthlySeo() {
         caption="Counted scope, clear term, your accounts."
         chip={{ label: "Prices checked", detail: "Named sources, Dec 2026" }}
       />
-      <PageTools title="Monthly SEO Services" summary="Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment maths before you sign." pdfHref="/pdf/monthly-seo-services-guide.pdf" pdfLabel="Free PDF: Monthly SEO Services Guide" />
+      <PageTools title="Monthly SEO Services" summary="Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment math before you sign." pdfHref="/pdf/monthly-seo-services-guide.pdf" pdfLabel="Free PDF: Monthly SEO Services Guide" />
 
       <section className="container section" aria-label="The short answer">
         <div className="hub-section-head"><div>
@@ -286,7 +286,7 @@ function MonthlySeo() {
             A solid monthly retainer runs in phases. Month 1 to 2
             fixes the foundation, then content, authority and
             reporting compound. Every month should ship counted
-            work tied to searches that bring enquiries.
+            work tied to searches that bring inquiries.
           </p>
         </div></div>
         <GradientCards cols={4} items={[
@@ -297,7 +297,7 @@ function MonthlySeo() {
         ]} />
         <SplitPanel
           goodTitle="A month that builds your asset"
-          good={["Exact counts: fixes, pages, links, dev tickets", "Reports tied to calls and enquiries", "Your accounts, content and data", "Short start, then month to month", "Next month priorities in writing"]}
+          good={["Exact counts: fixes, pages, links, dev tickets", "Reports tied to calls and inquiries", "Your accounts, content and data", "Short start, then month to month", "Next month priorities in writing"]}
           badTitle="A month that rents you reports"
           bad={["Guaranteed rankings or AI placement", "Same filler tasks every month", "Impressions and keyword counts only", "Six-month lock, vague scope", "Logins and content held hostage"]}
         />
@@ -332,7 +332,7 @@ function MonthlySeo() {
             [Search, "Audit and baseline", "Search Console data first"],
             [ClipboardList, "Counted scope", "Deliverables per month"],
             [CalendarClock, "Short start", "Monthly or 3-month term"],
-            [BadgeCheck, "Monthly review", "Enquiries, not impressions"],
+            [BadgeCheck, "Monthly review", "Inquiries, not impressions"],
             [Scale, "Scale or exit", "Ownership already yours"],
           ]}
           caption="Results take months. Your exit should not."
@@ -357,7 +357,7 @@ function MonthlySeo() {
           "What exactly ships each month: fixes, pages, links, tickets?",
           "What is the minimum term, setup fee and cancellation notice?",
           "What is the full commitment total before I can leave?",
-          "Which Search Console and enquiry numbers appear in reports?",
+          "Which Search Console and inquiry numbers appear in reports?",
           "Are my accounts, content and data in my name from day one?",
           "How are links earned, and which tactics do you refuse?",
           "Who does the work, and is any of it subcontracted?",
@@ -366,7 +366,7 @@ function MonthlySeo() {
         <GradientCards cols={3} items={[
           [Wallet, "Lean Route", "Entry on-page or link-only plans when that is the real bottleneck."],
           [Compass, "Counted Retainer", "Local to growth scope with monthly counts and short term."],
-          [ShieldCheck, "Full-Service Route", "Agency team and AI tracking when the commitment maths works."],
+          [ShieldCheck, "Full-Service Route", "Agency team and AI tracking when the commitment math works."],
         ]} />
       </section>
 
@@ -389,7 +389,7 @@ function MonthlySeo() {
           <Link to="/freelance-seo-services" className="glass hub-related-card"><Compass size={24} /><h3>Freelance SEO Services</h3><p>One specialist, marketplace fees and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services</h3><p>Counted scope per tier, not the cheapest ticket.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/marketing-and-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Marketing and SEO Services</h3><p>Full service bundle vs specialist, agency prices and fee vs ad spend maths.</p><span className="text-link">Compare bundle vs specialist <ArrowRight size={15} /></span></Link>
+          <Link to="/marketing-and-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Marketing and SEO Services</h3><p>Full service bundle vs specialist, agency prices and fee vs ad spend math.</p><span className="text-link">Compare bundle vs specialist <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 
@@ -417,7 +417,7 @@ function MonthlySeo() {
         </div>
         <DisclosureNote />
       </section>
-      <MascotChat pageTitle="Monthly SEO Services" summary="Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment maths before you sign." faqs={faqs} />
+      <MascotChat pageTitle="Monthly SEO Services" summary="Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment math before you sign." faqs={faqs} />
     </main>
   );
 }

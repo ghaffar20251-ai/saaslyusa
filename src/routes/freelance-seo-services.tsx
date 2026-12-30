@@ -31,14 +31,14 @@ const faqs = [
   { question: "Can a freelancer do local SEO for my business?", answer: "Yes. Local work suits a solo specialist: Business Profile, categories, reviews, service area pages and citations. The Ahrefs survey found local retainers average $1,557 a month across provider types, with freelancers below that." },
   { question: "Do freelance SEO services cover AI search visibility?", answer: "Good specialists now structure pages so answer engines can cite them: clear entities, direct answers, structured data and original proof. Ask how they measure AI citations, and treat any guaranteed AI placement claim as a red flag." },
   { question: "What should a freelance SEO proposal show?", answer: "Counted scope, hours or deliverables, rate and platform fees, reporting with Search Console data, account ownership, minimum term, cancellation and handover. All in writing before you fund the first milestone." },
-  { question: "Are freelance SEO services worth it?", answer: "Worth it when customer profit covers the retainer with room to spare and the scope targets searches that bring enquiries. Run the break even helper below with your own numbers before you sign a monthly plan." },
+  { question: "Are freelance SEO services worth it?", answer: "Worth it when customer profit covers the retainer with room to spare and the scope targets searches that bring inquiries. Run the break even helper below with your own numbers before you sign a monthly plan." },
 ];
 
 export const Route = createFileRoute("/freelance-seo-services")({
   head: () => ({
     ...pageHead(
       "Freelance SEO Services Cost and Rates 2027",
-      "Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even maths before you hire.",
+      "Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even math before you hire.",
       "/freelance-seo-services",
     ),
     scripts: [
@@ -142,7 +142,7 @@ function FreelanceSeo() {
         caption="One specialist, counted scope, fees in the open."
         chip={{ label: "Rates checked", detail: "Named sources, Dec 2026" }}
       />
-      <PageTools title="Freelance SEO Services" summary="Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even maths before you hire." pdfHref="/pdf/freelance-seo-services-guide.pdf" pdfLabel="Free PDF: Freelance SEO Services Guide" />
+      <PageTools title="Freelance SEO Services" summary="Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even math before you hire." pdfHref="/pdf/freelance-seo-services-guide.pdf" pdfLabel="Free PDF: Freelance SEO Services Guide" />
 
       <section className="container section" aria-label="The short answer">
         <div className="hub-section-head"><div>
@@ -172,7 +172,7 @@ function FreelanceSeo() {
         </nav>
         <div className="hub-problem-strip glass">
           <div><TriangleAlert size={22} /><strong>Guaranteed page one</strong><span>The oldest red flag in SEO.</span></div>
-          <div><Wallet size={22} /><strong>Fees on top of rate</strong><span>Marketplace cuts change the maths.</span></div>
+          <div><Wallet size={22} /><strong>Fees on top of rate</strong><span>Marketplace cuts change the math.</span></div>
           <div><KeyRound size={22} /><strong>Accounts in their name</strong><span>Leaving means starting over.</span></div>
           <div><UserCheck size={22} /><strong>Who does the work?</strong><span>Profiles get subcontracted out.</span></div>
         </div>
@@ -288,7 +288,7 @@ function FreelanceSeo() {
             A good solo specialist covers the same ground as an
             agency, one pair of hands at a time. Technical health,
             pages that match searches, local proof, content and
-            authority, reported against enquiries. The contract
+            authority, reported against inquiries. The contract
             counts it, or it does not happen.
           </p>
         </div></div>
@@ -337,7 +337,7 @@ function FreelanceSeo() {
             [ClipboardList, "Paid trial", "One named deliverable"],
             [BadgeCheck, "Check the work", "Data, quality, communication"],
             [Scale, "Counted retainer", "Scope, fees, cancellation"],
-            [Compass, "Monthly review", "Enquiries, not impressions"],
+            [Compass, "Monthly review", "Inquiries, not impressions"],
           ]}
           caption="A small trial job reveals more than any profile badge or review count."
         />
@@ -359,18 +359,18 @@ function FreelanceSeo() {
           </p>
         </div></div>
         <ChecklistPanel title="Questions to ask before you hire" items={[
-          "Which similar businesses grew enquiries, and may I contact them?",
+          "Which similar businesses grew inquiries, and may I contact them?",
           "Who actually does the work, and is any of it subcontracted?",
           "What exactly is counted each month: hours, pages, fixes, links?",
           "What is the rate, platform fee and true monthly total?",
-          "Which Search Console and enquiry numbers appear in reports?",
+          "Which Search Console and inquiry numbers appear in reports?",
           "Are my accounts, files and data in my name from day one?",
           "How are links earned, and which tactics do you refuse to use?",
           "What are the minimum term, cancellation and handover terms?",
         ]} />
         <GradientCards cols={3} items={[
           [Wallet, "Gig Route", "Fiverr or Legiit for one fixed, checkable job with a finish line."],
-          [UserCheck, "Marketplace Route", "Upwork hourly or monthly, interviewed and trialled by you."],
+          [UserCheck, "Marketplace Route", "Upwork hourly or monthly, interviewed and trialed by you."],
           [ShieldCheck, "Vetted Route", "Toptal or direct senior hire when a mistake would be expensive."],
         ]} />
       </section>
@@ -392,9 +392,9 @@ function FreelanceSeo() {
         </div></div>
         <div className="tool-related-grid">
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Compass size={24} /><h3>SEO Consultant Services</h3><p>Consultant, agency and fractional routes compared by cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even maths and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even math and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/marketing-and-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Marketing and SEO Services</h3><p>Full service bundle vs specialist, agency prices and fee vs ad spend maths.</p><span className="text-link">Compare bundle vs specialist <ArrowRight size={15} /></span></Link>
+          <Link to="/marketing-and-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>Marketing and SEO Services</h3><p>Full service bundle vs specialist, agency prices and fee vs ad spend math.</p><span className="text-link">Compare bundle vs specialist <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 
@@ -422,7 +422,7 @@ function FreelanceSeo() {
         </div>
         <DisclosureNote />
       </section>
-      <MascotChat pageTitle="Freelance SEO Services" summary="Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even maths before you hire." faqs={faqs} />
+      <MascotChat pageTitle="Freelance SEO Services" summary="Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even math before you hire." faqs={faqs} />
     </main>
   );
 }

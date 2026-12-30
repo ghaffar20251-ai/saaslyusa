@@ -23,12 +23,12 @@ const faqs = [
   { question: "How much should I pay for SEO services?", answer: "The Ahrefs survey of 439 providers puts the average at $2,917 a month, agencies at $3,209 and freelancers near $1,349, while the most common retainer is $501 to $1,000. Local work averages $1,557. Scope and competition move the real quote." },
   { question: "What is the best SEO service?", answer: "Best depends on market and budget. Coalition Technologies publishes average prices by campaign type from $1,000 a month for neighbourhood local work, Thrive starts at $500 month to month, and GoDaddy bundles a basic SEO tool from $21.99 a month. SaaSly USA has not bought these services." },
   { question: "What are the best SEO services in the USA?", answer: "Compare published pricing, counted deliverables, contract terms and lead reporting before brand size. A national agency suits competitive national or ecommerce markets. A local specialist or freelancer often fits one city better and costs less." },
-  { question: "Can ChatGPT do my SEO?", answer: "AI can draft content, summarise audits and speed research, but it cannot own your accounts, verify facts, earn real links or answer for a ranking drop. Unchecked bulk AI content is a common reason owners fire agencies. Human checking stays essential." },
+  { question: "Can ChatGPT do my SEO?", answer: "AI can draft content, summarize audits and speed research, but it cannot own your accounts, verify facts, earn real links or answer for a ranking drop. Unchecked bulk AI content is a common reason owners fire agencies. Human checking stays essential." },
   { question: "Is SEO dead or evolving in 2027?", answer: "Evolving. Search engines still send buyers, and AI answers now sit above many results, so pages must be crawlable, clear, cited and useful enough to be quoted. The work widened from keywords alone to entities, reviews, brand mentions and direct answers." },
   { question: "What is replacing SEO?", answer: "Nothing has replaced it. AI search, video, maps and social discovery take a growing share of attention, so strong programs cover organic pages, local profiles and AI visibility together instead of betting on one surface." },
   { question: "Can I do SEO by myself?", answer: "Yes, starting with Google Search Central guidance, Search Console, a complete Google Business Profile, clear service pages and reviews. DIY costs time more than money. Hire help when technical debt, competition or content volume outgrows your hours." },
   { question: "Can a beginner do SEO?", answer: "A beginner can learn the fundamentals and fix basics safely: titles, headings, internal links, profile details and helpful pages. Migrations, penalty recovery and competitive link building are where beginners should get experienced help first." },
-  { question: "Can I learn SEO in 3 months?", answer: "Three months is enough to learn the core and ship real improvements on one site. Judgement about competition, content quality and link risk takes longer, and results from the work itself usually need four to six months or more to compound." },
+  { question: "Can I learn SEO in 3 months?", answer: "Three months is enough to learn the core and ship real improvements on one site. Judgment about competition, content quality and link risk takes longer, and results from the work itself usually need four to six months or more to compound." },
   { question: "What are some common SEO mistakes?", answer: "Chasing guaranteed rankings, buying opaque link packages, publishing bulk unchecked AI articles, reporting impressions instead of calls, locking into a year contract, and letting an agency own your domain, profile or analytics. Google warns no one can guarantee number one." },
   { question: "How long do SEO services take to work?", answer: "Profile and technical fixes can show in weeks. Competitive rankings and lead growth usually need four to six months or longer, which is why month to month terms with counted monthly deliverables protect you better than promises." },
   { question: "How do I choose services SEO providers?", answer: "Ask what ships each month, which pages change, how leads are attributed, who owns every account, what links will be built and shown, and how you exit. Compare written answers across providers before price." },
@@ -114,7 +114,7 @@ function ServicesSeo() {
         title="Services SEO"
         subcopy="Types of SEO services, what is included, sourced monthly cost and the vetting questions that separate counted work from glossy reports."
         primary={{ label: "Compare Types and Cost", href: "#cost" }}
-        secondary={{ label: "Check Break-Even Maths", href: "#budget" }}
+        secondary={{ label: "Check Break-Even Math", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO services", "No affiliate links on this page"]}
         caption="Technical, on-page, local, authority, AI visibility."
         chip={{ label: "Prices checked", detail: "Named sources, Dec 2026" }}
@@ -127,7 +127,7 @@ function ServicesSeo() {
           <h2>What Are <span>Services SEO</span> and SEO Services?</h2>
           <p className="hub-direct-answer">
             Services SEO means the same work most buyers call SEO
-            services: ongoing or project based optimisation covering
+            services: ongoing or project based optimization covering
             technical fixes, on-page content, local listings and
             authority building, designed to earn a website more organic
             search traffic and leads. Most providers bill monthly, and
@@ -170,7 +170,7 @@ function ServicesSeo() {
           title="SEO service types on this page"
           caption="Match the type to the problem. A slow, broken site needs technical work before content. A local business needs profile and reviews before national links."
           items={[
-            { name: "Technical SEO", tag: "Crawl, index, speed", text: "Canonicalisation, site architecture, structured data, speed and indexation fixes so search engines can find and trust pages." },
+            { name: "Technical SEO", tag: "Crawl, index, speed", text: "Canonicalization, site architecture, structured data, speed and indexation fixes so search engines can find and trust pages." },
             { name: "On-Page SEO", tag: "Pages that answer", text: "Keyword mapping, titles, headings, service and location pages, internal linking and content that matches buyer intent." },
             { name: "Local SEO", tag: "Maps and reviews", text: "Google Business Profile, citations, review workflows and service-area pages for calls from nearby customers." },
             { name: "Off-Page SEO", tag: "Authority earned", text: "Digital PR, relevant links and brand mentions that other sites choose to give. Opaque packages are the risk." },
@@ -221,7 +221,7 @@ function ServicesSeo() {
           goodTitle="SEO service that earns its fee"
           good={["Deliverables counted and dated each month", "You own domain, profile, analytics and Search Console", "Links and placements shown with URLs", "Reports lead with calls, bookings and revenue pages", "Month to month or short notice exit"]}
           badTitle="SEO service to walk away from"
-          bad={["Guaranteed number one ranking or AI mention", "Vague optimisation with no page list", "Long lock in with heavy exit terms", "Bulk AI content with no expert checking", "Agency controls every account in its own name"]}
+          bad={["Guaranteed number one ranking or AI mention", "Vague optimization with no page list", "Long lock in with heavy exit terms", "Bulk AI content with no expert checking", "Agency controls every account in its own name"]}
         />
       </section>
 
@@ -298,13 +298,13 @@ function ServicesSeo() {
           caption="SEO earns a bigger retainer with shipped work and lead movement, not with a longer contract."
         />
         <GradientCards cols={3} items={[
-          [Compass, "Do It Yourself", "Search Console, profile, service pages and reviews. Costs time, teaches judgement, fits simple local markets."],
+          [Compass, "Do It Yourself", "Search Console, profile, service pages and reviews. Costs time, teaches judgment, fits simple local markets."],
           [Wallet, "Freelancer or Consultant", "One specialist for audits, pages or strategy. You keep ownership and ship or hire the implementation."],
           [Scale, "Agency or Managed Service", "Team scope for technical, content, local and authority together. Demand counted deliverables and exit terms."],
         ]} />
         <InlineQuestions items={[
-          { question: "Can ChatGPT do my SEO?", answer: "It can draft and summarise. It cannot own accounts, verify facts or earn links. Human checking stays essential." },
-          { question: "Can I learn SEO in 3 months?", answer: "Core skills yes, on one real site. Competitive judgement and results take longer to compound." },
+          { question: "Can ChatGPT do my SEO?", answer: "It can draft and summarize. It cannot own accounts, verify facts or earn links. Human checking stays essential." },
+          { question: "Can I learn SEO in 3 months?", answer: "Core skills yes, on one real site. Competitive judgment and results take longer to compound." },
         ]} />
       </section>
 
@@ -373,7 +373,7 @@ function ServicesSeo() {
           <span className="eyebrow">COUNTED WORK, YOUR ACCOUNTS, LEAD REPORTING</span>
           <h2>Services SEO<br /><span>Types, Cost and Vetting Comparison</span></h2>
           <p>Buy deliverables you can see, on accounts you own, judged by customers who arrive.</p>
-          <a href="#budget" className="button primary">Check Break-Even Maths <ArrowRight size={18} /></a>
+          <a href="#budget" className="button primary">Check Break-Even Math <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>
         <DisclosureNote />

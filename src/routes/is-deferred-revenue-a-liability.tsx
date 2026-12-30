@@ -26,12 +26,12 @@ const faqs = [
   { question: "What type of account is deferred revenue?", answer: "A balance sheet liability account, usually current liabilities, with a normal credit balance. It is also called unearned revenue or, in the standards, a contract liability. All three names describe the same balance." },
   { question: "What are deferred revenues classified as?", answer: "Current liability for the part expected to be earned within 12 months, and noncurrent or long term liability for the part beyond 12 months. A multi year prepayment is split between the two and reclassified as time passes." },
   { question: "Is deferred revenue a good or bad thing?", answer: "Usually a healthy sign, because customers paid in advance and future revenue is already sold. It turns bad only if delivery costs more than expected, refunds pile up, or the cash was spent and the work still has to be done." },
-  { question: "What exactly is deferred revenue?", answer: "Money received, or due, from a customer for goods or services not yet delivered. Because the business still owes delivery, accounting treats it as a liability until it is earned, then recognises it as revenue." },
+  { question: "What exactly is deferred revenue?", answer: "Money received, or due, from a customer for goods or services not yet delivered. Because the business still owes delivery, accounting treats it as a liability until it is earned, then recognizes it as revenue." },
   { question: "What is the opposite of deferred revenue?", answer: "Accrued revenue, also called a contract asset in the standards: you delivered first and bill or collect later. Deferred revenue is paid before delivery, accrued revenue is delivered before payment." },
   { question: "Is deferred revenue DR or CR?", answer: "It normally carries a credit balance, CR. A credit increases deferred revenue when the customer pays in advance. A debit, DR, reduces it as you earn the revenue or refund the customer." },
   { question: "What is a journal entry for deferred revenue?", answer: "Two entries. On payment: debit Cash, credit Deferred Revenue. On delivery each period: debit Deferred Revenue, credit Revenue. If the customer cancels and you refund the unearned part: debit Deferred Revenue, credit Cash." },
-  { question: "Does deferred revenue get amortized?", answer: "People use that word loosely. Strictly, deferred revenue is recognised as revenue over the delivery period, not amortised like an intangible asset. A 12 month plan paid upfront is recognised in 12 equal monthly slices if access is even." },
-  { question: "Where to show deferred revenue in balance sheet?", answer: "Under liabilities. The part to be earned within 12 months goes in current liabilities, often labelled deferred revenue, unearned revenue or contract liabilities. Any part beyond 12 months goes in noncurrent liabilities." },
+  { question: "Does deferred revenue get amortized?", answer: "People use that word loosely. Strictly, deferred revenue is recognized as revenue over the delivery period, not amortized like an intangible asset. A 12 month plan paid upfront is recognized in 12 equal monthly slices if access is even." },
+  { question: "Where to show deferred revenue in balance sheet?", answer: "Under liabilities. The part to be earned within 12 months goes in current liabilities, often labeled deferred revenue, unearned revenue or contract liabilities. Any part beyond 12 months goes in noncurrent liabilities." },
 ];
 
 export const Route = createFileRoute("/is-deferred-revenue-a-liability")({
@@ -76,11 +76,11 @@ function DeferredHelper() {
     const months = Math.max(1, term);
     const delivered = Math.min(months, Math.max(0, done));
     const monthly = amount / months;
-    const recognised = monthly * delivered;
-    const remaining = amount - recognised;
+    const recognized = monthly * delivered;
+    const remaining = amount - recognized;
     const current = Math.min(remaining, monthly * 12);
     const noncurrent = remaining - current;
-    return { monthly, recognised, remaining, current, noncurrent };
+    return { monthly, recognized, remaining, current, noncurrent };
   }, [amount, term, done]);
   const field = (label: string, value: number, set: (n: number) => void, max: number) => (
     <label>{label}
@@ -99,8 +99,8 @@ function DeferredHelper() {
         <table className="hub-table">
           <caption className="hub-table-caption">Your deferred revenue position</caption>
           <tbody>
-            <tr><td>Revenue recognised per month</td><td>{money(r.monthly)}</td></tr>
-            <tr><td>Already earned and moved to revenue</td><td>{money(r.recognised)}</td></tr>
+            <tr><td>Revenue recognized per month</td><td>{money(r.monthly)}</td></tr>
+            <tr><td>Already earned and moved to revenue</td><td>{money(r.recognized)}</td></tr>
             <tr><td>Still deferred, owed as delivery</td><td>{money(r.remaining)}</td></tr>
             <tr><td>Current liability, next 12 months</td><td>{money(r.current)}</td></tr>
             <tr><td>Noncurrent liability, beyond 12 months</td><td>{money(r.noncurrent)}</td></tr>
@@ -137,7 +137,7 @@ function IsDeferredRevenueALiability() {
             you deliver the goods or services the customer paid for in
             advance. The standards call it a contract liability, and many
             businesses label it unearned revenue. As you deliver, the
-            liability shrinks and the same amount becomes recognised
+            liability shrinks and the same amount becomes recognized
             revenue on the income statement.
           </p>
         </div></div>
@@ -182,10 +182,10 @@ function IsDeferredRevenueALiability() {
             [Wallet, "Customer pays", "Cash arrives before delivery"],
             [ClipboardList, "Liability recorded", "Credit deferred revenue"],
             [Table2, "You deliver", "Access, goods or service provided"],
-            [Sigma, "Revenue recognised", "Debit deferred, credit revenue"],
+            [Sigma, "Revenue recognized", "Debit deferred, credit revenue"],
             [Scale, "Balance reaches zero", "Nothing left owed"],
           ]}
-          caption="Example only: a customer pays $12,000 upfront for a 12 month plan. You recognise $1,000 of revenue each month and the deferred revenue liability falls from $12,000 to $0 over the year."
+          caption="Example only: a customer pays $12,000 upfront for a 12 month plan. You recognize $1,000 of revenue each month and the deferred revenue liability falls from $12,000 to $0 over the year."
         />
         <VividCarousel
           title="Where deferred revenue shows up"
@@ -222,7 +222,7 @@ function IsDeferredRevenueALiability() {
           goodTitle="The asset side"
           good={["Cash received from the customer", "Or a receivable when payment is due", "Something the business owns or is owed", "Debit balance, increases with a debit"]}
           badTitle="The liability side: deferred revenue"
-          bad={["Delivery still owed to the customer", "Or a refund if you cannot deliver", "Normal credit balance, CR", "Falls as revenue is recognised"]}
+          bad={["Delivery still owed to the customer", "Or a refund if you cannot deliver", "Normal credit balance, CR", "Falls as revenue is recognized"]}
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -266,7 +266,7 @@ function IsDeferredRevenueALiability() {
             <tbody>
               <tr><td>Customer pays upfront</td><td>Cash</td><td>Deferred Revenue</td><td>$12,000</td></tr>
               <tr><td>Each month delivered</td><td>Deferred Revenue</td><td>Revenue</td><td>$1,000</td></tr>
-              <tr><td>After 12 months</td><td colSpan={2}>Deferred balance is $0, revenue recognised in full</td><td>$12,000</td></tr>
+              <tr><td>After 12 months</td><td colSpan={2}>Deferred balance is $0, revenue recognized in full</td><td>$12,000</td></tr>
               <tr><td>Cancel after 4 months, refund rest</td><td>Deferred Revenue</td><td>Cash</td><td>$8,000</td></tr>
             </tbody>
           </table>
@@ -291,7 +291,7 @@ function IsDeferredRevenueALiability() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Example only: $36,000 prepaid for three years, $1,000 recognised a month</caption>
+            <caption className="hub-table-caption">Example only: $36,000 prepaid for three years, $1,000 recognized a month</caption>
             <thead><tr><th>Date</th><th>Total deferred</th><th>Current, next 12 months</th><th>Noncurrent</th></tr></thead>
             <tbody>
               <tr><td>Day one</td><td>$36,000</td><td>$12,000</td><td>$24,000</td></tr>
@@ -314,7 +314,7 @@ function IsDeferredRevenueALiability() {
         />
         <InlineQuestions items={[
           { question: "Where to show deferred revenue in balance sheet?", answer: "Under liabilities: current for the next 12 months of delivery, noncurrent for anything beyond." },
-          { question: "Does deferred revenue get amortized?", answer: "Strictly it is recognised as revenue over the delivery period. People say amortised, the mechanics are the same monthly slices." },
+          { question: "Does deferred revenue get amortized?", answer: "Strictly it is recognized as revenue over the delivery period. People say amortized, the mechanics are the same monthly slices." },
         ]} />
       </section>
 
@@ -329,7 +329,7 @@ function IsDeferredRevenueALiability() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Deferred revenue against its neighbours</caption>
+            <caption className="hub-table-caption">Deferred revenue against its neighbors</caption>
             <thead><tr><th>Term</th><th>What happened first</th><th>Balance sheet side</th></tr></thead>
             <tbody>
               <tr><td>Deferred revenue</td><td>Customer paid, delivery later</td><td>Liability</td></tr>
@@ -394,13 +394,13 @@ function IsDeferredRevenueALiability() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Revenue Guides</span></h2>
-          <p>The current liability test, revenue maths and invoicing guides next to this one.</p>
+          <p>The current liability test, unearned revenue, revenue math and invoicing guides next to this one.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/is-deferred-revenue-a-current-liability" className="glass hub-related-card"><Sigma size={24} /><h3>Is Deferred Revenue a Current Liability?</h3><p>The 12 month test, current vs noncurrent split and reclassification, with a helper.</p><span className="text-link">Run the 12 month test <ArrowRight size={15} /></span></Link>
           <Link to="/how-to-calculate-marginal-revenue" className="glass hub-related-card"><Calculator size={24} /><h3>How to Calculate Marginal Revenue</h3><p>Step by step from two periods, a table, a demand function and Excel, with examples.</p><span className="text-link">Read the steps <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><FileText size={24} /><h3>AI Invoice Generator</h3><p>Invoice tools compared, with totals worked out and the traps in fluent but wrong drafts.</p><span className="text-link">Compare invoice tools <ArrowRight size={15} /></span></Link>
-          <Link to="/" className="glass hub-related-card"><Wallet size={24} /><h3>SaaS Revenue Metrics</h3><p>Monthly recurring revenue, annual recurring revenue, churn and deferred revenue in plain words.</p><span className="text-link">Read the SaaS guide <ArrowRight size={15} /></span></Link>
+          <Link to="/is-unearned-revenue-a-liability" className="glass hub-related-card"><Wallet size={24} /><h3>Is Unearned Revenue a Liability?</h3><p>Why cash taken before delivery is a liability, with journal entries and a recognition helper.</p><span className="text-link">Read the unearned guide <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 
@@ -422,7 +422,7 @@ function IsDeferredRevenueALiability() {
         <div className="final-cta">
           <span className="eyebrow">OWED DELIVERY, NOT EARNED INCOME</span>
           <h2>Is Deferred Revenue a Liability<br /><span>Yes, Until You Deliver</span></h2>
-          <p>Record the liability on prepayment, recognise revenue as you deliver, and split current from noncurrent every period.</p>
+          <p>Record the liability on prepayment, recognize revenue as you deliver, and split current from noncurrent every period.</p>
           <a href="#calculator" className="button primary">Use the Helper <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>

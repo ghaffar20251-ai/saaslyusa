@@ -14,7 +14,7 @@ const faqs = [
   { question: "What do SEO services for small business include?", answer: "Counted work: Business Profile and listings, service page fixes, technical cleanup, content, internal links, review process, ethical links and reporting against calls and forms. Ask for monthly counts, because vague optimization is not a deliverable." },
   { question: "How much do SEO services for small business cost?", answer: "Published entry points run $99 to $2,900 a month, but scope differs wildly. The most common retainer band is $501 to $1,000, local averages sit near $1,000 to $1,557, and full agency plans start near $2,900 with commitments." },
   { question: "How do I choose an SEO provider for a small business?", answer: "Match budget tier to your business model first: one location, metro, ecommerce or multi-channel. Then compare counted deliverables, total commitment, ownership and recent reviews. Interview two or three and start read-only." },
-  { question: "How long do SEO services for small business take?", answer: "Google says changes take hours to several months to reflect. Owners usually judge shipped work monthly and enquiries over three to six months. A four months to a year line comes from a 2017 Google video, not current guidance." },
+  { question: "How long do SEO services for small business take?", answer: "Google says changes take hours to several months to reflect. Owners usually judge shipped work monthly and inquiries over three to six months. A four months to a year line comes from a 2017 Google video, not current guidance." },
   { question: "Are SEO services for small business worth it?", answer: "Worth it when customer profit covers the commitment. At $1,000 a month and $250 profit per customer you need four customers a month. At an $80 budget, do the profile and review basics yourself first." },
   { question: "What are the best SEO service options for small business?", answer: "Best depends on tier. Budget local starters from $299, month-to-month agencies from $500, published local averages near $1,000, and named agency plans from $2,900. Beware best lists that rank their own company first." },
   { question: "What does professional SEO work for a small business look like?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call and form tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
@@ -25,7 +25,7 @@ const faqs = [
   { question: "Should the agency own my accounts?", answer: "Never. Keep domain, site, Business Profile, Search Console and analytics in your name. Start with read-only access and keep reports and content files in your own drive." },
   { question: "Can anyone guarantee rankings?", answer: "No. Google hiring guidance says no one can guarantee a number one ranking and to find someone else if they promise it. Guarantee fine print often means ranking for a search nobody makes." },
   { question: "How do I read best SEO company lists?", answer: "Check who wrote the list. Several top lists rank their own company first, sometimes disclosed, sometimes not. Use lists for prices and names, then verify scope, terms and reviews yourself." },
-  { question: "What results should I track monthly?", answer: "Shipped deliverables first, then calls, forms, profile actions and Search Console clicks for money pages. Impressions alone do not pay rent, so tie reporting to enquiries from month one." },
+  { question: "What results should I track monthly?", answer: "Shipped deliverables first, then calls, forms, profile actions and Search Console clicks for money pages. Impressions alone do not pay rent, so tie reporting to inquiries from month one." },
 ];
 
 export const Route = createFileRoute("/seo-services-small-business")({
@@ -172,15 +172,15 @@ function SeoServicesSmallBusiness() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE WORK</span>
           <h2>What Do <span>SEO Services for Small Business</span> Include?</h2>
-          <p>Ask for exact monthly counts: pages or posts, technical tickets, profile updates and links. A package that cannot count its work cannot be judged, renewed or cancelled on evidence.</p>
+          <p>Ask for exact monthly counts: pages or posts, technical tickets, profile updates and links. A package that cannot count its work cannot be judged, renewed or canceled on evidence.</p>
         </div></div>
         <GradientCards cols={4} items={[
           [MapPin, "Profile and Listings", "Business Profile, categories, photos, listings consistency."],
           [Store, "Service Pages", "Pages buyers search, one clear intent each."],
           [ClipboardList, "Content and Reviews", "Counted pieces, claims checked, review process."],
-          [BadgeCheck, "Reporting Against Enquiries", "Calls and forms beside rankings, monthly."],
+          [BadgeCheck, "Reporting Against Inquiries", "Calls and forms beside rankings, monthly."],
         ]} />
-        <SplitPanel goodTitle="Package done right" good={["Counted deliverables every month", "Accounts in your name, read-only first", "Call and form tracking from month one", "Month-to-month or short start", "Recent reviews you can verify"]} badTitle="Package red flags" bad={["Unlimited keywords, no deliverable counts", "Guaranteed rankings, details apply", "Best list ranking its own company first", "Long lock-in while results stall", "Impressions reports, no enquiries"]} />
+        <SplitPanel goodTitle="Package done right" good={["Counted deliverables every month", "Accounts in your name, read-only first", "Call and form tracking from month one", "Month-to-month or short start", "Recent reviews you can verify"]} badTitle="Package red flags" bad={["Unlimited keywords, no deliverable counts", "Guaranteed rankings, details apply", "Best list ranking its own company first", "Long lock-in while results stall", "Impressions reports, no inquiries"]} />
       </section>
 
       <section className="container section" id="risk">
@@ -193,7 +193,7 @@ function SeoServicesSmallBusiness() {
           <article className="glass hub-check-card"><h3>Read the Guarantee</h3><p>Ask which keywords, which position, which location, what refund and what you must supply. If the answer is details apply, the guarantee is marketing, not protection.</p></article>
           <article className="glass hub-check-card"><h3>Check the List Author</h3><p>Use lists for names and prices, then verify scope, contract and recent reviews yourself. Disclosed self-ranking is honest; hidden self-ranking is a warning.</p></article>
         </div>
-        <FlowSteps title="A safe small business hire" note="Tier first, contract second" steps={[[Compass, "Pick your tier", "Local, metro or store"], [Search, "Shortlist three", "Reviews and referrals"], [ClipboardList, "Count scope", "Written deliverables"], [CalendarClock, "Short start", "Judge shipped work"], [Scale, "Scale or exit", "Accounts already yours"]]} caption="Judge work monthly, enquiries over a quarter. Keep exit short." />
+        <FlowSteps title="A safe small business hire" note="Tier first, contract second" steps={[[Compass, "Pick your tier", "Local, metro or store"], [Search, "Shortlist three", "Reviews and referrals"], [ClipboardList, "Count scope", "Written deliverables"], [CalendarClock, "Short start", "Judge shipped work"], [Scale, "Scale or exit", "Accounts already yours"]]} caption="Judge work monthly, inquiries over a quarter. Keep exit short." />
         <InlineQuestions items={[
           { question: "Can anyone guarantee rankings?", answer: "No. Google says find someone else if they promise number one." },
           { question: "How do I read best SEO company lists?", answer: "Check authorship first. Several lists rank their own company first." },
@@ -204,7 +204,7 @@ function SeoServicesSmallBusiness() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">CHOOSE WELL</span>
           <h2>How to Choose <span>an SEO Provider for a Small Business</span></h2>
-          <p>Ask every candidate the same questions and compare written answers. Local seo services for small business should show recent reviews, counted scope and enquiry reporting before any long commitment.</p>
+          <p>Ask every candidate the same questions and compare written answers. Local seo services for small business should show recent reviews, counted scope and inquiry reporting before any long commitment.</p>
         </div></div>
         <ChecklistPanel title="Questions to ask before you sign" items={["Which tier fits my business model, and why?", "What ships each month, counted how?", "Who edits the website and profile?", "What is the total commitment and notice period?", "Which accounts do I own, and how is access removed?", "What calls and forms appear in the monthly report?", "What does your guarantee actually promise, in writing?", "What do your most recent reviews complain about?"]} />
         <GradientCards cols={3} items={[[Wallet, "Tight Budget", "$299 to $500 starters with counted basics and easy exit."], [MapPin, "One Location", "About $1,000 local average for profile, pages and reviews."], [Store, "Store or Metro", "$2,900 agency plans when content and authority scope grows."]]} />

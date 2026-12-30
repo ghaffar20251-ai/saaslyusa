@@ -2,272 +2,326 @@ export const guides = [
   {
     "href": "/",
     "title": "SaaS",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "SaaS is software you rent over the internet instead of installing and owning it. The provider hosts the application, maintains the servers, ships updates and keeps your data available in a browser or app, usually for a monthly or yearly subscription."
   },
   {
     "href": "/category/seo-services",
     "title": "SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "SEO services help a business earn visibility in Google and AI search. This guide explains types, sourced cost figures, what is included, and what to check before you hire."
   },
   {
     "href": "/seo-ppc-tools",
     "title": "SEO PPC Tools",
-    "category": "SEO Tools"
+    "category": "SEO Tools",
+    "summary": "SEO PPC tools cover keyword research, audits, rank tracking, ad management and reporting. This guide ranks tools by job, compares free and paid options, and shows a budget split you can test."
   },
   {
     "href": "/seo-copywriting-services",
     "title": "SEO Copywriting Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "SEO copywriting services write pages that rank and convert. This guide shows published cost ranges, provider models, what a brief must include, and how to judge quality before you hire."
   },
   {
     "href": "/cheapest-seo-services",
     "title": "Cheapest SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "The cheapest SEO services compared by published price, exact monthly work, contract terms and red flags, with sourced survey costs and a budget helper."
   },
   {
     "href": "/seo-services-near-me",
     "title": "SEO Services Near Me",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "SEO services near you compared by provider type, published per location cost, exact monthly work and red flags, with sourced survey costs and a location cost helper."
   },
   {
     "href": "/local-seo-services-near-me",
     "title": "Local SEO Services Near Me",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Local SEO services near you compared by map pack work, published per location cost, reviews, citations and red flags, with sourced costs and a location cost helper."
   },
   {
     "href": "/tool-discovery-for-ai-agents",
     "title": "Tool Discovery For AI Agents",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Tool discovery for AI agents explained with MCP listing, tool search, registries, permissions, context cost and a free estimator."
   },
   {
     "href": "/ai-automation-services",
     "title": "AI Automation Services",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "AI automation services compared with pilot and retainer costs, platforms, a payback helper and provider questions."
   },
   {
     "href": "/affordable-local-seo-services",
     "title": "Affordable Local SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Affordable local SEO services compared by budget tier, published monthly cost, exact work included, contract terms and red flags, with a budget helper."
   },
   {
     "href": "/top-ai-agentic-tools-twitter-discussions",
     "title": "Top AI Agentic Tools Twitter Discussions",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Top AI agentic tools from Twitter discussions compared by job with prices, X automation rules and an API cost helper."
   },
   {
     "href": "/best-ai-video-generator-tools",
     "title": "Best AI Video Generator Tools",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Best AI video generator tools compared by job with free tiers, credit costs, rights checks and a clip cost helper."
   },
   {
     "href": "/plumber-seo-services",
     "title": "Plumber SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Plumber SEO services compared by published monthly cost, setup fees, contract terms, exact work included and jobs needed to break even."
   },
   {
     "href": "/houston-seo-services",
     "title": "Houston SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Houston SEO services compared by published monthly cost, contract terms, exact work included and customers needed to break even."
   },
   {
     "href": "/white-label-local-seo-services",
     "title": "White Label Local SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "White label local SEO services compared by published per client cost, margin, reports, contract terms and exact work included for agencies."
   },
   {
     "href": "/white-hat-seo-services",
     "title": "White Hat SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Compare white hat SEO services by published monthly cost, techniques included, contract terms, timelines and red flags to avoid."
   },
   {
     "href": "/ai-tools-for-high-fidelity-ui-to-code-conversion",
     "title": "AI Tools For High Fidelity UI To Code Conversion",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "AI tools for high fidelity UI to code conversion compared by lane with free tiers, entry costs, file preparation and a cleanup helper."
   },
   {
     "href": "/national-seo-services",
     "title": "National SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Compare national SEO services by published monthly cost, scope included, contract terms, timelines and national vs local fit."
   },
   {
     "href": "/ai-invoice-generator",
     "title": "AI Invoice Generator",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Compare AI invoice generator tools by free limits, export formats, sending and tracking, with a prompt template and invoice total helper."
   },
   {
     "href": "/local-seo-for-home-services",
     "title": "Local SEO For Home Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Compare local SEO for home services by published monthly cost, Google Business Profile work, reviews, service pages and booked job math."
   },
   {
     "href": "/small-tools-seo",
     "title": "Small Tools SEO",
-    "category": "SEO Tools"
+    "category": "SEO Tools",
+    "summary": "SmallSEOTools free limits, published prices, plagiarism accuracy, safety, best utilities and free alternatives compared."
   },
   {
     "href": "/what-are-free-ai-tools-for-students",
     "title": "What Are Free AI Tools For Students",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Free AI tools for students compared by job and exact free limits: Gemini Notebook, Perplexity, ChatGPT, Quizlet, Otter and Copilot Student."
   },
   {
     "href": "/bottleneck-calculator",
     "title": "Bottleneck Calculator",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Use this bottleneck calculator with real benchmark ceilings to see CPU or GPU limits, good percentage bands and the usage test that confirms it."
   },
   {
     "href": "/ebay-fee-calculator",
     "title": "eBay Fee Calculator",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Use this free eBay fee calculator for US final value fees by category, per order fee, promoted rate, payout and profit before you list."
   },
   {
     "href": "/cpm-calculator",
     "title": "CPM Calculator",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Use this free CPM calculator to solve CPM, total cost or impressions, with CTR, CPC, benchmarks by platform and worked examples."
   },
   {
     "href": "/one-pager-template",
     "title": "One Pager Template",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Use this free one pager template outline and builder for business, sales, startup, project and student pages, with formats and word budget."
   },
   {
     "href": "/affordable-seo-services",
     "title": "Affordable SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Affordable SEO services compared by published monthly price, counted pages and keywords, first year total, contract terms and red flags, with a budget helper."
   },
   {
     "href": "/how-to-calculate-marginal-revenue",
     "title": "How To Calculate Marginal Revenue",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "How to calculate marginal revenue step by step from two periods, a table, a demand function and Excel, with a free calculator and marginal cost check."
   },
   {
     "href": "/international-seo-services",
     "title": "International SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Compare international SEO services by published cost per market, hreflang and structure work, localization depth and reporting."
   },
   {
     "href": "/affordable-seo-services-for-small-business",
     "title": "Affordable SEO Services For Small Business",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Affordable SEO services for small business compared by monthly price, exact work included, break-even customers and contract terms, with a budget helper."
   },
   {
     "href": "/swiss-fadp-vs-eu-gdpr-ai-services-comparison",
     "title": "Swiss FADP Vs EU GDPR AI Services Comparison",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Swiss FADP vs EU GDPR for AI services compared: fines, breach clocks, automated decisions, representatives, transfers and the EU AI Act layer."
   },
   {
     "href": "/is-deferred-revenue-a-liability",
     "title": "Is Deferred Revenue A Liability",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Is deferred revenue a liability? Yes, it is a contract liability until delivery. Journal entries, current vs noncurrent split and a free helper."
   },
   {
     "href": "/automotive-seo-services",
     "title": "Automotive SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Automotive SEO services compared by company, cost per rooftop, work included and extra sales needed, for dealerships, repair shops and parts sellers."
   },
   {
     "href": "/seo-consultant-services",
     "title": "SEO Consultant Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "SEO consultant services compared by company, hourly and retainer cost, what is included and who ships the work, before you sign."
   },
   {
     "href": "/is-unearned-revenue-a-liability",
     "title": "Is Unearned Revenue A Liability",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Is unearned revenue a liability? Yes, until delivery. Account type, debit or credit, journal entries, vs deferred and accrued, and a free helper."
   },
   {
     "href": "/healthcare-software-development-services",
     "title": "Healthcare Software Development Services",
-    "category": "Software Development Services"
+    "category": "Software Development Services",
+    "summary": "Healthcare software development services compared by company, hourly rate, HIPAA and FDA checks, build cost and questions to ask before you hire."
   },
   {
     "href": "/services-seo",
     "title": "Services SEO",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Services SEO explained: types of SEO services, what is included, sourced monthly cost, DIY versus agency and vetting questions before you hire."
   },
   {
     "href": "/ai-chatbot-development-services",
     "title": "AI Chatbot Development Services",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "AI chatbot development services compared by company, build cost, platform vs custom route, data rules, hallucination checks and hiring questions."
   },
   {
     "href": "/ai-integration-services",
     "title": "AI Integration Services",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "AI integration services compared by company, single vs multi system cost, data and permission checks, evaluation gates and hiring questions."
   },
   {
     "href": "/medical-seo-services",
     "title": "Medical SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Medical SEO services compared by company and published cost, with HIPAA tracking, medical review, review and ownership checks before you hire."
   },
   {
     "href": "/amazon-seo-services",
     "title": "Amazon SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Amazon SEO services compared by company, per ASIN cost and monthly plans, with indexing, conversion and ownership checks before you hire."
   },
   {
     "href": "/website-design-and-seo-services",
     "title": "Website Design And SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even math before you hire."
   },
   {
     "href": "/freelance-seo-services",
     "title": "Freelance SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Freelance SEO services compared by hourly rates, retainers, marketplace fees and vetting checks, with break even math before you hire."
   },
   {
     "href": "/monthly-seo-services",
     "title": "Monthly SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Monthly SEO services compared by published price, counted scope, contract length and cancellation terms, with commitment math before you sign."
   },
   {
     "href": "/ai-tools-for-hr",
     "title": "AI Tools For HR",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "AI tools for HR compared by job: assistants, recruiting platforms and service agents, with published prices, privacy and bias checks."
   },
   {
     "href": "/is-deferred-revenue-a-current-liability",
     "title": "Is Deferred Revenue A Current Liability",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Is deferred revenue a current liability? Usually yes. The 12 month test, current vs noncurrent split, reclassification and a free helper."
   },
   {
     "href": "/youtube-seo-services",
     "title": "YouTube SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment math before you sign."
   },
   {
     "href": "/seo-services-small-business",
     "title": "SEO Services Small Business",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Seo services small business by budget tier: $99 campaigns, $299 starters, $1,000 local averages and $2,900 agency plans compared."
   },
   {
     "href": "/denver-seo-services",
     "title": "Denver SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Denver seo services compared: $500 budget plans, $1,500 entry tiers, $2,000 BSM and $2,499 Epidemic, with contract totals counted."
   },
   {
     "href": "/guaranteed-seo-services",
     "title": "Guaranteed SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Guaranteed seo services compared: SearchBerg $199 refund window, EUR 750 test push, Qtonix 30-day terms and what Google says."
   },
   {
     "href": "/best-ai-photo-restoration-tools",
     "title": "Best AI Photo Restoration Tools",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "Best AI photo restoration tools compared by job with free tiers, per photo costs, scan workflow and a credit helper."
   },
   {
     "href": "/ai-video-creation-tools",
     "title": "AI Video Creation Tools",
-    "category": "AI Tools and Services"
+    "category": "AI Tools and Services",
+    "summary": "AI video creation tools compared by lane with free tiers, credit costs per finished minute and a credit helper."
   },
   {
     "href": "/marketing-and-seo-services",
     "title": "Marketing And SEO Services",
-    "category": "SEO Services"
+    "category": "SEO Services",
+    "summary": "Marketing and SEO services compared: bundle vs specialist, agency prices, fee vs ad spend math and ownership checks."
   },
   {
     "href": "/marginal-revenue-formula",
     "title": "Marginal Revenue Formula",
-    "category": "Calculators, Templates and Metrics"
+    "category": "Calculators, Templates and Metrics",
+    "summary": "Marginal revenue is the change in total revenue divided by the change in quantity sold. This guide shows the formula, worked examples, a calculator, and how marginal revenue compares with marginal cost."
   }
 ] as const;
 
@@ -679,7 +733,7 @@ export const guideSources: Record<string,{name:string;url:string}[]> = {
   "/ebay-fee-calculator": [
     {
       "name": "eBay seller fees",
-      "url": "https://www.ebay.com/help/selling/fees-credits-invoices/fees-for-optional-listing-upgrades?id=4822"
+      "url": "https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees"
     },
     {
       "name": "IRS Form 1099-K",

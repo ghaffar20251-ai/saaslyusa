@@ -21,7 +21,7 @@ const faqs = [
   { question: "If I sell something on eBay for $150, how much will I get in fees?", answer: "Most categories: 13.6 percent of $150 is $20.40, plus $0.40 per order, so $20.80 in fees and $129.20 kept before costs. Athletic shoes at $150 or more are the famous exception: 8 percent with no per order fee, which is $12.00 on $150." },
   { question: "What is the downside of selling on eBay?", answer: "The fee is charged on the total the buyer pays, including shipping you charge and sales tax, so the real bite on your item price is higher than the headline percentage. Add Promoted Listings pressure, returns, shipping cost rises and low price items where the fixed per order fee eats margin." },
   { question: "Why are sellers leaving eBay?", answer: "Seller communities most often cite the stacked cost: final value fee on shipping and tax, ad rates that feel required for visibility, postage rises and difficult buyers. Others stay because buyer demand for niche and used goods is still hard to replace. Both can be true in different categories." },
-  { question: "How much are eBay fees on $1200?", answer: "Most categories without a Store: 13.6 percent of $1,200 is $163.20, plus $0.40 per order, so $163.60 in fees and $1,036.40 kept before your costs. A Basic Store or above usually pays a lower percentage in most categories, which is worth modelling at volume." },
+  { question: "How much are eBay fees on $1200?", answer: "Most categories without a Store: 13.6 percent of $1,200 is $163.20, plus $0.40 per order, so $163.60 in fees and $1,036.40 kept before your costs. A Basic Store or above usually pays a lower percentage in most categories, which is worth modeling at volume." },
   { question: "Are eBay fees going up in 2027?", answer: "eBay changes fees from time to time and announces updates in Seller Center. The rates on this page were checked against eBay official seller fee pages on 30 December 2026. Before listing high value items, confirm the current category rate on eBay, because your transaction history is always the final word." },
   { question: "Why is eBay selling fee so high?", answer: "The percentage bundles marketplace access, buyer traffic, payment processing through managed payments and buyer protection. There is no separate PayPal fee on eBay sales anymore: eBay states you pay one final value fee and do not worry about third party payment processing fees. Whether the bundle is worth it depends on sell through in your category." },
   { question: "How much does eBay take from a $10,000 sale?", answer: "In most categories without a Store, the tier helps: 13.6 percent on the first $7,500 is $1,020.00, then 2.35 percent on the $2,500 above is $58.75, plus $0.40 per order. Total fees $1,079.15, keeping $8,920.85 before costs. The effective rate falls to about 10.8 percent." },
@@ -225,7 +225,7 @@ function EbayFeeCalculator() {
 
       <section className="container section" id="formula">
         <div className="hub-section-head"><div>
-          <span className="section-eyebrow">THE MATHS, IN THE OPEN</span>
+          <span className="section-eyebrow">THE MATH, IN THE OPEN</span>
           <h2>eBay Fee Calculator <span>Formula</span></h2>
           <p>
             Total eBay fee equals category rate times total amount
@@ -331,7 +331,7 @@ function EbayFeeCalculator() {
 
       <section className="container section hv-light hv-light-cream" id="store">
         <div className="hub-section-head"><div>
-          <span className="section-eyebrow">SUBSCRIPTION MATHS</span>
+          <span className="section-eyebrow">SUBSCRIPTION MATH</span>
           <h2>eBay Store Fees vs <span>No Store</span></h2>
           <p>
             A Store subscription lowers final value fees in most
@@ -450,7 +450,7 @@ function EbayFeeCalculator() {
           <p>More guides built the same way: formula shown, sources named, watch outs printed.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/bottleneck-calculator" className="glass hub-related-card"><Gauge size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent ceiling maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/bottleneck-calculator" className="glass hub-related-card"><Gauge size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent ceiling math.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/amazon-seo-services" className="glass hub-related-card"><Calculator size={24} /><h3>Amazon SEO Services</h3><p>Amazon listing SEO compared by per ASIN cost, monthly plans and ownership checks.</p><span className="text-link">Compare Amazon plans <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><ClipboardList size={24} /><h3>AI Invoice Generator</h3><p>Free tools compared with an invoice total helper.</p><span className="text-link">Compare tools <ArrowRight size={15} /></span></Link>
           <Link to="/small-tools-seo" className="glass hub-related-card"><Scale size={24} /><h3>Small Tools SEO</h3><p>Lightweight SEO tools compared by job and free limits.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>

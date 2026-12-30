@@ -56,7 +56,7 @@ BT /F2 14 Tf 48 74 Td (Worked examples) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4424 >>
@@ -111,7 +111,7 @@ BT /F1 10.5 Tf 48 66 Td (quantity produced. Example: total cost rises from $30,0
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4575 >>
@@ -167,27 +167,43 @@ BT /F1 10.5 Tf 48 65 Td (marginal revenue slopes downward and sits below the dem
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 266 >>
+<< /Length 1010 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (intercept with twice the slope for straight line demand. It crosses zero where total revenue) Tj ET
 BT /F1 10.5 Tf 48 755 Td (is at its maximum. In perfect competition it is flat at the market price.) Tj ET
 BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F2 14 Tf 48 725 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 703 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 688 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 673 Td () Tj ET
+BT /F1 10.5 Tf 48 658 Td (1. Investopedia) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 643 Td (https://www.investopedia.com/terms/m/marginal-revenue-mr.asp) Tj ET 0 0 0.75 RG 0.6 w 48 641 m 384 641 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F1 10.5 Tf 48 613 Td (2. CORE Econ) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 598 Td (https://books.core-econ.org/the-economy-south-asia/book/text/leibniz-07-06-01.html) Tj ET 0 0 0.75 RG 0.6 w 48 596 m 507 596 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 583 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 640 384 654] /Border [0 0 0] /A << /S /URI /URI (https://www.investopedia.com/terms/m/marginal-revenue-mr.asp) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 595 507 609] /Border [0 0 0] /A << /S /URI /URI (https://books.core-econ.org/the-economy-south-asia/book/text/leibniz-07-06-01.html) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+13 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 12 0 R] /Count 4 >>
+endobj
+14 0 obj
+<< /Type /Catalog /Pages 13 0 R >>
 endobj
 xref
-0 13
+0 15
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -198,11 +214,13 @@ xref
 0000008246 00000 n 
 0000012873 00000 n 
 0000013006 00000 n 
-0000013323 00000 n 
-0000013457 00000 n 
-0000013534 00000 n 
+0000014068 00000 n 
+0000014242 00000 n 
+0000014438 00000 n 
+0000014596 00000 n 
+0000014673 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 15 /Root 14 0 R >>
 startxref
-13585
+14724
 %%EOF

@@ -88,7 +88,7 @@ function InvoiceHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Invoice Total Helper</h3>
-      <p>Enter quantity or hours, your rate, any discount percent and the sales tax rate that actually applies to this client. The helper shows each line so you can check an AI draft against your own maths.</p>
+      <p>Enter quantity or hours, your rate, any discount percent and the sales tax rate that actually applies to this client. The helper shows each line so you can check an AI draft against your own math.</p>
       <label>Quantity or hours
         <input type="number" min={0} max={100000} step="0.25" value={hours}
           onChange={(e) => setHours(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
@@ -264,7 +264,7 @@ function AiInvoiceGenerator() {
           steps={[
             [MessageSquareText, "Describe the job", "Client, work, quantity, rate, currency, due date"],
             [Sparkles, "Draft with AI", "Prompt, pasted email, voice note or photo of notes"],
-            [Calculator, "Check the maths", "Recompute subtotal, discount, tax and total yourself"],
+            [Calculator, "Check the math", "Recompute subtotal, discount, tax and total yourself"],
             [ClipboardList, "Check the fields", "Number, dates, legal names, terms, how to pay"],
             [ReceiptText, "Send and record", "PDF out, copy kept, due date in your tracker"],
           ]}
@@ -347,7 +347,7 @@ function AiInvoiceGenerator() {
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Annual maths and source disagreement, shown with limits</caption>
+            <caption className="hub-table-caption">Annual math and source disagreement, shown with limits</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it buys</th><th>Limit</th></tr></thead>
             <tbody>
               <tr><td>Venngage Premium</td><td>$10 a month yearly, $120 a year</td><td>Unlimited designs, PNG export</td><td>PDF export sits on Business tier</td></tr>
@@ -370,7 +370,7 @@ function AiInvoiceGenerator() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">FREE WORKING HELPER</span>
           <h2>Invoice <span>Total Helper</span></h2>
-          <p>Check any AI draft against your own maths before it leaves your outbox.</p>
+          <p>Check any AI draft against your own math before it leaves your outbox.</p>
         </div></div>
         <InvoiceHelper />
       </section>
@@ -382,9 +382,9 @@ function AiInvoiceGenerator() {
           <p>More tool comparisons built the same way: free limits first, watch outs named.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/ai-automation-services" className="glass hub-related-card"><Sparkles size={24} /><h3>AI Automation Services</h3><p>Workflow automation compared by published cost, scope and payback maths.</p><span className="text-link">Compare automation <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-automation-services" className="glass hub-related-card"><Sparkles size={24} /><h3>AI Automation Services</h3><p>Workflow automation compared by published cost, scope and payback math.</p><span className="text-link">Compare automation <ArrowRight size={15} /></span></Link>
           <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Scale size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find tools without blowing the context window, with a cost estimator.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/best-ai-video-generator-tools" className="glass hub-related-card"><FileText size={24} /><h3>Best AI Video Generator Tools</h3><p>Video generators compared by job, credit maths and published plan prices.</p><span className="text-link">Compare video tools <ArrowRight size={15} /></span></Link>
+          <Link to="/best-ai-video-generator-tools" className="glass hub-related-card"><FileText size={24} /><h3>Best AI Video Generator Tools</h3><p>Video generators compared by job, credit math and published plan prices.</p><span className="text-link">Compare video tools <ArrowRight size={15} /></span></Link>
           <Link to="/one-pager-template" className="glass hub-related-card"><Calculator size={24} /><h3>One Pager Template</h3><p>Free outline and builder for business, sales, startup and project one pagers.</p><span className="text-link">Use the template <ArrowRight size={15} /></span></Link>
         </div>
       </section>

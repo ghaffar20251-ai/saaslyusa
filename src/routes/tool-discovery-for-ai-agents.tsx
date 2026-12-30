@@ -16,11 +16,11 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: tool discovery for ai agents. Independent guide.
 // Figures come from named official or vendor pages checked 30 Dec 2026,
-// never from a search summary. Vendor benchmarks are labelled as such.
+// never from a search summary. Vendor benchmarks are labeled as such.
 const faqs = [
   { question: "How to discover AI agent tools?", answer: "Register every tool with a clear name, description, input schema, owner and permission scope, then let the agent search that registry at runtime and load only the few schemas that match the task. Keep a small core set always loaded, authorize before anything surfaces, validate inputs and outputs, and log the full chain from discovery to execution." },
   { question: "What tools to use for AI agents?", answer: "Use tools that match the job: a model with tool calling, an MCP client or agent framework, a registry or tool search layer once the catalog grows, sandboxed execution for code and file actions, and observability for every call. Start with the smallest set that completes real tasks, then add discovery when definitions start crowding the context window." },
-  { question: "Who has the best AI agent discovery capabilities?", answer: "There is no single verified winner. Anthropic publishes a Tool Search Tool with measured token savings on its own evaluations, MCP standardises listing and calling tools across servers, and vendors such as StackOne sell semantic tool search across enterprise apps. Judge any claim on your own catalog: selection accuracy, tokens loaded, latency and permission control." },
+  { question: "Who has the best AI agent discovery capabilities?", answer: "There is no single verified winner. Anthropic publishes a Tool Search Tool with measured token savings on its own evaluations, MCP standardizes listing and calling tools across servers, and vendors such as StackOne sell semantic tool search across enterprise apps. Judge any claim on your own catalog: selection accuracy, tokens loaded, latency and permission control." },
   { question: "What are the 5 components of an AI agent?", answer: "A practical split is model, memory, planning, tools and guardrails. Tool discovery sits inside the tools component: it decides which capabilities the model can see for the current task, while execution, permissions and logging decide whether a discovered tool may actually run." },
   { question: "What are the 7 types of AI agents?", answer: "Common labels include simple reflex, model based, goal based, utility based, learning, multi agent and autonomous workflow agents. The label matters less than the tool surface: the more tools an agent can reach, the more it needs discovery, authorization and audit trails instead of one giant static list." },
   { question: "Can ChatGPT do AI agents?", answer: "ChatGPT and similar assistants can plan steps and call connected tools inside their product limits. Building your own agent gives you control over the tool catalog, discovery method, permissions, data residency and logs. For a business workflow with many internal tools, that control is usually the deciding factor." },
@@ -189,7 +189,7 @@ function ToolDiscoveryForAiAgents() {
         </div></div>
         <VividCarousel
           title="Tool discovery patterns on this page"
-          caption="Patterns compared by fit and trade-off. Vendor benchmark claims are labelled vendor reported and need testing on your own catalog."
+          caption="Patterns compared by fit and trade-off. Vendor benchmark claims are labeled vendor reported and need testing on your own catalog."
           items={[
             { name: "Static Curated List", tag: "Small, narrow agents", text: "Hardcode a fixed tool set per agent. Simplest to audit, but every addition costs context and manual upkeep." },
             { name: "MCP Protocol Listing", tag: "tools/list at runtime", text: "Query connected MCP servers for their tools and refresh on list changed notifications. Still loads everything listed unless you filter." },
@@ -223,7 +223,7 @@ function ToolDiscoveryForAiAgents() {
           <span className="section-eyebrow">THE PROTOCOL LAYER</span>
           <h2>MCP Tool Discovery <span>for AI Agents</span></h2>
           <p>
-            The Model Context Protocol standardises how a client lists and
+            The Model Context Protocol standardizes how a client lists and
             calls tools on a server: tools/list returns names, descriptions
             and input schemas, tools/call executes, and a list changed
             notification tells the client to refresh. Listing is discovery
@@ -324,7 +324,7 @@ function ToolDiscoveryForAiAgents() {
           <h2>How to Choose <span>Tool Discovery for AI Agents</span></h2>
           <p>
             Test every approach on the same real tasks: selection accuracy,
-            tokens loaded, added latency, permission behaviour and audit
+            tokens loaded, added latency, permission behavior and audit
             quality. A pattern that wins a vendor benchmark can still fail
             on your descriptions, your permissions and your failure cases.
           </p>
@@ -350,12 +350,12 @@ function ToolDiscoveryForAiAgents() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>AI Tools Guides</span></h2>
-          <p>Start with the home guide, then compare SEO and PPC tooling and the services hub.</p>
+          <p>Start with the home guide, then compare agentic tools and SEO and PPC tooling.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/" className="glass hub-related-card"><Bot size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how SaaS products are built and sold.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/seo-ppc-tools" className="glass hub-related-card"><Search size={24} /><h3>SEO PPC Tools</h3><p>Platforms compared by job with a budget split calculator and competitor workflow.</p><span className="text-link">Compare tools <ArrowRight size={15} /></span></Link>
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/top-ai-agentic-tools-twitter-discussions" className="glass hub-related-card"><Scale size={24} /><h3>Top AI Agentic Tools</h3><p>Agentic builders, schedulers and publishing tools compared with X automation rules and credit costs.</p><span className="text-link">Compare agentic tools <ArrowRight size={15} /></span></Link>
           <Link to="/marginal-revenue-formula" className="glass hub-related-card"><FileText size={24} /><h3>Marginal Revenue Formula</h3><p>Formula, worked examples, calculator and the MR equals MC decision rule.</p><span className="text-link">Read the formula <ArrowRight size={15} /></span></Link>
         </div>
       </section>

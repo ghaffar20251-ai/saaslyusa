@@ -90,7 +90,7 @@ const faqs = [
   {
     question: "Are SEO services worth it for a small business?",
     answer:
-      "They can be, if customers already search for what you offer and one new sale has real value. Start with the service closest to revenue, such as local search for a service area business, track calls and enquiries, and increase the budget only when the numbers make sense.",
+      "They can be, if customers already search for what you offer and one new sale has real value. Start with the service closest to revenue, such as local search for a service area business, track calls and inquiries, and increase the budget only when the numbers make sense.",
   },
   {
     question: "Should I search for SEO services near me?",
@@ -130,7 +130,7 @@ const faqs = [
   {
     question: "What are the top 5 SEO tools?",
     answer:
-      "Five widely used SEO tools are Semrush, Ahrefs, Screaming Frog SEO Spider, Surfer and SE Ranking. Semrush and Ahrefs cover keyword, competitor and backlink research, Screaming Frog crawls a site for technical problems, Surfer helps optimise page content, and SE Ranking covers rank tracking and audits. Google Search Console and Google Analytics 4 remain the free essentials underneath all of them.",
+      "Five widely used SEO tools are Semrush, Ahrefs, Screaming Frog SEO Spider, Surfer and SE Ranking. Semrush and Ahrefs cover keyword, competitor and backlink research, Screaming Frog crawls a site for technical problems, Surfer helps optimize page content, and SE Ranking covers rank tracking and audits. Google Search Console and Google Analytics 4 remain the free essentials underneath all of them.",
   },
 ];
 
@@ -242,7 +242,7 @@ function SeoServicesHub() {
           </div>
           <div>
             <PenLine size={22} />
-            <strong>Traffic arrives but enquiries do not</strong>
+            <strong>Traffic arrives but inquiries do not</strong>
             <span>Start with on page and SEO copywriting services.</span>
           </div>
           <div>
@@ -256,7 +256,7 @@ function SeoServicesHub() {
           caption="Each type solves a different problem. Open the section that matches yours, then compare providers on named deliverables."
           items={[
             { name: "Local SEO Services", tag: "Nearby customers", text: "Google Business Profile, listings, service pages and reviews for the local 3-pack.", href: "#local" },
-            { name: "Small Business SEO Services", tag: "Limited budget", text: "Focused work on your most valuable services, with itemised monthly tasks.", href: "#small-business" },
+            { name: "Small Business SEO Services", tag: "Limited budget", text: "Focused work on your most valuable services, with itemized monthly tasks.", href: "#small-business" },
             { name: "SEO Copywriting Services", tag: "Pages that sell", text: "Service and landing pages matched to buyer searches and real customer questions.", href: "/seo-copywriting-services" },
             { name: "Technical SEO Services", tag: "Hidden barriers", text: "Indexing, redirects, speed, sitemaps and schema fixes ranked by impact.", href: "#technical" },
             { name: "Off Page and Link Building", tag: "Earned authority", text: "Digital PR and relevant earned links, judged by quality and never by count.", href: "#off-page" },
@@ -287,7 +287,7 @@ function SeoServicesHub() {
           src="/pages/seo-services.webp"
           alt="SEO services explained by type, cost and how to choose a provider"
           title="Match the service to the problem first"
-          text="Nearby customers, missing pages, weak enquiries or no diagnosis yet. Each problem points to a different type of SEO service, and choosing the type first stops you buying work you do not need."
+          text="Nearby customers, missing pages, weak inquiries or no diagnosis yet. Each problem points to a different type of SEO service, and choosing the type first stops you buying work you do not need."
           chips={["Local and near me", "Technical and audit", "Content and copywriting", "AI search visibility"]}
         />
         <div className="three-grid hub-card-grid">
@@ -356,7 +356,7 @@ function SeoServicesHub() {
               With a limited budget, chasing every keyword is a mistake. Choose
               your most valuable services, fix those pages, strengthen your local
               presence and grow from there. The common complaint from owners is
-              paying monthly and never seeing itemised work, so insist on seeing
+              paying monthly and never seeing itemized work, so insist on seeing
               it from month one.
             </p>
           </div>
@@ -398,7 +398,7 @@ function SeoServicesHub() {
             {
               question: "How do I know if a monthly retainer is doing anything?",
               answer:
-                "You should receive a list of completed tasks, the pages changed and why, and Search Console numbers for your key pages, tied to calls or enquiries where you track them. If a report cannot itemise the work, treat that as the answer.",
+                "You should receive a list of completed tasks, the pages changed and why, and Search Console numbers for your key pages, tied to calls or inquiries where you track them. If a report cannot itemize the work, treat that as the answer.",
             },
             {
               question: "What should I check myself before hiring anyone?",
@@ -488,7 +488,7 @@ function SeoServicesHub() {
               a clear list. A useful audit is never a raw tool export with no
               explanation.
             </p>
-            <p className="hub-ask"><strong>Ask for:</strong> prioritised fixes and who implements them.</p>
+            <p className="hub-ask"><strong>Ask for:</strong> prioritized fixes and who implements them.</p>
           </article>
           <article className="glass hub-type-card">
             <span className="category-icon tone-amber"><ShoppingBag size={26} strokeWidth={1.6} /></span>
@@ -537,7 +537,7 @@ function SeoServicesHub() {
             <h3>Link Building Services</h3>
             <p>
               Earned links from sites your customers actually read: local
-              organisations, trade publications, suppliers and useful resources
+              organizations, trade publications, suppliers and useful resources
               you publish. A link should make sense to a human reader first.
             </p>
             <p className="hub-ask"><strong>Ask for:</strong> the live links earned each month and the pages they support.</p>
@@ -652,7 +652,7 @@ function SeoServicesHub() {
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Monthly retainer</th><td>$1,000 to $5,000 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Itemised monthly deliverables and notice period</td></tr>
+              <tr><th scope="row">Monthly retainer</th><td>$1,000 to $5,000 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Itemized monthly deliverables and notice period</td></tr>
               <tr><th scope="row">Small business SEO</th><td>$1,500 to $3,500 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Exactly which tasks happen each month</td></tr>
               <tr><th scope="row">Hourly SEO</th><td>$75 to $200 per hour</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Estimate or cap agreed in writing first</td></tr>
               <tr><th scope="row">Project SEO</th><td>$500 to $5,000 per project</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Fixed scope, milestones and redirect plan</td></tr>
@@ -764,7 +764,7 @@ function SeoServicesHub() {
             ["Semrush", "Keyword research, competitor analysis and rank tracking in one platform. Plans from about $117 per month, check the vendor for current pricing."],
             ["Ahrefs", "Backlink analysis, competitor research and content gap finding. Plans from about $29 per month, check the vendor for current pricing."],
             ["Screaming Frog", "Technical crawls that find broken links, redirect chains and indexing problems. Free up to 500 URLs, paid from $279 per year, check the vendor for current pricing."],
-            ["Surfer", "Content optimisation that compares your page against pages already ranking for the same search."],
+            ["Surfer", "Content optimization that compares your page against pages already ranking for the same search."],
             ["SE Ranking", "Rank tracking, website audits and competitor checks, often used by smaller agencies and freelancers."],
             ["Search Console and GA4", "Google Search Console shows clicks, impressions and indexing. Google Analytics 4 shows what visitors do next. Both are free and should sit in your account."],
           ].map(([name, text]) => (
@@ -892,14 +892,14 @@ function SeoServicesHub() {
             <tbody>
               {[
                 ["Local SEO services", "One city or service area", "Google Business Profile, listings, service pages, reviews", "Monthly profile and listing change list", "Paid reviews or paid local ranking claims"],
-                ["Small business SEO services", "Limited budget, clear goals", "Key service pages, local presence, content, reporting", "Itemised monthly task list", "Vague reports with rankings only"],
-                ["SEO copywriting services", "Traffic without enquiries", "Service and landing pages matched to buyer searches", "Pages delivered with target searches named", "Generic text with no customer questions"],
-                ["Technical SEO services", "Slow, missing or redesigned pages", "Crawl, indexing, redirects, speed and structure fixes", "Prioritised fix list with owners", "Raw tool exports with no priorities"],
+                ["Small business SEO services", "Limited budget, clear goals", "Key service pages, local presence, content, reporting", "Itemized monthly task list", "Vague reports with rankings only"],
+                ["SEO copywriting services", "Traffic without inquiries", "Service and landing pages matched to buyer searches", "Pages delivered with target searches named", "Generic text with no customer questions"],
+                ["Technical SEO services", "Slow, missing or redesigned pages", "Crawl, indexing, redirects, speed and structure fixes", "Prioritized fix list with owners", "Raw tool exports with no priorities"],
                 ["Ecommerce SEO services", "Online stores", "Category pages, product copy, duplicate control", "Category plan and redirect map", "Thousands of thin filter pages"],
                 ["Enterprise SEO services", "Many pages, teams or markets", "Templates, testing, automation, market reporting", "Change logs and rollback plan", "Releases with no testing"],
                 ["Off page and link building services", "Good pages that nobody cites", "Digital PR, earned links, link audit and outreach", "Live links earned, with the pages they point to", "Links sold by count or private blog networks"],
                 ["AI SEO and GEO services", "Buyers who ask AI tools first", "Entity clarity, citable pages, reviews and AI visibility checks", "AI citation and referral reporting by platform", "Guaranteed ChatGPT or AI Overview placement"],
-                ["SEO audit services", "You do not know what is wrong", "Technical, content and local checks ranked by impact", "Prioritised fix list with owners and effort", "Raw tool exports with no explanation"],
+                ["SEO audit services", "You do not know what is wrong", "Technical, content and local checks ranked by impact", "Prioritized fix list with owners and effort", "Raw tool exports with no explanation"],
               ].map((row) => (
                 <tr key={row[0]}>
                   <th scope="row">{row[0]}</th>

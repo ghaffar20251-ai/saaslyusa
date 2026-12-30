@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (Source | Figure | What it means) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 3822 >>
@@ -110,7 +110,7 @@ BT /F1 10.5 Tf 48 74 Td (answers directly.) Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4435 >>
@@ -166,32 +166,54 @@ BT /F1 10.5 Tf 48 65 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 763 >>
+<< /Length 1667 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (What should a freelance SEO proposal show? Counted scope, hours or deliverables, rate and) Tj ET
 BT /F1 10.5 Tf 48 755 Td (platform fees, reporting with Search Console data, account ownership, minimum term,) Tj ET
 BT /F1 10.5 Tf 48 740 Td (cancellation and handover. All in writing before you fund the first milestone.) Tj ET
 BT /F1 10.5 Tf 48 725 Td () Tj ET
 BT /F1 10.5 Tf 48 710 Td (Are freelance SEO services worth it? Worth it when customer profit covers the retainer with) Tj ET
-BT /F1 10.5 Tf 48 695 Td (room to spare and the scope targets searches that bring enquiries. Run the break even helper) Tj ET
+BT /F1 10.5 Tf 48 695 Td (room to spare and the scope targets searches that bring inquiries. Run the break even helper) Tj ET
 BT /F1 10.5 Tf 48 680 Td (below with your own numbers before you sign a monthly plan.) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F2 14 Tf 48 650 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 628 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 613 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 598 Td () Tj ET
+BT /F1 10.5 Tf 48 583 Td (1. Upwork) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 568 Td (https://www.upwork.com/hire/seo-experts/) Tj ET 0 0 0.75 RG 0.6 w 48 566 m 272 566 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 553 Td () Tj ET
+BT /F1 10.5 Tf 48 538 Td (2. Fiverr) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 523 Td (https://pro.fiverr.com/cat/marketing-and-sales/seo-expert) Tj ET 0 0 0.75 RG 0.6 w 48 521 m 367 521 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 508 Td () Tj ET
+BT /F1 10.5 Tf 48 493 Td (3. Ahrefs survey) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 478 Td (https://ahrefs.com/blog/seo-pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 476 m 250 476 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 463 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 565 272 579] /Border [0 0 0] /A << /S /URI /URI (https://www.upwork.com/hire/seo-experts/) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 520 367 534] /Border [0 0 0] /A << /S /URI /URI (https://pro.fiverr.com/cat/marketing-and-sales/seo-expert) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 475 250 489] /Border [0 0 0] /A << /S /URI /URI (https://ahrefs.com/blog/seo-pricing/) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 13
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -202,11 +224,14 @@ xref
 0000007951 00000 n 
 0000012438 00000 n 
 0000012571 00000 n 
-0000013385 00000 n 
-0000013519 00000 n 
-0000013596 00000 n 
+0000014290 00000 n 
+0000014444 00000 n 
+0000014615 00000 n 
+0000014765 00000 n 
+0000014930 00000 n 
+0000015007 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-13647
+15058
 %%EOF

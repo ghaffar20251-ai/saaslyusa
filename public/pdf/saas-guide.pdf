@@ -50,13 +50,13 @@ BT /F1 10.5 Tf 48 164 Td (IaaS | Raw computing and storage | Physical hardware a
 BT /F1 10.5 Tf 48 149 Td (software, security setup | Amazon EC2, Azure Virtual Machines) Tj ET
 BT /F1 10.5 Tf 48 134 Td () Tj ET
 BT /F1 10.5 Tf 48 119 Td (On-premise | Software installed on your own servers | Almost nothing after the sale |) Tj ET
-BT /F1 10.5 Tf 48 104 Td (Hardware, licences, patches, backups, security | Installed accounting or office suites) Tj ET
+BT /F1 10.5 Tf 48 104 Td (Hardware, licenses, patches, backups, security | Installed accounting or office suites) Tj ET
 BT /F1 10.5 Tf 48 89 Td () Tj ET
 BT /F1 10.5 Tf 48 74 Td (Job | Products to compare | First check) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4145 >>
@@ -111,7 +111,7 @@ BT /F1 10.5 Tf 48 66 Td (leads customer relationship management software. Judge 
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4597 >>
@@ -167,25 +167,41 @@ BT /F1 10.5 Tf 48 65 Td (disclosed on the page. We do not accept guest posts, sp
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 33 >>
+<< /Length 729 >>
 stream
 BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F2 14 Tf 48 755 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 733 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 718 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 703 Td () Tj ET
+BT /F1 10.5 Tf 48 688 Td (1. WebFX) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 673 Td (https://www.webfx.com/seo/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 671 m 238 671 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 658 Td () Tj ET
+BT /F1 10.5 Tf 48 643 Td (2. Ahrefs global survey of 439 SEO providers) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 628 Td (https://ahrefs.com/blog/seo-pricing) Tj ET 0 0 0.75 RG 0.6 w 48 626 m 244 626 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 613 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 670 238 684] /Border [0 0 0] /A << /S /URI /URI (https://www.webfx.com/seo/pricing/) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 625 244 639] /Border [0 0 0] /A << /S /URI /URI (https://ahrefs.com/blog/seo-pricing) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+13 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 12 0 R] /Count 4 >>
+endobj
+14 0 obj
+<< /Type /Catalog /Pages 13 0 R >>
 endobj
 xref
-0 13
+0 15
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -196,11 +212,13 @@ xref
 0000008140 00000 n 
 0000012789 00000 n 
 0000012922 00000 n 
-0000013005 00000 n 
-0000013139 00000 n 
-0000013216 00000 n 
+0000013702 00000 n 
+0000013850 00000 n 
+0000013999 00000 n 
+0000014157 00000 n 
+0000014234 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 15 /Root 14 0 R >>
 startxref
-13267
+14285
 %%EOF

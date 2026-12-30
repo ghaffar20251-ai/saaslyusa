@@ -52,3 +52,76 @@ describe("SaaSly mascot matching (re-audit S1)", () => {
     expect(answerQuestion("best pizza delivery", faqs, pageEntries())).toBeNull();
   });
 });
+
+// Re-audit 2 chatbot leaks: each question below returned a wrong answer on
+// the live site before the fix.
+describe("SaaSly mascot matching (re-audit 2)", () => {
+  it("refuses bitcoin price instead of returning the page's own prices", () => {
+    expect(answerQuestion("bitcoin price", faqs, pageEntries())).toBeNull();
+    expect(answerQuestion("bitcoin cost", faqs, pageEntries())).toBeNull();
+  });
+  it("refuses who is the president (who is a stop word)", () => {
+    const entries = [{
+      kind: "section" as const,
+      title: "Who plumber SEO suits",
+      text: "Owners who want the map pack and steady calls should weigh a monthly plan.",
+      answer: "Owners who want the map pack and steady calls should weigh a monthly plan.",
+    }];
+    expect(answerQuestion("who is the president", [], entries)).toBeNull();
+  });
+  it("still answers a named row asked with who", () => {
+    expect(answerQuestion("who is Footbridge", faqs, pageEntries())).toContain("$249 a month, $0 setup, no contract");
+  });
+  it("refuses capital of France instead of returning working capital", () => {
+    const entries = [{
+      kind: "section" as const,
+      title: "Working capital and cash flow",
+      text: "Working capital covers the gap between paying a bill and collecting from a customer.",
+      answer: "Working capital covers the gap between paying a bill and collecting from a customer.",
+    }];
+    expect(answerQuestion("What is the capital of France", [], entries)).toBeNull();
+  });
+  it("leaves helper result tables out of the page entries", () => {
+    document.body.innerHTML = `
+      <main>
+        <div class="glass copy-widget">
+          <h3 class="copy-widget-title">AI Automation Services Payback Helper</h3>
+          <table class="hub-table">
+            <caption class="hub-table-caption">Payback estimate from your inputs</caption>
+            <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
+            <tbody><tr><td>Value of time saved per month</td><td>$1,517</td></tr></tbody>
+          </table>
+        </div>
+        <div class="tool-widget glass">
+          <table class="hub-table">
+            <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
+            <tbody><tr><td>Hand coding time</td><td>40.0 hrs</td></tr></tbody>
+          </table>
+        </div>
+      </main>`;
+    const entries = collectPageEntries(document);
+    expect(entries.some((e) => e.answer.includes("Value of time saved"))).toBe(false);
+    expect(entries.some((e) => e.answer.includes("Hand coding time"))).toBe(false);
+    expect(answerQuestion("is it worth it", [], entries)).toBeNull();
+  });
+  it("ranks the watches row above Jewelry, except watches", () => {
+    document.body.innerHTML = `
+      <main>
+        <section class="container section hv-light" id="fees">
+          <h2>eBay Final Value Fees by Category</h2>
+          <div class="hub-table-wrap"><table class="hub-table">
+            <caption class="hub-table-caption">eBay final value fees by category</caption>
+            <thead><tr><th>Category</th><th>Final value fee</th><th>Above the cap</th></tr></thead>
+            <tbody>
+              <tr><td>Jewelry, except watches</td><td>15% if total is $5,000 or less</td><td>9% on the whole sale if over $5,000</td></tr>
+              <tr><td>Watches, parts and accessories</td><td>15% on first $1,000</td><td>6.5% from $1,000 to $7,500, then 3% above</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </main>`;
+    const answer = answerQuestion("watches fee", [], collectPageEntries(document));
+    expect(answer).toContain("Watches, parts and accessories");
+    expect(answer).toContain("6.5% from $1,000 to $7,500, then 3% above");
+    expect(answer).not.toContain("Jewelry");
+  });
+});

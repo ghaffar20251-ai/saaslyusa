@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (Typefully | Free 10 posts a month; Creator $99 a year |
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 3800 >>
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (workflows. Creators talk about TweetHunter, Typefully, 
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 4635 >>
+<< /Length 4634 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (drafting, scheduling and growth on X itself. Enterprise teams use listening tools such as) Tj ET
 BT /F1 10.5 Tf 48 755 Td (Brandwatch, Sprinklr and Talkwalker.) Tj ET
@@ -124,8 +124,8 @@ BT /F1 10.5 Tf 48 695 Td (may lead to permanent suspension. Automated replies ar
 BT /F1 10.5 Tf 48 680 Td (them, and AI reply bots need prior written approval from X.) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
 BT /F1 10.5 Tf 48 650 Td (Can an AI agent reply to tweets automatically? Only within narrow limits. X allows automated) Tj ET
-BT /F1 10.5 Tf 48 635 Td (replies or mentions to people who asked for them or clearly signalled they want them, one) Tj ET
-BT /F1 10.5 Tf 48 620 Td (per interaction with an easy opt out. Replies triggered by keyword searches alone are not) Tj ET
+BT /F1 10.5 Tf 48 635 Td (replies or mentions to people who asked for them or clearly signaled they want them, one per) Tj ET
+BT /F1 10.5 Tf 48 620 Td (interaction with an easy opt out. Replies triggered by keyword searches alone are not) Tj ET
 BT /F1 10.5 Tf 48 605 Td (permitted, and AI powered reply bots require prior written and explicit approval from X.) Tj ET
 BT /F1 10.5 Tf 48 590 Td () Tj ET
 BT /F1 10.5 Tf 48 575 Td (What is the best AI agent for Twitter posting? For drafting and scheduling, Typefully and) Tj ET
@@ -166,10 +166,10 @@ BT /F1 10.5 Tf 48 65 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 2445 >>
+<< /Length 3710 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (Can AI agents do auto DMs on X safely? Auto DMs are high risk. Unsolicited automated) Tj ET
 BT /F1 10.5 Tf 48 755 Td (messages can break X spam rules and damage trust fast. Only message people who clearly opted) Tj ET
@@ -196,19 +196,53 @@ BT /F1 10.5 Tf 48 455 Td (current X support, who owns the account connection and
 BT /F1 10.5 Tf 48 440 Td (export of drafts and analytics, renewal pricing and what happens if X changes API pricing.) Tj ET
 BT /F1 10.5 Tf 48 425 Td (Confirm the live pricing page because plans in this market change often.) Tj ET
 BT /F1 10.5 Tf 48 410 Td () Tj ET
+BT /F2 14 Tf 48 395 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 373 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 358 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 343 Td () Tj ET
+BT /F1 10.5 Tf 48 328 Td (1. Typefully) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 313 Td (https://typefully.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 311 m 210 311 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 298 Td () Tj ET
+BT /F1 10.5 Tf 48 283 Td (2. n8n) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 268 Td (https://n8n.io/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 266 m 177 266 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 253 Td () Tj ET
+BT /F1 10.5 Tf 48 238 Td (3. Make) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 223 Td (https://www.make.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 221 m 205 221 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 208 Td () Tj ET
+BT /F1 10.5 Tf 48 193 Td (4. CrewAI) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 178 Td (https://crewai.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 176 m 194 176 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 163 Td () Tj ET
+BT /F1 10.5 Tf 48 148 Td (5. OpenTweet pricing reference) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 133 Td (https://opentweet.io/llms-full.txt) Tj ET 0 0 0.75 RG 0.6 w 48 131 m 238 131 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 118 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 310 210 324] /Border [0 0 0] /A << /S /URI /URI (https://typefully.com/pricing) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 265 177 279] /Border [0 0 0] /A << /S /URI /URI (https://n8n.io/pricing/) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 220 205 234] /Border [0 0 0] /A << /S /URI /URI (https://www.make.com/pricing) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 175 194 189] /Border [0 0 0] /A << /S /URI /URI (https://crewai.com/pricing) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 130 238 144] /Border [0 0 0] /A << /S /URI /URI (https://opentweet.io/llms-full.txt) >> >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R 14 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+16 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 15 0 R] /Count 4 >>
+endobj
+17 0 obj
+<< /Type /Catalog /Pages 16 0 R >>
 endobj
 xref
-0 13
+0 18
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -217,13 +251,18 @@ xref
 0000003780 00000 n 
 0000007632 00000 n 
 0000007765 00000 n 
-0000012452 00000 n 
-0000012585 00000 n 
-0000015082 00000 n 
-0000015216 00000 n 
-0000015293 00000 n 
+0000012451 00000 n 
+0000012584 00000 n 
+0000016346 00000 n 
+0000016489 00000 n 
+0000016626 00000 n 
+0000016768 00000 n 
+0000016908 00000 n 
+0000017056 00000 n 
+0000017235 00000 n 
+0000017312 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 18 /Root 17 0 R >>
 startxref
-15344
+17363
 %%EOF

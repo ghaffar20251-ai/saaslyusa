@@ -159,7 +159,7 @@ function CpmCalculator() {
             impressions. CPM means cost per mille, and the formula
             is total cost divided by impressions, multiplied by
             1,000. Spend $500 for 50,000 impressions and your CPM
-            is $10.00. Turned around, the same maths prices a
+            is $10.00. Turned around, the same math prices a
             campaign from a quoted CPM, or tells you how many
             impressions a budget buys on Meta, Google, YouTube or
             TikTok.
@@ -211,7 +211,7 @@ function CpmCalculator() {
 
       <section className="container section" id="formula">
         <div className="hub-section-head"><div>
-          <span className="section-eyebrow">THE MATHS, IN THE OPEN</span>
+          <span className="section-eyebrow">THE MATH, IN THE OPEN</span>
           <h2>CPM Calculator <span>Formula</span></h2>
           <p>
             One equation, three directions. CPM equals total cost
@@ -416,7 +416,7 @@ function CpmCalculator() {
 
       <section className="container section hv-light hv-light-cream" id="mistakes">
         <div className="hub-section-head"><div>
-          <span className="section-eyebrow">WHERE THE MATHS MISLEADS</span>
+          <span className="section-eyebrow">WHERE THE MATH MISLEADS</span>
           <h2>CPM <span>Mistakes to Avoid</span></h2>
           <p>
             Most CPM arguments are definition arguments in
@@ -429,7 +429,7 @@ function CpmCalculator() {
           [TriangleAlert, "Mixing date ranges", "Spend from one week divided by impressions from another invents a CPM that never existed."],
           [Users, "Impressions as people", "Frequency hides inside impressions. Report reach beside CPM or the audience looks bigger than it is."],
           [Eye, "Ignoring viewability", "Cheap served impressions below the fold are not reach. Compare viewable CPM where it is offered."],
-          [Coins, "Creator CPM as earnings", "YouTube creator CPM is before revenue share and counts monetised playbacks. RPM is the take home rate."],
+          [Coins, "Creator CPM as earnings", "YouTube creator CPM is before revenue share and counts monetized playbacks. RPM is the take home rate."],
           [Percent, "Forgetting the 1,000", "$0.01 per impression and $10 CPM are the same price. Dropping the multiplier understates cost a thousandfold."],
           [Gauge, "Benchmark without context", "Industry, objective, placement and season move CPM more than platform choice. Your account history beats a table."],
         ]} />
@@ -456,7 +456,7 @@ function CpmCalculator() {
           <Link to="/ebay-fee-calculator" className="glass hub-related-card"><Coins size={24} /><h3>eBay Fee Calculator</h3><p>Category fees, payout and profit before you list.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/seo-ppc-tools" className="glass hub-related-card"><Gauge size={24} /><h3>SEO PPC Tools</h3><p>Compare tools and split a search and paid budget.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/marginal-revenue-formula" className="glass hub-related-card"><Calculator size={24} /><h3>Marginal Revenue Formula</h3><p>Formula, worked schedule and calculator recomputed.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/bottleneck-calculator" className="glass hub-related-card"><ClipboardList size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent ceiling maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/bottleneck-calculator" className="glass hub-related-card"><ClipboardList size={24} /><h3>Bottleneck Calculator</h3><p>CPU and GPU balance with transparent ceiling math.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

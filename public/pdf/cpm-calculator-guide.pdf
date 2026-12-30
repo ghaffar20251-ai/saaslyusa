@@ -6,14 +6,14 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Length 3351 >>
+<< /Length 3350 >>
 stream
 BT /F2 20 Tf 48 770 Td (CPM Calculator) Tj ET
 BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
 BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
 BT /F1 10.5 Tf 48 703 Td (A CPM calculator works out the cost of 1,000 ad impressions. CPM means cost per mille, and) Tj ET
 BT /F1 10.5 Tf 48 688 Td (the formula is total cost divided by impressions, multiplied by 1,000. Spend $500 for 50,000) Tj ET
-BT /F1 10.5 Tf 48 673 Td (impressions and your CPM is $10.00. Turned around, the same maths prices a campaign from a) Tj ET
+BT /F1 10.5 Tf 48 673 Td (impressions and your CPM is $10.00. Turned around, the same math prices a campaign from a) Tj ET
 BT /F1 10.5 Tf 48 658 Td (quoted CPM, or tells you how many impressions a budget buys on Meta, Google, YouTube or) Tj ET
 BT /F1 10.5 Tf 48 643 Td (TikTok.) Tj ET
 BT /F1 10.5 Tf 48 628 Td () Tj ET
@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 67 Td (1.00 percent and cost per click is $1.00. At frequency 
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4516 >>
@@ -111,7 +111,7 @@ BT /F1 10.5 Tf 48 66 Td (bought, restated as cost per 1,000 impressions so chann
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4436 >>
@@ -166,29 +166,57 @@ BT /F1 10.5 Tf 48 80 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+<< /Length 709 >>
+stream
+BT /F2 14 Tf 48 770 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 748 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 733 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 718 Td () Tj ET
+BT /F1 10.5 Tf 48 703 Td (1. Google Ads) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 688 Td (https://support.google.com/google-ads/answer/6026409) Tj ET 0 0 0.75 RG 0.6 w 48 686 m 339 686 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 673 Td () Tj ET
+BT /F1 10.5 Tf 48 658 Td (2. BenchMarketing) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 643 Td (https://www.benchmarketing.org/benchmarks/metrics/cpm) Tj ET 0 0 0.75 RG 0.6 w 48 641 m 345 641 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+endstream
 endobj
 10 0 obj
-<< /Type /Catalog /Pages 9 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 685 339 699] /Border [0 0 0] /A << /S /URI /URI (https://support.google.com/google-ads/answer/6026409) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 640 345 654] /Border [0 0 0] /A << /S /URI /URI (https://www.benchmarketing.org/benchmarks/metrics/cpm) >> >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+13 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 12 0 R] /Count 4 >>
+endobj
+14 0 obj
+<< /Type /Catalog /Pages 13 0 R >>
 endobj
 xref
-0 11
+0 15
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000003557 00000 n 
+0000003556 00000 n 
 0000003689 00000 n 
 0000008257 00000 n 
-0000008389 00000 n 
-0000012877 00000 n 
-0000013009 00000 n 
-0000013078 00000 n 
+0000008390 00000 n 
+0000012878 00000 n 
+0000013011 00000 n 
+0000013771 00000 n 
+0000013937 00000 n 
+0000014104 00000 n 
+0000014262 00000 n 
+0000014339 00000 n 
 trailer
-<< /Size 11 /Root 10 0 R >>
+<< /Size 15 /Root 14 0 R >>
 startxref
-13128
+14390
 %%EOF

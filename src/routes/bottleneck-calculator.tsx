@@ -23,7 +23,7 @@ const faqs = [
   { question: "Does resolution change the bottleneck?", answer: "Yes, more than almost anything else. At 1080p the CPU prepares frames quickly and often limits high frame rates. At 1440p and 4K each frame costs the GPU far more, so most systems become GPU limited and the CPU matters less." },
   { question: "Can RAM cause a bottleneck?", answer: "Yes. Too little system memory causes stutter, paging and long loads, and slow or single channel memory can hold back CPU frame preparation. A RAM bottleneck calculator result only means something alongside capacity, speed and channel checks in your real games." },
   { question: "Does a laptop bottleneck calculator work the same way?", answer: "Not reliably. Laptop parts share names with desktop parts but run at lower power limits with tighter cooling, so desktop scores mislead. For a gaming laptop, measure GPU usage and temperatures in your own games instead of trusting a desktop database." },
-  { question: "Is this bottleneck calculator free?", answer: "Yes. The ceiling calculator on this page is free, needs no signup and runs in your browser. You enter benchmark frame rate ceilings from reviews or your own testing, and the maths is shown in full." },
+  { question: "Is this bottleneck calculator free?", answer: "Yes. The ceiling calculator on this page is free, needs no signup and runs in your browser. You enter benchmark frame rate ceilings from reviews or your own testing, and the math is shown in full." },
   { question: "Should I upgrade my CPU or GPU first?", answer: "Upgrade the part that limits the games you actually play. GPU pinned near 100 percent and you want higher settings or resolution: GPU first. GPU usage low, one CPU core pinned, settings changes do not help: CPU first, after checking memory, cooling and background apps." },
   { question: "Can settings fix a bottleneck without buying parts?", answer: "Often, partly. For a GPU limit, lower resolution, shadows, ray tracing or use upscaling. For a CPU limit, reduce crowd density, view distance, physics and background apps, and cap frame rate near what the CPU can sustain for steadier frame times." },
   { question: "What is the difference between CPU bound and GPU bound?", answer: "CPU bound means the processor cannot prepare frames fast enough, so the GPU waits and its usage drops. GPU bound means the graphics card renders as fast as it can, usage sits near maximum, and raising settings costs frame rate while CPU strain barely changes." },
@@ -133,7 +133,7 @@ function BottleneckCalculator() {
           <p className="hub-direct-answer">
             A bottleneck calculator estimates whether your CPU or GPU
             limits frame rate at a chosen resolution. This one uses
-            benchmark frame rate ceilings you enter, so the maths is
+            benchmark frame rate ceilings you enter, so the math is
             visible: delivered frame rate is the lower ceiling, and
             the percentage is the faster part capability left unused.
             Below about 10 percent is balanced; above 20 percent,
@@ -157,7 +157,7 @@ function BottleneckCalculator() {
         <div className="hub-problem-strip glass">
           <div><Cpu size={22} /><strong>CPU limit at 1080p</strong><span>GPU usage drops, settings changes stop helping.</span></div>
           <div><Monitor size={22} /><strong>GPU limit at 4K</strong><span>Normal gaming. The card should be the busy part.</span></div>
-          <div><TriangleAlert size={22} /><strong>Decimal point theatre</strong><span>One percentage cannot know your game or thermals.</span></div>
+          <div><TriangleAlert size={22} /><strong>Decimal point theater</strong><span>One percentage cannot know your game or thermals.</span></div>
           <div><Gauge size={22} /><strong>Measure before buying</strong><span>GPU usage in your games beats any database.</span></div>
         </div>
       </section>
@@ -184,7 +184,7 @@ function BottleneckCalculator() {
 
       <section className="container section" id="formula">
         <div className="hub-section-head"><div>
-          <span className="section-eyebrow">THE MATHS, IN THE OPEN</span>
+          <span className="section-eyebrow">THE MATH, IN THE OPEN</span>
           <h2>Bottleneck Calculator <span>Formula</span></h2>
           <p>
             Every frame is made twice: the CPU works out logic,
@@ -282,7 +282,7 @@ function BottleneckCalculator() {
             Resolution is the strongest single lever. The CPU ceiling
             barely moves with resolution, while the GPU ceiling falls
             as pixels multiply: 1440p has about 1.78 times the pixels
-            of 1080p, and 4K has exactly 4 times. That pixel maths is
+            of 1080p, and 4K has exactly 4 times. That pixel math is
             why the same pair flips limiter between monitors.
           </p>
         </div></div>
@@ -321,14 +321,14 @@ function BottleneckCalculator() {
         </div></div>
         <VividCarousel
           title="Bottleneck tools on this page"
-          caption="Vendor pages read December 2026. Accuracy claims are vendor claims, labelled as such."
+          caption="Vendor pages read December 2026. Accuracy claims are vendor claims, labeled as such."
           items={[
             { name: "PC-Builds", tag: "CPU and GPU at 1080p, 1440p, 4K", text: "Estimates which component limits gaming performance. States the percentage is balance guidance, not guaranteed FPS loss, and says data covers 100 popular games." },
             { name: "IObit", tag: "Adds RAM, storage and use case", text: "Free browser check with resolution, memory, storage and workload inputs. Vendor claims 90 to 95 percent accuracy; treat that as marketing, not measurement." },
             { name: "TweakFa", tag: "Game presets and toggles", text: "Aimed at CPU heavy versus GPU heavy titles with upscaling and ray tracing options, closer to how real settings move the ceiling." },
-            { name: "Will It Bottleneck", tag: "Pair checker with upgrade advice", text: "Pick processor and graphics card for a personalised upgrade recommendation. Cross-check any buy advice against benchmarks." },
+            { name: "Will It Bottleneck", tag: "Pair checker with upgrade advice", text: "Pick processor and graphics card for a personalized upgrade recommendation. Cross-check any buy advice against benchmarks." },
             { name: "ZAP-Hosting", tag: "Simple percent checker", text: "Free, no signup: processor, graphics card and resolution in, bottleneck percent out. Simple inputs mean simple assumptions." },
-            { name: "This page", tag: "Transparent ceiling maths", text: "You bring benchmark ceilings, the formula is shown, bands disagreement is printed, and the usage test below settles arguments." },
+            { name: "This page", tag: "Transparent ceiling math", text: "You bring benchmark ceilings, the formula is shown, bands disagreement is printed, and the usage test below settles arguments." },
           ]}
         />
         <div className="hub-table-wrap">
@@ -362,7 +362,7 @@ function BottleneckCalculator() {
           goodTitle="A calculator can tell you"
           good={["Whether a pairing is roughly balanced before you buy", "Which direction the limit likely sits at your resolution", "Whether an upgrade target makes sense at all", "How resolution choice changes who limits frame rate", "When to stop worrying below about 10 percent"]}
           badTitle="A calculator cannot tell you"
-          bad={["Exact frame rate in one named game and scene", "1 percent lows, stutter or frame time quality", "Your cooling, power limit or laptop behaviour", "Background apps, drivers or memory timing effects", "Whether the upgrade is worth your money"]}
+          bad={["Exact frame rate in one named game and scene", "1 percent lows, stutter or frame time quality", "Your cooling, power limit or laptop behavior", "Background apps, drivers or memory timing effects", "Whether the upgrade is worth your money"]}
         />
         <InlineQuestions items={[
           { question: "Are bottleneck calculators accurate?", answer: "Rough balance yes, precise prediction no. Averages in, estimate out. Confirm with GPU usage in your games." },

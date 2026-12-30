@@ -17,9 +17,9 @@ const faqs = [
   { question: "Is Claude Code good at making UI?", answer: "Yes, especially when it can read the real design through Figma MCP and reuse your components through Code Connect mappings. From a screenshot alone it guesses spacing, tokens and breakpoints like every other agent, so fidelity drops and cleanup rises." },
   { question: "Which AI is strongest in coding?", answer: "Rankings rotate monthly and depend on the test. For UI conversion the stronger setup matters more than the model name: structured design context, your component library, clear instructions and a visual check loop beat a stronger model reading a flat screenshot." },
   { question: "Can ChatGPT create UI design?", answer: "ChatGPT can describe layouts, write component code and critique screenshots, and it can generate images of interfaces. It does not read your Figma file structure natively, so for high fidelity conversion use it beside Figma MCP, a converter plugin or a UI generator." },
-  { question: "Can ChatGPT create a code?", answer: "Yes, it writes front-end code from prompts and screenshots. The limit is fidelity: without design tokens, component mappings and breakpoint rules, output looks close at one width and drifts at others. Review accessibility, semantics and responsive behaviour before shipping." },
+  { question: "Can ChatGPT create a code?", answer: "Yes, it writes front-end code from prompts and screenshots. The limit is fidelity: without design tokens, component mappings and breakpoint rules, output looks close at one width and drifts at others. Review accessibility, semantics and responsive behavior before shipping." },
   { question: "How to make Claude Code better at UI design?", answer: "Give it structure, not pictures. Connect Figma MCP, map components with Code Connect, share design tokens, name layers clearly, use auto layout everywhere, and instruct it to reuse existing components and list anything it could not map. Then compare screenshots at mobile and desktop widths." },
-  { question: "Is AI replacing UI designers?", answer: "It is replacing some production handoff work, not design judgement. Tools convert frames faster, but someone still decides hierarchy, states, edge cases, accessibility and whether the screen solves the user problem. Designers who learn the conversion workflow gain speed rather than lose relevance." },
+  { question: "Is AI replacing UI designers?", answer: "It is replacing some production handoff work, not design judgment. Tools convert frames faster, but someone still decides hierarchy, states, edge cases, accessibility and whether the screen solves the user problem. Designers who learn the conversion workflow gain speed rather than lose relevance." },
   { question: "Which AI is the best for UI?", answer: "By lane: Figma MCP with a coding agent for existing codebases, Builder.io Visual Copilot for component mapping, Anima for fast Figma export, Locofy for many frameworks, Subframe for a canvas synced to React, and v0 or Lovable for prototypes from prompts or screenshots." },
   { question: "Is Claude or ChatGPT better at UI?", answer: "Both can write good interface code. Claude Code inside your repo with Figma MCP context is usually stronger for conversion work, while ChatGPT is handy for exploring layout ideas and code snippets. Test both on one real screen with your tokens before choosing." },
   { question: "Is there a free AI tool for UI to code conversion?", answer: "Yes, with small allowances. Anima free includes 5 Figma imports a month, Builder.io free includes 60 agent credits, Figma Starter allows 20 MCP read calls a month, and v0 and Lovable give limited free credits. Locofy has no free plan, only a 7 day trial." },
@@ -156,7 +156,7 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">HIGHEST FIDELITY ROUTE</span>
           <h2>Figma to Code AI <span>Workflow</span></h2>
-          <p>Fidelity is decided before conversion. A componentised file with auto layout, named layers and variables converts cleanly in every serious tool. A flat stack of frames produces absolute positioned soup in all of them.</p>
+          <p>Fidelity is decided before conversion. A componentized file with auto layout, named layers and variables converts cleanly in every serious tool. A flat stack of frames produces absolute positioned soup in all of them.</p>
         </div></div>
         <FlowSteps title="A high fidelity conversion workflow" note="From Figma file to merged code" steps={[
           [Layers, "Clean the file", "Auto layout, named layers, components, variants and variables everywhere"],
@@ -182,7 +182,7 @@ function Page() {
           [Zap, "Anima Free", "3 builds, 5 chat messages and 5 Figma imports a month. Enough to test export quality on real frames."],
           [Coins, "Builder.io Free", "60 agent credits a month. Test component mapping on one representative screen first."],
           [Network, "Figma Starter MCP", "20 MCP read calls a month on Starter and view seats. One or two small screens, then a paid seat."],
-          [TriangleAlert, "Locofy Trial Trap", "No free plan. A 7 day trial auto-converts to the $40 Hobby plan unless cancelled, so set a reminder."],
+          [TriangleAlert, "Locofy Trial Trap", "No free plan. A 7 day trial auto-converts to the $40 Hobby plan unless canceled, so set a reminder."],
         ]} />
         <GradientCards cols={3} items={[
           [Wand2, "v0 Free", "One time $5 of credits and a daily message limit for new users. Good for prototype fidelity tests."],
@@ -229,9 +229,9 @@ function Page() {
           <h2>Screenshot to Code AI <span>and Image to HTML</span></h2>
           <p>Screenshot routes are the fastest way to a prototype and the weakest for fidelity. The tool sees pixels, so spacing, tokens, states and breakpoints are educated guesses.</p>
         </div></div>
-        <SplitPanel goodTitle="Screenshot to code works for" good={["Landing page prototypes and pitch demos", "Rebuilding a reference layout in your own brand", "Quick React or HTML starting points to refactor", "Teams with no Figma file to convert"]} badTitle="Screenshot to code struggles with" bad={["Design-system production screens", "Hover, focus, loading and error states", "Responsive behaviour below the captured width", "Accessibility semantics hidden in a picture"]} />
+        <SplitPanel goodTitle="Screenshot to code works for" good={["Landing page prototypes and pitch demos", "Rebuilding a reference layout in your own brand", "Quick React or HTML starting points to refactor", "Teams with no Figma file to convert"]} badTitle="Screenshot to code struggles with" bad={["Design-system production screens", "Hover, focus, loading and error states", "Responsive behavior below the captured width", "Accessibility semantics hidden in a picture"]} />
         <div className="hub-two-cards copy-gap">
-          <article className="glass hub-check-card"><h3>GitHub and Open Source Options</h3><p>Open-source screenshot to code projects let developers run conversion with their own model key. You trade setup and maintenance for control and no seat fees. Check the licence and recent activity before building a workflow on one.</p></article>
+          <article className="glass hub-check-card"><h3>GitHub and Open Source Options</h3><p>Open-source screenshot to code projects let developers run conversion with their own model key. You trade setup and maintenance for control and no seat fees. Check the license and recent activity before building a workflow on one.</p></article>
           <article className="glass hub-check-card"><h3>UI to Code Generators for Small Businesses</h3><p>A small business site usually needs a handful of screens, not a design system. v0 or Lovable for the first build, then a developer pass for speed, accessibility and content, is often cheaper than converter seats.</p></article>
         </div>
       </section>
@@ -273,7 +273,7 @@ function Page() {
         <div className="tool-related-grid">
           <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Network size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find and load tools at runtime, with permissions and context cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ai-automation-services" className="glass hub-related-card"><Bot size={24} /><h3>AI Automation Services</h3><p>Providers, pilot and retainer costs, platforms and a payback helper compared.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/best-ai-video-generator-tools" className="glass hub-related-card"><Wand2 size={24} /><h3>Best AI Video Generator Tools 2027</h3><p>Generators, avatars and editors compared by job with credit maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/best-ai-video-generator-tools" className="glass hub-related-card"><Wand2 size={24} /><h3>Best AI Video Generator Tools 2027</h3><p>Generators, avatars and editors compared by job with credit math.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card"><Scale size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how products are built.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>
       </section>

@@ -19,7 +19,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "How much should SEO services cost?", answer: "Affordable published plans checked in December 2026 start at $99 a month for Ranked AI and $299 a month for counted starter tiers, with fuller affordable plans at $599 to $999. In the Ahrefs survey of 439 providers, the most common monthly fee was $501 to $1,000, agencies averaged $3,209 and freelancers $1,348. That survey is global, so use it as context, not a US quote." },
   { question: "What do affordable SEO services include?", answer: "A real affordable plan names counted monthly work: audit and fixes, pages optimized, keywords tracked, content pieces, links earned and reporting. The $299 starter tier from The Affordable SEO Services covers an audit, 5 to 8 keywords and on-page work on up to 5 pages, checked 30 December 2026. Vague ongoing optimization with no counts is not a plan." },
-  { question: "Is it worth paying for SEO services?", answer: "Yes if customers search for what you sell, one customer is worth real money, and you can wait months for compounding results. It is a poor fit if you need customers next week, or if the plan promises guaranteed rankings. Judge renewal on delivered work and enquiries, not ranking screenshots." },
+  { question: "Is it worth paying for SEO services?", answer: "Yes if customers search for what you sell, one customer is worth real money, and you can wait months for compounding results. It is a poor fit if you need customers next week, or if the plan promises guaranteed rankings. Judge renewal on delivered work and inquiries, not ranking screenshots." },
   { question: "Can I do SEO on my own for free?", answer: "Yes. Google Search Console is free, and a small local business can fix its Google Business Profile, earn reviews, improve page titles and copy, and check Search Console monthly. Under about $300 a month, that do-it-yourself routine plus a one-off audit often beats a thin retainer." },
   { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can help with keyword ideas, outlines and first drafts. It cannot own your accounts, check facts about your business, publish fixes, earn links or take responsibility for strategy. Ask any provider what is automated, who reviews it, and what a human checks before it goes live." },
   { question: "Why is SEO so expensive?", answer: "Because real work takes skilled hours every month: strategy, technical fixes, pages, content, links and reporting. In the Ahrefs survey of 439 providers, agencies averaged $3,209 a month. Affordable plans cut scope to counted pages and keywords. Very cheap plans cut corners, automate heavily, or both." },
@@ -28,7 +28,7 @@ const faqs = [
   { question: "Is SEO going away with AI?", answer: "AI is replacing thin SEO, not real proof. It can draft and summarize, but it cannot earn reviews, fix your site, build trust or measure calls. Affordable plans should show exactly where AI helps and where a human is accountable." },
   { question: "What is the 80/20 rule in SEO?", answer: "A small share of work usually drives most results: the right service pages, clear titles, technical fixes that unblock crawling, reviews, and a few quality links. Affordable SEO works when the budget goes to that vital share first, not to long reports." },
   { question: "What is the golden rule of SEO?", answer: "Make pages that genuinely help the searcher, and make them easy for search engines to understand. Google says there are no secrets that automatically rank a site first, and no one can guarantee a number one ranking. Helpful pages plus honest promotion is the rule." },
-  { question: "What are the top 5 SEO strategies?", answer: "Match each page to one search intent, fix technical blocks, publish useful service and guide pages, earn quality links and mentions, and keep local profile and reviews accurate. Measure enquiries in Search Console and Analytics, then repeat what works." },
+  { question: "What are the top 5 SEO strategies?", answer: "Match each page to one search intent, fix technical blocks, publish useful service and guide pages, earn quality links and mentions, and keep local profile and reviews accurate. Measure inquiries in Search Console and Analytics, then repeat what works." },
   { question: "Is SEO difficult to learn?", answer: "The basics are learnable: intent, titles, headings, internal links, profile and reviews, and reading Search Console. Affordable help makes sense when competition, technical problems or your time outgrow that routine." },
   { question: "How long do affordable SEO services take?", answer: "Title and profile fixes can show early signals in weeks. Content, links and local proof usually need three to six months to judge. Any provider promising fast guaranteed rankings is a red flag, whatever the price." },
   { question: "Are affordable SEO services worth it for small businesses?", answer: "They can be, if the tier matches the bottleneck and the work is counted: $99 to test demand, $299 for starter pages and keywords, $599 to $999 when content and links must be included. Keep ownership of your domain, site, Analytics, Search Console and Business Profile." },
@@ -223,7 +223,7 @@ function AffordableSeoServices() {
         </div>
         <InlineQuestions items={[
           { question: "How much should SEO services cost?", answer: "Affordable published plans run $99 to $999 a month, checked December 2026. The Ahrefs survey most common fee was $501 to $1,000." },
-          { question: "Is it worth paying for SEO services?", answer: "Yes if buyers search for what you sell and you can wait months. Judge renewal on delivered work and enquiries." },
+          { question: "Is it worth paying for SEO services?", answer: "Yes if buyers search for what you sell and you can wait months. Judge renewal on delivered work and inquiries." },
           { question: "Why is SEO so expensive?", answer: "Skilled monthly hours. Affordable plans cut scope to counted pages and keywords; very cheap plans cut corners." },
         ]} />
       </section>
@@ -296,7 +296,7 @@ function AffordableSeoServices() {
         ]} />
         <SplitPanel
           goodTitle="Affordable and useful signs"
-          good={["Published price and counted monthly deliverables", "Month to month or short notice to cancel", "Work reported from accounts you own", "Recent articles and links you can inspect", "Enquiries and calls in the report"]}
+          good={["Published price and counted monthly deliverables", "Month to month or short notice to cancel", "Work reported from accounts you own", "Recent articles and links you can inspect", "Inquiries and calls in the report"]}
           badTitle="Cheap and harmful signs"
           bad={["Guaranteed number one rankings or secret methods", "Hundreds of submission links with no explanation", "Unlimited keywords with no page or link counts", "Long contract with vague monthly activity", "Your site, data or profile held hostage"]}
         />
@@ -348,15 +348,15 @@ function AffordableSeoServices() {
         </div></div>
         <FlowSteps
           title="A safe affordable test"
-          note="Ninety days, judged on enquiries"
+          note="Ninety days, judged on inquiries"
           steps={[
             [ClipboardList, "Name the bottleneck", "Pages, content, links, profile or reporting"],
             [Wallet, "Pick the tier", "Match budget to counted scope, not the promise"],
-            [Search, "Baseline first", "Enquiries, calls, Search Console and Analytics"],
+            [Search, "Baseline first", "Inquiries, calls, Search Console and Analytics"],
             [BadgeCheck, "Check monthly work", "Pages, articles and links actually delivered"],
-            [Compass, "Renew or stop", "Compare enquiries with cost before month four"],
+            [Compass, "Renew or stop", "Compare inquiries with cost before month four"],
           ]}
-          caption="Affordable help earns renewal with delivered work and enquiries, not with ranking screenshots alone."
+          caption="Affordable help earns renewal with delivered work and inquiries, not with ranking screenshots alone."
         />
         <GradientCards cols={3} items={[
           [ShieldCheck, "Best Affordable SEO Services", "Best is the tier that fixes your bottleneck with counted deliverables and a short exit."],
@@ -381,7 +381,7 @@ function AffordableSeoServices() {
           "Can I see recent articles and links made for a business like mine?",
           "What is the minimum term, cancellation notice and every setup or add-on fee?",
           "Do I own the domain, website, Analytics, Search Console and Business Profile?",
-          "How will enquiries, calls and bookings be reported?",
+          "How will inquiries, calls and bookings be reported?",
           "What do I keep if I cancel, including pages, content and reports?",
           "What will you not do at this price?",
         ]} />
@@ -428,7 +428,7 @@ function AffordableSeoServices() {
         <div className="final-cta">
           <span className="eyebrow">START AFFORDABLE, MEASURE HONESTLY</span>
           <h2>Affordable SEO Services<br /><span>Tier and Cost Comparison</span></h2>
-          <p>Name your bottleneck, pick the tier that fixes it, and judge renewal on delivered work and enquiries.</p>
+          <p>Name your bottleneck, pick the tier that fixes it, and judge renewal on delivered work and inquiries.</p>
           <a href="#budget" className="button primary">Check Your Budget <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>

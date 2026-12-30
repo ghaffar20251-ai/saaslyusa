@@ -56,10 +56,10 @@ BT /F1 10.5 Tf 48 74 Td (Contract liability | ASC 606 and IFRS 15, footnote disc
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
-<< /Length 3899 >>
+<< /Length 3898 >>
 stream
 BT /F1 10.5 Tf 48 770 Td () Tj ET
 BT /F1 10.5 Tf 48 755 Td (Term | What happened first | Balance sheet side) Tj ET
@@ -74,7 +74,7 @@ BT /F1 10.5 Tf 48 635 Td (Accounts receivable | Delivered and billed, cash later
 BT /F1 10.5 Tf 48 620 Td () Tj ET
 BT /F2 14 Tf 48 605 Td (Worked examples) Tj ET
 BT /F1 10.5 Tf 48 583 Td ($6,000 for 20 sessions is $300 a session. After 5 sessions, $1,500 is earned and $4,500) Tj ET
-BT /F1 10.5 Tf 48 568 Td (stays unearned as a liability. If delivery is by time instead of units, the same maths runs) Tj ET
+BT /F1 10.5 Tf 48 568 Td (stays unearned as a liability. If delivery is by time instead of units, the same math runs) Tj ET
 BT /F1 10.5 Tf 48 553 Td (by month: $1,200 over 12 months earns $100 a month.) Tj ET
 BT /F1 10.5 Tf 48 538 Td () Tj ET
 BT /F2 14 Tf 48 523 Td (Checklist before you hire or buy) Tj ET
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (What is another name for unearned revenue? Deferred rev
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 3643 >>
+<< /Length 4148 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (accounting standards, ASC 606 in the United States and IFRS 15 internationally, call the) Tj ET
 BT /F1 10.5 Tf 48 755 Td (same balance a contract liability.) Tj ET
@@ -155,32 +155,65 @@ BT /F1 10.5 Tf 48 230 Td (Is unearned revenue a current liability? Usually yes, 
 BT /F1 10.5 Tf 48 215 Td (within a year. Only the portion scheduled beyond 12 months is noncurrent, and that portion) Tj ET
 BT /F1 10.5 Tf 48 200 Td (moves into current as the delivery date approaches.) Tj ET
 BT /F1 10.5 Tf 48 185 Td () Tj ET
+BT /F2 14 Tf 48 170 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 148 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 133 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 118 Td () Tj ET
+BT /F1 10.5 Tf 48 103 Td (1. FASB ASC 606) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 88 Td (https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary) Tj ET 0 0 0.75 RG 0.6 w 48 86 m 502 86 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 73 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 85 502 99] /Border [0 0 0] /A << /S /URI /URI (https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary) >> >>
 endobj
 9 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Annots [8 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 10 0 obj
-<< /Type /Catalog /Pages 9 0 R >>
+<< /Length 367 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (2. IFRS 15) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 755 Td (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-w) Tj ET 0 0 0.75 RG 0.6 w 48 753 m 541 753 l S 0 0 0 rg
+0 0 0.75 rg BT /F1 10.5 Tf 48 740 Td (ith-customers/) Tj ET 0 0 0.75 RG 0.6 w 48 738 m 126 738 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 752 541 766] /Border [0 0 0] /A << /S /URI /URI (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 737 126 751] /Border [0 0 0] /A << /S /URI /URI (https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 10 0 R /Annots [11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 9 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 11
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
 0000003439 00000 n 
-0000003571 00000 n 
+0000003572 00000 n 
 0000007522 00000 n 
-0000007654 00000 n 
-0000011349 00000 n 
-0000011481 00000 n 
-0000011550 00000 n 
+0000007655 00000 n 
+0000011855 00000 n 
+0000012047 00000 n 
+0000012196 00000 n 
+0000012615 00000 n 
+0000012831 00000 n 
+0000013047 00000 n 
+0000013206 00000 n 
+0000013283 00000 n 
 trailer
-<< /Size 11 /Root 10 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-11600
+13334
 %%EOF

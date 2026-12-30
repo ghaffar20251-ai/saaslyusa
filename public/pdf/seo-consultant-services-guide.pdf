@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (bracket) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4048 >>
@@ -110,7 +110,7 @@ BT /F1 10.5 Tf 48 74 Td (Are SEO consultant services worth it? Yes when a senior
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4609 >>
@@ -146,7 +146,7 @@ BT /F1 10.5 Tf 48 365 Td (itself, starting with Search Console, a correct busine
 BT /F1 10.5 Tf 48 350 Td (Hire a consultant for migrations, traffic losses, penalties or a redesign, where one mistake) Tj ET
 BT /F1 10.5 Tf 48 335 Td (costs more than the fee.) Tj ET
 BT /F1 10.5 Tf 48 320 Td () Tj ET
-BT /F1 10.5 Tf 48 305 Td (Can ChatGPT do my SEO? AI tools can draft, cluster keywords and summarise audits, but they) Tj ET
+BT /F1 10.5 Tf 48 305 Td (Can ChatGPT do my SEO? AI tools can draft, cluster keywords and summarize audits, but they) Tj ET
 BT /F1 10.5 Tf 48 290 Td (cannot own your migration, read your Search Console with judgment, or be accountable when) Tj ET
 BT /F1 10.5 Tf 48 275 Td (traffic falls. Unchecked AI advice repeats generic checklists. A consultant checks the tool,) Tj ET
 BT /F1 10.5 Tf 48 260 Td (not the other way round.) Tj ET
@@ -166,29 +166,51 @@ BT /F1 10.5 Tf 48 65 Td (underlying work is still crawlable pages, clear answers
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 416 >>
+<< /Length 1371 >>
 stream
 BT /F1 10.5 Tf 48 770 Td () Tj ET
 BT /F1 10.5 Tf 48 755 Td (What should an SEO consultant report show? Fixes shipped, pages changed, leads or revenue) Tj ET
 BT /F1 10.5 Tf 48 740 Td (movement, Search Console queries gained, AI citations where tracked, and next ranked actions) Tj ET
 BT /F1 10.5 Tf 48 725 Td (with owners. Traffic screenshots with no change log prove nothing.) Tj ET
 BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F2 14 Tf 48 695 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 673 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 658 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F1 10.5 Tf 48 628 Td (1. Coalition Technologies) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 613 Td (https://coalitiontechnologies.com/seo-consulting) Tj ET 0 0 0.75 RG 0.6 w 48 611 m 317 611 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 598 Td () Tj ET
+BT /F1 10.5 Tf 48 583 Td (2. Ahrefs survey) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 568 Td (https://ahrefs.com/blog/seo-pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 566 m 250 566 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 553 Td () Tj ET
+BT /F1 10.5 Tf 48 538 Td (3. Google hiring guidance) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 523 Td (https://developers.google.com/search/docs/fundamentals/do-i-need-seo) Tj ET 0 0 0.75 RG 0.6 w 48 521 m 429 521 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 508 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 610 317 624] /Border [0 0 0] /A << /S /URI /URI (https://coalitiontechnologies.com/seo-consulting) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 565 250 579] /Border [0 0 0] /A << /S /URI /URI (https://ahrefs.com/blog/seo-pricing/) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 520 429 534] /Border [0 0 0] /A << /S /URI /URI (https://developers.google.com/search/docs/fundamentals/do-i-need-seo) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 13
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -199,11 +221,14 @@ xref
 0000008425 00000 n 
 0000013086 00000 n 
 0000013219 00000 n 
-0000013686 00000 n 
-0000013820 00000 n 
-0000013897 00000 n 
+0000014642 00000 n 
+0000014804 00000 n 
+0000014954 00000 n 
+0000015136 00000 n 
+0000015301 00000 n 
+0000015378 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-13948
+15429
 %%EOF

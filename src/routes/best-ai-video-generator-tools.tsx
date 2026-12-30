@@ -20,12 +20,12 @@ const faqs = [
   { question: "Is there any 100% free AI video generator?", answer: "Free tiers exist, but none is unlimited. Google Flow gives daily credits, Runway gives a one time credit grant, Synthesia and HeyGen free plans watermark output, and Descript free exports with a watermark. Free is for testing prompts and workflow, not client delivery." },
   { question: "Which AI is higher than ChatGPT for video?", answer: "For video generation specifically, dedicated models such as Veo, Runway Gen models, Kling and Seedance are ahead because ChatGPT is a text and image assistant, not a video generator. Compare generators on motion, audio, continuity, rights and credit cost, not chatbot rankings." },
   { question: "Is ChatGPT still the best AI?", answer: "For writing, reasoning and planning it remains a leading assistant, but best depends on the job. For making video you still need a generator, an avatar tool or an editor. Many creators use ChatGPT for scripts and prompts, then generate clips in Veo or Runway." },
-  { question: "Which AI does Elon Musk use for video?", answer: "Public claims about which tools individuals use change often and are rarely verifiable. Judge a generator by your own test prompts, licence terms and cost per usable clip rather than celebrity usage claims in rankings or social posts." },
+  { question: "Which AI does Elon Musk use for video?", answer: "Public claims about which tools individuals use change often and are rarely verifiable. Judge a generator by your own test prompts, license terms and cost per usable clip rather than celebrity usage claims in rankings or social posts." },
   { question: "What are the hottest AI tools right now for video?", answer: "Community discussion in late 2026 repeatedly named Seedance, Google Omni Flash and Kling for raw generation, Veo for audio and reliability, Runway for control, and aggregators that let you switch models without stacking subscriptions. Model leadership rotates fast, so retest quarterly." },
   { question: "Which AI model is currently the strongest for video?", answer: "Strength depends on the test: realism, motion, lip sync, text rendering, continuity or speed. Rankings disagree because they weight these differently. Run the same three prompts, one dialogue, one product shot and one camera move, on your shortlist before paying yearly." },
   { question: "What is the number 1 AI video generator?", answer: "If forced to one all rounder for a small business, start with Google Veo in Flow for value and audio, or Runway if shot control and editing matter more. For presenter led training or sales video, Synthesia or HeyGen will beat both general generators." },
   { question: "Is Veo 3 free?", answer: "Partly. Google Flow includes daily free credits that cover a few Veo 3.1 Lite clips a day, with paid Google AI plans adding monthly credits. Higher Veo tiers and heavier volume need a paid plan, and model availability in Flow changed in December 2026." },
-  { question: "What is the best AI video generator for YouTube?", answer: "For Shorts and B-roll, Veo or Runway clips cut in Descript or invideo work well. For faceless presenter channels, HeyGen or Synthesia avatars scale scripts faster. Check monetisation rules, disclose AI content where required, and budget retakes per finished minute." },
+  { question: "What is the best AI video generator for YouTube?", answer: "For Shorts and B-roll, Veo or Runway clips cut in Descript or invideo work well. For faceless presenter channels, HeyGen or Synthesia avatars scale scripts faster. Check monetization rules, disclose AI content where required, and budget retakes per finished minute." },
 ];
 
 export const Route = createFileRoute("/best-ai-video-generator-tools")({
@@ -87,7 +87,7 @@ function Page() {
         breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Best AI Video Generator Tools 2027</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="Best AI Video Generator Tools 2027"
-        subcopy="Generators, avatar tools and editors compared by job, with free tier reality, credit maths, commercial rights checks and prices from named vendor sources."
+        subcopy="Generators, avatar tools and editors compared by job, with free tier reality, credit math, commercial rights checks and prices from named vendor sources."
         primary={{ label: "Compare Tools by Job", href: "#best" }}
         secondary={{ label: "Estimate Clip Cost", href: "#helper" }}
         trust={["Independent guide", "Sources named and dated", "No affiliate links on this page"]}
@@ -122,7 +122,7 @@ function Page() {
           { name: "Google Veo in Flow", tag: "All rounder with audio", text: "Text and image to video with native audio and dialogue. Daily free credits make it the cheapest serious test route." },
           { name: "Runway", tag: "Cinematic control", text: "Shot control, camera moves, editing and upscaling in one workspace. Credits expire on entry plans, so plan usage." },
           { name: "Adobe Firefly", tag: "Brand cautious", text: "Commercially cautious positioning inside Adobe workflows, plus partner models. Credit estimates per clip are published." },
-          { name: "Kling and Seedance", tag: "Raw generation", text: "Community favourites for motion and realism, often reached through aggregators to avoid stacking subscriptions." },
+          { name: "Kling and Seedance", tag: "Raw generation", text: "Community favorites for motion and realism, often reached through aggregators to avoid stacking subscriptions." },
           { name: "Synthesia", tag: "Avatar training video", text: "Script to presenter video for training and internal comms, with translation and team review workflows." },
           { name: "HeyGen", tag: "Avatar marketing video", text: "Lifelike avatars, voice clone and translation for sales and social presenter content at creator prices." },
           { name: "Descript", tag: "Edit by transcript", text: "Cut footage by editing text, clean audio, captions and clips. Best when you already record video." },
@@ -251,12 +251,12 @@ function Page() {
       </section>
 
       <section className="container section hv-light hv-light-sky" id="related" aria-label="Related guides">
-        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Automation services, AI video creation tools and the SaaS home guide.</p></div></div>
+        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Automation services, AI video creation tools and photo restoration tools.</p></div></div>
         <div className="tool-related-grid">
           <Link to="/ai-automation-services" className="glass hub-related-card"><Bot size={24} /><h3>AI Automation Services</h3><p>Providers, pilot and retainer costs, platforms and a payback helper compared.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ai-video-creation-tools" className="glass hub-related-card"><Network size={24} /><h3>AI Video Creation Tools 2027</h3><p>Veo, Runway, Synthesia, HeyGen and editors compared by job, free tier and credits.</p><span className="text-link">Compare video tools <ArrowRight size={15} /></span></Link>
           <Link to="/top-ai-agentic-tools-twitter-discussions" className="glass hub-related-card"><Zap size={24} /><h3>Top AI Agentic Tools Twitter Discussions</h3><p>Builders, schedulers and publishing tools compared with X automation rules.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/" className="glass hub-related-card"><Scale size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how products are built.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/best-ai-photo-restoration-tools" className="glass hub-related-card"><Scale size={24} /><h3>Best AI Photo Restoration Tools</h3><p>Photo repair tools compared by free tier, credit cost and print-ready output.</p><span className="text-link">Compare restoration tools <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

@@ -107,12 +107,12 @@ const faqs = [
   {
     question: "What are the top 5 tools for SEO?",
     answer:
-      "A practical top five by job is Google Search Console for your own queries and indexing, Google Analytics (GA4) for what visitors do after the click, Screaming Frog for technical crawls, and Semrush or Ahrefs for keyword, competitor and backlink research. Add Surfer SEO or Clearscope only if content optimisation is your main gap. Check current limits and prices with each vendor.",
+      "A practical top five by job is Google Search Console for your own queries and indexing, Google Analytics (GA4) for what visitors do after the click, Screaming Frog for technical crawls, and Semrush or Ahrefs for keyword, competitor and backlink research. Add Surfer SEO or Clearscope only if content optimization is your main gap. Check current limits and prices with each vendor.",
   },
   {
     question: "Can ChatGPT do SEO, and will AI replace PPC?",
     answer:
-      "ChatGPT can help draft, summarise and analyse, but it cannot replace Search Console data, technical fixes, original evidence or links earned from real sites, and its output still needs checking. AI search changes where answers appear, so visibility in ChatGPT, Gemini, Perplexity and Google AI Overviews is worth checking. It does not remove paid placements, so PPC remains a way to buy visibility while organic and AI visibility build.",
+      "ChatGPT can help draft, summarize and analyze, but it cannot replace Search Console data, technical fixes, original evidence or links earned from real sites, and its output still needs checking. AI search changes where answers appear, so visibility in ChatGPT, Gemini, Perplexity and Google AI Overviews is worth checking. It does not remove paid placements, so PPC remains a way to buy visibility while organic and AI visibility build.",
   },
   {
     question: "Does SaaSly USA sell SEO or PPC services or tools?",
@@ -349,7 +349,7 @@ function BudgetCalculator() {
           <h3>Group your keywords by intent</h3>
           <p>
             Paste one keyword per line. Buying words go to ads and landing pages, question words
-            go to content pages, and anything unclear waits for your judgement.
+            go to content pages, and anything unclear waits for your judgment.
           </p>
           <textarea
             value={keywords}
@@ -394,17 +394,17 @@ const toolRows = [
   ["Ahrefs", "Keyword research, backlinks, rank tracking", "Paid keyword and competitor data, lighter than Semrush", "Paid, check vendor"],
   ["SpyFu", "Competitor organic keywords and rankings", "Competitor ad history and copy", "Paid, check vendor"],
   ["Microsoft Advertising", "No organic use", "Search ads on Bing and partners, imports Google campaigns", "Pay per click, no software fee"],
-  ["Optmyzr", "No organic use", "Ad audits, optimisation suggestions and reporting at scale", "Paid, check vendor"],
+  ["Optmyzr", "No organic use", "Ad audits, optimization suggestions and reporting at scale", "Paid, check vendor"],
   ["Adalysis", "No organic use", "Ad copy testing and account alerts", "Paid, check vendor"],
   ["Moz Pro", "Keyword research, rank tracking, site crawls", "Minimal paid search features", "Paid, check vendor"],
   ["Google Analytics (GA4)", "Sessions, conversions and landing page value from organic visits", "The same conversion view for paid clicks, so channels compare fairly", "Free, check vendor for paid tier"],
-  ["Screaming Frog", "Technical crawls for broken links, titles, redirects and indexation clues", "Landing page checks before ad spend sends traffic there", "Free limited crawl, paid licence, check vendor"],
+  ["Screaming Frog", "Technical crawls for broken links, titles, redirects and indexation clues", "Landing page checks before ad spend sends traffic there", "Free limited crawl, paid license, check vendor"],
   ["Google Ads Transparency Center", "See which ads competitors run, which hints at their priority pages", "Free competitor ad lookup by advertiser or domain", "Free"],
   ["SEOptimer PPC Checker", "Quick domain level view of organic and paid gaps", "Estimated ad keywords, traffic and cost per click clues", "Free check, check vendor"],
   ["Supermetrics", "Pulls Search Console and analytics data into reports and sheets", "Pulls ad platform data into the same reporting flow", "Paid, check vendor"],
   ["DashThis", "Client dashboards that blend organic sources", "Multi channel ad reporting for clients and teams", "Paid, check vendor"],
   ["Whatagraph", "Visual client reports from organic and analytics sources", "Visual client reports across paid channels", "Paid, check vendor"],
-  ["Surfer SEO and Clearscope", "Content optimisation against pages that already rank", "No direct ad management use", "Paid, check vendor"],
+  ["Surfer SEO and Clearscope", "Content optimization against pages that already rank", "No direct ad management use", "Paid, check vendor"],
   ["CallRail", "Phone lead attribution for local organic pages", "Phone lead attribution for paid campaigns and call ads", "Paid, check vendor"],
 ];
 
@@ -486,7 +486,7 @@ function SeoPpcTools() {
             </h2>
             <p>
               Pay per click advertising buys visits now and stops when you stop
-              paying. Search engine optimisation earns visits that keep coming
+              paying. Search engine optimization earns visits that keep coming
               without a cost per click, but it takes months. This calculator
               shows what low, typical and high paid shares buy with your
               numbers, so the split is a test you can measure, not a guess.
@@ -619,7 +619,7 @@ function SeoPpcTools() {
               icon: Wrench,
               tone: "pink",
               title: "5. Best technical crawl: Screaming Frog",
-              text: "Crawls your site for broken links, duplicate titles, redirects and indexation clues before ads send paid clicks to weak landing pages. Limit: it finds problems, it does not fix them. Free limited crawl, paid licence, check vendor.",
+              text: "Crawls your site for broken links, duplicate titles, redirects and indexation clues before ads send paid clicks to weak landing pages. Limit: it finds problems, it does not fix them. Free limited crawl, paid license, check vendor.",
             },
             {
               icon: Compass,
@@ -699,7 +699,7 @@ function SeoPpcTools() {
             {
               question: "What are the top 5 SEO tools in this ranking?",
               answer:
-                "By job: Search Console for your own queries, GA4 for conversions, Screaming Frog for technical crawls, Semrush for both channel research, and Ahrefs for backlinks and content gaps. Surfer SEO or Clearscope join the list only if content optimisation is your main gap.",
+                "By job: Search Console for your own queries, GA4 for conversions, Screaming Frog for technical crawls, Semrush for both channel research, and Ahrefs for backlinks and content gaps. Surfer SEO or Clearscope join the list only if content optimization is your main gap.",
             },
           ]}
         />
@@ -802,7 +802,7 @@ function SeoPpcTools() {
             <span className="category-icon tone-violet"><Search size={26} strokeWidth={1.6} /></span>
             <h3>What Is SEO PPC Tools, in Plain Words</h3>
             <p>
-              SEO means search engine optimisation: earning unpaid visibility.
+              SEO means search engine optimization: earning unpaid visibility.
               PPC means pay per click: buying ad clicks. Tools for both share
               one keyword list, so a term that converts in ads can become a
               page that ranks, and a page that ranks can stop costing you
@@ -985,7 +985,7 @@ function SeoPpcTools() {
               citation in ChatGPT, Gemini, Perplexity or AI Overviews.
             </p>
             <p>
-              ChatGPT can help draft and analyse, but it cannot replace
+              ChatGPT can help draft and analyze, but it cannot replace
               Search Console data, technical fixes or original evidence. AI
               is not replacing PPC either: paid placements still buy
               measurable visibility while organic and AI visibility build.

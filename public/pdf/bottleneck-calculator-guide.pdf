@@ -6,13 +6,13 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Length 3614 >>
+<< /Length 3613 >>
 stream
 BT /F2 20 Tf 48 770 Td (Bottleneck Calculator) Tj ET
 BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
 BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
 BT /F1 10.5 Tf 48 703 Td (A bottleneck calculator estimates whether your CPU or GPU limits frame rate at a chosen) Tj ET
-BT /F1 10.5 Tf 48 688 Td (resolution. This one uses benchmark frame rate ceilings you enter, so the maths is visible:) Tj ET
+BT /F1 10.5 Tf 48 688 Td (resolution. This one uses benchmark frame rate ceilings you enter, so the math is visible:) Tj ET
 BT /F1 10.5 Tf 48 673 Td (delivered frame rate is the lower ceiling, and the percentage is the faster part capability) Tj ET
 BT /F1 10.5 Tf 48 658 Td (left unused. Below about 10 percent is balanced; above 20 percent, confirm with live usage) Tj ET
 BT /F1 10.5 Tf 48 643 Td (before upgrading.) Tj ET
@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (Live usage overlay | Your PC, your game, your settings 
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4272 >>
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (How can I tell if my CPU is bottlenecking my GPU? Play 
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 3942 >>
+<< /Length 4236 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (such as MSI Afterburner and watch GPU usage with no frame cap. GPU usage well below 95) Tj ET
 BT /F1 10.5 Tf 48 755 Td (percent while one CPU core sits near 100 percent points to a CPU limit. Confirm by lowering) Tj ET
@@ -140,7 +140,7 @@ BT /F1 10.5 Tf 48 455 Td (instead of trusting a desktop database.) Tj ET
 BT /F1 10.5 Tf 48 440 Td () Tj ET
 BT /F1 10.5 Tf 48 425 Td (Is this bottleneck calculator free? Yes. The ceiling calculator on this page is free, needs) Tj ET
 BT /F1 10.5 Tf 48 410 Td (no signup and runs in your browser. You enter benchmark frame rate ceilings from reviews or) Tj ET
-BT /F1 10.5 Tf 48 395 Td (your own testing, and the maths is shown in full.) Tj ET
+BT /F1 10.5 Tf 48 395 Td (your own testing, and the math is shown in full.) Tj ET
 BT /F1 10.5 Tf 48 380 Td () Tj ET
 BT /F1 10.5 Tf 48 365 Td (Should I upgrade my CPU or GPU first? Upgrade the part that limits the games you actually) Tj ET
 BT /F1 10.5 Tf 48 350 Td (play. GPU pinned near 100 percent and you want higher settings or resolution: GPU first. GPU) Tj ET
@@ -157,32 +157,67 @@ BT /F1 10.5 Tf 48 200 Td (prepare frames fast enough, so the GPU waits and its u
 BT /F1 10.5 Tf 48 185 Td (graphics card renders as fast as it can, usage sits near maximum, and raising settings costs) Tj ET
 BT /F1 10.5 Tf 48 170 Td (frame rate while CPU strain barely changes.) Tj ET
 BT /F1 10.5 Tf 48 155 Td () Tj ET
+BT /F2 14 Tf 48 140 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 118 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 103 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 88 Td () Tj ET
+BT /F1 10.5 Tf 48 73 Td (1. PC-Builds) Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+<< /Length 614 >>
+stream
+0 0 0.75 rg BT /F1 10.5 Tf 48 770 Td (https://pc-builds.com/bottleneck-calculator) Tj ET 0 0 0.75 RG 0.6 w 48 768 m 289 768 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (2. IObit) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 725 Td (https://www.iobit.com/en/bottleneck-calculator.php) Tj ET 0 0 0.75 RG 0.6 w 48 723 m 328 723 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (3. Will It Bottleneck) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 680 Td (https://www.willitbottleneck.com/about-us) Tj ET 0 0 0.75 RG 0.6 w 48 678 m 278 678 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+endstream
 endobj
 10 0 obj
-<< /Type /Catalog /Pages 9 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 767 289 781] /Border [0 0 0] /A << /S /URI /URI (https://pc-builds.com/bottleneck-calculator) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 722 328 736] /Border [0 0 0] /A << /S /URI /URI (https://www.iobit.com/en/bottleneck-calculator.php) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 677 278 691] /Border [0 0 0] /A << /S /URI /URI (https://www.willitbottleneck.com/about-us) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 13 0 R] /Count 4 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
 endobj
 xref
-0 11
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000003820 00000 n 
+0000003819 00000 n 
 0000003952 00000 n 
 0000008276 00000 n 
-0000008408 00000 n 
-0000012402 00000 n 
-0000012534 00000 n 
-0000012603 00000 n 
+0000008409 00000 n 
+0000012697 00000 n 
+0000012830 00000 n 
+0000013495 00000 n 
+0000013652 00000 n 
+0000013816 00000 n 
+0000013971 00000 n 
+0000014136 00000 n 
+0000014213 00000 n 
 trailer
-<< /Size 11 /Root 10 0 R >>
+<< /Size 16 /Root 15 0 R >>
 startxref
-12653
+14264
 %%EOF

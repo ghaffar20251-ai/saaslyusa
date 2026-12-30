@@ -104,7 +104,7 @@ function UnearnedHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Worked check: $6,000 for 20 sessions is $300 a session. After 5 sessions, $1,500 is earned and $4,500 stays unearned as a liability. If delivery is by time instead of units, the same maths runs by month: $1,200 over 12 months earns $100 a month.</p>
+      <p className="tool-note">Worked check: $6,000 for 20 sessions is $300 a session. After 5 sessions, $1,500 is earned and $4,500 stays unearned as a liability. If delivery is by time instead of units, the same math runs by month: $1,200 over 12 months earns $100 a month.</p>
     </div>
   );
 }
@@ -178,7 +178,7 @@ function IsUnearnedRevenueALiability() {
             [Wallet, "Customer prepays", "Cash arrives before delivery"],
             [ClipboardList, "Liability recorded", "Credit unearned revenue"],
             [Table2, "Sessions delivered", "Work performed unit by unit"],
-            [Sigma, "Revenue recognised", "Debit unearned, credit revenue"],
+            [Sigma, "Revenue recognized", "Debit unearned, credit revenue"],
             [Scale, "Balance reaches zero", "Nothing left owed"],
           ]}
           caption="Example only: a customer pays $6,000 upfront for 20 sessions at $300 each. Every delivered session moves $300 from unearned revenue into revenue, and the liability falls to $0 after session 20."
@@ -336,7 +336,7 @@ function IsUnearnedRevenueALiability() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Unearned revenue against its neighbours</caption>
+            <caption className="hub-table-caption">Unearned revenue against its neighbors</caption>
             <thead><tr><th>Term</th><th>What happened first</th><th>Balance sheet side</th></tr></thead>
             <tbody>
               <tr><td>Unearned revenue</td><td>Customer paid, delivery later</td><td>Liability</td></tr>
@@ -399,7 +399,7 @@ function IsUnearnedRevenueALiability() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>Revenue Guides</span></h2>
-          <p>The deferred revenue twin, its current liability test, plus revenue maths and invoicing.</p>
+          <p>The deferred revenue twin, its current liability test, plus revenue math and invoicing.</p>
         </div></div>
         <div className="tool-related-grid">
           <Link to="/is-deferred-revenue-a-liability" className="glass hub-related-card"><Scale size={24} /><h3>Is Deferred Revenue a Liability</h3><p>The same balance under its other name, with the current and noncurrent split helper.</p><span className="text-link">Read the deferred guide <ArrowRight size={15} /></span></Link>

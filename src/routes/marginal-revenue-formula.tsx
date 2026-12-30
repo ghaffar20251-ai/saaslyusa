@@ -35,7 +35,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead, siteUrl } from "@/
 // Secondaries: formula for marginal revenue, marginal cost vs marginal
 // revenue, accrued vs deferred revenue (adjacent revenue recognition intent,
 // covered as one honest bridge section). Tertiaries and related terms are
-// mapped in the evidence pack. Every number on this page is a labelled
+// mapped in the evidence pack. Every number on this page is a labeled
 // hypothetical example or calculator output. No invented statistics.
 const faqs = [
   {
@@ -71,7 +71,7 @@ const faqs = [
   {
     question: "When is marginal revenue negative?",
     answer:
-      "Marginal revenue is negative when cutting the price to sell more lowers total revenue. The revenue lost on earlier units is bigger than the price of the extra unit. A profit maximising firm with positive marginal cost never chooses that output, because the unit adds cost while subtracting revenue.",
+      "Marginal revenue is negative when cutting the price to sell more lowers total revenue. The revenue lost on earlier units is bigger than the price of the extra unit. A profit maximizing firm with positive marginal cost never chooses that output, because the unit adds cost while subtracting revenue.",
   },
   {
     question: "Can marginal revenue be higher than price?",
@@ -235,7 +235,7 @@ function MarginalRevenueCalculator() {
       : mr > mc
         ? `Marginal revenue of ${money(mr)} is above marginal cost of ${money(mc)}, so each extra unit adds ${money(mr - mc)} of marginal profit. Producing these units adds profit. Keep expanding only while marginal revenue stays at or above marginal cost.`
         : mr === mc
-          ? `Marginal revenue equals marginal cost at ${money(mc)} per unit. This is the profit maximising point in the standard model: the last unit adds as much cost as revenue, and further units would need marginal revenue to stay at or above marginal cost to add profit.`
+          ? `Marginal revenue equals marginal cost at ${money(mc)} per unit. This is the profit maximizing point in the standard model: the last unit adds as much cost as revenue, and further units would need marginal revenue to stay at or above marginal cost to add profit.`
           : `Marginal revenue of ${money(mr)} is below marginal cost of ${money(mc)}, so each extra unit loses ${money(mc - mr)}. Do not produce these units at this cost, even if marginal revenue is positive.`;
     return {
       errors,
@@ -445,7 +445,7 @@ function MarginalRevenueCurveChart() {
         <title>Marginal revenue curve against demand and marginal cost</title>
         <desc>
           Demand and average revenue share one line. Marginal revenue sits below it and falls twice
-          as fast. Profit is maximised where marginal revenue equals the 8 dollar marginal cost, at
+          as fast. Profit is maximized where marginal revenue equals the 8 dollar marginal cost, at
           quantity 5.5, and the price of 19 dollars is read off the demand line, not the marginal
           revenue line.
         </desc>
@@ -679,7 +679,7 @@ function MarginalRevenueFormula() {
         <div className="hub-problem-strip glass">
           <div>
             <Calculator size={22} />
-            <strong>Formula memorised, meaning unclear</strong>
+            <strong>Formula memorized, meaning unclear</strong>
             <span>See what each part of the division stands for.</span>
           </div>
           <div>
@@ -740,7 +740,7 @@ function MarginalRevenueFormula() {
           the change in quantity sold. The Greek letter delta, written Δ, simply means change, so MR
           = ΔTR / ΔQ reads as marginal revenue equals change in total revenue over change in
           quantity. University economics texts define it the same way and use it with marginal cost
-          to find the profit maximising quantity. The formula measures income only. It is the
+          to find the profit maximizing quantity. The formula measures income only. It is the
           revenue form of marginal benefit, the benefit of one more unit, measured here in money
           earned rather than usefulness. It says nothing about what the extra units cost to make or
           deliver, which is why it must be paired with marginal cost before any production decision.
@@ -793,7 +793,7 @@ function MarginalRevenueFormula() {
             {
               question: "Does the formula work for services and subscriptions?",
               answer:
-                "Yes, with quantity read as clients, appointments, seats or contracts. The same logic applies: extra revenue from the extra units, divided by how many extra units there are. For subscriptions, use recognised revenue for the period, not cash collected up front.",
+                "Yes, with quantity read as clients, appointments, seats or contracts. The same logic applies: extra revenue from the extra units, divided by how many extra units there are. For subscriptions, use recognized revenue for the period, not cash collected up front.",
             },
             {
               question: "Which form of the formula should I use?",
@@ -812,7 +812,7 @@ function MarginalRevenueFormula() {
               Marginal Revenue <span>Formula Example</span>
             </h2>
             <p>
-              Hypothetical numbers, labelled as such so you can check the arithmetic. One price
+              Hypothetical numbers, labeled as such so you can check the arithmetic. One price
               applies to all buyers, and the price falls by $2 for each extra unit sold. Total
               revenue is price times quantity, and marginal revenue is the change in total revenue
               for that one-unit step.
@@ -1065,7 +1065,7 @@ function MarginalRevenueFormula() {
             <p>
               Marginal cost vs marginal revenue is the comparison that turns a formula into a
               decision. Marginal revenue is the money earned from selling one more unit. Marginal
-              cost is the money paid to produce one more unit, including materials, labour and other
+              cost is the money paid to produce one more unit, including materials, labor and other
               variable inputs. They sit on opposite sides of the same choice, and confusing them is
               the most common error with this topic.
             </p>
@@ -1162,7 +1162,7 @@ function MarginalRevenueFormula() {
         </h3>
         <p className="copy-body">
           Profit is total revenue minus total cost, so profit rises while an extra unit adds more
-          revenue than cost and falls once it adds less. The profit maximising quantity is where
+          revenue than cost and falls once it adds less. The profit maximizing quantity is where
           marginal revenue equals marginal cost, the first order condition in university texts such
           as CORE Econ. In the example table, suppose each unit costs a constant $8 to produce.
           Units one to five each add more than $8 of marginal revenue, the sixth adds exactly $8,
@@ -1190,7 +1190,7 @@ function MarginalRevenueFormula() {
             {
               question: "Does marginal revenue equal to marginal cost mean zero profit?",
               answer:
-                "No. It means profit is at its maximum, not that profit is zero. Total profit depends on total revenue against total cost, including fixed costs. The marginal rule only picks the best quantity. A firm can maximise profit and still make a loss if fixed costs are high enough.",
+                "No. It means profit is at its maximum, not that profit is zero. Total profit depends on total revenue against total cost, including fixed costs. The marginal rule only picks the best quantity. A firm can maximize profit and still make a loss if fixed costs are high enough.",
             },
             {
               question: "What shifts the marginal revenue curve?",
@@ -1237,7 +1237,7 @@ function MarginalRevenueFormula() {
                 <td>Cash arrived, delivery comes later</td>
               </tr>
               <tr>
-                <th scope="row">Revenue recognised</th>
+                <th scope="row">Revenue recognized</th>
                 <td>Before cash is received, when earned</td>
                 <td>After cash is received, as service is delivered</td>
               </tr>
@@ -1258,14 +1258,14 @@ function MarginalRevenueFormula() {
           goodTitle="Accrued revenue: earned first"
           good={[
             "Work delivered, payment comes later",
-            "Revenue recognised when earned, before cash arrives",
+            "Revenue recognized when earned, before cash arrives",
             "Current asset on the balance sheet, a receivable",
             "Typical source: unbilled work and usage fees billed in arrears",
           ]}
           badTitle="Deferred revenue: paid first"
           bad={[
             "Cash arrived, delivery comes later",
-            "Revenue recognised as the service is delivered, after cash arrives",
+            "Revenue recognized as the service is delivered, after cash arrives",
             "Current liability on the balance sheet, unearned revenue",
             "Typical source: annual subscriptions paid up front and retainers",
           ]}
@@ -1275,7 +1275,7 @@ function MarginalRevenueFormula() {
           ARR revenue meaning, in software, is annual recurring revenue: the yearly value of active
           subscriptions, usually calculated as monthly recurring revenue multiplied by 12, with
           one-time fees and services left out. SaaS metrics guides such as Baremetrics and
-          Founderpath define it that way and warn that it is a run rate snapshot, not recognised
+          Founderpath define it that way and warn that it is a run rate snapshot, not recognized
           revenue and not cash collected. ARR describes how big a subscription base is today.
           Marginal revenue describes what selling more adds. A growing ARR can hide weak marginal
           revenue if discounts on existing customers are doing the growing, which is exactly the
@@ -1287,7 +1287,7 @@ function MarginalRevenueFormula() {
             {
               icon: Check,
               tone: "mint",
-              title: "Use recognised revenue",
+              title: "Use recognized revenue",
               text: "Feed the calculator total revenue earned in the period at each quantity level. Deferred cash from annual plans is earned month by month, so counting it all at signing overstates the revenue the extra units added.",
             },
             {
@@ -1342,9 +1342,9 @@ function MarginalRevenueFormula() {
         />
         <p className="tool-note">
           Sources checked for this guide: CORE Econ Leibniz on marginal revenue and marginal cost,
-          Berkeley Economics lecture material on profit maximisation, Open Oregon Principles of
+          Berkeley Economics lecture material on profit maximization, Open Oregon Principles of
           Economics, the Stripe explainer on accrued and deferred revenue, and Baremetrics and
-          Founderpath on annual recurring revenue. Investopedia is used only as a labelled secondary
+          Founderpath on annual recurring revenue. Investopedia is used only as a labeled secondary
           source for the plain words rule.{" "}
           <a href="https://books.core-econ.org/the-economy-south-asia/book/text/leibniz-07-06-01.html">
             CORE Econ source

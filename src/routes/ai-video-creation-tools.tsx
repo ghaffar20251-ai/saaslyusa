@@ -17,7 +17,7 @@ const faqs = [
   { question: "How much do AI video creation tools cost?", answer: "Entry paid plans in December 2026 reads run from Google AI Plus at $4.99 and invideo AI entry plans at $9 Basic or $20 Starter depending on ladder shown to Runway Standard at $15, Descript Hobbyist at $24 monthly, and HeyGen Creator at $29. Credits per finished second decide the real cost." },
   { question: "Why do AI video credits run out so fast?", answer: "You pay per attempt, not per usable clip. Retakes, continuity fixes and a wrong default model burn credits, and Standard and Pro Runway credits do not roll over. Budget shots times attempts times credits per clip before subscribing." },
   { question: "What is the difference between a generator, an avatar tool and an AI editor?", answer: "A generator creates new scenes from prompts or images. An avatar tool turns a script into a presenter video. An AI editor cuts, captions and cleans footage you recorded. Buying one lane for another lane job is the common waste." },
-  { question: "Is Higgsfield worth it as a multi-model hub?", answer: "A hub lets you test several engines under one balance, which suits model shopping. Credit maths across models gets confusing, and per clip costs differ by model and resolution, so compare cost per finished second, not the headline plan price." },
+  { question: "Is Higgsfield worth it as a multi-model hub?", answer: "A hub lets you test several engines under one balance, which suits model shopping. Credit math across models gets confusing, and per clip costs differ by model and resolution, so compare cost per finished second, not the headline plan price." },
   { question: "Can AI video tools keep the same character across shots?", answer: "Better than before, not reliably. Faces, wardrobe, lighting and voices drift between shots, especially beyond one clip. Use reference images, storyboard tools such as LTX Studio, short shots and an editor to hide cuts." },
   { question: "Do I need to disclose AI video on YouTube?", answer: "Yes for realistic generated or meaningfully altered content, a real person appearing to say or do something they did not, a realistic scene that never happened, or AI music as the main focus. Scripts, captions, thumbnails and minor edits do not need disclosure." },
   { question: "What happened to Sora and other AI video tools?", answer: "Models retire. Current guidance warns Sora web, app and API access was reported shutting down, and Google retired Veo Fast and Quality from Flow on 5 December 2026. Export finished files and project assets so a shutdown cannot take your library." },
@@ -143,7 +143,7 @@ function Page() {
             <tr><td>invideo AI</td><td>Fast social and ad clips</td><td>Less shot level control</td></tr>
             <tr><td>Descript</td><td>Podcasts, courses, recorded video</td><td>Media minutes plus AI credits</td></tr>
             <tr><td>OpusClip</td><td>Shorts from long recordings</td><td>Credits are source minutes</td></tr>
-            <tr><td>Higgsfield</td><td>Model shopping in one hub</td><td>Credit maths across models</td></tr>
+            <tr><td>Higgsfield</td><td>Model shopping in one hub</td><td>Credit math across models</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "What are the best AI video creation tools in 2027?", answer: "Veo and Runway for scenes, Synthesia and HeyGen for avatars, invideo AI for social clips, Descript and OpusClip for editing." },
@@ -159,7 +159,7 @@ function Page() {
           <p>Free tiers are for judging faces, motion and workflow on your real format. Watermarks, daily caps, small exports and expiring clips are the price of free.</p>
         </div></div>
         <SplitPanel goodTitle="Free routes worth testing" good={["Google Flow 50 credits a day, about five Veo Lite clips", "Runway 125 one time credits that do not expire", "Synthesia Basic watermarked avatar minutes", "HeyGen Free 3 watermarked videos a month in current reads", "Descript Free 60 media minutes and OpusClip Free 60 credits"]} badTitle="Free tier traps" bad={["Watermarked exports published as client work", "Free clips expiring before you download them", "Defaulting to the most expensive model on a trial", "Agent features spending a month of credits unapproved", "Building a pipeline on one model that can retire"]} />
-        <FlowSteps title="A safe creation workflow" note="From format to labelled published video" steps={[
+        <FlowSteps title="A safe creation workflow" note="From format to labeled published video" steps={[
           [Clapperboard, "Pick the lane", "Scene, avatar, social assembly or editor"],
           [FileText, "Storyboard first", "Shots, script and references before credits"],
           [Wand2, "Draft cheap", "Low resolution or Lite model for retakes"],
@@ -178,7 +178,7 @@ function Page() {
           <h2>AI Video Creation Tools <span>Cost</span> Compared</h2>
           <p>Prices below come from named vendor and review pricing reads in December 2026. Credits are not finished seconds, so compare cost per finished minute with the helper.</p>
         </div></div>
-        <BarChart title="Entry paid prices compared" note="US dollars a month, entry paid route as labelled" rows={[
+        <BarChart title="Entry paid prices compared" note="US dollars a month, entry paid route as labeled" rows={[
           { label: "Google AI Plus", value: 4.99, display: "$4.99/mo" },
           { label: "invideo AI Basic", value: 9, display: "$9/mo" },
           { label: "Runway Standard", value: 15, display: "$15/mo" },
@@ -213,7 +213,7 @@ function Page() {
         </div></div>
         <CreditHelper />
         <div className="hub-two-cards copy-gap">
-          <article className="glass hub-check-card"><h3>Worked Example: One Ad Minute</h3><p>Example only. A 60 second ad in 5 second shots at 3 attempts needs 36 generations. On Runway Gen-4.5 maths that is 2,160 credits, inside one Pro month. The same minute at 5 attempts needs 3,600 credits, so plan for retakes, not the demo.</p></article>
+          <article className="glass hub-check-card"><h3>Worked Example: One Ad Minute</h3><p>Example only. A 60 second ad in 5 second shots at 3 attempts needs 36 generations. On Runway Gen-4.5 math that is 2,160 credits, inside one Pro month. The same minute at 5 attempts needs 3,600 credits, so plan for retakes, not the demo.</p></article>
           <article className="glass hub-check-card"><h3>When Avatar Suites Win</h3><p>Training, onboarding and weekly explainers rarely need cinematic generation. A script to avatar suite with review controls beats burning scene credits on a talking presenter, and edits are text changes, not regenerations.</p></article>
         </div>
       </section>

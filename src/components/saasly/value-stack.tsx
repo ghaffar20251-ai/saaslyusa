@@ -44,10 +44,10 @@ export function RelatedGuides() {
       <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>Guides</span></h2></div></div>
       <div className="related-guides-grid">
         {picks.slice(0, 4).map((g) => (
-          <a key={g.href} href={g.href} className="glass related-guide-card"><h3>{g.title}</h3><p>{g.category} guide from SaaSly USA.</p><span className="text-link">Read the guide</span></a>
+          <a key={g.href} href={g.href} className="glass related-guide-card"><h3>{g.title}</h3><p>{g.summary}</p><span className="text-link">Read the guide</span></a>
         ))}
       </div>
-      {sources.length ? (<div><h3>Sources checked for this guide</h3><p>Vendor and official pages behind the named figures. Confirm current pricing and terms before you buy.</p><div className="source-links">{sources.map((x) => <a key={x.url} href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a>)}</div></div>) : null}
+      {sources.length ? (<div className="related-sources"><h3>Sources checked for this guide</h3><p>Vendor and official pages behind the named figures. Confirm current pricing and terms before you buy.</p><div className="source-links">{sources.map((x) => <a key={x.url} href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a>)}</div></div>) : null}
     </section>
   );
 }
@@ -123,7 +123,7 @@ export function AllGuides() {
 type ChatMessage = { from: "mascot" | "visitor"; text: string };
 
 const stopWords = new Set([
-  "what", "when", "where", "which", "does", "with", "from", "that", "this",
+  "what", "when", "where", "which", "who", "does", "with", "from", "that", "this",
   "your", "have", "will", "about", "into", "than", "then", "them", "they",
   "the", "and", "for", "are", "how", "much", "many", "can", "you", "tell",
   "please", "give", "show", "any", "per", "near",
@@ -139,6 +139,9 @@ export type PageEntry = {
   text: string;
   answer: string;
   parts?: string[];
+  // Table rows only: the row name (first cell), so a row whose name starts
+  // with the query word outranks one that only contains it.
+  name?: string;
 };
 
 function stem(word: string): string {
@@ -182,16 +185,31 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
     const titleTokens = tokens(entry.title);
     const textTokens = tokens(entry.text);
     let score = entry.kind === "faq" ? 1.5 : 0;
-    let matched = 0;
+    const matchedWords: string[] = [];
     for (const word of words) {
       const syns = synonyms[word] ?? [];
-      if (titleTokens.has(word)) { score += 6; matched += 1; }
-      else if (textTokens.has(word)) { score += 2; matched += 1; }
-      else if (syns.some((s) => titleTokens.has(s))) { score += 3; matched += 1; }
-      else if (syns.some((s) => textTokens.has(s))) { score += 1; matched += 1; }
-      else if ((word === "cost" || word === "price") && entry.text.includes("$")) { score += 2; matched += 1; }
+      if (titleTokens.has(word)) { score += 6; matchedWords.push(word); }
+      else if (textTokens.has(word)) { score += 2; matchedWords.push(word); }
+      else if (syns.some((s) => titleTokens.has(s))) { score += 3; matchedWords.push(word); }
+      else if (syns.some((s) => textTokens.has(s))) { score += 1; matchedWords.push(word); }
+      else if ((word === "cost" || word === "price") && entry.text.includes("$")) { score += 2; matchedWords.push(word); }
     }
-    const coverage = matched / words.length;
+    // Re-audit 2: a question with two or more meaningful words needs two
+    // matched words, and at least one match other than cost or price, so
+    // "bitcoin price" and "capital of France" refuse instead of landing on
+    // the page's own prices or its working capital section.
+    if (words.length >= 2) {
+      if (matchedWords.length < 2) continue;
+      if (!matchedWords.some((w) => w !== "cost" && w !== "price")) continue;
+    }
+    // A table row whose name starts with a query word outranks a row that
+    // only contains it, so "watches fee" lands on the watches row, not on
+    // "Jewelry, except watches".
+    if (entry.name) {
+      const first = entry.name.toLowerCase().replace(/[^a-z0-9 ]/g, " ").trim().split(/\s+/)[0] ?? "";
+      if (first && words.includes(stem(first))) score += 4;
+    }
+    const coverage = matchedWords.length / words.length;
     if (score > bestScore) { best = entry; bestScore = score; bestCoverage = coverage; }
   }
   if (!best) return null;
@@ -230,14 +248,16 @@ export function collectPageEntries(root: ParentNode): PageEntry[] {
     if (parts.length) entries.push({ kind: "section", title: heading, text: parts.join(" "), answer: parts[0] ?? "", parts });
   });
   main.querySelectorAll("table").forEach((table) => {
-    if (table.closest(".mascot-wrap")) return;
+    // Helper result tables hold estimates from the visitor's own inputs, so
+    // they are not page answers (re-audit 2: "is it worth it" returned them).
+    if (table.closest(".mascot-wrap, .copy-widget, .tool-widget")) return;
     const caption = cleanText(table.querySelector("caption"));
     const headers = Array.from(table.querySelectorAll("thead th")).map((th) => cleanText(th));
     table.querySelectorAll("tbody tr").forEach((row) => {
       const cells = Array.from(row.querySelectorAll("td, th")).map((c) => cleanText(c)).filter(Boolean);
       if (!cells.length) return;
       const answer = cells.map((c, i) => (headers[i] && i > 0 ? `${headers[i]}: ${c}` : c)).join(" · ");
-      entries.push({ kind: "table", title: `${caption} ${cells[0]}`, text: `${caption} ${cells.join(" ")}`, answer });
+      entries.push({ kind: "table", title: `${caption} ${cells[0]}`, text: `${caption} ${cells.join(" ")}`, answer, name: cells[0] ?? "" });
     });
   });
   return entries;

@@ -244,7 +244,7 @@ function FreeAiToolsStudents() {
           older could claim Google AI Pro free for 12 months if
           redeemed by 31 December 2026, with student verification, a
           personal Google account and a payment method, renewing at
-          $19.99 a month unless cancelled. If that date has passed,
+          $19.99 a month unless canceled. If that date has passed,
           treat the offer as closed until Google publishes a new one.
         </p>
         <InlineQuestions items={[
@@ -332,7 +332,7 @@ function FreeAiToolsStudents() {
           "Could this citation be invented by the chatbot?",
           "Am I sharing passwords, IDs or other people's private data?",
           "Do I know the free cap before exam week depends on it?",
-          "Have I cancelled any student free year before renewal?",
+          "Have I canceled any student free year before renewal?",
           "Would I be comfortable showing my teacher this workflow?",
         ]} />
         <p className="copy-body">

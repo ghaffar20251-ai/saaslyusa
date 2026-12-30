@@ -5,7 +5,7 @@ import {
   Smartphone, TrendingUp, Users, X, Zap,
 } from "lucide-react";
 
-/* Home body infographics. All numbers labelled example are illustrative only. */
+/* Home body infographics. All numbers labeled example are illustrative only. */
 
 export function RentVsOwn() {
   const yes = [
@@ -15,7 +15,7 @@ export function RentVsOwn() {
     [KeyRound, "You just sign in"],
   ] as const;
   const no = [
-    [CreditCard, "Buy licences upfront"],
+    [CreditCard, "Buy licenses upfront"],
     [Server, "Run your own servers"],
     [ShieldCheck, "Patch and back up yourself"],
     [Zap, "Upgrade projects on you"],
@@ -329,7 +329,7 @@ export function RenewalPanel() {
 
 export function ContractPanel() {
   const items = [
-    [Mail, "Monthly deliverables itemised"],
+    [Mail, "Monthly deliverables itemized"],
     [KeyRound, "You own Google accounts and domain"],
     [CreditCard, "Price checked against US ranges"],
     [Lock, "Short contract, clear exit"],
@@ -346,7 +346,7 @@ export function ContractPanel() {
   );
 }
 
-/* Rich visual layer: real section images + extra infographics (qualitative/example labelled). */
+/* Rich visual layer: real section images + extra infographics (qualitative/example labeled). */
 export function ImageBand({ src, alt, title, text, chips, flip }: { src: string; alt: string; title: string; text: string; chips: string[]; flip?: boolean }) {
   return (
     <figure className={flip ? "hv-imageband hv-imageband-flip" : "hv-imageband"}>

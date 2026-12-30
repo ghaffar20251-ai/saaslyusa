@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (/ $0.40) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4304 >>
@@ -110,10 +110,10 @@ BT /F1 10.5 Tf 48 74 Td (What happens if I sell more than $600 on eBay? Crossing
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Length 4737 >>
+<< /Length 4736 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (rate. It matters for US tax reporting: payment platforms may send a Form 1099-K under rules) Tj ET
 BT /F1 10.5 Tf 48 755 Td (that have changed more than once, so check current IRS guidance for the tax year. Your fee) Tj ET
@@ -148,7 +148,7 @@ BT /F1 10.5 Tf 48 335 Td () Tj ET
 BT /F1 10.5 Tf 48 320 Td (How much are eBay fees on $1200? Most categories without a Store: 13.6 percent of $1,200 is) Tj ET
 BT /F1 10.5 Tf 48 305 Td ($163.20, plus $0.40 per order, so $163.60 in fees and $1,036.40 kept before your costs. A) Tj ET
 BT /F1 10.5 Tf 48 290 Td (Basic Store or above usually pays a lower percentage in most categories, which is worth) Tj ET
-BT /F1 10.5 Tf 48 275 Td (modelling at volume.) Tj ET
+BT /F1 10.5 Tf 48 275 Td (modeling at volume.) Tj ET
 BT /F1 10.5 Tf 48 260 Td () Tj ET
 BT /F1 10.5 Tf 48 245 Td (Are eBay fees going up in 2027? eBay changes fees from time to time and announces updates in) Tj ET
 BT /F1 10.5 Tf 48 230 Td (Seller Center. The rates on this page were checked against eBay official seller fee pages on) Tj ET
@@ -166,10 +166,10 @@ BT /F1 10.5 Tf 48 65 Td (helps: 13.6 percent on the first $7,500 is $1,020.00, t
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 709 >>
+<< /Length 1457 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (is $58.75, plus $0.40 per order. Total fees $1,079.15, keeping $8,920.85 before costs. The) Tj ET
 BT /F1 10.5 Tf 48 755 Td (effective rate falls to about 10.8 percent.) Tj ET
@@ -179,19 +179,35 @@ BT /F1 10.5 Tf 48 710 Td (runs in your browser. It uses US category rates checke
 BT /F1 10.5 Tf 48 695 Td (pages on 30 December 2026, shows every fee line, and lets you add shipping, sales tax,) Tj ET
 BT /F1 10.5 Tf 48 680 Td (promotion and costs to see real profit.) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F2 14 Tf 48 650 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 628 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 613 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 598 Td () Tj ET
+BT /F1 10.5 Tf 48 583 Td (1. eBay seller fees) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 568 Td (https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees) Tj ET 0 0 0.75 RG 0.6 w 48 566 m 468 566 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 553 Td () Tj ET
+BT /F1 10.5 Tf 48 538 Td (2. IRS Form 1099-K) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 523 Td (https://www.irs.gov/businesses/understanding-your-form-1099-k) Tj ET 0 0 0.75 RG 0.6 w 48 521 m 390 521 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 508 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 565 468 579] /Border [0 0 0] /A << /S /URI /URI (https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 520 390 534] /Border [0 0 0] /A << /S /URI /URI (https://www.irs.gov/businesses/understanding-your-form-1099-k) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Page /Parent 13 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+13 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 12 0 R] /Count 4 >>
+endobj
+14 0 obj
+<< /Type /Catalog /Pages 13 0 R >>
 endobj
 xref
-0 13
+0 15
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -200,13 +216,15 @@ xref
 0000003751 00000 n 
 0000008107 00000 n 
 0000008240 00000 n 
-0000013029 00000 n 
-0000013162 00000 n 
-0000013922 00000 n 
-0000014056 00000 n 
-0000014133 00000 n 
+0000013028 00000 n 
+0000013161 00000 n 
+0000014670 00000 n 
+0000014859 00000 n 
+0000015034 00000 n 
+0000015192 00000 n 
+0000015269 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 15 /Root 14 0 R >>
 startxref
-14184
+15320
 %%EOF

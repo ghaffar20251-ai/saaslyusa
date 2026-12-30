@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "How much do AI automations cost?", answer: "A single workflow build has a median starting price of $1,000 in the Aumiqx September 2026 survey of 48 agencies, while xDigit estimates $1,500 to $5,000 for one small business workflow in December 2026. Add platform and model running costs plus maintenance. Scoped quotes sit above starting prices, so ask what is excluded." },
   { question: "What is AI and automation services?", answer: "AI automation services design, build and maintain workflows that combine fixed rules with AI models or agents. Rules handle predictable steps such as routing and updates. AI handles reading, classifying, drafting and deciding inside limits, with human approval where money, legal risk or customer trust is involved." },
-  { question: "Can ChatGPT do automations?", answer: "ChatGPT can draft, classify, summarise and help design a workflow, and connected assistants can take some actions. Reliable business automation still needs triggers, integrations, permissions, error handling, logging and monitoring around the model. The model is one step, not the whole system." },
+  { question: "Can ChatGPT do automations?", answer: "ChatGPT can draft, classify, summarize and help design a workflow, and connected assistants can take some actions. Reliable business automation still needs triggers, integrations, permissions, error handling, logging and monitoring around the model. The model is one step, not the whole system." },
   { question: "What are some companies that offer AI automation services?", answer: "Examples include Automaly for readiness, sales, operations and custom agents, Automation Anywhere for enterprise agentic process automation, and NiCE for customer experience agents. Platform builders such as n8n, Make and Zapier are tools agencies build on, not agencies themselves. Verify fit, ownership and support before signing." },
   { question: "Can I do AI automation for free?", answer: "Partly. Free tiers exist on Make and Zapier, and n8n Community Edition is free to self host, but you pay with your time, server, model usage and maintenance. Free is realistic for one simple workflow. It is rarely free once approvals, exceptions and monitoring matter." },
   { question: "How do people make money from AI automation?", answer: "Businesses make money by saving measurable hours, answering leads faster, reducing errors and recovering missed follow ups. Agencies charge build fees and retainers. Income is not automatic: a workflow only pays when its baseline cost, usage and error rate are measured before and after launch." },
@@ -100,7 +100,7 @@ function AiAutomationServices() {
           <h2>What Are <span>AI Automation Services?</span></h2>
           <p className="hub-direct-answer">AI automation services design, build and maintain workflows that combine fixed rules with AI models or agents inside tools your team already uses. Good providers start with one measurable workflow, keep humans approving consequential steps, document ownership and handover, and price maintenance openly instead of selling a demo that breaks in production.</p>
         </div></div>
-        <ImageBand src="/pages/ai-automation-services.webp" alt="Glowing workflow pipeline connecting CRM, inbox, invoice and calendar cards under a twilight sky" title="One workflow first, measured end to end" text="Survey median starting price for a single workflow build is $1,000, while scoped small business quotes commonly run higher. The gap is scope, integrations and support, so compare itemised quotes." chips={["Pilot before platform", "Human approval gates", "Maintenance priced openly"]} />
+        <ImageBand src="/pages/ai-automation-services.webp" alt="Glowing workflow pipeline connecting CRM, inbox, invoice and calendar cards under a twilight sky" title="One workflow first, measured end to end" text="Survey median starting price for a single workflow build is $1,000, while scoped small business quotes commonly run higher. The gap is scope, integrations and support, so compare itemized quotes." chips={["Pilot before platform", "Human approval gates", "Maintenance priced openly"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#best">Service Types</a><a href="#cost">Cost</a><a href="#platforms">Platforms</a><a href="#helper">Payback Helper</a><a href="#choose">How to Choose</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
         <div className="hub-problem-strip glass">
           <div><Zap size={22} /><strong>Demo versus production</strong><span>Real data has missing fields, duplicates and timeouts.</span></div>
@@ -145,7 +145,7 @@ function AiAutomationServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">PRICED HONESTLY</span>
           <h2>Affordable <span>AI Automation Services</span> Cost</h2>
-          <p>Sources disagree because starting prices and scoped quotes measure different things. Both are shown below with dates. Affordable means a narrow pilot with itemised scope and a maintenance line, not the cheapest promise with ownership and support left vague.</p>
+          <p>Sources disagree because starting prices and scoped quotes measure different things. Both are shown below with dates. Affordable means a narrow pilot with itemized scope and a maintenance line, not the cheapest promise with ownership and support left vague.</p>
         </div></div>
         <BarChart title="AI automation starting prices compared" note="US dollars, median starting prices" rows={[
           { label: "Single workflow build", value: 1000, display: "$1,000" },
@@ -195,14 +195,14 @@ function AiAutomationServices() {
           [TriangleAlert, "Exceptions are the product", "Design the queue for cases the automation cannot handle. Silent failure is the expensive kind."],
           [FileText, "Documentation is ownership", "Runbook, prompts, credentials map and export path handed over at launch, not held hostage."],
         ]} />
-        <SplitPanel goodTitle="Provider signs to trust" good={["Asks where AI should not be used", "Itemised quote with maintenance and run costs", "Workflows built in your accounts with your keys", "Failure cases and handoff triggers tested", "Baseline and return measured in writing"]} badTitle="Provider red flags" bad={["Guaranteed results with no baseline", "Black box workflow you cannot export", "Demo only, no production references", "No error handling, logging or monitoring", "Agency owns accounts, keys and documentation"]} />
+        <SplitPanel goodTitle="Provider signs to trust" good={["Asks where AI should not be used", "Itemized quote with maintenance and run costs", "Workflows built in your accounts with your keys", "Failure cases and handoff triggers tested", "Baseline and return measured in writing"]} badTitle="Provider red flags" bad={["Guaranteed results with no baseline", "Black box workflow you cannot export", "Demo only, no production references", "No error handling, logging or monitoring", "Agency owns accounts, keys and documentation"]} />
       </section>
 
       <section className="container section" id="helper">
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">FREE WORKING HELPER</span>
           <h2>AI Automation Services <span>for Small Businesses</span></h2>
-          <p>Small businesses should buy one workflow with a payback they can compute, not a transformation programme. Run your own hours and costs below before any sales call.</p>
+          <p>Small businesses should buy one workflow with a payback they can compute, not a transformation program. Run your own hours and costs below before any sales call.</p>
         </div></div>
         <PaybackHelper />
         <div className="hub-two-cards copy-gap">
@@ -239,11 +239,11 @@ function AiAutomationServices() {
       </section>
 
       <section className="container section" id="related" aria-label="Related guides">
-        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Tool discovery for agents, the SaaS home guide and the services hub.</p></div></div>
+        <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>AI Tools Guides</span></h2><p>Tool discovery for agents, AI integration firms and the SaaS home guide.</p></div></div>
         <div className="tool-related-grid">
           <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Bot size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find and load tools at runtime, with permissions and context cost compared.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/" className="glass hub-related-card"><Network size={24} /><h3>SaaS Guide</h3><p>What SaaS is, examples by job, pricing models and how SaaS products are built and sold.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-integration-services" className="glass hub-related-card"><Scale size={24} /><h3>AI Integration Services</h3><p>Integration firms compared by project cost, connectors, data work and support terms.</p><span className="text-link">Compare integration firms <ArrowRight size={15} /></span></Link>
           <Link to="/ai-tools-for-high-fidelity-ui-to-code-conversion" className="glass hub-related-card"><Search size={24} /><h3>AI Tools for High Fidelity UI to Code Conversion</h3><p>Figma to code tools compared by free tier, credit cost and cleanup work.</p><span className="text-link">Compare UI to code tools <ArrowRight size={15} /></span></Link>
         </div>
       </section>
@@ -254,7 +254,7 @@ function AiAutomationServices() {
       </section>
 
       <section className="container">
-        <div className="final-cta"><span className="eyebrow">ONE WORKFLOW, MEASURED</span><h2>AI Automation Services<br /><span>Cost, Providers and Payback</span></h2><p>Baseline the workflow, itemise the quote, own the accounts, and price maintenance before you sign.</p><a href="#helper" className="button primary">Estimate Payback <ArrowRight size={18} /></a><div className="cta-orbit" aria-hidden="true" /></div>
+        <div className="final-cta"><span className="eyebrow">ONE WORKFLOW, MEASURED</span><h2>AI Automation Services<br /><span>Cost, Providers and Payback</span></h2><p>Baseline the workflow, itemize the quote, own the accounts, and price maintenance before you sign.</p><a href="#helper" className="button primary">Estimate Payback <ArrowRight size={18} /></a><div className="cta-orbit" aria-hidden="true" /></div>
         <DisclosureNote />
       </section>
       <MascotChat pageTitle="AI Automation Services" summary="AI automation services compared with pilot and retainer costs, platforms, a payback helper and provider questions." faqs={faqs} />

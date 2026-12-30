@@ -28,7 +28,7 @@ const faqs = [
   { question: "Does automotive SEO work for small businesses?", answer: "Yes. Independent lots and repair shops win on profile, reviews, service pages and a clean inventory or booking path. A small business should start with local basics before paying dealership tier retainers built for franchise stores." },
   { question: "Why does my car dealership need local SEO?", answer: "Buyers search by model and town, then pick from the map pack and the first model pages. Without local profile strength, reviews and model pages, marketplaces and rival rooftops take the call, the test drive and the service booking." },
   { question: "Can I do automotive SEO on my own?", answer: "Yes for the basics: correct profile categories for sales, service and parts, review asks, model page checks, sold vehicle redirects and Search Console reviews. Hire help when platform limits, rooftops or brands outgrow your time." },
-  { question: "Can ChatGPT do SEO for my dealership?", answer: "AI tools can draft model page copy and summarise reports, but they cannot fix platform templates, inventory feeds, profile suspensions or review gaps, and unchecked AI copy repeats the same trim text every rival publishes. Human checking stays essential." },
+  { question: "Can ChatGPT do SEO for my dealership?", answer: "AI tools can draft model page copy and summarize reports, but they cannot fix platform templates, inventory feeds, profile suspensions or review gaps, and unchecked AI copy repeats the same trim text every rival publishes. Human checking stays essential." },
   { question: "Is SEO still worth it in 2027?", answer: "Yes, because buyers still start on Google and AI answers pull from the same strong model, service and profile pages. What changed is the scoreboard: test drives, calls and service bookings matter more than keyword counts." },
   { question: "Why are my vehicle detail pages not ranking?", answer: "Most vehicle pages are short lived, near duplicates of marketplace listings with stock photos and feed text. Model search pages carry the lasting value. Give key units real photos and unique notes, and hand sold page signals back to the model page." },
   { question: "What should an automotive SEO report show?", answer: "Calls, form leads, test drive requests and service bookings by rooftop, profile actions, review count and rating, model pages and links delivered, and cost per lead. Vehicle page sessions and impressions belong underneath, not as the headline." },
@@ -137,7 +137,7 @@ function AutomotiveSeoServices() {
         title="Automotive SEO Services"
         subcopy="Dealerships, repair shops and parts sellers compared by cost per rooftop, counted work and extra sales needed, with platform limits named before you sign."
         primary={{ label: "Compare Companies", href: "#company" }}
-        secondary={{ label: "Check Rooftop Maths", href: "#budget" }}
+        secondary={{ label: "Check Rooftop Math", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO", "No affiliate links on this page"]}
         caption="Model pages, map pack, reviews, test drives."
         chip={{ label: "Prices checked", detail: "Named vendors, Nov to Dec 2026" }}
@@ -259,14 +259,14 @@ function AutomotiveSeoServices() {
               <tr><td>Dealer.com Porsche rate card, May 2025</td><td>$659, $999, $1,919 a month</td><td>Same vendor, different OEM program, older card</td></tr>
               <tr><td>DealerOn Honda program, collected Nov 2026</td><td>$1,499, $2,000, $3,000 a month</td><td>Counted model pages, blogs and reputation by tier</td></tr>
               <tr><td>Independent rate cards, Nov to Dec 2026</td><td>Dealer Authority $1,400 to $2,500; A3 Brands $2,499 to $4,999</td><td>Month to month vs six month start; scope differs</td></tr>
-              <tr><td>AgencySEO guide, 13 Dec 2026</td><td>Repair shop $800 to $2,000; single store $2,000 to $3,500; group $3,500 to $5,000 plus</td><td>Typical bands labelled as assumptions, not a quote</td></tr>
+              <tr><td>AgencySEO guide, 13 Dec 2026</td><td>Repair shop $800 to $2,000; single store $2,000 to $3,500; group $3,500 to $5,000 plus</td><td>Typical bands labeled as assumptions, not a quote</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
           Sources disagree because scope and program differ. A $749 OEM
           program tier, a $1,400 month to month rooftop plan and a $2,499
-          model page programme are not the same product. Compare counted
+          model page program are not the same product. Compare counted
           monthly work, platform access, contract length and lead
           reporting first, then compare price.
         </p>
@@ -391,7 +391,7 @@ function AutomotiveSeoServices() {
         </div></div>
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
-          <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work compared by published cost, review gaps and booked job maths.</p><span className="text-link">Read the local guide <ArrowRight size={15} /></span></Link>
+          <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work compared by published cost, review gaps and booked job math.</p><span className="text-link">Read the local guide <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-for-home-services" className="glass hub-related-card"><Wrench size={24} /><h3>Home Services SEO</h3><p>Trade SEO compared by company, monthly cost and booked jobs for service businesses.</p><span className="text-link">Compare trade plans <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services</h3><p>Budget tiers compared by counted scope, published cost and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
         </div>
@@ -416,7 +416,7 @@ function AutomotiveSeoServices() {
           <span className="eyebrow">WIN THE MODEL SEARCH, COUNT LEADS</span>
           <h2>Automotive SEO Services<br /><span>Company, Cost and Rooftop Comparison</span></h2>
           <p>Fix the profile, build model pages, clean sold inventory, and judge renewal on test drives and service bookings.</p>
-          <a href="#budget" className="button primary">Check Rooftop Maths <ArrowRight size={18} /></a>
+          <a href="#budget" className="button primary">Check Rooftop Math <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>
         <DisclosureNote />

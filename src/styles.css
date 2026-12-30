@@ -2404,7 +2404,7 @@ details p {
 /* R2: helper/calculator labels and fields */
 .copy-widget label{display:block;margin:0 0 14px;font-size:13px;font-weight:650;line-height:1.55}
 .hv-light .copy-widget label{color:#241a4d}
-.copy-widget input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),.copy-widget select{display:block;width:100%;max-width:100%;min-height:44px;box-sizing:border-box;margin-top:6px;padding:10px 12px;border:1px solid oklch(0.55 0.05 290);border-radius:10px;background:#fff;color:#241a4d;font:inherit;font-size:14px}
+.copy-widget input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),.copy-widget select,.copy-widget textarea{display:block;width:100%;max-width:100%;min-height:44px;box-sizing:border-box;margin-top:6px;padding:10px 12px;border:1px solid oklch(0.55 0.05 290);border-radius:10px;background:#fff;color:#241a4d;font:inherit;font-size:14px}
 .copy-widget select{text-overflow:ellipsis}
 .copy-widget .copy-checks label{display:flex;margin:0}
 .copy-widget .copy-brief-label{display:grid;margin:0}
@@ -2416,3 +2416,14 @@ details p {
 .hv-dash-card strong{overflow-wrap:anywhere}
 @media(max-width:900px){.hv-alt,.hv-alt-flip{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.hv-dash{padding:20px}.hv-dash-card{padding:12px}.hv-dash-card strong{font-size:22px}}
+
+/* Re-audit 2 (30 Dec 2026): helper note contrast, field heights, table gaps */
+/* Item 1: worked-check note on the light panel gradient */
+.hv-light .copy-widget .tool-note{color:#241a4d}
+/* Low: seo-ppc select and home category filter reach the 44px target */
+.tool-form select{min-height:44px}
+.category-select select{min-height:44px}
+/* Low: helper table columns keep a gap at phone widths */
+.copy-widget td,.copy-widget th,.tool-widget td,.tool-widget th{padding-right:8px}
+/* Low: Sources heading clears the Related Guides cards */
+.related-guides .related-sources{margin-top:32px}

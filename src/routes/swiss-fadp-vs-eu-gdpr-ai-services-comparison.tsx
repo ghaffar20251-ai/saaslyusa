@@ -19,11 +19,11 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // search summary alone.
 const faqs = [
   { question: "What is the Swiss equivalent of GDPR?", answer: "The revised Federal Act on Data Protection, the FADP, in force since 1 September 2023. It follows GDPR principles closely, but fines fall on responsible individuals, breach notice has no fixed hour count, and a data protection adviser is optional for private companies." },
-  { question: "Does EU GDPR apply to Switzerland?", answer: "Switzerland is outside the EU, so GDPR does not apply automatically. It applies to a Swiss company that offers goods or services to people in the EU or monitors their behaviour there, under Article 3. A website merely reachable from the EU is not enough on its own." },
+  { question: "Does EU GDPR apply to Switzerland?", answer: "Switzerland is outside the EU, so GDPR does not apply automatically. It applies to a Swiss company that offers goods or services to people in the EU or monitors their behavior there, under Article 3. A website merely reachable from the EU is not enough on its own." },
   { question: "Who needs to comply with the FADP?", answer: "Any private controller or processor whose processing has an effect in Switzerland, under Article 3, including foreign AI services serving Swiss users. There is no headcount or turnover threshold, and sole traders are covered like large groups." },
   { question: "Do American companies need to comply with GDPR and FADP?", answer: "Yes when they target the markets. A US AI service offering subscriptions to people in the EU falls under GDPR Article 3, and serving users in Switzerland brings the FADP with it. Each market can also require its own representative." },
-  { question: "Can GDPR data be stored in the US?", answer: "Yes with a lawful transfer route, such as EU-US Data Privacy Framework certification for the receiving organisation, standard contractual clauses, or another Chapter V mechanism. Switzerland lists certified US organisations in its ordinance annex too. Audit every model API that receives prompts or logs." },
-  { question: "What are the FADP fines compared with GDPR fines?", answer: "FADP fines reach CHF 250,000 and target the responsible individual for wilful breaches of specified duties, Articles 60 to 63. GDPR fines reach EUR 20 million or 4 percent of worldwide annual turnover and target the organisation, Article 83." },
+  { question: "Can GDPR data be stored in the US?", answer: "Yes with a lawful transfer route, such as EU-US Data Privacy Framework certification for the receiving organization, standard contractual clauses, or another Chapter V mechanism. Switzerland lists certified US organizations in its ordinance annex too. Audit every model API that receives prompts or logs." },
+  { question: "What are the FADP fines compared with GDPR fines?", answer: "FADP fines reach CHF 250,000 and target the responsible individual for willful breaches of specified duties, Articles 60 to 63. GDPR fines reach EUR 20 million or 4 percent of worldwide annual turnover and target the organization, Article 83." },
   { question: "How fast must an AI service report a data breach?", answer: "Under GDPR Article 33, notify the supervisory authority without undue delay and where feasible within 72 hours unless risk is unlikely. Under FADP Article 24, notify the FDPIC as quickly as possible when a breach is likely to cause high risk. Run one 72 hour clock and apply both tests." },
   { question: "Are automated AI decisions allowed under FADP and GDPR?", answer: "Under FADP Article 21 they are allowed with duties: inform the person, let them express their view, and provide human review on request. GDPR Article 22 gives a right not to be subject to a solely automated decision with legal or similar significant effect, unless an exception applies." },
   { question: "Does Switzerland have an AI act like the EU?", answer: "No standalone Swiss AI act was in force in December 2026. AI is governed through the FADP and sector rules, with a draft federal act in preparation and consultation expected in 2027. The EU AI Act already bans some practices and phases in transparency and high-risk duties." },
@@ -177,7 +177,7 @@ function SwissFadpVsEuGdpr() {
           title="Where the two laws pull apart for AI teams"
           caption="Checked 30 December 2026 against FADP SR 235.1, GDPR Regulation (EU) 2016/679 and EU AI Act Regulation (EU) 2024/1689 summaries."
           items={[
-            { name: "Who Is Fined", tag: "Person vs company", text: "FADP up to CHF 250,000 on the responsible individual. GDPR up to EUR 20 million or 4 percent of worldwide turnover on the organisation." },
+            { name: "Who Is Fined", tag: "Person vs company", text: "FADP up to CHF 250,000 on the responsible individual. GDPR up to EUR 20 million or 4 percent of worldwide turnover on the organization." },
             { name: "Legal Basis", tag: "Principles vs basis", text: "GDPR Article 6 needs a legal basis for every processing operation. FADP lets private companies process while principles hold, with justification where personality rights are breached." },
             { name: "Automated Decisions", tag: "Inform vs right to refuse", text: "FADP Article 21: inform, hear the person, human review on request. GDPR Article 22: right not to be subject, unless an exception applies." },
             { name: "Breach Notice", tag: "Two clocks", text: "GDPR 72 hours where feasible unless risk is unlikely. FADP as quickly as possible to the FDPIC when high risk is likely, with no fixed hour count." },
@@ -194,14 +194,14 @@ function SwissFadpVsEuGdpr() {
             <tbody>
               <tr><td>Scope</td><td>Processing with an effect in Switzerland, even if started abroad (Art 3)</td><td>EU establishment, or offering services to or monitoring people in the EU (Art 3)</td></tr>
               <tr><td>Legal basis</td><td>Private processing allowed while principles hold; justification where personality rights are breached (Art 30 to 31)</td><td>A legal basis for every processing operation (Art 6)</td></tr>
-              <tr><td>Fines</td><td>Up to CHF 250,000 on responsible individuals, wilful breaches (Art 60 to 63)</td><td>Up to EUR 20m or 4% of worldwide turnover on the organisation (Art 83)</td></tr>
+              <tr><td>Fines</td><td>Up to CHF 250,000 on responsible individuals, willful breaches (Art 60 to 63)</td><td>Up to EUR 20m or 4% of worldwide turnover on the organization (Art 83)</td></tr>
               <tr><td>Enforcer</td><td>FDPIC investigates and orders, cannot fine; cantons prosecute (Art 49 to 51, 65)</td><td>Supervisory authorities investigate, order and fine (Art 58)</td></tr>
               <tr><td>Breach notice</td><td>As quickly as possible to the FDPIC when high risk is likely (Art 24)</td><td>Within 72 hours where feasible unless risk is unlikely (Art 33)</td></tr>
               <tr><td>Automated decisions</td><td>Inform, express view, human review on request (Art 21)</td><td>Right not to be subject, with exceptions (Art 22)</td></tr>
               <tr><td>Impact assessment</td><td>High risk including new technology (Art 22); FDPIC consultation (Art 23)</td><td>High risk including new technology (Art 35); prior consultation (Art 36)</td></tr>
               <tr><td>Officer</td><td>Adviser optional for private controllers (Art 10)</td><td>DPO mandatory in Article 37 cases</td></tr>
               <tr><td>Representative</td><td>Swiss representative when four cumulative conditions meet (Art 14)</td><td>EU representative for most non-EU controllers in scope (Art 27)</td></tr>
-              <tr><td>Transfers</td><td>Federal Council adequacy list; EU and EEA listed, certified US organisations listed</td><td>Commission adequacy, Switzerland listed; SCCs and BCRs otherwise</td></tr>
+              <tr><td>Transfers</td><td>Federal Council adequacy list; EU and EEA listed, certified US organizations listed</td><td>Commission adequacy, Switzerland listed; SCCs and BCRs otherwise</td></tr>
             </tbody>
           </table>
         </div>
@@ -218,7 +218,7 @@ function SwissFadpVsEuGdpr() {
           <h2>FADP Fines vs GDPR Fines: <span>Person or Company</span></h2>
           <p>
             This is the difference legal teams feel first. GDPR scales
-            with turnover and lands on the organisation. FADP caps at
+            with turnover and lands on the organization. FADP caps at
             CHF 250,000 and lands on the individual who made the call,
             which is why Swiss directors ask different questions before
             an AI launch.
@@ -233,7 +233,7 @@ function SwissFadpVsEuGdpr() {
             { label: "GDPR upper tier ceiling", value: 20000000, display: "EUR 20m or 4%" },
             { label: "EU AI Act prohibitions ceiling", value: 35000000, display: "EUR 35m or 7%" },
           ]}
-          caption="Fixed ceilings before the turnover percentage is compared. The FADP bar is in Swiss francs and targets a person; the EU bars target the organisation and grow with turnover."
+          caption="Fixed ceilings before the turnover percentage is compared. The FADP bar is in Swiss francs and targets a person; the EU bars target the organization and grow with turnover."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -241,7 +241,7 @@ function SwissFadpVsEuGdpr() {
             <thead><tr><th>Source</th><th>What it says</th><th>How this page uses it</th></tr></thead>
             <tbody>
               <tr><td>FADP Articles 60 to 65, summaries checked 30 Dec 2026</td><td>Criminal fines to CHF 250,000 on individuals; FDPIC orders but cannot fine; business fined only up to CHF 50,000 where identifying the person is disproportionate</td><td>Statutory position used in the table and helper</td></tr>
-              <tr><td>GDPR Articles 58 and 83</td><td>Authorities fine organisations to EUR 20m or 4% of worldwide turnover, lower tier EUR 10m or 2%</td><td>Statutory position used in the table and helper</td></tr>
+              <tr><td>GDPR Articles 58 and 83</td><td>Authorities fine organizations to EUR 20m or 4% of worldwide turnover, lower tier EUR 10m or 2%</td><td>Statutory position used in the table and helper</td></tr>
               <tr><td>Teamazing guide, Apr 2026</td><td>GDPR-compliant operations cover roughly 85% of revFADP requirements</td><td>Shown as a vendor estimate, not a legal test</td></tr>
               <tr><td>AI Act timeline pages, Dec 2026</td><td>One page still says high-risk duties started 2 Aug 2026; Omnibus pages say Annex III moved to 2 Dec 2027</td><td>Omnibus dates used; the stale date is flagged, not repeated as fact</td></tr>
             </tbody>
@@ -386,7 +386,7 @@ function SwissFadpVsEuGdpr() {
           <Link to="/ai-automation-services" className="glass hub-related-card"><Bot size={24} /><h3>AI Automation Services</h3><p>Providers compared by pilot cost, retainer, platforms and questions to ask before you sign.</p><span className="text-link">Compare providers <ArrowRight size={15} /></span></Link>
           <Link to="/tool-discovery-for-ai-agents" className="glass hub-related-card"><Compass size={24} /><h3>Tool Discovery for AI Agents</h3><p>How agents find and call tools, with registries, protocols and vendor lock-in checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/ai-invoice-generator" className="glass hub-related-card"><Wallet size={24} /><h3>AI Invoice Generator</h3><p>Free and paid generators compared, with the record rules an AI draft must not invent.</p><span className="text-link">Compare generators <ArrowRight size={15} /></span></Link>
-          <Link to="/international-seo-services" className="glass hub-related-card"><Globe2 size={24} /><h3>International SEO Services</h3><p>Multi-market structure, hreflang and localisation compared by published cost.</p><span className="text-link">Compare markets <ArrowRight size={15} /></span></Link>
+          <Link to="/international-seo-services" className="glass hub-related-card"><Globe2 size={24} /><h3>International SEO Services</h3><p>Multi-market structure, hreflang and localization compared by published cost.</p><span className="text-link">Compare markets <ArrowRight size={15} /></span></Link>
         </div>
       </section>
 

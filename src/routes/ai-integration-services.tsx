@@ -89,12 +89,12 @@ function CostHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Systems and Care Cost Helper</h3>
-      <p>Enter how many systems the AI must connect and a build price. System maths uses the KrishaWeb published range read in December 2026. Care uses its 15 to 25 percent of build cost a year. Model and hosting fees sit on top.</p>
+      <p>Enter how many systems the AI must connect and a build price. System math uses the KrishaWeb published range read in December 2026. Care uses its 15 to 25 percent of build cost a year. Model and hosting fees sit on top.</p>
       <label>Systems to connect
         <input type="number" min={1} max={50} value={systems}
           onChange={(e) => setSystems(Math.min(50, Math.max(1, Number(e.target.value) || 1)))} />
       </label>
-      <label>Build price for care maths ($)
+      <label>Build price for care math ($)
         <input type="number" min={1000} max={5000000} value={build}
           onChange={(e) => setBuild(Math.min(5000000, Math.max(1000, Number(e.target.value) || 1000)))} />
       </label>
@@ -123,7 +123,7 @@ function AiIntegration() {
         title="AI Integration Services"
         subcopy="Companies, single vs multi system cost and the data, permission and evaluation checks that decide whether AI survives production."
         primary={{ label: "Compare Companies", href: "#company" }}
-        secondary={{ label: "Check Cost Maths", href: "#budget" }}
+        secondary={{ label: "Check Cost Math", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell integration work", "No affiliate links on this page"]}
         caption="Systems of record first, model second."
         chip={{ label: "Prices checked", detail: "Named sources, Dec 2026" }}
@@ -196,7 +196,7 @@ function AiIntegration() {
             <thead><tr><th>Company</th><th>Published price</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>Teamvoy</td><td>Single $40,000 to $80,000; multi $120,000 to $250,000</td><td>Transparent tiers, code and docs included</td><td>Multi floor is high, scope must justify it</td><td>Teamvoy service page, Dec 2026</td></tr>
-              <tr><td>KrishaWeb</td><td>One system $20,000 to $45,000; plus $5,000 to $20,000 each</td><td>Clear per system maths</td><td>Legacy no API system changes everything</td><td>Published read, 23 Dec 2026</td></tr>
+              <tr><td>KrishaWeb</td><td>One system $20,000 to $45,000; plus $5,000 to $20,000 each</td><td>Clear per system math</td><td>Legacy no API system changes everything</td><td>Published read, 23 Dec 2026</td></tr>
               <tr><td>AI Superior</td><td>Several systems $40,000 to $100,000</td><td>Medium project range</td><td>Disagrees with Teamvoy floor, test scope</td><td>Published read, 23 Dec 2026</td></tr>
               <tr><td>Azumo</td><td>$25 to $49 an hour, $10,000 minimum</td><td>Nearshore senior capacity</td><td>You manage product and evaluation</td><td>Directory read, Oct to Dec 2026</td></tr>
               <tr><td>IBM</td><td>Not printed</td><td>Governance, agentic apps, enterprise scale</td><td>No price to test until a sales cycle</td><td>IBM service page, Dec 2026</td></tr>
@@ -300,7 +300,7 @@ function AiIntegration() {
         <div className="hub-two-cards copy-gap">
           <article className="glass hub-check-card">
             <h3>Govern, Map, Measure, Manage</h3>
-            <p>The NIST AI Risk Management Framework organises AI risk work into Govern, Map, Measure and Manage. Use it as buyer language: who owns risk, what context was mapped, what was measured, and how incidents are managed.</p>
+            <p>The NIST AI Risk Management Framework organizes AI risk work into Govern, Map, Measure and Manage. Use it as buyer language: who owns risk, what context was mapped, what was measured, and how incidents are managed.</p>
           </article>
           <article className="glass hub-check-card">
             <h3>An Instruction Is Not a Control</h3>
@@ -395,7 +395,7 @@ function AiIntegration() {
           <span className="eyebrow">CONNECT IT, GATE IT, MEASURE IT</span>
           <h2>AI Integration Services<br /><span>Company, Cost and Route Comparison</span></h2>
           <p>Start with one workflow, prove safe results on real cases, and fund care before scale.</p>
-          <a href="#budget" className="button primary">Check Cost Maths <ArrowRight size={18} /></a>
+          <a href="#budget" className="button primary">Check Cost Math <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>
         <DisclosureNote />

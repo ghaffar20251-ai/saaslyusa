@@ -65,12 +65,12 @@ const faqs = [
   {
     question: "How long do SEO copywriting services take?",
     answer:
-      "Draft turnaround is often days, and comparison sources report vendor claims of one to four days for a typical post. Ranking and enquiries take longer, usually months, and depend on competition and your site authority. Be wary of any provider that guarantees rankings or a traffic timeline.",
+      "Draft turnaround is often days, and comparison sources report vendor claims of one to four days for a typical post. Ranking and inquiries take longer, usually months, and depend on competition and your site authority. Be wary of any provider that guarantees rankings or a traffic timeline.",
   },
   {
     question: "Are SEO copywriting services worth it?",
     answer:
-      "It can be, if buyers already search for what you sell and one new customer has real value. It is rarely worth it if nobody owns keyword choices, proof and prices, because the result is generic copy. Test with one important service page, measure enquiries, then decide on a bigger program.",
+      "It can be, if buyers already search for what you sell and one new customer has real value. It is rarely worth it if nobody owns keyword choices, proof and prices, because the result is generic copy. Test with one important service page, measure inquiries, then decide on a bigger program.",
   },
   {
     question: "What does an SEO copywriter do?",
@@ -85,7 +85,7 @@ const faqs = [
   {
     question: "Do SEO copywriting agencies use AI?",
     answer:
-      "Many do, in different ways. Some say people write and AI only helps research, some sell a clearly labelled AI plus human tier, and some use AI for analysis with senior editors responsible for quality. Ask for the AI policy in writing, who fact checks, and whether you approve every page before it is published.",
+      "Many do, in different ways. Some say people write and AI only helps research, some sell a clearly labeled AI plus human tier, and some use AI for analysis with senior editors responsible for quality. Ask for the AI policy in writing, who fact checks, and whether you approve every page before it is published.",
   },
   {
     question: "Should I hire a freelancer or an agency?",
@@ -110,7 +110,7 @@ const faqs = [
   {
     question: "Is it worth paying for SEO services?",
     answer:
-      "It can be worth it when buyers search for what you sell, one customer has real value, and the work is measured in enquiries, bookings or sales, not only traffic. It is hard to justify when nobody owns keyword choices, proof and prices, or when a retainer has no named deliverables. Start with an audit, a refresh or one sample page, then decide.",
+      "It can be worth it when buyers search for what you sell, one customer has real value, and the work is measured in inquiries, bookings or sales, not only traffic. It is hard to justify when nobody owns keyword choices, proof and prices, or when a retainer has no named deliverables. Start with an audit, a refresh or one sample page, then decide.",
   },
   {
     question: "What is replacing SEO?",
@@ -120,7 +120,7 @@ const faqs = [
   {
     question: "Is AI going to replace copywriters?",
     answer:
-      "AI has replaced some undifferentiated drafting, especially generic posts written only to fill a calendar. It has not replaced research, positioning, proof, regulated judgement, customer language or accountability for facts. Buyers should pay for those human layers and ask providers to state plainly where AI helps and where a named person is responsible.",
+      "AI has replaced some undifferentiated drafting, especially generic posts written only to fill a calendar. It has not replaced research, positioning, proof, regulated judgment, customer language or accountability for facts. Buyers should pay for those human layers and ask providers to state plainly where AI helps and where a named person is responsible.",
   },
 ];
 
@@ -182,7 +182,7 @@ function InlineQuestions({
 const briefChecks = [
   { id: "keyword", label: "Main search term and the exact service it describes" },
   { id: "questions", label: "Three real customer questions from calls or emails" },
-  { id: "proof", label: "Proof you may publish: licences, numbers, named reviews" },
+  { id: "proof", label: "Proof you may publish: licenses, numbers, named reviews" },
   { id: "prices", label: "Prices or price ranges you are willing to publish" },
   { id: "voice", label: "One page whose tone you like, plus phrases to avoid" },
   { id: "sources", label: "Sources for every claim that needs checking" },
@@ -315,7 +315,7 @@ const toolRows = [
   ["Google Keyword Planner", "Demand and bid estimates for topic and page ideas", "Competition figure is advertiser competition, not ranking difficulty", "Free"],
   ["Ahrefs", "Keyword, competitor, backlink and content gap research a provider should explain", "Data estimates need checking against your Search Console and sales reality", "Paid, check vendor"],
   ["Semrush", "Keyword, competitor, position and content research, often named as expected provider proficiency", "Volume and difficulty figures are estimates, not ranking promises", "Paid, check vendor"],
-  ["Google Analytics", "Whether readers engage, move to money pages and enquire after reading", "Needs correct events and consent setup before numbers can be trusted", "Free core product, check vendor for paid tiers"],
+  ["Google Analytics", "Whether readers engage, move to money pages and inquire after reading", "Needs correct events and consent setup before numbers can be trusted", "Free core product, check vendor for paid tiers"],
   ["Your CMS", "Publishing, headings, internal links, schema fields and page updates without breaking templates", "Ask who publishes, who checks the live page and who owns admin access", "Varies, check vendor"],
 ];
 
@@ -332,7 +332,7 @@ const measureRows = [
   ["Found and indexed", "Is the page crawled, indexed and internally linked?", "Google Search Console"],
   ["Seen", "Impressions, position and whether AI answers cite the page", "Search Console and manual AI answer checks"],
   ["Clicked and read", "Clicks, engaged visits and movement to money pages", "Google Analytics and Search Console"],
-  ["Enquiries", "Calls, bookings, demo requests and form submissions from the page", "Analytics, call tracking and your customer records"],
+  ["Inquiries", "Calls, bookings, demo requests and form submissions from the page", "Analytics, call tracking and your customer records"],
   ["Revenue versus cost", "Closed value compared with copy, editing and program cost", "Your sales records, reviewed by page and topic"],
 ];
 
@@ -362,7 +362,7 @@ function SeoCopywritingServices() {
             <p className="hub-direct-answer">
               SEO copywriting services pair keyword and intent research with
               conversion focused writing, so a page can rank, be cited in AI
-              answers and turn visitors into enquiries. A good provider maps
+              answers and turn visitors into inquiries. A good provider maps
               topics, agrees a brief, writes with your proof and prices,
               refreshes pages that already rank, and names revisions and
               ownership in writing. SaaSly USA does not sell this service.
@@ -408,7 +408,7 @@ function SeoCopywritingServices() {
           </div>
           <div>
             <Compass size={22} />
-            <strong>Reports that never mention enquiries</strong>
+            <strong>Reports that never mention inquiries</strong>
             <span>Tie pages to calls, bookings and sales from the start.</span>
           </div>
         </div>
@@ -518,7 +518,7 @@ function SeoCopywritingServices() {
           row keeps its figure with its own source, date and link.
           Copywriting alone is cheaper than a full SEO retainer, which is
           why the ladder runs from per word rates to monthly programs.
-          Rows labelled SEO retainer, hourly SEO or SEO project are wider
+          Rows labeled SEO retainer, hourly SEO or SEO project are wider
           SEO pricing context from WebFX and the Ahrefs survey, not
           copywriting prices.
           None of these figures is a quote. Confirm current pricing,
@@ -538,7 +538,7 @@ function SeoCopywritingServices() {
         <div className="table-wrap hub-table-wrap glass">
           <table className="comparison-table hub-table">
             <caption className="hub-table-caption">
-              Published SEO copywriting cost ranges by pricing model, plus wider SEO retainer, hourly and project context rows labelled as such, with source and date. Check the vendor for current pricing.
+              Published SEO copywriting cost ranges by pricing model, plus wider SEO retainer, hourly and project context rows labeled as such, with source and date. Check the vendor for current pricing.
             </caption>
             <thead>
               <tr>
@@ -605,7 +605,7 @@ function SeoCopywritingServices() {
               Audit before net new posts:
               rewriting a page that already gets impressions or rankings
               often pays faster than publishing from scratch. Start with
-              pages that rank but do not bring enquiries, pages with clicks
+              pages that rank but do not bring inquiries, pages with clicks
               falling, and money pages whose proof, prices or next step are
               out of date. Check indexation, intent match, internal links
               and brief quality before blaming the words alone. Copy cannot
@@ -615,7 +615,7 @@ function SeoCopywritingServices() {
         </div>
         <div className="three-grid hub-card-grid">
           {[
-            { icon: Search, tone: "violet", title: "Find rank but no enquiry pages", text: "Use Search Console to list pages with impressions and weak clicks or enquiries. Those pages have demand already, so a sharper answer, proof and call to action can move revenue sooner than a new post." },
+            { icon: Search, tone: "violet", title: "Find rank but no inquiry pages", text: "Use Search Console to list pages with impressions and weak clicks or inquiries. Those pages have demand already, so a sharper answer, proof and call to action can move revenue sooner than a new post." },
             { icon: ClipboardList, tone: "blue", title: "Check who owns the SEO inputs", text: "Ask whether the writer does their own search intent and competitor checks, or expects you to supply briefs, target queries and internal link targets. Price and quality both change with that answer." },
             { icon: BadgeCheck, tone: "mint", title: "Match model to bottleneck", text: "Briefs done and volume needed points to a production service or freelancer. Weak positioning, thin authority or no pipeline points to a specialist or managed program, not cheaper words." },
           ].map((card) => (
@@ -671,7 +671,7 @@ function SeoCopywritingServices() {
             <h3>Can ChatGPT Do This Alone?</h3>
             <p>
               ChatGPT can help research, outline and draft, but it does not
-              know your margins, licence, capacity, customer language or
+              know your margins, license, capacity, customer language or
               which claims you may legally make. Generic AI volume also
               risks thin, overlapping pages. Pay for human research, proof,
               editing and measurement, and get the provider's AI policy in
@@ -783,7 +783,7 @@ function SeoCopywritingServices() {
               competitor headings and questions, and suggest terms you may
               have missed. Providers are also expected to explain research
               tools such as Ahrefs and Semrush, measurement in Google
-              Analytics and Search Console, and publishing in your CMS. That is useful research. It is not judgement,
+              Analytics and Search Console, and publishing in your CMS. That is useful research. It is not judgment,
               proof, pricing or voice, and AI drafts from these tools still
               need heavy editing and fact checking. Published tool prices
               also disagree across comparisons and change often, so the table
@@ -858,7 +858,7 @@ function SeoCopywritingServices() {
               Owners who get burned usually describe the same pattern: generic
               copy, writers who never learned the product, factual errors,
               endless revisions, a new writer every month and reports that
-              never connect content to enquiries. The checks below prevent
+              never connect content to inquiries. The checks below prevent
               most of it. Ask every provider the same questions and compare
               written answers, not sales calls.
             </p>
@@ -922,7 +922,7 @@ function SeoCopywritingServices() {
                 "How is AI used, and who fact checks every claim?",
                 "How many revision rounds are included, and what counts as one?",
                 "What proof, prices and customer questions do you need from me?",
-                "How will we measure enquiries, not only traffic and rankings?",
+                "How will we measure inquiries, not only traffic and rankings?",
                 "If we stop, what do I keep: content, briefs, accounts and data?",
               ].map((item) => (
                 <li key={item}><Check size={15} />{item}</li>
@@ -950,13 +950,13 @@ function SeoCopywritingServices() {
         <h3 className="tool-subhead copy-subhead">Is SEO Copywriting Services Worth It?</h3>
         <p className="copy-body">
           Worth it when buyers search for your service, the page can carry
-          proof competitors cannot copy, and you measure enquiries after
+          proof competitors cannot copy, and you measure inquiries after
           publishing. Not worth it when the plan is volume for its own sake,
           nobody supplies prices or customer questions, or success is defined
           only by word count and tool scores. Google has no preferred word
           count. Length should follow what the reader needs to decide. Start
           with your most valuable service page, publish, measure, then scale
-          what earns enquiries.
+          what earns inquiries.
         </p>
         <InlineQuestions
           items={[
@@ -1059,7 +1059,7 @@ function SeoCopywritingServices() {
               Word counts and tool scores do not prove copy is paying.
               Measure in layers, in the order results can realistically
               appear: indexing first, then impressions and AI citations,
-              clicks, enquiries and finally revenue against cost. Publish
+              clicks, inquiries and finally revenue against cost. Publish
               at a pace your brief, proof and editing quality can sustain.
               Scaled thin content bought only for volume is a quality and
               spam policy risk, not a strategy.
@@ -1080,9 +1080,9 @@ function SeoCopywritingServices() {
           refreshed, then reviewed after a fair window: Search Console shows
           whether impressions and clicks moved, Analytics shows whether
           readers reached the contact page, and your records show whether
-          enquiries became paid work. If impressions rise but enquiries do
+          inquiries became paid work. If impressions rise but inquiries do
           not, fix proof, price guidance and the next step before ordering
-          more posts. If enquiries rise, refresh the next ranking page
+          more posts. If inquiries rise, refresh the next ranking page
           before expanding volume.
         </p>
       </section>
@@ -1108,7 +1108,7 @@ function SeoCopywritingServices() {
           items={[
             "Main search term and the exact service it describes",
             "Three real customer questions from calls or emails",
-            "Proof you may publish: licences, numbers, named reviews",
+            "Proof you may publish: licenses, numbers, named reviews",
             "Prices or price ranges you are willing to publish",
             "One page whose tone you like, plus phrases to avoid",
             "Sources for every claim that needs checking",
@@ -1133,7 +1133,7 @@ function SeoCopywritingServices() {
             [ClipboardList, "Approve the brief", "Headings, questions, proof and links agreed first"],
             [PenLine, "Draft with your proof", "Your voice, prices and customer language in"],
             [ShieldCheck, "Edit and fact check", "Facts, clarity, tone, title and meta checked"],
-            [BadgeCheck, "Publish and measure", "Enquiries tracked, pages refreshed as offers change"],
+            [BadgeCheck, "Publish and measure", "Inquiries tracked, pages refreshed as offers change"],
           ]}
           caption="Ask for the written brief back for approval before drafting starts. That single step prevents generic drafts and factual errors."
         />
@@ -1177,7 +1177,7 @@ function SeoCopywritingServices() {
               Example only, not a client. Page job: emergency plumber service
               page. Reader: homeowner with a burst pipe searching on a phone.
               Main search: emergency plumber plus city. Proof to include:
-              licence, areas served, response process, price guidance the
+              license, areas served, response process, price guidance the
               business is willing to publish. Customer questions: how fast,
               what it costs, whether water must be shut off first. Next step:
               call button above the fold and after the price section. A
@@ -1205,7 +1205,7 @@ function SeoCopywritingServices() {
           longer. Approval is the second clock, and it depends on one named
           approver giving consolidated feedback. Results are the slowest:
           new or improved pages usually need months to rank and produce
-          steady enquiries, depending on competition and site authority.
+          steady inquiries, depending on competition and site authority.
           Judge the first month on brief quality, published pages and early
           Search Console movement, not on promised positions.
         </p>
@@ -1285,7 +1285,7 @@ function SeoCopywritingServices() {
             <br />
             <span>Brief and Provider Comparison</span>
           </h2>
-          <p>Build the brief above, order one sample page, and judge facts, voice and enquiries before any monthly program.</p>
+          <p>Build the brief above, order one sample page, and judge facts, voice and inquiries before any monthly program.</p>
           <a href="#brief" className="button primary">
             Build My Brief <ArrowRight size={18} />
           </a>

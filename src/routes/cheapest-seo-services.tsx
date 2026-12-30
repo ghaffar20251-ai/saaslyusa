@@ -25,12 +25,12 @@ const faqs = [
   { question: "Can I do SEO on my own for free?", answer: "Yes, especially for a small local business. Google itself says a small local business can probably do much of the work itself, starting with its SEO starter guide. Claim and complete your Business Profile, ask happy customers for reviews, write one clear page per service with prices and areas served, fix titles and internal links, and check Search Console monthly. Pay for help when time, technical problems or competition outgrow that routine." },
   { question: "Is SEO still a thing in 2027?", answer: "Yes. Search and AI answers still need crawlable pages, clear intent, helpful content, proof, reviews and authority. What changed is the surface: buyers also ask AI assistants, so pages must be easy to extract, verify and cite. A cheap plan that only chases keywords and links, with no useful pages or profile work, is built for a search engine that no longer exists." },
   { question: "Is SEO going away with AI?", answer: "No, but thin SEO is. AI answers reduce clicks for simple questions, which makes service pages, local proof, reviews, prices and original guidance more valuable, not less. Judge a cheap provider on whether it improves those assets and measures calls and bookings, not on whether it promises traffic from articles nobody asked for." },
-  { question: "Is SEO worth it for a small business?", answer: "It can be, if customers search for what you sell, one new customer has real value, and you can wait months for results. It is a poor fit if you need customers this week or nobody will supply proof, prices and reviews. Start free, then test the smallest paid plan that names exact work, and compare enquiries before renewing." },
-  { question: "Is SEO difficult to learn?", answer: "The basics are learnable: profile, reviews, service pages, titles, internal links and Search Console. The hard parts are judgement under competition, technical problems, link earning and knowing which pages deserve effort. That is why cheap done-for-you plans exist, and why you should still learn enough basics to judge whether the monthly work is real." },
+  { question: "Is SEO worth it for a small business?", answer: "It can be, if customers search for what you sell, one new customer has real value, and you can wait months for results. It is a poor fit if you need customers this week or nobody will supply proof, prices and reviews. Start free, then test the smallest paid plan that names exact work, and compare inquiries before renewing." },
+  { question: "Is SEO difficult to learn?", answer: "The basics are learnable: profile, reviews, service pages, titles, internal links and Search Console. The hard parts are judgment under competition, technical problems, link earning and knowing which pages deserve effort. That is why cheap done-for-you plans exist, and why you should still learn enough basics to judge whether the monthly work is real." },
   { question: "Why is SEO so expensive?", answer: "Because good SEO is skilled human time: research, writing, editing, technical fixes, profile and review work, outreach and reporting. In the Ahrefs survey of 439 providers the average hourly rate was $111, and WebFX lists $75 to $200 an hour. A $99 plan therefore buys very little senior time, which is fine for a narrow task and a warning sign for an everything promise." },
   { question: "Is there a free SEO tool?", answer: "Yes. Google Search Console, Google Business Profile and Google Analytics are free, and together they show queries, indexing, calls, directions and visits. Start there before paying for any tool or service. A cheap provider should set these up in accounts you own and report from them, not lock your data inside its own dashboard." },
   { question: "How much does SEO cost in 2027?", answer: "Published figures checked 30 December 2026 run from $49 a month for listings only at Boostability and $99 a month managed plans at Ranked AI and SEO Rank My Business, through $299 starter plans, to the Ahrefs survey most common band of $501 to $1,000 a month. WebFX puts small business retainers at $1,500 to $3,500. The right figure depends on scope, competition and who does the work." },
-  { question: "Can I learn SEO in 3 months?", answer: "You can learn and apply the basics in three months: profile and reviews, service pages, titles, internal links, Search Console and simple reporting. Ranking against established competitors usually takes longer. Use the three months to fix foundations and publish useful pages, then judge movement in impressions, calls and enquiries rather than expecting page one on a deadline." },
+  { question: "Can I learn SEO in 3 months?", answer: "You can learn and apply the basics in three months: profile and reviews, service pages, titles, internal links, Search Console and simple reporting. Ranking against established competitors usually takes longer. Use the three months to fix foundations and publish useful pages, then judge movement in impressions, calls and inquiries rather than expecting page one on a deadline." },
   { question: "What do cheapest SEO services include?", answer: "It depends on the model. Listings plans clean and manage directory and map listings. Starter managed plans add an audit, on-page fixes, profile setup, rank tracking and reports. Content-led cheap plans add articles and some outreach. What is usually missing at the lowest price is strategy, senior editing, technical development and meaningful link earning, so get the monthly deliverables in writing." },
   { question: "Are cheapest SEO services worth it?", answer: "A cheap plan is worth it when its narrow job matches your bottleneck: wrong listings, an unfinished profile, no tracking, or no steady publishing. It is not worth it when it promises everything, guarantees rankings, or reports activity with no calls or bookings. Google warns that no one can guarantee a number one ranking, so treat any such promise as a reason to walk away." },
 ];
@@ -164,7 +164,7 @@ function CheapestSeoServices() {
           <div><PiggyBank size={22} /><strong>Budget near $80 a month</strong><span>Start free with profile, reviews and service pages first.</span></div>
           <div><Wallet size={22} /><strong>Quotes you cannot compare</strong><span>Compare deliverables, contract and exit, not price alone.</span></div>
           <div><TriangleAlert size={22} /><strong>Guaranteed ranking promises</strong><span>Google warns no one can guarantee a number one ranking.</span></div>
-          <div><Compass size={22} /><strong>Reports with no enquiries</strong><span>Tie every plan to calls, bookings and sales.</span></div>
+          <div><Compass size={22} /><strong>Reports with no inquiries</strong><span>Tie every plan to calls, bookings and sales.</span></div>
         </div>
       </section>
 
@@ -314,7 +314,7 @@ function CheapestSeoServices() {
           </article>
         </div>
         <InlineQuestions items={[
-          { question: "Is SEO worth it for a small business?", answer: "Yes if customers search for what you sell and one customer has real value. Start free, test the smallest exact-scope plan, and compare enquiries before renewing." },
+          { question: "Is SEO worth it for a small business?", answer: "Yes if customers search for what you sell and one customer has real value. Start free, test the smallest exact-scope plan, and compare inquiries before renewing." },
           { question: "Can ChatGPT do my SEO?", answer: "It can assist with research and drafts. It cannot own your profile, reviews, publishing, fixes or measurement, and output needs fact checking." },
         ]} />
       </section>
@@ -333,15 +333,15 @@ function CheapestSeoServices() {
         </div></div>
         <FlowSteps
           title="A safe cheap SEO test"
-          note="Ninety days, judged on enquiries"
+          note="Ninety days, judged on inquiries"
           steps={[
             [ClipboardList, "Name the bottleneck", "Listings, profile, pages, reviews or publishing"],
             [Wallet, "Pick the narrow plan", "Exact deliverables, short exit, accounts you own"],
             [Search, "Baseline first", "Calls, bookings, profile actions and Search Console"],
             [BadgeCheck, "Check monthly work", "Pages, fixes and listings actually delivered"],
-            [Compass, "Renew or stop", "Compare enquiries with cost before month four"],
+            [Compass, "Renew or stop", "Compare inquiries with cost before month four"],
           ]}
-          caption="A cheap plan earns renewal with delivered work and enquiries, not with ranking screenshots alone."
+          caption="A cheap plan earns renewal with delivered work and inquiries, not with ranking screenshots alone."
         />
         <div className="hub-two-cards copy-gap">
           <article className="glass hub-check-card">
@@ -425,7 +425,7 @@ function CheapestSeoServices() {
         <div className="final-cta">
           <span className="eyebrow">START NARROW, MEASURE HONESTLY</span>
           <h2>Cheapest SEO Services<br /><span>Budget and Provider Comparison</span></h2>
-          <p>Name your bottleneck, pick the narrowest plan that fixes it, and judge renewal on delivered work and enquiries.</p>
+          <p>Name your bottleneck, pick the narrowest plan that fixes it, and judge renewal on delivered work and inquiries.</p>
           <a href="#budget" className="button primary">Check My Budget <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>

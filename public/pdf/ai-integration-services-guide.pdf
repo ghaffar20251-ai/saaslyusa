@@ -6,7 +6,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Length 3668 >>
+<< /Length 3667 >>
 stream
 BT /F2 20 Tf 48 770 Td (AI Integration Services) Tj ET
 BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
@@ -40,7 +40,7 @@ BT /F1 10.5 Tf 48 314 Td (and docs included | Multi floor is high, scope must ju
 BT /F1 10.5 Tf 48 299 Td (2026) Tj ET
 BT /F1 10.5 Tf 48 284 Td () Tj ET
 BT /F1 10.5 Tf 48 269 Td (KrishaWeb | One system $20,000 to $45,000; plus $5,000 to $20,000 each | Clear per system) Tj ET
-BT /F1 10.5 Tf 48 254 Td (maths | Legacy no API system changes everything | Published read, 23 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 254 Td (math | Legacy no API system changes everything | Published read, 23 Dec 2026) Tj ET
 BT /F1 10.5 Tf 48 239 Td () Tj ET
 BT /F1 10.5 Tf 48 224 Td (AI Superior | Several systems $40,000 to $100,000 | Medium project range | Disagrees with) Tj ET
 BT /F1 10.5 Tf 48 209 Td (Teamvoy floor, test scope | Published read, 23 Dec 2026) Tj ET
@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td (before first call | Directory minimum mismatch | Guide 
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 4028 >>
@@ -110,7 +110,7 @@ BT /F1 10.5 Tf 48 74 Td (can add far more than the AI itself.) Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4445 >>
@@ -166,10 +166,10 @@ BT /F1 10.5 Tf 48 65 Td (unless you explicitly opt in, and abuse monitoring logs
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 1075 >>
+<< /Length 2210 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (Every provider and integration vendor differs, so retention, residency and subcontractors) Tj ET
 BT /F1 10.5 Tf 48 755 Td (belong in the contract.) Tj ET
@@ -183,34 +183,66 @@ BT /F1 10.5 Tf 48 650 Td (permission design, evaluation set, approval and rollba
 BT /F1 10.5 Tf 48 635 Td (and hosting fees, care percentage, ownership and exit terms. Missing care and data lines are) Tj ET
 BT /F1 10.5 Tf 48 620 Td (where budgets break.) Tj ET
 BT /F1 10.5 Tf 48 605 Td () Tj ET
+BT /F2 14 Tf 48 590 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 568 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 553 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 538 Td () Tj ET
+BT /F1 10.5 Tf 48 523 Td (1. Teamvoy) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 508 Td (https://teamvoy.com/ai-integration-services/) Tj ET 0 0 0.75 RG 0.6 w 48 506 m 294 506 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 493 Td () Tj ET
+BT /F1 10.5 Tf 48 478 Td (2. KrishaWeb) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 463 Td (https://www.krishaweb.com/ai-implementation-integration/) Tj ET 0 0 0.75 RG 0.6 w 48 461 m 362 461 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 448 Td () Tj ET
+BT /F1 10.5 Tf 48 433 Td (3. IBM) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 418 Td (https://www.ibm.com/consulting/ai-integration) Tj ET 0 0 0.75 RG 0.6 w 48 416 m 300 416 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 403 Td () Tj ET
+BT /F1 10.5 Tf 48 388 Td (4. Clockwise Software) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 373 Td (https://clockwise.software/ai-development/) Tj ET 0 0 0.75 RG 0.6 w 48 371 m 283 371 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 358 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 505 294 519] /Border [0 0 0] /A << /S /URI /URI (https://teamvoy.com/ai-integration-services/) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 460 362 474] /Border [0 0 0] /A << /S /URI /URI (https://www.krishaweb.com/ai-implementation-integration/) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 415 300 429] /Border [0 0 0] /A << /S /URI /URI (https://www.ibm.com/consulting/ai-integration) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 370 283 384] /Border [0 0 0] /A << /S /URI /URI (https://clockwise.software/ai-development/) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 15 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+15 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 14 0 R] /Count 4 >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 15 0 R >>
 endobj
 xref
-0 13
+0 17
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000003874 00000 n 
-0000004007 00000 n 
-0000008087 00000 n 
-0000008220 00000 n 
-0000012717 00000 n 
-0000012850 00000 n 
-0000013977 00000 n 
-0000014111 00000 n 
-0000014188 00000 n 
+0000003873 00000 n 
+0000004006 00000 n 
+0000008086 00000 n 
+0000008219 00000 n 
+0000012716 00000 n 
+0000012849 00000 n 
+0000015111 00000 n 
+0000015269 00000 n 
+0000015439 00000 n 
+0000015598 00000 n 
+0000015754 00000 n 
+0000015926 00000 n 
+0000016003 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 17 /Root 16 0 R >>
 startxref
-14239
+16054
 %%EOF

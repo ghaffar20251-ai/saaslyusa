@@ -22,17 +22,17 @@ const faqs = [
   { question: "How much do local SEO services cost?", answer: "Budget per profile, not per keyword. On 30 December 2026 the published ladder ran from BrightLocal Essentials at $499 a month for each location (your team still builds pages) to its Fully Managed tier at $1,299. WebFX starts local plans at $575 per location inside a wider $500 to $3,000 retainer range, while Houston agency Vertical Web lists $1,000 for a small service area. Location count, rival strength and page-building duty move your quote." },
   { question: "How much should I expect to pay for SEO?", answer: "A single storefront usually sits inside the $500 to $3,000 monthly band in the WebFX local pricing guide checked 30 December 2026, with smaller firms often near $1,000. Because each extra profile repeats the work, multiply the figure by your location count and look at the full first year before you commit." },
   { question: "Is SEO still a thing in 2027?", answer: "Very much so, and nowhere more visibly than Maps. People still search nearby, scan the map pack, read reviews and ask AI assistants who to call. Each of those surfaces reads the same signals: a complete Business Profile, genuine reviews, consistent listings and service pages that say where you work. Keyword-only packages miss that picture." },
-  { question: "Can ChatGPT do my SEO?", answer: "Treat ChatGPT as a drafting assistant, not the operator. It can outline service pages, summarise review themes and scan rivals, yet it cannot control your Business Profile, earn reviews, repair citations, publish anything or count calls. If a provider uses AI, ask which steps are automated, who verifies local facts and what needs your sign-off." },
-  { question: "Is doing local SEO worth it?", answer: "The maths works when people nearby search for your trade, a won customer is worth real money and you can give it months. Google ranks local results on relevance, distance and prominence; distance is fixed, but a sharp profile, steady reviews and local proof build prominence over time. Quitting in month two is how owners end up calling it wasted spend." },
+  { question: "Can ChatGPT do my SEO?", answer: "Treat ChatGPT as a drafting assistant, not the operator. It can outline service pages, summarize review themes and scan rivals, yet it cannot control your Business Profile, earn reviews, repair citations, publish anything or count calls. If a provider uses AI, ask which steps are automated, who verifies local facts and what needs your sign-off." },
+  { question: "Is doing local SEO worth it?", answer: "The math works when people nearby search for your trade, a won customer is worth real money and you can give it months. Google ranks local results on relevance, distance and prominence; distance is fixed, but a sharp profile, steady reviews and local proof build prominence over time. Quitting in month two is how owners end up calling it wasted spend." },
   { question: "Can I do local SEO myself?", answer: "One location is very doable in-house. Claim the Business Profile and fill every field: correct categories, services, hours, photos and areas covered. Ask satisfied customers for reviews, answer each one, keep name, address and phone identical everywhere, and give every service its own page. Bring in help when rivals or your diary outgrow that routine." },
   { question: "Is it worth paying an SEO company?", answer: "Only when the contract names counted work for each location, reporting covers calls, bookings and direction requests, and the profile, site and data stay yours. Pay for work delivered, never for promises: Google states plainly that better local ranking cannot be bought and nobody can guarantee the top spot." },
   { question: "How much do freelancers charge for SEO?", answer: "Hourly consulting sits at $75 to $200 or more in the WebFX local pricing guide checked 30 December 2026. A strong local freelancer can undercut agency overhead and know your streets, so verify references, recent nearby results, capacity across your locations and cover if they vanish." },
-  { question: "Is SEO really worth it?", answer: "If nearby customers pay your bills, generally yes, as long as the work is tangible: profile upkeep, reviews, citations, service pages and straight reporting. Vague monthly activity, purchased links and ranking guarantees are where value dies. Renew on enquiries and delivered items, not screenshots." },
+  { question: "Is SEO really worth it?", answer: "If nearby customers pay your bills, generally yes, as long as the work is tangible: profile upkeep, reviews, citations, service pages and straight reporting. Vague monthly activity, purchased links and ranking guarantees are where value dies. Renew on inquiries and delivered items, not screenshots." },
   { question: "What is replacing SEO?", answer: "Nothing has replaced being easy to find and easy to trust. Maps, AI answers and marketplaces shifted where buyers look, which raises the value of accurate profiles, reviews, service pages and original local proof. Anyone pitching a secret successor to local SEO is selling a story; ask which assets you will own." },
   { question: "Is AI replacing SEO?", answer: "AI is wiping out thin tactics: generic articles, spun city pages, bought links. It has not touched relevance, distance and prominence, the three local factors Google names. Your profile, review record, pages and reputation still decide whether nearby buyers pick you, in Maps and in AI answers alike." },
   { question: "Is SEO becoming obsolete?", answer: "No. Searching now splits across Google, Maps, AI assistants and marketplaces, so accurate local data is worth more, not less. Trick-based SEO is the obsolete part. Complete profiles, a steady review flow and useful local pages keep a business visible on every surface buyers actually use." },
   { question: "How do I do SEO on my own?", answer: "Begin with the three factors Google publishes: relevance, distance, prominence. Finish the profile, earn and answer reviews, put prices and areas on service pages, tidy titles and internal links, keep listings consistent, then review Search Console and profile calls each month. A quarter of that teaches you enough to judge any provider." },
-  { question: "Which tool is best for SEO?", answer: "Free Google tools cover the essentials first: Business Profile reports calls, directions and searches, Search Console shows queries and pages, Analytics shows visitor behaviour. Paid local tools add area-level rank tracking and citation audits. Subscribe only when a monthly decision needs that data." },
+  { question: "Which tool is best for SEO?", answer: "Free Google tools cover the essentials first: Business Profile reports calls, directions and searches, Search Console shows queries and pages, Analytics shows visitor behavior. Paid local tools add area-level rank tracking and citation audits. Subscribe only when a monthly decision needs that data." },
   { question: "What do local SEO services near me include?", answer: "Expect Business Profile management, correct categories and services, a review system with replies, consistent citations, service and area pages, technical repairs, genuine local links and reporting built around calls and bookings. Guaranteed map pack spots, bought reviews, fake locations and a profile you do not own are all out. Get the monthly list in writing." },
 ];
 
@@ -112,7 +112,7 @@ function BudgetHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Check the maths: two locations at $499 come to $998 monthly, and at $1,299 they come to $2,598. Three locations on the Vertical Web larger-area card are $1,500 plus 2 x $500, totalling $2,500 a month. Setup fees and extras sit outside these totals.</p>
+      <p className="tool-note">Check the math: two locations at $499 come to $998 monthly, and at $1,299 they come to $2,598. Three locations on the Vertical Web larger-area card are $1,500 plus 2 x $500, totaling $2,500 a month. Setup fees and extras sit outside these totals.</p>
     </div>
   );
 }
@@ -275,7 +275,7 @@ function LocalSeoServicesNearMe() {
           <span className="section-eyebrow">PROFESSIONAL STANDARD</span>
           <h2>Professional Local SEO Services <span>Near Me</span></h2>
           <p>
-            Professional local work runs as a system, never a monthly mystery: audit first, then profile and citation repairs, service pages, a review routine, technical fixes, genuine local links and reporting tied to enquiries. Ask who owns each part, what you approve and what lands in months one, two and three.
+            Professional local work runs as a system, never a monthly mystery: audit first, then profile and citation repairs, service pages, a review routine, technical fixes, genuine local links and reporting tied to inquiries. Ask who owns each part, what you approve and what lands in months one, two and three.
           </p>
         </div></div>
         <div className="hub-two-cards copy-gap">
@@ -290,7 +290,7 @@ function LocalSeoServicesNearMe() {
         </div>
         <InlineQuestions items={[
           { question: "Can ChatGPT do my SEO?", answer: "Useful for research and drafts, useless as the operator: it cannot own the profile, earn reviews, repair citations or count calls, and local facts need human checking." },
-          { question: "Which tool is best for SEO?", answer: "Start free: Business Profile for calls and directions, Search Console for queries, Analytics for visitor behaviour." },
+          { question: "Which tool is best for SEO?", answer: "Start free: Business Profile for calls and directions, Search Console for queries, Analytics for visitor behavior." },
         ]} />
       </section>
 
@@ -304,15 +304,15 @@ function LocalSeoServicesNearMe() {
         </div></div>
         <FlowSteps
           title="A safe local SEO test"
-          note="Ninety days, judged on enquiries"
+          note="Ninety days, judged on inquiries"
           steps={[
             [ClipboardList, "Name the bottleneck", "Profile, reviews, citations, pages or publishing"],
             [Wallet, "Pick the provider type", "Agency, managed service, freelancer or marketplace"],
             [Search, "Baseline first", "Calls, bookings, profile actions and Search Console"],
             [BadgeCheck, "Check monthly work", "Pages, fixes and citations actually delivered"],
-            [Compass, "Renew or stop", "Compare enquiries with cost before month four"],
+            [Compass, "Renew or stop", "Compare inquiries with cost before month four"],
           ]}
-          caption="Renewal should follow delivered work and enquiries, never ranking screenshots alone."
+          caption="Renewal should follow delivered work and inquiries, never ranking screenshots alone."
         />
         <div className="hub-two-cards copy-gap">
           <article className="glass hub-check-card">
@@ -364,10 +364,10 @@ function LocalSeoServicesNearMe() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">KEEP READING</span>
           <h2>Related <span>SEO Services Guides</span></h2>
-          <p>Begin at the hub, then weigh nearby providers, cheapest plans and copywriting.</p>
+          <p>Weigh nearby providers, cheapest plans, copywriting and the agency reseller route.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Every service type with sourced costs, red flags and pre-hire questions.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
+          <Link to="/white-label-local-seo-services" className="glass hub-related-card"><Scale size={24} /><h3>White Label Local SEO Services</h3><p>Agency reseller plans compared by per-client cost, margin, branded reports and fulfillment checks.</p><span className="text-link">Compare reseller plans <ArrowRight size={15} /></span></Link>
           <Link to="/seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>SEO Services Near Me</h3><p>Nearby providers compared by type, published per location cost and exact monthly work.</p><span className="text-link">Compare nearby providers <ArrowRight size={15} /></span></Link>
           <Link to="/cheapest-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Cheapest SEO Services</h3><p>Cheapest published plans judged on counted monthly work, terms and red flags.</p><span className="text-link">Compare cheapest plans <ArrowRight size={15} /></span></Link>
           <Link to="/seo-copywriting-services" className="glass hub-related-card"><FileText size={24} /><h3>SEO Copywriting Services</h3><p>Copywriting models, attributed prices and the brief that stops generic pages.</p><span className="text-link">Compare copywriting <ArrowRight size={15} /></span></Link>
@@ -392,7 +392,7 @@ function LocalSeoServicesNearMe() {
         <div className="final-cta">
           <span className="eyebrow">START LOCAL, MEASURE HONESTLY</span>
           <h2>Local SEO Services Near Me<br /><span>Provider and Cost Comparison</span></h2>
-          <p>Pin down the map pack bottleneck, compare written work per location, and let delivered items plus enquiries decide renewal.</p>
+          <p>Pin down the map pack bottleneck, compare written work per location, and let delivered items plus inquiries decide renewal.</p>
           <a href="#budget" className="button primary">Check Location Costs <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>

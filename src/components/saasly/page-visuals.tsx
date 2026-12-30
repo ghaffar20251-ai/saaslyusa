@@ -2,7 +2,7 @@ import { useState, type ComponentType } from "react";
 import { ArrowRight, Check, ChevronLeft, ChevronRight, X } from "lucide-react";
 import { CardVisual } from "@/components/saasly/home-visuals";
 
-/* Shared vivid visuals for sample pages, home standard. Example numbers labelled. */
+/* Shared vivid visuals for sample pages, home standard. Example numbers labeled. */
 export type Icon = ComponentType<{ size?: number }>;
 
 export function FlowSteps({ title, note, steps, caption }: {

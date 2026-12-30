@@ -26,7 +26,7 @@ const faqs = [
   { question: "WordPress, Shopify or a website builder: which is best for SEO?", answer: "WordPress suits service businesses that will grow pages and want full control. Shopify suits stores. Builders like Squarespace and GoDaddy suit simple sites fast, with less control and a design that does not transfer if you leave. Platform matters less than structure, copy and ownership." },
   { question: "Will a redesign hurt my Google rankings?", answer: "It can. Rankings drop when old URLs break, ranked content is cut, everything redirects to the home page, or a staging noindex reaches the live site. A redirect map, kept content and launch checks usually hold rankings, with some fluctuation while Google recrawls." },
   { question: "Who should own the domain and website?", answer: "You. The domain should be registered in your business name on your email, with hosting, site admin, Analytics, Search Console and Business Profile in your accounts and the agency added as a user. Get a written answer on what you keep if you cancel." },
-  { question: "Are website subscription plans worth it?", answer: "A $99 to $249 a month subscription can suit a business that wants one bill and no upfront cost. The catch is exit: many subscription sites do not transfer, so cancelling can mean rebuilding. Compare three year cost and ownership against paying once." },
+  { question: "Are website subscription plans worth it?", answer: "A $99 to $249 a month subscription can suit a business that wants one bill and no upfront cost. The catch is exit: many subscription sites do not transfer, so canceling can mean rebuilding. Compare three year cost and ownership against paying once." },
   { question: "What are affordable website design and SEO services for a small business?", answer: "A template or small agency build under about $2,000, local SEO setup, and a modest monthly plan with counted work. Affordable stops being affordable when the domain, files or data are held by the vendor, or monthly reports show no completed work." },
   { question: "Can I design my own website and hire SEO later?", answer: "Yes, with a builder at $9.99 to $19 a month to start. Write service pages around real searches, keep URLs simple, and set up Search Console from day one so a later SEO inherits data instead of guessing." },
   { question: "What should a website design and SEO proposal show?", answer: "Page count, platform, who writes copy, revision rounds, migration and redirect plan, ownership of domain and files, launch checks, monthly SEO deliverables counted, reporting, total first year cost, minimum term and cancellation terms. All in writing before a deposit." },
@@ -39,7 +39,7 @@ export const Route = createFileRoute("/website-design-and-seo-services")({
   head: () => ({
     ...pageHead(
       "Website Design and SEO Services Cost 2027",
-      "Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even maths before you hire.",
+      "Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even math before you hire.",
       "/website-design-and-seo-services",
     ),
     scripts: [
@@ -137,7 +137,7 @@ function WebsiteDesignSeo() {
         caption="Designed to be found, owned by you, safe to redesign."
         chip={{ label: "Prices checked", detail: "Named sources, Dec 2026" }}
       />
-      <PageTools title="Website Design and SEO Services" summary="Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even maths before you hire." pdfHref="/pdf/website-design-and-seo-services-guide.pdf" pdfLabel="Free PDF: Website Design and SEO Guide" />
+      <PageTools title="Website Design and SEO Services" summary="Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even math before you hire." pdfHref="/pdf/website-design-and-seo-services-guide.pdf" pdfLabel="Free PDF: Website Design and SEO Guide" />
 
       <section className="container section" aria-label="The short answer">
         <div className="hub-section-head"><div>
@@ -148,7 +148,7 @@ function WebsiteDesignSeo() {
             structure it so customers find it on Google. One team
             designs pages around your services and searches, sets
             up titles, speed, Analytics and Search Console, then
-            keeps improving rankings and enquiries each month.
+            keeps improving rankings and inquiries each month.
            Published small builds run $499 to $2,997, with SEO at $300 to $1,497 a month.</p>
         </div></div>
         <ImageBand
@@ -286,7 +286,7 @@ function WebsiteDesignSeo() {
             on after. Services, areas and questions become pages.
             Design then makes those pages fast, clear and easy to
             act on, and monthly SEO grows the pages that earn
-            enquiries.
+            inquiries.
           </p>
         </div></div>
         <GradientCards cols={4} items={[
@@ -361,7 +361,7 @@ function WebsiteDesignSeo() {
           "Is the domain registered in my name, and which accounts do I own?",
           "What is the redirect and migration plan for my current URLs?",
           "What exactly is counted in the monthly SEO fee each month?",
-          "Which Search Console and enquiry numbers appear in reports?",
+          "Which Search Console and inquiry numbers appear in reports?",
           "What do I keep if I cancel: files, content, data, redirects?",
           "What is the total first year cost, minimum term and cancellation route?",
           "Which similar businesses may I speak to as references?",
@@ -389,7 +389,7 @@ function WebsiteDesignSeo() {
           <p>Compare small business budgets, consultant routes and service types next.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even maths and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even math and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Compass size={24} /><h3>SEO Consultant Services</h3><p>Consultant, agency and fractional routes compared by cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-for-home-services" className="glass hub-related-card"><Globe size={24} /><h3>Local SEO for Home Services</h3><p>Map pack, reviews and service area pages that bring calls.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
@@ -420,7 +420,7 @@ function WebsiteDesignSeo() {
         </div>
         <DisclosureNote />
       </section>
-      <MascotChat pageTitle="Website Design and SEO Services" summary="Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even maths before you hire." faqs={faqs} />
+      <MascotChat pageTitle="Website Design and SEO Services" summary="Website design and SEO services compared by build cost, monthly packages, ownership and redesign safety, with break even math before you hire." faqs={faqs} />
     </main>
   );
 }

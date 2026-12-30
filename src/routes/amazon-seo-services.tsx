@@ -29,7 +29,7 @@ const faqs = [
   { question: "What are the most searched keywords on Amazon?", answer: "They change by category and season, so a generic list is useless. Use Search Query Performance for your ASINs and Product Opportunity Explorer for category demand, then target queries where your product can convert, not only the biggest terms." },
   { question: "Is AI replacing SEO?", answer: "AI shopping assistants change how shoppers ask, not whether listings must be accurate. Structured attributes, clear bullets and A+ Content help both Amazon search and AI answers describe your product correctly." },
   { question: "Can ChatGPT do my SEO?", answer: "AI can draft copy, but unchecked drafts stuff keywords, invent claims and break title and bullet rules. A human must check every field against Amazon limits, your product facts and prohibited claims before publishing." },
-  { question: "How much does Amazon take from a $100 sale?", answer: "It depends on category referral fee, FBA fulfilment, storage and advertising. There is no single percentage. Model your own ASIN in Seller Central revenue calculator before judging whether an SEO retainer can pay." },
+  { question: "How much does Amazon take from a $100 sale?", answer: "It depends on category referral fee, FBA fulfillment, storage and advertising. There is no single percentage. Model your own ASIN in Seller Central revenue calculator before judging whether an SEO retainer can pay." },
   { question: "How do affordable Amazon SEO services and professional Amazon SEO services compare?", answer: "Affordable usually means per product copy for a few ASINs. Professional retainers add keyword tracking, testing, PPC handoff and catalog monitoring. Compare cost per ASIN per month and counted deliverables, not the label." },
   { question: "What should an Amazon SEO report show?", answer: "Impressions, clicks, cart adds and purchases by query from Search Query Performance, organic rank for target terms, conversion by ASIN, indexing fixes, work completed and next tests. Screenshots of rank alone prove very little." },
 ];
@@ -352,7 +352,7 @@ function AmazonSeo() {
           "Which similar category sellers may I speak to as references?",
         ]} />
         <GradientCards cols={3} items={[
-          [Compass, "Amazon SEO Agency", "Compare per ASIN maths, indexing proof and conversion scope before list rank."],
+          [Compass, "Amazon SEO Agency", "Compare per ASIN math, indexing proof and conversion scope before list rank."],
           [Scale, "Amazon Seller Consultant", "Hourly advice suits teams that can execute. Name who does the work."],
           [Wallet, "Small Business Route", "Per product copy on hero ASINs, then retainer only when units cover it."],
         ]} />
@@ -374,8 +374,8 @@ function AmazonSeo() {
           <p>Compare seller fees, small business budgets and consultant routes next.</p>
         </div></div>
         <div className="tool-related-grid">
-          <Link to="/ebay-fee-calculator" className="glass hub-related-card"><ShoppingCart size={24} /><h3>eBay Fee Calculator</h3><p>Seller fees by category with payout and profit maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even maths and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/ebay-fee-calculator" className="glass hub-related-card"><ShoppingCart size={24} /><h3>eBay Fee Calculator</h3><p>Seller fees by category with payout and profit math.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even math and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Compass size={24} /><h3>SEO Consultant Services</h3><p>Consultant, agency and fractional routes compared by cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/services-seo" className="glass hub-related-card"><ClipboardList size={24} /><h3>Services SEO</h3><p>Types of SEO services, counted scope and vetting checks.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>

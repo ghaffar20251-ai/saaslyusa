@@ -32,7 +32,7 @@ const faqs = [
   { question: "Is AI replacing SEO?", answer: "AI answers change where patients start, not whether accurate pages and profiles matter. Practices now need citable service pages, clean provider entities and strong local profiles so both Google and AI answers can name them correctly." },
   { question: "Can medical SEO violate HIPAA?", answer: "Yes. Tracking pixels on booking, intake or portal pages, forms sending patient details to ad platforms, and review replies confirming someone is a patient can all create risk. HHS guidance expects a business associate agreement when a vendor receives protected health information." },
   { question: "How do medical spa SEO services and medical SEO services compare?", answer: "Medical spa SEO targets elective, cash pay searches with heavy review and before and after content rules. General medical SEO covers insurance and referral driven specialties too. The privacy, review and claims checks apply to both." },
-  { question: "What should a medical SEO report show?", answer: "Calls, form enquiries and booked new patients by service and location, profile actions, ranking movement for patient searches, work completed, and next month plan. Traffic and impressions alone do not prove the retainer paid." },
+  { question: "What should a medical SEO report show?", answer: "Calls, form inquiries and booked new patients by service and location, profile actions, ranking movement for patient searches, work completed, and next month plan. Traffic and impressions alone do not prove the retainer paid." },
 ];
 
 export const Route = createFileRoute("/medical-seo-services")({
@@ -377,7 +377,7 @@ function MedicalSeo() {
         </div></div>
         <div className="tool-related-grid">
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack services compared by cost, scope and ownership.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even maths and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/affordable-seo-services-for-small-business" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO for Small Business</h3><p>Small budget routes with break even math and red flags.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/seo-consultant-services" className="glass hub-related-card"><Compass size={24} /><h3>SEO Consultant Services</h3><p>Consultant, agency and fractional routes compared by cost.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/healthcare-software-development-services" className="glass hub-related-card"><HeartPulse size={24} /><h3>Healthcare Software Development</h3><p>HIPAA, FHIR and FDA checks for healthcare builds.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>

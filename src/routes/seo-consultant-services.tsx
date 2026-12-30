@@ -27,7 +27,7 @@ const faqs = [
   { question: "What are professional SEO consultant services?", answer: "Professional consulting is a named senior person, a written diagnosis tied to your data, ranked fixes with owners and dates, and reporting on revenue or leads. It is priced for judgment, not for a bundle of blog posts." },
   { question: "Do I need an SEO agency or a consultant?", answer: "Hire a consultant when your team can write, publish and brief developers but needs direction. Hire an agency when nobody has time to act. Hire a fractional lead when SEO must sit inside weekly product and marketing decisions." },
   { question: "Can I do SEO on my own?", answer: "Google says a small local business can probably do much of the work itself, starting with Search Console, a correct business profile, reviews and service pages. Hire a consultant for migrations, traffic losses, penalties or a redesign, where one mistake costs more than the fee." },
-  { question: "Can ChatGPT do my SEO?", answer: "AI tools can draft, cluster keywords and summarise audits, but they cannot own your migration, read your Search Console with judgment, or be accountable when traffic falls. Unchecked AI advice repeats generic checklists. A consultant checks the tool, not the other way round." },
+  { question: "Can ChatGPT do my SEO?", answer: "AI tools can draft, cluster keywords and summarize audits, but they cannot own your migration, read your Search Console with judgment, or be accountable when traffic falls. Unchecked AI advice repeats generic checklists. A consultant checks the tool, not the other way round." },
   { question: "Is SEO still worth it in 2027?", answer: "Yes. Buyers still search, and AI answers pull from the same strong pages, profiles and reviews. What changed is the scoreboard: leads, revenue and AI citations matter more than keyword position screenshots." },
   { question: "What are the three types of SEO services?", answer: "Advice only consulting, done for you agency execution, and fractional leadership inside your team. Hourly, project and retainer are billing models across all three. Most bad purchases come from buying advice when the real gap was hands." },
   { question: "What is AI SEO called now?", answer: "Answer engine optimization and generative engine optimization are the common labels for visibility in AI answers such as Google AI Overviews and ChatGPT. The underlying work is still crawlable pages, clear answers, entities and proof." },
@@ -131,7 +131,7 @@ function SeoConsultantServices() {
         title="SEO Consultant Services"
         subcopy="Advice, execution or fractional leadership compared by published cost and one deciding question: who actually ships the work?"
         primary={{ label: "Compare Companies", href: "#company" }}
-        secondary={{ label: "Check Budget Maths", href: "#budget" }}
+        secondary={{ label: "Check Budget Math", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO", "No affiliate links on this page"]}
         caption="Senior judgment, ranked fixes, shipped work."
         chip={{ label: "Prices checked", detail: "Named vendors and surveys, Dec 2026" }}
@@ -266,7 +266,7 @@ function SeoConsultantServices() {
         </p>
         <InlineQuestions items={[
           { question: "What are affordable SEO consultant services?", answer: "A published tier with counted scope, or a fixed audit first. Cheap advice nobody implements is not affordable." },
-          { question: "Can ChatGPT do my SEO?", answer: "It drafts and summarises. It cannot own a migration or answer for a traffic loss. Human checking stays." },
+          { question: "Can ChatGPT do my SEO?", answer: "It drafts and summarizes. It cannot own a migration or answer for a traffic loss. Human checking stays." },
         ]} />
       </section>
 
@@ -408,12 +408,12 @@ function SeoConsultantServices() {
           <span className="eyebrow">BUY JUDGMENT, SHIP THE FIXES</span>
           <h2>SEO Consultant Services<br /><span>Company, Cost and Model Comparison</span></h2>
           <p>Start with a fixed audit, name who ships every fix, and judge renewal on leads and revenue.</p>
-          <a href="#budget" className="button primary">Check Budget Maths <ArrowRight size={18} /></a>
+          <a href="#budget" className="button primary">Check Budget Math <ArrowRight size={18} /></a>
           <div className="cta-orbit" aria-hidden="true" />
         </div>
         <DisclosureNote />
       </section>
-      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Hiring an SEO Services Consultant</h2><p>A consultant fits when your team can ship fixes and needs direction, prioritisation and review. Ask for a written audit scope, implementation list, reporting cadence and what results they expect in what timeframe. Google current guidance gives no fixed timeframe, so treat any date promise with care.</p></div></div></section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Hiring an SEO Services Consultant</h2><p>A consultant fits when your team can ship fixes and needs direction, prioritization and review. Ask for a written audit scope, implementation list, reporting cadence and what results they expect in what timeframe. Google current guidance gives no fixed timeframe, so treat any date promise with care.</p></div></div></section>
       <MascotChat pageTitle="SEO Consultant Services" summary="SEO consultant services compared by company, hourly and retainer cost, what is included and who ships the work, before you sign." faqs={faqs} />
     </main>
   );

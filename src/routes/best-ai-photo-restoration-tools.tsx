@@ -11,12 +11,12 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Primary keyword: best ai photo restoration tools 2027. Independent guide.
 // Prices from named sources checked December 2026, none from AI Overview.
 const faqs = [
-  { question: "Which AI is best at restoring photos?", answer: "It depends on the damage. Topaz Photo leads desktop repair and print enlargements, Google Gemini is praised for color and face recovery through prompts, MyHeritage suits family archives, Remini suits one tap phone face fixes, and Palette.fm specialises in colorizing black and white photos. Test your hardest photo first." },
+  { question: "Which AI is best at restoring photos?", answer: "It depends on the damage. Topaz Photo leads desktop repair and print enlargements, Google Gemini is praised for color and face recovery through prompts, MyHeritage suits family archives, Remini suits one tap phone face fixes, and Palette.fm specializes in colorizing black and white photos. Test your hardest photo first." },
   { question: "What is the best AI photo editor in 2027?", answer: "For restoration specifically, shortlist Topaz Photo, ON1 Photo RAW MAX with Restore AI, Photoshop for manual control, and web tools such as VanceAI or ImageColorizer for batches. A general editor is not automatically a good restorer, so judge scratch, tear and face repair separately." },
   { question: "Which AI is best for photo improvement?", answer: "For sharpening and upscaling small scans, Topaz style desktop tools lead. For blurry faces on a phone, Remini is fastest. For faded color, Gemini and dedicated colorizers do better. Improvement that invents detail can change a face, so keep the original scan untouched." },
   { question: "Is ChatGPT good for restoring photos?", answer: "ChatGPT can guide settings, write restoration prompts and help plan a workflow, and its image tools can attempt cleanup. For repeatable repair of scratches, tears and tiny faces, dedicated tools such as Topaz, VanceAI or MyHeritage give more control and predictable output sizes." },
   { question: "Is there a free AI tool for restoring old photos?", answer: "Yes, with limits. MyHeritage repairs a few photos free, VanceAI and LetsEnhance give 10 free credits in current reads, Palette.fm gives a free full resolution trial credit, ImageColorizer gives monthly free credits with ads, and Remini gives limited daily enhancements. Watermarks and caps apply." },
-  { question: "Which AI is better than ChatGPT for pictures?", answer: "For restoration, dedicated models beat a general chatbot: Topaz Dust and Scratch and Recover Faces, ON1 Restore AI, Gemini image editing for color, and Remini for faces. ChatGPT remains useful for prompts, captions and organising the family archive around the restored files." },
+  { question: "Which AI is better than ChatGPT for pictures?", answer: "For restoration, dedicated models beat a general chatbot: Topaz Dust and Scratch and Recover Faces, ON1 Restore AI, Gemini image editing for color, and Remini for faces. ChatGPT remains useful for prompts, captions and organizing the family archive around the restored files." },
   { question: "Can ChatGPT AI edit photos?", answer: "Yes, ChatGPT image features can edit and restyle uploaded photos within its limits. Output size, face fidelity and repeatability vary, which matters for print restoration. Compare one damaged photo across ChatGPT, Gemini and a dedicated restorer before paying for a batch." },
   { question: "What is the best AI photo editor right now?", answer: "Right now the practical shortlist is Topaz Photo for desktop quality, ON1 Photo RAW MAX if you want to own software with Restore AI, Photoshop for manual repair, Gemini for prompt based color fixes, and Remini or MyHeritage for quick family photos." },
   { question: "Can ChatGPT improve a photograph?", answer: "It can brighten, clean and restyle a photograph, and sometimes recover a face well. It can also invent detail that was never there. For a family record, save the untouched scan, label the AI version as restored, and never overwrite the original file." },
@@ -105,7 +105,7 @@ function Page() {
         <nav className="hub-toc" aria-label="On this page"><a href="#best">Tools by Job</a><a href="#free">Free Tools</a><a href="#cost">Cost</a><a href="#helper">Credit Helper</a><a href="#scan">Scan Workflow</a><a href="#choose">How to Choose</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
         <div className="hub-problem-strip glass">
           <div><Camera size={22} /><strong>Stranger faces</strong><span>Tiny faces can be rebuilt wrong.</span></div>
-          <div><Coins size={22} /><strong>Credit maths</strong><span>Credits per photo decide real cost.</span></div>
+          <div><Coins size={22} /><strong>Credit math</strong><span>Credits per photo decide real cost.</span></div>
           <div><ShieldCheck size={22} /><strong>Family privacy</strong><span>Uploads leave your computer.</span></div>
           <div><Zap size={22} /><strong>Output caps</strong><span>Free exports may not print.</span></div>
         </div>
@@ -119,7 +119,7 @@ function Page() {
         </div></div>
         <VividCarousel title="AI photo restoration tools by job" caption="Grouped by job from current rankings and vendor pages. Not ranked or endorsed." items={[
           { name: "Topaz Photo", tag: "Desktop repair and prints", text: "Dust and Scratch plus Recover Faces models with unlimited rendering in current reads. Best for large scans and enlargements." },
-          { name: "ON1 Photo RAW MAX", tag: "Owned software", text: "Restore AI sits in the MAX edition, not the base licence. Check the edition before buying a one time licence." },
+          { name: "ON1 Photo RAW MAX", tag: "Owned software", text: "Restore AI sits in the MAX edition, not the base license. Check the edition before buying a one time license." },
           { name: "Google Gemini", tag: "Prompt color repair", text: "Praised for color accuracy and face recovery. Prompt work takes trial and error and output caps vary by tier." },
           { name: "MyHeritage", tag: "Family archives", text: "Repair, enhance, colorize and animate beside a family tree. Unlimited use sits in pricier plans, Reimagine is separate." },
           { name: "Remini", tag: "Phone face fix", text: "Fastest one tap face rebuild on a phone. Weekly billing left running is the expensive mistake." },
@@ -131,7 +131,7 @@ function Page() {
           <thead><tr><th>Tool</th><th>Best job</th><th>Main limit</th></tr></thead>
           <tbody>
             <tr><td>Topaz Photo</td><td>Scratches, faces, print enlargements</td><td>Subscription, no free plan listed</td></tr>
-            <tr><td>ON1 Photo RAW MAX</td><td>Owned desktop editor plus Restore AI</td><td>Base licence excludes Restore AI</td></tr>
+            <tr><td>ON1 Photo RAW MAX</td><td>Owned desktop editor plus Restore AI</td><td>Base license excludes Restore AI</td></tr>
             <tr><td>Google Gemini</td><td>Faded color, prompt cleanup</td><td>Trial and error, output caps</td></tr>
             <tr><td>MyHeritage</td><td>Family archive repair and color</td><td>Genealogy bundle pricing confusion</td></tr>
             <tr><td>Remini</td><td>Blurry phone faces</td><td>Weekly billing, billing complaints</td></tr>
@@ -153,7 +153,7 @@ function Page() {
           <p>Free tiers are for judging faces on your hardest photo, not for a whole album. Watermarks, ads, daily caps and small outputs are the price of free.</p>
         </div></div>
         <SplitPanel goodTitle="Free routes worth testing" good={["MyHeritage a few free repairs before any plan", "VanceAI and LetsEnhance 10 free credits in current reads", "Palette.fm one free full resolution trial photo", "ImageColorizer monthly free credits with ads", "Remini limited daily enhancements on a phone"]} badTitle="Free tier traps" bad={["No sign up sites with unclear privacy and rights", "Watermarked exports printed for family gifts", "Free output too small for the frame you planned", "Weekly trial converting to weekly billing", "Uploading sensitive family photos without reading data terms"]} />
-        <FlowSteps title="A safe restoration workflow" note="From print box to labelled restored file" steps={[
+        <FlowSteps title="A safe restoration workflow" note="From print box to labeled restored file" steps={[
           [ScanLine, "Scan the master", "300 dpi for standard prints, 400 to 600 dpi to enlarge"],
           [FileText, "Save TIFF master", "Keep the untouched scan, share JPEG copies"],
           [Wand2, "Test hardest photo", "Tiny faces and tears reveal invented detail"],
@@ -172,7 +172,7 @@ function Page() {
           <h2>AI Photo Restoration Tools <span>Cost</span> Compared</h2>
           <p>Prices below come from named vendor and review pricing reads in November and December 2026. Credits are not photos, so compare cost per restored photo with the helper.</p>
         </div></div>
-        <BarChart title="Entry prices compared" note="US dollars, entry paid route as labelled" rows={[
+        <BarChart title="Entry prices compared" note="US dollars, entry paid route as labeled" rows={[
           { label: "ImageColorizer monthly", value: 6.9, display: "$6.90/mo" },
           { label: "Palette.fm annual per month", value: 6, display: "$6/mo annual" },
           { label: "VanceAI annual per month", value: 15, display: "$15/mo annual" },
@@ -186,7 +186,7 @@ function Page() {
           <thead><tr><th>Tool</th><th>Entry price</th><th>Allowance and limit</th><th>Source and date</th></tr></thead>
           <tbody>
             <tr><td>Topaz Photo</td><td>$19/mo web, $39/mo desktop</td><td>Dust and Scratch, Recover Faces, unlimited rendering; annual desktop read $199/yr</td><td>Cysoro and pricing tracker reads, Dec 2026</td></tr>
-            <tr><td>ON1 Photo RAW MAX</td><td>$169.99 one time, or $79.99 to $89.99/yr</td><td>Restore AI in MAX only; base $99.99 licence excludes it; sale prices varied</td><td>ON1 pricing reads, Nov to Dec 2026</td></tr>
+            <tr><td>ON1 Photo RAW MAX</td><td>$169.99 one time, or $79.99 to $89.99/yr</td><td>Restore AI in MAX only; base $99.99 license excludes it; sale prices varied</td><td>ON1 pricing reads, Nov to Dec 2026</td></tr>
             <tr><td>MyHeritage</td><td>Reimagine $49.99/yr; Complete $299/yr</td><td>A few free repairs; unlimited photo tools in Complete; two products, do not mix prices</td><td>Cysoro and WPLegible reads, Nov to Dec 2026</td></tr>
             <tr><td>Remini</td><td>$179.99/yr web; weekly reads $6.99 to $9.99</td><td>Web Personal read $17.99/mo with weekly cap; weekly billing is the trap</td><td>App Store and review reads, Dec 2026</td></tr>
             <tr><td>VanceAI</td><td>$15/mo billed annually, $180 upfront</td><td>260 Starter credits a month, 4 credits a photo, about 65 restorations; unused credits roll over while subscribed; 10 free credits</td><td><a href="https://vanceai.com/pricing/" className="text-link">VanceAI pricing page</a>, checked 30 Dec 2026</td></tr>

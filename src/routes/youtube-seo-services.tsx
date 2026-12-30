@@ -11,10 +11,10 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Primary keyword: youtube seo services. Independent buying guide.
 // Prices named source checked December 2026. No price from AI Overview.
 const faqs = [
-  { question: "How much do YouTube SEO services cost?", answer: "Published retainers start at $529 a month for metadata on 10 videos, channel management starts at $1,490 a month paid quarterly, and full agency management starts at $2,900. One-off audits and freelancer optimisation sit below retainers." },
+  { question: "How much do YouTube SEO services cost?", answer: "Published retainers start at $529 a month for metadata on 10 videos, channel management starts at $1,490 a month paid quarterly, and full agency management starts at $2,900. One-off audits and freelancer optimization sit below retainers." },
   { question: "What do YouTube SEO services include?", answer: "Topic and keyword research, titles, thumbnails, descriptions, chapters, captions checks, playlists, end screens and reporting. Stronger plans add scripting, editing and lead tracking. Tags alone are the weakest part, because YouTube says tags play a minimal role." },
   { question: "How long do YouTube SEO services take to show results?", answer: "Judge over a publishing run, not one upload. Search relevance can improve at once, but engagement and channel quality build over months of videos viewers choose and keep watching. Any fixed ranking date is a red flag." },
-  { question: "Are YouTube SEO services worth it?", answer: "Worth it when you publish regularly, a lead or sale is worth real money, and the provider reports enquiries beside views. It is not worth it for a channel that uploads twice a year or cannot keep viewers past the opening." },
+  { question: "Are YouTube SEO services worth it?", answer: "Worth it when you publish regularly, a lead or sale is worth real money, and the provider reports inquiries beside views. It is not worth it for a channel that uploads twice a year or cannot keep viewers past the opening." },
   { question: "What are affordable YouTube SEO services?", answer: "A counted metadata plan near $529 a month, a one-off audit, or a freelancer per video. Affordable only works when scope counts videos, thumbnails and reporting, not when the deliverable is a tag list." },
   { question: "What are professional YouTube SEO services?", answer: "A team covering topic strategy, packaging, publishing operations, analytics and conversion tracking, with channel access through YouTube Studio permissions, never your password. Professional plans publish scope, term and reporting before you sign." },
   { question: "How do I choose YouTube SEO services?", answer: "Compare counted videos per month, who makes thumbnails, whether editing is included, minimum term, and how views become leads. Ask for a sample report and refuse guaranteed rankings, views or subscribers." },
@@ -30,7 +30,7 @@ const faqs = [
 
 export const Route = createFileRoute("/youtube-seo-services")({
   head: () => ({
-    ...pageHead("YouTube SEO Services Cost and Plans 2027", "YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment maths before you sign.", "/youtube-seo-services"),
+    ...pageHead("YouTube SEO Services Cost and Plans 2027", "YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment math before you sign.", "/youtube-seo-services"),
     scripts: [
       jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "SEO Services", path: "/category/seo-services" }, { name: "YouTube SEO Services", path: "/youtube-seo-services" }])),
       jsonLdScript(faqSchema(faqs)),
@@ -84,7 +84,7 @@ function YoutubeSeo() {
         trust={["Independent guide", "SaaSly USA does not sell YouTube SEO", "No affiliate links on this page"]}
         caption="Topics, packaging, retention, leads." chip={{ label: "Prices checked", detail: "Named sources, Dec 2026" }}
       />
-      <PageTools title="YouTube SEO Services" summary="YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment maths before you sign." pdfHref="/pdf/youtube-seo-services-guide.pdf" pdfLabel="Free PDF: YouTube SEO Services Guide" />
+      <PageTools title="YouTube SEO Services" summary="YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment math before you sign." pdfHref="/pdf/youtube-seo-services-guide.pdf" pdfLabel="Free PDF: YouTube SEO Services Guide" />
 
       <section className="container section" aria-label="The short answer">
         <div className="hub-section-head"><div>
@@ -106,7 +106,7 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">COMPARE BEFORE YOU SIGN</span>
           <h2>Best <span>YouTube SEO Services</span> Compared</h2>
-          <p>YouTube seo packages split four ways: freelancer optimisation per video, counted metadata retainers, channel management, and full agency or production teams. A youtube seo company is only comparable when videos per month, thumbnails, editing and term are counted. SaaSly USA has not bought these services and earns nothing from naming them.</p>
+          <p>YouTube seo packages split four ways: freelancer optimization per video, counted metadata retainers, channel management, and full agency or production teams. A youtube seo company is only comparable when videos per month, thumbnails, editing and term are counted. SaaSly USA has not bought these services and earns nothing from naming them.</p>
         </div></div>
         <VividCarousel title="YouTube SEO plans on this page" caption="Prices and terms checked December 2026 from named provider and guide sources. Confirm scope, term and editing before you sign." items={[
           { name: "SEOSmooth Starter", tag: "$529 a month", text: "10 videos, 20 keywords tracked, 3-month initial term then monthly." },
@@ -116,7 +116,7 @@ function YoutubeSeo() {
           { name: "HawkSEM", tag: "From $1,500 a month", text: "Month-to-month terms reported, no setup fee reported." },
           { name: "SellOnTube", tag: "From $2,500 a month", text: "Business channels built on buyer intent, reported Nov 2026." },
           { name: "WebFX", tag: "From $2,900 a month", text: "Agency management with website SEO work, 6-month commitment." },
-          { name: "Vireo Video", tag: "From $4,000 a month", text: "Strategy, production, optimisation and ads for brands." },
+          { name: "Vireo Video", tag: "From $4,000 a month", text: "Strategy, production, optimization and ads for brands." },
         ]} />
         <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Plans by published price, scope and term</caption>
           <thead><tr><th>Provider</th><th>Published price</th><th>Counted scope</th><th>Term</th><th>Source and date</th></tr></thead>
@@ -162,7 +162,7 @@ function YoutubeSeo() {
           </tbody></table></div>
         <p className="copy-body">Affordable youtube seo services means a counted scope you can test: a one-off audit, a freelancer per video, or a $529 metadata plan on a 3-month start risking $1,587. Professional youtube seo services cost more because a team owns topics, packaging, publishing and lead tracking. Compare cost per covered video and the full minimum term, never the monthly sticker alone.</p>
         <InlineQuestions items={[
-          { question: "Are YouTube SEO services worth it?", answer: "When publishing is regular and lead value covers the fee, judged on enquiries beside views." },
+          { question: "Are YouTube SEO services worth it?", answer: "When publishing is regular and lead value covers the fee, judged on inquiries beside views." },
           { question: "What are affordable YouTube SEO services?", answer: "Counted metadata plans, audits or per-video freelancers, with thumbnails and reporting included." },
         ]} />
       </section>
@@ -171,13 +171,13 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE PLAYBOOK</span>
           <h2>What Does <span>YouTube SEO Services</span> Include?</h2>
-          <p>YouTube search weighs relevance, engagement and quality. A solid service works all three: searchable topics, packaging viewers click, and openings that keep them watching, then reports search terms and enquiries monthly.</p>
+          <p>YouTube search weighs relevance, engagement and quality. A solid service works all three: searchable topics, packaging viewers click, and openings that keep them watching, then reports search terms and inquiries monthly.</p>
         </div></div>
         <GradientCards cols={4} items={[
           [Search, "Topics With Demand", "Search terms buyers type, one clear topic per video."],
           [Eye, "Packaging That Earns Clicks", "Accurate titles and honest thumbnails, tested where possible."],
           [Play, "Retention First", "Fast opening, chapters, captions and a promise kept."],
-          [ClipboardList, "Reporting That Counts", "Search terms, watch time, clicks and enquiries monthly."],
+          [ClipboardList, "Reporting That Counts", "Search terms, watch time, clicks and inquiries monthly."],
         ]} />
         <SplitPanel goodTitle="A service that builds your channel" good={["Counted videos, thumbnails and reports", "Topic choices tied to buyer searches", "Studio permissions, never your password", "Short start, then month to month", "Leads reported beside views"]} badTitle="A service that rents you numbers" bad={["Guaranteed rankings, views or subscribers", "Tag lists and SEO scores as deliverables", "Bought engagement of any kind", "Long lock-in, vague scope", "Password or full account handover"]} />
       </section>
@@ -190,9 +190,9 @@ function YoutubeSeo() {
         </div></div>
         <div className="hub-two-cards copy-gap">
           <article className="glass hub-check-card"><h3>Own the Channel, Lend Access</h3><p>Keep the Google account and channel in your name. Grant YouTube Studio permissions that can be removed, and keep scripts, thumbnails and analytics exports in your drive.</p></article>
-          <article className="glass hub-check-card"><h3>Separate Views From Revenue</h3><p>Ask how search views become calls, demos or sales: description links, pinned comments, tracked pages and enquiry counts. A view report without attribution cannot prove value.</p></article>
+          <article className="glass hub-check-card"><h3>Separate Views From Revenue</h3><p>Ask how search views become calls, demos or sales: description links, pinned comments, tracked pages and inquiry counts. A view report without attribution cannot prove value.</p></article>
         </div>
-        <FlowSteps title="A safe YouTube SEO start" note="Short term first, scale second" steps={[[Search, "Audit and baseline", "Search terms and retention"], [ClipboardList, "Counted scope", "Videos and thumbnails"], [CalendarClock, "Short start", "Monthly or 3-month term"], [BadgeCheck, "Monthly review", "Enquiries, not views only"], [Scale, "Scale or exit", "Access already yours"]]} caption="Discovery takes a publishing run. Your exit should not." />
+        <FlowSteps title="A safe YouTube SEO start" note="Short term first, scale second" steps={[[Search, "Audit and baseline", "Search terms and retention"], [ClipboardList, "Counted scope", "Videos and thumbnails"], [CalendarClock, "Short start", "Monthly or 3-month term"], [BadgeCheck, "Monthly review", "Inquiries, not views only"], [Scale, "Scale or exit", "Access already yours"]]} caption="Discovery takes a publishing run. Your exit should not." />
         <InlineQuestions items={[
           { question: "Should a YouTube SEO agency get my password?", answer: "Never. Use removable YouTube Studio permissions instead." },
           { question: "Do tags still matter for YouTube SEO?", answer: "Minimal role, says YouTube. Title, thumbnail and description matter more." },
@@ -203,10 +203,10 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">CHOOSE WELL</span>
           <h2>How to Choose <span>YouTube SEO Services</span></h2>
-          <p>Ask every provider the same questions and compare written answers. Best youtube seo services lists are marketing. Counted videos, thumbnails, term and attribution decide. Best youtube seo tools help in-house teams, but tools do not replace topic and retention judgement.</p>
+          <p>Ask every provider the same questions and compare written answers. Best youtube seo services lists are marketing. Counted videos, thumbnails, term and attribution decide. Best youtube seo tools help in-house teams, but tools do not replace topic and retention judgment.</p>
         </div></div>
-        <ChecklistPanel title="Questions to ask before you sign" items={["How many videos a month, and who writes titles and thumbnails?", "Is editing, scripting or filming included or charged apart?", "What is the minimum term and full commitment total?", "Which search terms, retention and enquiry numbers appear in reports?", "How is channel access granted, and can I remove it at once?", "Which tactics do you refuse: bought views, misleading packaging?", "Who does the work, and is any of it subcontracted?", "What files and data stay mine if I cancel?"]} />
-        <GradientCards cols={3} items={[[Wallet, "Lean Route", "Audit, freelancer or metadata plan when packaging is the gap."], [Compass, "Channel Management", "Operations, uploads and strategy while you film."], [ShieldCheck, "Full Agency Route", "Production and ads when commitment maths works."]]} />
+        <ChecklistPanel title="Questions to ask before you sign" items={["How many videos a month, and who writes titles and thumbnails?", "Is editing, scripting or filming included or charged apart?", "What is the minimum term and full commitment total?", "Which search terms, retention and inquiry numbers appear in reports?", "How is channel access granted, and can I remove it at once?", "Which tactics do you refuse: bought views, misleading packaging?", "Who does the work, and is any of it subcontracted?", "What files and data stay mine if I cancel?"]} />
+        <GradientCards cols={3} items={[[Wallet, "Lean Route", "Audit, freelancer or metadata plan when packaging is the gap."], [Compass, "Channel Management", "Operations, uploads and strategy while you film."], [ShieldCheck, "Full Agency Route", "Production and ads when commitment math works."]]} />
       </section>
 
       <section className="container section" id="budget">
@@ -250,7 +250,7 @@ function YoutubeSeo() {
         </div>
         <DisclosureNote />
       </section>
-      <MascotChat pageTitle="YouTube SEO Services" summary="YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment maths before you sign." faqs={faqs} />
+      <MascotChat pageTitle="YouTube SEO Services" summary="YouTube SEO services compared by published price, counted videos, thumbnails, term and lead reporting, with commitment math before you sign." faqs={faqs} />
     </main>
   );
 }

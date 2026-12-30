@@ -56,7 +56,7 @@ BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
 << /Length 3981 >>
@@ -110,14 +110,14 @@ BT /F1 10.5 Tf 48 74 Td (such as routing and updates. AI handles reading, classi
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
 << /Length 4569 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (limits, with human approval where money, legal risk or customer trust is involved.) Tj ET
 BT /F1 10.5 Tf 48 755 Td () Tj ET
-BT /F1 10.5 Tf 48 740 Td (Can ChatGPT do automations? ChatGPT can draft, classify, summarise and help design a) Tj ET
+BT /F1 10.5 Tf 48 740 Td (Can ChatGPT do automations? ChatGPT can draft, classify, summarize and help design a) Tj ET
 BT /F1 10.5 Tf 48 725 Td (workflow, and connected assistants can take some actions. Reliable business automation still) Tj ET
 BT /F1 10.5 Tf 48 710 Td (needs triggers, integrations, permissions, error handling, logging and monitoring around the) Tj ET
 BT /F1 10.5 Tf 48 695 Td (model. The model is one step, not the whole system.) Tj ET
@@ -166,10 +166,10 @@ BT /F1 10.5 Tf 48 65 Td () Tj ET
 endstream
 endobj
 8 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 2000 >>
+<< /Length 3312 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (Can you give me some examples of AI automation? Lead enrichment and follow up, support) Tj ET
 BT /F1 10.5 Tf 48 755 Td (ticket triage with human handoff, invoice and document extraction, meeting notes into CRM) Tj ET
@@ -191,19 +191,53 @@ BT /F1 10.5 Tf 48 530 Td (suits readiness led sales and operations work, Automat
 BT /F1 10.5 Tf 48 515 Td (automation, and NiCE suits customer experience. Smaller US agencies can fit a single pilot) Tj ET
 BT /F1 10.5 Tf 48 500 Td (better. Compare production proof, ownership, security and maintenance, not rankings alone.) Tj ET
 BT /F1 10.5 Tf 48 485 Td () Tj ET
+BT /F2 14 Tf 48 470 Td (Sources) Tj ET
+BT /F1 10.5 Tf 48 448 Td (Source pages named in this guide. Open each link for the current figure, scope and terms) Tj ET
+BT /F1 10.5 Tf 48 433 Td (before you rely on it.) Tj ET
+BT /F1 10.5 Tf 48 418 Td () Tj ET
+BT /F1 10.5 Tf 48 403 Td (1. Zapier) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 388 Td (https://zapier.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 386 m 194 386 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 373 Td () Tj ET
+BT /F1 10.5 Tf 48 358 Td (2. Make) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 343 Td (https://www.make.com/pricing) Tj ET 0 0 0.75 RG 0.6 w 48 341 m 205 341 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 328 Td () Tj ET
+BT /F1 10.5 Tf 48 313 Td (3. n8n) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 298 Td (https://n8n.io/pricing/) Tj ET 0 0 0.75 RG 0.6 w 48 296 m 177 296 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 283 Td () Tj ET
+BT /F1 10.5 Tf 48 268 Td (4. Aumiqx survey via SaaSHints) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 253 Td (https://saashints.com/ai-automation-agency/) Tj ET 0 0 0.75 RG 0.6 w 48 251 m 289 251 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 238 Td () Tj ET
+BT /F1 10.5 Tf 48 223 Td (5. xDigit pricing guide) Tj ET
+0 0 0.75 rg BT /F1 10.5 Tf 48 208 Td (https://xdigit.agency/en/blog/ai-automation-agency-cost/) Tj ET 0 0 0.75 RG 0.6 w 48 206 m 362 206 l S 0 0 0 rg
+BT /F1 10.5 Tf 48 193 Td () Tj ET
 endstream
 endobj
 10 0 obj
-<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 385 194 399] /Border [0 0 0] /A << /S /URI /URI (https://zapier.com/pricing) >> >>
 endobj
 11 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+<< /Type /Annot /Subtype /Link /Rect [48 340 205 354] /Border [0 0 0] /A << /S /URI /URI (https://www.make.com/pricing) >> >>
 endobj
 12 0 obj
-<< /Type /Catalog /Pages 11 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [48 295 177 309] /Border [0 0 0] /A << /S /URI /URI (https://n8n.io/pricing/) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 250 289 264] /Border [0 0 0] /A << /S /URI /URI (https://saashints.com/ai-automation-agency/) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 205 362 219] /Border [0 0 0] /A << /S /URI /URI (https://xdigit.agency/en/blog/ai-automation-agency-cost/) >> >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 16 /MediaBox [0 0 612 792] /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R 14 0 R] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+16 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 15 0 R] /Count 4 >>
+endobj
+17 0 obj
+<< /Type /Catalog /Pages 16 0 R >>
 endobj
 xref
-0 13
+0 18
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
@@ -214,11 +248,16 @@ xref
 0000007937 00000 n 
 0000012558 00000 n 
 0000012691 00000 n 
-0000014743 00000 n 
-0000014877 00000 n 
-0000014954 00000 n 
+0000016055 00000 n 
+0000016195 00000 n 
+0000016337 00000 n 
+0000016474 00000 n 
+0000016631 00000 n 
+0000016801 00000 n 
+0000016980 00000 n 
+0000017057 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 18 /Root 17 0 R >>
 startxref
-15005
+17108
 %%EOF
