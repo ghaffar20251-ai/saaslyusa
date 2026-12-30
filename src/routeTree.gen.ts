@@ -25,6 +25,7 @@ import { Route as EbayFeeCalculatorRouteImport } from './routes/ebay-fee-calcula
 import { Route as HoustonSeoServicesRouteImport } from './routes/houston-seo-services'
 import { Route as HowToCalculateMarginalRevenueRouteImport } from './routes/how-to-calculate-marginal-revenue'
 import { Route as HowWeReviewRouteImport } from './routes/how-we-review'
+import { Route as InternationalSeoServicesRouteImport } from './routes/international-seo-services'
 import { Route as LocalSeoForHomeServicesRouteImport } from './routes/local-seo-for-home-services'
 import { Route as LocalSeoServicesNearMeRouteImport } from './routes/local-seo-services-near-me'
 import { Route as MarginalRevenueFormulaRouteImport } from './routes/marginal-revenue-formula'
@@ -144,6 +145,12 @@ const HowWeReviewRoute = HowWeReviewRouteImport.update({
   path: '/how-we-review',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InternationalSeoServicesRoute =
+  InternationalSeoServicesRouteImport.update({
+    id: '/international-seo-services',
+    path: '/international-seo-services',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LocalSeoForHomeServicesRoute = LocalSeoForHomeServicesRouteImport.update({
   id: '/local-seo-for-home-services',
   path: '/local-seo-for-home-services',
@@ -336,6 +343,7 @@ export interface FileRoutesByFullPath {
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
+  '/international-seo-services': typeof InternationalSeoServicesRoute
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
@@ -388,6 +396,7 @@ export interface FileRoutesByTo {
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
+  '/international-seo-services': typeof InternationalSeoServicesRoute
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
@@ -441,6 +450,7 @@ export interface FileRoutesById {
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
+  '/international-seo-services': typeof InternationalSeoServicesRoute
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
@@ -495,6 +505,7 @@ export interface FileRouteTypes {
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
+    | '/international-seo-services'
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
@@ -547,6 +558,7 @@ export interface FileRouteTypes {
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
+    | '/international-seo-services'
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
@@ -599,6 +611,7 @@ export interface FileRouteTypes {
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
+    | '/international-seo-services'
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
@@ -652,6 +665,7 @@ export interface RootRouteChildren {
   HoustonSeoServicesRoute: typeof HoustonSeoServicesRoute
   HowToCalculateMarginalRevenueRoute: typeof HowToCalculateMarginalRevenueRoute
   HowWeReviewRoute: typeof HowWeReviewRoute
+  InternationalSeoServicesRoute: typeof InternationalSeoServicesRoute
   LocalSeoForHomeServicesRoute: typeof LocalSeoForHomeServicesRoute
   LocalSeoServicesNearMeRoute: typeof LocalSeoServicesNearMeRoute
   MarginalRevenueFormulaRoute: typeof MarginalRevenueFormulaRoute
@@ -800,6 +814,13 @@ declare module '@tanstack/react-router' {
       path: '/how-we-review'
       fullPath: '/how-we-review'
       preLoaderRoute: typeof HowWeReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/international-seo-services': {
+      id: '/international-seo-services'
+      path: '/international-seo-services'
+      fullPath: '/international-seo-services'
+      preLoaderRoute: typeof InternationalSeoServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/local-seo-for-home-services': {
@@ -1061,6 +1082,7 @@ const rootRouteChildren: RootRouteChildren = {
   HoustonSeoServicesRoute: HoustonSeoServicesRoute,
   HowToCalculateMarginalRevenueRoute: HowToCalculateMarginalRevenueRoute,
   HowWeReviewRoute: HowWeReviewRoute,
+  InternationalSeoServicesRoute: InternationalSeoServicesRoute,
   LocalSeoForHomeServicesRoute: LocalSeoForHomeServicesRoute,
   LocalSeoServicesNearMeRoute: LocalSeoServicesNearMeRoute,
   MarginalRevenueFormulaRoute: MarginalRevenueFormulaRoute,

@@ -41,6 +41,7 @@ const routes = [
   "/affordable-seo-services",
   "/how-to-calculate-marginal-revenue",
   "/small-seo-tools",
+  "/international-seo-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
