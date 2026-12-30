@@ -46,6 +46,7 @@ const routes = [
   "/home-services-seo",
   "/swiss-fadp-vs-eu-gdpr-ai-services-comparison",
   "/is-deferred-revenue-a-liability",
+  "/automotive-seo-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
