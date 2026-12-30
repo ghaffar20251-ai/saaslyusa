@@ -52,6 +52,7 @@ const routes = [
   "/healthcare-software-development-services",
   "/services-seo",
   "/ai-chatbot-development-services",
+  "/ai-integration-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
