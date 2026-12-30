@@ -58,6 +58,7 @@ const routes = [
   "/website-design-and-seo-services",
   "/freelance-seo-services",
   "/monthly-seo-services",
+  "/ai-tools-for-hr",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
