@@ -19,6 +19,7 @@ import { Route as AiChatbotDevelopmentServicesRouteImport } from './routes/ai-ch
 import { Route as AiIntegrationServicesRouteImport } from './routes/ai-integration-services'
 import { Route as AiInvoiceGeneratorRouteImport } from './routes/ai-invoice-generator'
 import { Route as AiToolsForHighFidelityUiToCodeConversionRouteImport } from './routes/ai-tools-for-high-fidelity-ui-to-code-conversion'
+import { Route as AmazonSeoServicesRouteImport } from './routes/amazon-seo-services'
 import { Route as AutomotiveSeoServicesRouteImport } from './routes/automotive-seo-services'
 import { Route as BestAiVideoGeneratorToolsRouteImport } from './routes/best-ai-video-generator-tools'
 import { Route as BottleneckCalculatorRouteImport } from './routes/bottleneck-calculator'
@@ -127,6 +128,11 @@ const AiToolsForHighFidelityUiToCodeConversionRoute =
     path: '/ai-tools-for-high-fidelity-ui-to-code-conversion',
     getParentRoute: () => rootRouteImport,
   } as any)
+const AmazonSeoServicesRoute = AmazonSeoServicesRouteImport.update({
+  id: '/amazon-seo-services',
+  path: '/amazon-seo-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AutomotiveSeoServicesRoute = AutomotiveSeoServicesRouteImport.update({
   id: '/automotive-seo-services',
   path: '/automotive-seo-services',
@@ -415,6 +421,7 @@ export interface FileRoutesByFullPath {
   '/ai-integration-services': typeof AiIntegrationServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
+  '/amazon-seo-services': typeof AmazonSeoServicesRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
   '/best-ai-video-generator-tools': typeof BestAiVideoGeneratorToolsRoute
   '/bottleneck-calculator': typeof BottleneckCalculatorRoute
@@ -480,6 +487,7 @@ export interface FileRoutesByTo {
   '/ai-integration-services': typeof AiIntegrationServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
+  '/amazon-seo-services': typeof AmazonSeoServicesRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
   '/best-ai-video-generator-tools': typeof BestAiVideoGeneratorToolsRoute
   '/bottleneck-calculator': typeof BottleneckCalculatorRoute
@@ -546,6 +554,7 @@ export interface FileRoutesById {
   '/ai-integration-services': typeof AiIntegrationServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
+  '/amazon-seo-services': typeof AmazonSeoServicesRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
   '/best-ai-video-generator-tools': typeof BestAiVideoGeneratorToolsRoute
   '/bottleneck-calculator': typeof BottleneckCalculatorRoute
@@ -613,6 +622,7 @@ export interface FileRouteTypes {
     | '/ai-integration-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
+    | '/amazon-seo-services'
     | '/automotive-seo-services'
     | '/best-ai-video-generator-tools'
     | '/bottleneck-calculator'
@@ -678,6 +688,7 @@ export interface FileRouteTypes {
     | '/ai-integration-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
+    | '/amazon-seo-services'
     | '/automotive-seo-services'
     | '/best-ai-video-generator-tools'
     | '/bottleneck-calculator'
@@ -743,6 +754,7 @@ export interface FileRouteTypes {
     | '/ai-integration-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
+    | '/amazon-seo-services'
     | '/automotive-seo-services'
     | '/best-ai-video-generator-tools'
     | '/bottleneck-calculator'
@@ -809,6 +821,7 @@ export interface RootRouteChildren {
   AiIntegrationServicesRoute: typeof AiIntegrationServicesRoute
   AiInvoiceGeneratorRoute: typeof AiInvoiceGeneratorRoute
   AiToolsForHighFidelityUiToCodeConversionRoute: typeof AiToolsForHighFidelityUiToCodeConversionRoute
+  AmazonSeoServicesRoute: typeof AmazonSeoServicesRoute
   AutomotiveSeoServicesRoute: typeof AutomotiveSeoServicesRoute
   BestAiVideoGeneratorToolsRoute: typeof BestAiVideoGeneratorToolsRoute
   BottleneckCalculatorRoute: typeof BottleneckCalculatorRoute
@@ -934,6 +947,13 @@ declare module '@tanstack/react-router' {
       path: '/ai-tools-for-high-fidelity-ui-to-code-conversion'
       fullPath: '/ai-tools-for-high-fidelity-ui-to-code-conversion'
       preLoaderRoute: typeof AiToolsForHighFidelityUiToCodeConversionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/amazon-seo-services': {
+      id: '/amazon-seo-services'
+      path: '/amazon-seo-services'
+      fullPath: '/amazon-seo-services'
+      preLoaderRoute: typeof AmazonSeoServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/automotive-seo-services': {
@@ -1323,6 +1343,7 @@ const rootRouteChildren: RootRouteChildren = {
   AiInvoiceGeneratorRoute: AiInvoiceGeneratorRoute,
   AiToolsForHighFidelityUiToCodeConversionRoute:
     AiToolsForHighFidelityUiToCodeConversionRoute,
+  AmazonSeoServicesRoute: AmazonSeoServicesRoute,
   AutomotiveSeoServicesRoute: AutomotiveSeoServicesRoute,
   BestAiVideoGeneratorToolsRoute: BestAiVideoGeneratorToolsRoute,
   BottleneckCalculatorRoute: BottleneckCalculatorRoute,
