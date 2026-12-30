@@ -55,6 +55,7 @@ const routes = [
   "/ai-integration-services",
   "/medical-seo-services",
   "/amazon-seo-services",
+  "/website-design-and-seo-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",

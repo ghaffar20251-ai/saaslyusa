@@ -52,6 +52,7 @@ import { Route as SmallToolsSeoRouteImport } from './routes/small-tools-seo'
 import { Route as SwissFadpVsEuGdprAiServicesComparisonRouteImport } from './routes/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
 import { Route as ToolDiscoveryForAiAgentsRouteImport } from './routes/tool-discovery-for-ai-agents'
 import { Route as TopAiAgenticToolsTwitterDiscussionsRouteImport } from './routes/top-ai-agentic-tools-twitter-discussions'
+import { Route as WebsiteDesignAndSeoServicesRouteImport } from './routes/website-design-and-seo-services'
 import { Route as WhatAreFreeAiToolsForStudentsRouteImport } from './routes/what-are-free-ai-tools-for-students'
 import { Route as WhiteHatSeoServicesRouteImport } from './routes/white-hat-seo-services'
 import { Route as WhiteLabelLocalSeoServicesRouteImport } from './routes/white-label-local-seo-services'
@@ -302,6 +303,12 @@ const TopAiAgenticToolsTwitterDiscussionsRoute =
     path: '/top-ai-agentic-tools-twitter-discussions',
     getParentRoute: () => rootRouteImport,
   } as any)
+const WebsiteDesignAndSeoServicesRoute =
+  WebsiteDesignAndSeoServicesRouteImport.update({
+    id: '/website-design-and-seo-services',
+    path: '/website-design-and-seo-services',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WhatAreFreeAiToolsForStudentsRoute =
   WhatAreFreeAiToolsForStudentsRouteImport.update({
     id: '/what-are-free-ai-tools-for-students',
@@ -454,6 +461,7 @@ export interface FileRoutesByFullPath {
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
   '/top-ai-agentic-tools-twitter-discussions': typeof TopAiAgenticToolsTwitterDiscussionsRoute
+  '/website-design-and-seo-services': typeof WebsiteDesignAndSeoServicesRoute
   '/what-are-free-ai-tools-for-students': typeof WhatAreFreeAiToolsForStudentsRoute
   '/white-hat-seo-services': typeof WhiteHatSeoServicesRoute
   '/white-label-local-seo-services': typeof WhiteLabelLocalSeoServicesRoute
@@ -520,6 +528,7 @@ export interface FileRoutesByTo {
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
   '/top-ai-agentic-tools-twitter-discussions': typeof TopAiAgenticToolsTwitterDiscussionsRoute
+  '/website-design-and-seo-services': typeof WebsiteDesignAndSeoServicesRoute
   '/what-are-free-ai-tools-for-students': typeof WhatAreFreeAiToolsForStudentsRoute
   '/white-hat-seo-services': typeof WhiteHatSeoServicesRoute
   '/white-label-local-seo-services': typeof WhiteLabelLocalSeoServicesRoute
@@ -587,6 +596,7 @@ export interface FileRoutesById {
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
   '/top-ai-agentic-tools-twitter-discussions': typeof TopAiAgenticToolsTwitterDiscussionsRoute
+  '/website-design-and-seo-services': typeof WebsiteDesignAndSeoServicesRoute
   '/what-are-free-ai-tools-for-students': typeof WhatAreFreeAiToolsForStudentsRoute
   '/white-hat-seo-services': typeof WhiteHatSeoServicesRoute
   '/white-label-local-seo-services': typeof WhiteLabelLocalSeoServicesRoute
@@ -655,6 +665,7 @@ export interface FileRouteTypes {
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
     | '/top-ai-agentic-tools-twitter-discussions'
+    | '/website-design-and-seo-services'
     | '/what-are-free-ai-tools-for-students'
     | '/white-hat-seo-services'
     | '/white-label-local-seo-services'
@@ -721,6 +732,7 @@ export interface FileRouteTypes {
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
     | '/top-ai-agentic-tools-twitter-discussions'
+    | '/website-design-and-seo-services'
     | '/what-are-free-ai-tools-for-students'
     | '/white-hat-seo-services'
     | '/white-label-local-seo-services'
@@ -787,6 +799,7 @@ export interface FileRouteTypes {
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
     | '/top-ai-agentic-tools-twitter-discussions'
+    | '/website-design-and-seo-services'
     | '/what-are-free-ai-tools-for-students'
     | '/white-hat-seo-services'
     | '/white-label-local-seo-services'
@@ -854,6 +867,7 @@ export interface RootRouteChildren {
   SwissFadpVsEuGdprAiServicesComparisonRoute: typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   ToolDiscoveryForAiAgentsRoute: typeof ToolDiscoveryForAiAgentsRoute
   TopAiAgenticToolsTwitterDiscussionsRoute: typeof TopAiAgenticToolsTwitterDiscussionsRoute
+  WebsiteDesignAndSeoServicesRoute: typeof WebsiteDesignAndSeoServicesRoute
   WhatAreFreeAiToolsForStudentsRoute: typeof WhatAreFreeAiToolsForStudentsRoute
   WhiteHatSeoServicesRoute: typeof WhiteHatSeoServicesRoute
   WhiteLabelLocalSeoServicesRoute: typeof WhiteLabelLocalSeoServicesRoute
@@ -1180,6 +1194,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TopAiAgenticToolsTwitterDiscussionsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/website-design-and-seo-services': {
+      id: '/website-design-and-seo-services'
+      path: '/website-design-and-seo-services'
+      fullPath: '/website-design-and-seo-services'
+      preLoaderRoute: typeof WebsiteDesignAndSeoServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/what-are-free-ai-tools-for-students': {
       id: '/what-are-free-ai-tools-for-students'
       path: '/what-are-free-ai-tools-for-students'
@@ -1379,6 +1400,7 @@ const rootRouteChildren: RootRouteChildren = {
   ToolDiscoveryForAiAgentsRoute: ToolDiscoveryForAiAgentsRoute,
   TopAiAgenticToolsTwitterDiscussionsRoute:
     TopAiAgenticToolsTwitterDiscussionsRoute,
+  WebsiteDesignAndSeoServicesRoute: WebsiteDesignAndSeoServicesRoute,
   WhatAreFreeAiToolsForStudentsRoute: WhatAreFreeAiToolsForStudentsRoute,
   WhiteHatSeoServicesRoute: WhiteHatSeoServicesRoute,
   WhiteLabelLocalSeoServicesRoute: WhiteLabelLocalSeoServicesRoute,
