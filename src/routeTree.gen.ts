@@ -61,6 +61,7 @@ import { Route as WhatAreFreeAiToolsForStudentsRouteImport } from './routes/what
 import { Route as WhiteHatSeoServicesRouteImport } from './routes/white-hat-seo-services'
 import { Route as WhiteLabelLocalSeoServicesRouteImport } from './routes/white-label-local-seo-services'
 import { Route as WriteForUsRouteImport } from './routes/write-for-us'
+import { Route as YoutubeSeoServicesRouteImport } from './routes/youtube-seo-services'
 import { Route as BestSoftwareIndexRouteImport } from './routes/best-software.index'
 import { Route as BestSoftwareSlugRouteImport } from './routes/best-software.$slug'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
@@ -356,6 +357,11 @@ const WriteForUsRoute = WriteForUsRouteImport.update({
   path: '/write-for-us',
   getParentRoute: () => rootRouteImport,
 } as any)
+const YoutubeSeoServicesRoute = YoutubeSeoServicesRouteImport.update({
+  id: '/youtube-seo-services',
+  path: '/youtube-seo-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BestSoftwareIndexRoute = BestSoftwareIndexRouteImport.update({
   id: '/best-software/',
   path: '/best-software/',
@@ -495,6 +501,7 @@ export interface FileRoutesByFullPath {
   '/white-hat-seo-services': typeof WhiteHatSeoServicesRoute
   '/white-label-local-seo-services': typeof WhiteLabelLocalSeoServicesRoute
   '/write-for-us': typeof WriteForUsRoute
+  '/youtube-seo-services': typeof YoutubeSeoServicesRoute
   '/best-software/$slug': typeof BestSoftwareSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$slug': typeof CategorySlugRoute
@@ -566,6 +573,7 @@ export interface FileRoutesByTo {
   '/white-hat-seo-services': typeof WhiteHatSeoServicesRoute
   '/white-label-local-seo-services': typeof WhiteLabelLocalSeoServicesRoute
   '/write-for-us': typeof WriteForUsRoute
+  '/youtube-seo-services': typeof YoutubeSeoServicesRoute
   '/best-software/$slug': typeof BestSoftwareSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$slug': typeof CategorySlugRoute
@@ -638,6 +646,7 @@ export interface FileRoutesById {
   '/white-hat-seo-services': typeof WhiteHatSeoServicesRoute
   '/white-label-local-seo-services': typeof WhiteLabelLocalSeoServicesRoute
   '/write-for-us': typeof WriteForUsRoute
+  '/youtube-seo-services': typeof YoutubeSeoServicesRoute
   '/best-software/$slug': typeof BestSoftwareSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$slug': typeof CategorySlugRoute
@@ -711,6 +720,7 @@ export interface FileRouteTypes {
     | '/white-hat-seo-services'
     | '/white-label-local-seo-services'
     | '/write-for-us'
+    | '/youtube-seo-services'
     | '/best-software/$slug'
     | '/blog/$slug'
     | '/category/$slug'
@@ -782,6 +792,7 @@ export interface FileRouteTypes {
     | '/white-hat-seo-services'
     | '/white-label-local-seo-services'
     | '/write-for-us'
+    | '/youtube-seo-services'
     | '/best-software/$slug'
     | '/blog/$slug'
     | '/category/$slug'
@@ -853,6 +864,7 @@ export interface FileRouteTypes {
     | '/white-hat-seo-services'
     | '/white-label-local-seo-services'
     | '/write-for-us'
+    | '/youtube-seo-services'
     | '/best-software/$slug'
     | '/blog/$slug'
     | '/category/$slug'
@@ -925,6 +937,7 @@ export interface RootRouteChildren {
   WhiteHatSeoServicesRoute: typeof WhiteHatSeoServicesRoute
   WhiteLabelLocalSeoServicesRoute: typeof WhiteLabelLocalSeoServicesRoute
   WriteForUsRoute: typeof WriteForUsRoute
+  YoutubeSeoServicesRoute: typeof YoutubeSeoServicesRoute
   BestSoftwareSlugRoute: typeof BestSoftwareSlugRoute
   BlogSlugRoute: typeof BlogSlugRoute
   CategorySlugRoute: typeof CategorySlugRoute
@@ -1310,6 +1323,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WriteForUsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/youtube-seo-services': {
+      id: '/youtube-seo-services'
+      path: '/youtube-seo-services'
+      fullPath: '/youtube-seo-services'
+      preLoaderRoute: typeof YoutubeSeoServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/best-software/': {
       id: '/best-software/'
       path: '/best-software'
@@ -1491,6 +1511,7 @@ const rootRouteChildren: RootRouteChildren = {
   WhiteHatSeoServicesRoute: WhiteHatSeoServicesRoute,
   WhiteLabelLocalSeoServicesRoute: WhiteLabelLocalSeoServicesRoute,
   WriteForUsRoute: WriteForUsRoute,
+  YoutubeSeoServicesRoute: YoutubeSeoServicesRoute,
   BestSoftwareSlugRoute: BestSoftwareSlugRoute,
   BlogSlugRoute: BlogSlugRoute,
   CategorySlugRoute: CategorySlugRoute,

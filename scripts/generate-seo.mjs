@@ -60,6 +60,7 @@ const routes = [
   "/monthly-seo-services",
   "/ai-tools-for-hr",
   "/is-deferred-revenue-a-current-liability",
+  "/youtube-seo-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
