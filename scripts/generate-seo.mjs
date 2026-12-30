@@ -67,6 +67,7 @@ const routes = [
   "/denver-seo-services",
   "/guaranteed-seo-services",
   "/seo-services-houston",
+  "/best-ai-photo-restoration-tools",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",

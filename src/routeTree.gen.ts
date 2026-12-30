@@ -23,6 +23,7 @@ import { Route as AiToolsForHighFidelityUiToCodeConversionRouteImport } from './
 import { Route as AiToolsForHrRouteImport } from './routes/ai-tools-for-hr'
 import { Route as AmazonSeoServicesRouteImport } from './routes/amazon-seo-services'
 import { Route as AutomotiveSeoServicesRouteImport } from './routes/automotive-seo-services'
+import { Route as BestAiPhotoRestorationToolsRouteImport } from './routes/best-ai-photo-restoration-tools'
 import { Route as BestAiVideoGeneratorToolsRouteImport } from './routes/best-ai-video-generator-tools'
 import { Route as BottleneckCalculatorRouteImport } from './routes/bottleneck-calculator'
 import { Route as CheapestSeoServicesRouteImport } from './routes/cheapest-seo-services'
@@ -161,6 +162,12 @@ const AutomotiveSeoServicesRoute = AutomotiveSeoServicesRouteImport.update({
   path: '/automotive-seo-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BestAiPhotoRestorationToolsRoute =
+  BestAiPhotoRestorationToolsRouteImport.update({
+    id: '/best-ai-photo-restoration-tools',
+    path: '/best-ai-photo-restoration-tools',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BestAiVideoGeneratorToolsRoute =
   BestAiVideoGeneratorToolsRouteImport.update({
     id: '/best-ai-video-generator-tools',
@@ -501,6 +508,7 @@ export interface FileRoutesByFullPath {
   '/ai-tools-for-hr': typeof AiToolsForHrRoute
   '/amazon-seo-services': typeof AmazonSeoServicesRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
+  '/best-ai-photo-restoration-tools': typeof BestAiPhotoRestorationToolsRoute
   '/best-ai-video-generator-tools': typeof BestAiVideoGeneratorToolsRoute
   '/bottleneck-calculator': typeof BottleneckCalculatorRoute
   '/cheapest-seo-services': typeof CheapestSeoServicesRoute
@@ -579,6 +587,7 @@ export interface FileRoutesByTo {
   '/ai-tools-for-hr': typeof AiToolsForHrRoute
   '/amazon-seo-services': typeof AmazonSeoServicesRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
+  '/best-ai-photo-restoration-tools': typeof BestAiPhotoRestorationToolsRoute
   '/best-ai-video-generator-tools': typeof BestAiVideoGeneratorToolsRoute
   '/bottleneck-calculator': typeof BottleneckCalculatorRoute
   '/cheapest-seo-services': typeof CheapestSeoServicesRoute
@@ -658,6 +667,7 @@ export interface FileRoutesById {
   '/ai-tools-for-hr': typeof AiToolsForHrRoute
   '/amazon-seo-services': typeof AmazonSeoServicesRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
+  '/best-ai-photo-restoration-tools': typeof BestAiPhotoRestorationToolsRoute
   '/best-ai-video-generator-tools': typeof BestAiVideoGeneratorToolsRoute
   '/bottleneck-calculator': typeof BottleneckCalculatorRoute
   '/cheapest-seo-services': typeof CheapestSeoServicesRoute
@@ -738,6 +748,7 @@ export interface FileRouteTypes {
     | '/ai-tools-for-hr'
     | '/amazon-seo-services'
     | '/automotive-seo-services'
+    | '/best-ai-photo-restoration-tools'
     | '/best-ai-video-generator-tools'
     | '/bottleneck-calculator'
     | '/cheapest-seo-services'
@@ -816,6 +827,7 @@ export interface FileRouteTypes {
     | '/ai-tools-for-hr'
     | '/amazon-seo-services'
     | '/automotive-seo-services'
+    | '/best-ai-photo-restoration-tools'
     | '/best-ai-video-generator-tools'
     | '/bottleneck-calculator'
     | '/cheapest-seo-services'
@@ -894,6 +906,7 @@ export interface FileRouteTypes {
     | '/ai-tools-for-hr'
     | '/amazon-seo-services'
     | '/automotive-seo-services'
+    | '/best-ai-photo-restoration-tools'
     | '/best-ai-video-generator-tools'
     | '/bottleneck-calculator'
     | '/cheapest-seo-services'
@@ -973,6 +986,7 @@ export interface RootRouteChildren {
   AiToolsForHrRoute: typeof AiToolsForHrRoute
   AmazonSeoServicesRoute: typeof AmazonSeoServicesRoute
   AutomotiveSeoServicesRoute: typeof AutomotiveSeoServicesRoute
+  BestAiPhotoRestorationToolsRoute: typeof BestAiPhotoRestorationToolsRoute
   BestAiVideoGeneratorToolsRoute: typeof BestAiVideoGeneratorToolsRoute
   BottleneckCalculatorRoute: typeof BottleneckCalculatorRoute
   CheapestSeoServicesRoute: typeof CheapestSeoServicesRoute
@@ -1135,6 +1149,13 @@ declare module '@tanstack/react-router' {
       path: '/automotive-seo-services'
       fullPath: '/automotive-seo-services'
       preLoaderRoute: typeof AutomotiveSeoServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-ai-photo-restoration-tools': {
+      id: '/best-ai-photo-restoration-tools'
+      path: '/best-ai-photo-restoration-tools'
+      fullPath: '/best-ai-photo-restoration-tools'
+      preLoaderRoute: typeof BestAiPhotoRestorationToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-ai-video-generator-tools': {
@@ -1592,6 +1613,7 @@ const rootRouteChildren: RootRouteChildren = {
   AiToolsForHrRoute: AiToolsForHrRoute,
   AmazonSeoServicesRoute: AmazonSeoServicesRoute,
   AutomotiveSeoServicesRoute: AutomotiveSeoServicesRoute,
+  BestAiPhotoRestorationToolsRoute: BestAiPhotoRestorationToolsRoute,
   BestAiVideoGeneratorToolsRoute: BestAiVideoGeneratorToolsRoute,
   BottleneckCalculatorRoute: BottleneckCalculatorRoute,
   CheapestSeoServicesRoute: CheapestSeoServicesRoute,
