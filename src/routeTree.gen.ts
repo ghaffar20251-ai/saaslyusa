@@ -36,6 +36,7 @@ import { Route as MarginalRevenueFormulaRouteImport } from './routes/marginal-re
 import { Route as NationalSeoServicesRouteImport } from './routes/national-seo-services'
 import { Route as OnePagerTemplateRouteImport } from './routes/one-pager-template'
 import { Route as PlumberSeoServicesRouteImport } from './routes/plumber-seo-services'
+import { Route as SeoConsultantServicesRouteImport } from './routes/seo-consultant-services'
 import { Route as SeoCopywritingServicesRouteImport } from './routes/seo-copywriting-services'
 import { Route as SeoPpcToolsRouteImport } from './routes/seo-ppc-tools'
 import { Route as SeoServicesNearMeRouteImport } from './routes/seo-services-near-me'
@@ -206,6 +207,11 @@ const OnePagerTemplateRoute = OnePagerTemplateRouteImport.update({
 const PlumberSeoServicesRoute = PlumberSeoServicesRouteImport.update({
   id: '/plumber-seo-services',
   path: '/plumber-seo-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SeoConsultantServicesRoute = SeoConsultantServicesRouteImport.update({
+  id: '/seo-consultant-services',
+  path: '/seo-consultant-services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SeoCopywritingServicesRoute = SeoCopywritingServicesRouteImport.update({
@@ -387,6 +393,7 @@ export interface FileRoutesByFullPath {
   '/national-seo-services': typeof NationalSeoServicesRoute
   '/one-pager-template': typeof OnePagerTemplateRoute
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
+  '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
@@ -445,6 +452,7 @@ export interface FileRoutesByTo {
   '/national-seo-services': typeof NationalSeoServicesRoute
   '/one-pager-template': typeof OnePagerTemplateRoute
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
+  '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
@@ -504,6 +512,7 @@ export interface FileRoutesById {
   '/national-seo-services': typeof NationalSeoServicesRoute
   '/one-pager-template': typeof OnePagerTemplateRoute
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
+  '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
@@ -564,6 +573,7 @@ export interface FileRouteTypes {
     | '/national-seo-services'
     | '/one-pager-template'
     | '/plumber-seo-services'
+    | '/seo-consultant-services'
     | '/seo-copywriting-services'
     | '/seo-ppc-tools'
     | '/seo-services-near-me'
@@ -622,6 +632,7 @@ export interface FileRouteTypes {
     | '/national-seo-services'
     | '/one-pager-template'
     | '/plumber-seo-services'
+    | '/seo-consultant-services'
     | '/seo-copywriting-services'
     | '/seo-ppc-tools'
     | '/seo-services-near-me'
@@ -680,6 +691,7 @@ export interface FileRouteTypes {
     | '/national-seo-services'
     | '/one-pager-template'
     | '/plumber-seo-services'
+    | '/seo-consultant-services'
     | '/seo-copywriting-services'
     | '/seo-ppc-tools'
     | '/seo-services-near-me'
@@ -739,6 +751,7 @@ export interface RootRouteChildren {
   NationalSeoServicesRoute: typeof NationalSeoServicesRoute
   OnePagerTemplateRoute: typeof OnePagerTemplateRoute
   PlumberSeoServicesRoute: typeof PlumberSeoServicesRoute
+  SeoConsultantServicesRoute: typeof SeoConsultantServicesRoute
   SeoCopywritingServicesRoute: typeof SeoCopywritingServicesRoute
   SeoPpcToolsRoute: typeof SeoPpcToolsRoute
   SeoServicesNearMeRoute: typeof SeoServicesNearMeRoute
@@ -959,6 +972,13 @@ declare module '@tanstack/react-router' {
       path: '/plumber-seo-services'
       fullPath: '/plumber-seo-services'
       preLoaderRoute: typeof PlumberSeoServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seo-consultant-services': {
+      id: '/seo-consultant-services'
+      path: '/seo-consultant-services'
+      fullPath: '/seo-consultant-services'
+      preLoaderRoute: typeof SeoConsultantServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/seo-copywriting-services': {
@@ -1197,6 +1217,7 @@ const rootRouteChildren: RootRouteChildren = {
   NationalSeoServicesRoute: NationalSeoServicesRoute,
   OnePagerTemplateRoute: OnePagerTemplateRoute,
   PlumberSeoServicesRoute: PlumberSeoServicesRoute,
+  SeoConsultantServicesRoute: SeoConsultantServicesRoute,
   SeoCopywritingServicesRoute: SeoCopywritingServicesRoute,
   SeoPpcToolsRoute: SeoPpcToolsRoute,
   SeoServicesNearMeRoute: SeoServicesNearMeRoute,
