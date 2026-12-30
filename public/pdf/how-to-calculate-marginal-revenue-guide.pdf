@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1843 >>
+stream
+BT /F1 11 Tf 48 800 Td 15 TL
+(How to Calculate Marginal Revenue - SaaSly USA) Tj T*
+() Tj T*
+(Formula: Marginal revenue = change in total revenue / change in quantity.) Tj T*
+(Total revenue = price x quantity.) Tj T*
+() Tj T*
+(Four steps) Tj T*
+(1. Find total revenue before and after.) Tj T*
+(2. Subtract: change in total revenue \(new minus old\).) Tj T*
+(3. Subtract: change in quantity \(new minus old\).) Tj T*
+(4. Divide revenue change by quantity change.) Tj T*
+(5. Compare with marginal cost: expand while MR is above MC, stop where MR = MC.) Tj T*
+() Tj T*
+(Worked example \(example numbers only\)) Tj T*
+(1,000 units at $50 = $50,000. 1,100 units at $48 = $52,800.) Tj T*
+(MR = \($52,800 - $50,000\) / 100 = $28 per extra unit.) Tj T*
+(MR is below the $48 price because the price cut applies to earlier units too.) Tj T*
+() Tj T*
+(From a table) Tj T*
+(Total revenue per row first, then divide each revenue step by its quantity step.) Tj T*
+(80 units $45 = $3,600; 100 units $42 = $4,200, MR $30;) Tj T*
+(120 units $35 = $4,200, MR $0; 140 units $28 = $3,920, MR -$14.) Tj T*
+() Tj T*
+(Demand function) Tj T*
+(P = 100 - 2Q, TR = 100Q - 2Q^2, MR = 100 - 4Q. At Q=10, P=$80, MR=$60.) Tj T*
+() Tj T*
+(Excel) Tj T*
+(Quantity in column A, total revenue in column B. In C3: =\(B3-B2\)/\(A3-A2\), copy down.) Tj T*
+() Tj T*
+(Marginal revenue product) Tj T*
+(MRP = marginal product x marginal revenue. Example: 12 x $85 = $1,020 a day.) Tj T*
+(Hire while MRP stays above the wage.) Tj T*
+() Tj T*
+(Mistakes to avoid) Tj T*
+(Using price instead of MR; dividing by one on a big step; reading monopoly) Tj T*
+(price off the MR curve; producing where MR is negative.) Tj T*
+() Tj T*
+(Source: OpenStax Principles of Economics 2e, section 9.2 \(MR = MC rule\).) Tj T*
+(Guide: https://saaslyusa.vercel.app/how-to-calculate-marginal-revenue) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002136 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2206
+%%EOF

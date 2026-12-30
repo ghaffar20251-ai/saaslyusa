@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2301 >>
+stream
+BT /F1 16 Tf 50 790 Td (CPM Calculator Guide) Tj ET
+BT /F1 10.5 Tf 50 760 Td (CPM means cost per mille: the cost of 1,000 ad impressions.) Tj ET
+BT /F1 10.5 Tf 50 728 Td (Formula: CPM = total cost / impressions x 1,000.) Tj ET
+BT /F1 10.5 Tf 50 712 Td (Total cost = CPM x impressions / 1,000.) Tj ET
+BT /F1 10.5 Tf 50 696 Td (Impressions = total cost / CPM x 1,000.) Tj ET
+BT /F1 10.5 Tf 50 664 Td (Worked checks) Tj ET
+BT /F1 10.5 Tf 50 648 Td (- $500 for 50,000 impressions = $10.00 CPM.) Tj ET
+BT /F1 10.5 Tf 50 632 Td (- $50 for 10,000 impressions = $5.00 CPM \(Meta example\).) Tj ET
+BT /F1 10.5 Tf 50 616 Td (- $300 budget at $15 CPM = 20,000 impressions.) Tj ET
+BT /F1 10.5 Tf 50 600 Td (- 100,000 impressions at $20 CPM = $2,000 cost.) Tj ET
+BT /F1 10.5 Tf 50 584 Td (- 500 clicks on 50,000 impressions = 1.00% CTR, $1.00 CPC at $500 spend.) Tj ET
+BT /F1 10.5 Tf 50 568 Td (- Frequency 2.5 on 50,000 impressions = about 20,000 people reached.) Tj ET
+BT /F1 10.5 Tf 50 552 Td (- $10 CPM at 60% viewability = $16.67 per viewable thousand.) Tj ET
+BT /F1 10.5 Tf 50 520 Td (Planning benchmarks \(named sources, checked 30 Dec 2026; methods disagree\)) Tj ET
+BT /F1 10.5 Tf 50 504 Td (- Google Display: about $2 to $6 \(UtilityCal, 30 Nov 2026\).) Tj ET
+BT /F1 10.5 Tf 50 488 Td (- TikTok: about $4 to $10 \(UtilityCal\); $9.67 average \(BenchMarketing\).) Tj ET
+BT /F1 10.5 Tf 50 472 Td (- Meta: $8 to $20 \(UtilityCal\); Facebook $18.42 average \(BenchMarketing\).) Tj ET
+BT /F1 10.5 Tf 50 456 Td (- YouTube: $4 to $12 most campaigns \(UtilityCal\); $13.95 average \(BenchMarketing\).) Tj ET
+BT /F1 10.5 Tf 50 440 Td (Replace any benchmark with your own account CPM within the first weeks.) Tj ET
+BT /F1 10.5 Tf 50 408 Td (Checklist) Tj ET
+BT /F1 10.5 Tf 50 392 Td (- Spend and impressions from the same report and dates.) Tj ET
+BT /F1 10.5 Tf 50 376 Td (- Know the impression definition: served, viewable or playback.) Tj ET
+BT /F1 10.5 Tf 50 360 Td (- Read reach, frequency, CTR, CPC and cost per result beside CPM.) Tj ET
+BT /F1 10.5 Tf 50 344 Td (- Never compare creator CPM with advertiser CPM; creator RPM is earnings.) Tj ET
+BT /F1 10.5 Tf 50 328 Td (- Judge on profit per result, not CPM alone.) Tj ET
+BT /F1 10.5 Tf 50 296 Td (Free calculator: saaslyusa.vercel.app/cpm-calculator) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002593 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2663
+%%EOF

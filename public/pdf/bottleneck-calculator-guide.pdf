@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 1403 >>
+stream
+BT /F1 13 Tf 50 790 Td 18 TL
+(Bottleneck Calculator Guide - SaaSly USA) Tj T*
+T*
+(Formula: delivered FPS is the lower of the CPU ceiling and GPU ceiling.) Tj T*
+(Unused capability = \(faster ceiling - slower ceiling\) / faster ceiling x 100.) Tj T*
+(Worked check: CPU 110, GPU 180 delivers 110 FPS, unused 38.9 percent, CPU limit.) Tj T*
+T*
+(Good percentage bands \(published models disagree\):) Tj T*
+(IObit: below 10 percent good, 10 to 20 percent acceptable.) Tj T*
+(BottleneckCalculator.si: 0-10 balanced, 10-20 minor, 20-35 noticeable, 35+ severe.) Tj T*
+(PCPartGuide Sep 2026: under 10 balanced, 10-25 mild, 25-45 significant, over 45 severe.) Tj T*
+T*
+(Real usage test:) Tj T*
+(1. Overlay GPU usage, per core CPU usage, frame rate, frame time \(MSI Afterburner\).) Tj T*
+(2. Turn off V-Sync and every frame cap.) Tj T*
+(3. Play a busy scene for three to five minutes.) Tj T*
+(4. GPU 95 to 99 percent means GPU bound, which is healthy.) Tj T*
+(5. Low GPU usage plus one pinned CPU core means CPU bound.) Tj T*
+(6. Confirm: drop resolution. FPS jumps = GPU limit. Barely moves = CPU limit.) Tj T*
+T*
+(Before upgrading: check temperatures, memory capacity and channels,) Tj T*
+(background apps, and delivered FPS against your actual target.) Tj T*
+(Resolution pixels: 1080p 2,073,600; 1440p 3,686,400; 4K 8,294,400.) Tj T*
+T*
+(Full guide: https://saaslyusa.vercel.app/bottleneck-calculator) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1766
+%%EOF

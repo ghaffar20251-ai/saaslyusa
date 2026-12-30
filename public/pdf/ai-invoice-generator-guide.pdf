@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 2882 >>
+stream
+BT /F2 16 Tf 56 740 Td (AI Invoice Generator Guide) Tj ET
+BT /F1 11 Tf 56 710 Td (An AI invoice generator turns plain language, pasted notes or a voice prompt into a) Tj ET
+BT /F1 11 Tf 56 693 Td (structured invoice draft. Free no-signup tools cover most one-off invoices. You still) Tj ET
+BT /F1 11 Tf 56 676 Td (check the invoice number, tax line, payment details and total yourself before sending.) Tj ET
+BT /F2 13 Tf 56 651 Td (Free tools compared \(read December 2026\)) Tj ET
+BT /F1 11 Tf 56 624 Td (Invoice-Generator.com: unlimited free PDF, no signup. Free account adds email, payments,) Tj ET
+BT /F1 11 Tf 56 607 Td (tracking and reminders. API free to 100 invoices a month.) Tj ET
+BT /F1 11 Tf 56 582 Td (Template.net: free, no login, text or voice prompt, multi-currency, exports PDF, Word,) Tj ET
+BT /F1 11 Tf 56 565 Td (Excel, PNG, SVG and HTML.) Tj ET
+BT /F1 11 Tf 56 540 Td (Portant: free, no signup, plain language input, totals calculated in your browser, Word) Tj ET
+BT /F1 11 Tf 56 523 Td (and PDF download.) Tj ET
+BT /F1 11 Tf 56 498 Td (QuickBooks generator: free unlimited downloads. Sending, payment links and tracking need) Tj ET
+BT /F1 11 Tf 56 481 Td (an account; Simple Start was $38 a month.) Tj ET
+BT /F1 11 Tf 56 456 Td (Canva Free templates; Pro $12 a month billed yearly. Venngage Free 5 designs; Premium) Tj ET
+BT /F1 11 Tf 56 439 Td ($10 a month billed yearly. Neither tracks payment.) Tj ET
+BT /F2 13 Tf 56 414 Td (Reusable prompt) Tj ET
+BT /F1 11 Tf 56 387 Td (Create an invoice from these details. From: [legal business name, address, email]. Bill) Tj ET
+BT /F1 11 Tf 56 370 Td (to: [client legal name, company, address]. Invoice number: [your next number]. Invoice) Tj ET
+BT /F1 11 Tf 56 353 Td (date: [today]. Due date: [calendar date]. Line items: [quantity or hours] of [service]) Tj ET
+BT /F1 11 Tf 56 336 Td (at $[rate] each. Currency: USD. Payment methods: [bank transfer, check or payment link].) Tj ET
+BT /F1 11 Tf 56 319 Td (Rules: use my exact invoice number, do not invent work, hours or rates, leave tax as a) Tj ET
+BT /F1 11 Tf 56 302 Td (placeholder unless I state the rate, show subtotal, discount, tax and total separately.) Tj ET
+BT /F2 13 Tf 56 277 Td (Pre-send checklist) Tj ET
+BT /F1 11 Tf 56 250 Td (- Client legal name and address match the payer.) Tj ET
+BT /F1 11 Tf 56 225 Td (- Invoice number is next in your sequence, never reused.) Tj ET
+BT /F1 11 Tf 56 200 Td (- Dates and terms match the agreement.) Tj ET
+BT /F1 11 Tf 56 175 Td (- Each line: description, quantity, unit, rate.) Tj ET
+BT /F1 11 Tf 56 150 Td (- Subtotal, discount, tax and total recomputed by you.) Tj ET
+BT /F1 11 Tf 56 125 Td (- Currency correct on every line. Payment instructions current.) Tj ET
+BT /F1 11 Tf 56 100 Td (- No Social Security number on the document.) Tj ET
+BT /F1 11 Tf 56 75 Td (- PDF sent, editable copy kept for records.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 401 >>
+stream
+BT /F2 13 Tf 56 740 Td (Worked example) Tj ET
+BT /F1 11 Tf 56 713 Td (12 hours at $75 = $900. 10 percent discount removes $90, leaving $810. Tax at 8.25) Tj ET
+BT /F1 11 Tf 56 696 Td (percent on $810 = $66.83. Total due = $876.83.) Tj ET
+BT /F1 11 Tf 56 671 Td (SaaSly USA does not sell invoicing software. Confirm current prices and free limits with) Tj ET
+BT /F1 11 Tf 56 654 Td (each vendor.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000003336 00000 n 
+0000003472 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+3924
+%%EOF

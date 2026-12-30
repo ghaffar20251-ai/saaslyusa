@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1901 >>
+stream
+BT /F1 16 Tf 50 770 Td (eBay Fee Calculator Guide) Tj ET
+BT /F1 10 Tf 50 740 Td (US rates checked against eBay official seller fee pages, 30 December 2026.) Tj ET
+BT /F1 10 Tf 50 724 Td () Tj ET
+BT /F1 10 Tf 50 708 Td (Formula: Total fee = category rate x total amount of sale + per order fee + promoted rate x total.) Tj ET
+BT /F1 10 Tf 50 692 Td (Total amount of sale = item price + handling + shipping charged + sales tax + other applicable fees.) Tj ET
+BT /F1 10 Tf 50 676 Td () Tj ET
+BT /F1 10 Tf 50 660 Td (Most categories: 13.6% up to $7,500, then 2.35%. Per order: $0.30 at $10 or less, $0.40 above.) Tj ET
+BT /F1 10 Tf 50 644 Td (Books/movies/music: 15.3%. Trading cards: 13.25%. Guitars and basses: 6.7%.) Tj ET
+BT /F1 10 Tf 50 628 Td (Athletic shoes $150+: 8%, no per order fee. Heavy equipment: 3% to $15,000, then 0.5%. NFTs: 5%.) Tj ET
+BT /F1 10 Tf 50 612 Td (Insertion: first 250 listings a month free for most sellers, then $0.35 each.) Tj ET
+BT /F1 10 Tf 50 596 Td () Tj ET
+BT /F1 10 Tf 50 580 Td (Worked checks:) Tj ET
+BT /F1 10 Tf 50 564 Td ($100 total, most categories: $13.60 + $0.40 = $14.00 fees, keep $86.00.) Tj ET
+BT /F1 10 Tf 50 548 Td ($500 total: $68.00 + $0.40 = $68.40 fees, keep $431.60.) Tj ET
+BT /F1 10 Tf 50 532 Td ($10,000 total: $1,020.00 + $58.75 + $0.40 = $1,079.15 fees, keep $8,920.85.) Tj ET
+BT /F1 10 Tf 50 516 Td ($25 item + $5 shipping + $2.10 tax = $32.10 total, fees $4.37 + $0.40 = $4.77.) Tj ET
+BT /F1 10 Tf 50 500 Td () Tj ET
+BT /F1 10 Tf 50 484 Td (Checklist: confirm category rate; compute on full total; include per order fee;) Tj ET
+BT /F1 10 Tf 50 468 Td (test promoted rate low; include item, label, packaging, returns; compare Seller Hub.) Tj ET
+BT /F1 10 Tf 50 452 Td (No separate PayPal fee: managed payments sit inside the final value fee.) Tj ET
+BT /F1 10 Tf 50 436 Td (Confirm current rates on eBay before listing high value items.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002193 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2263
+%%EOF

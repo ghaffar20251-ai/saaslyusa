@@ -1,0 +1,31 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1394 >>
+stream
+BT /F1 13 Tf 50 780 Td 18 TL (AI Automation Services Guide - SaaSly USA) Tj T* () Tj T* (What is included: readiness assessment, sales and marketing automation,) Tj T* (operations automation, custom AI agents, customer experience automation,) Tj T* (governance and maintenance.) Tj T* () Tj T* (Costs \(named sources, checked 30 Dec 2026\):) Tj T* (Single workflow median starting price $1,000 \(Aumiqx Sep 2026 survey, 48 agencies\).) Tj T* (Scoped small business workflow $1,500-$5,000 \(xDigit, 20 Dec 2026\).) Tj T* (Pilot across systems $5,000-$15,000 \(xDigit\).) Tj T* (Maintenance median $286/month; retainer with builds $1,423/month \(Aumiqx\).) Tj T* (Platforms: Zapier Pro $19.99/mo billed annually 750 tasks; Make Core about) Tj T* ($9-$12/mo 10,000 credits; n8n Starter 20 euros/mo billed annually 2,500 executions.) Tj T* () Tj T* (Payback check: 10 hours/week at $35 = $1,517/month. Less $300 run cost =) Tj T* ($1,217 net. A $3,500 build pays back in 2.9 months.) Tj T* () Tj T* (Questions before signing: baseline hours and errors in writing; where AI is) Tj T* (not used; whose accounts and keys; data retention and redaction; failure) Tj T* (logging and human handoff; maintenance cost and response time; documentation) Tj T* (and export at launch and exit; production references.) Tj T* () Tj T* (Independent guide. SaaSly USA does not sell AI automation services.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001687 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1757
+%%EOF

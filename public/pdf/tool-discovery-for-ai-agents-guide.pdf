@@ -1,0 +1,31 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1051 >>
+stream
+BT /F1 13 Tf 56 780 Td 18 TL (Tool Discovery for AI Agents - SaaSly USA Guide) Tj T* () Tj T* (What it is: agents find, filter and load relevant tools on demand) Tj T* (instead of carrying every schema in context.) Tj T* () Tj T* (Pipeline: register metadata, authorize before surfacing,) Tj T* (retrieve a shortlist, validate and execute, log everything.) Tj T* () Tj T* (Patterns: static list, MCP tools/list, search based discovery,) Tj T* (code based discovery, governed registry.) Tj T* () Tj T* (Context check: 58 tools x 950 tokens = 55,100 upfront.) Tj T* (Discovery: 500 + 5 x 950 = 5,250. Saving 49,850 90.5%.) Tj T* () Tj T* (Sources checked 30 December 2026: Anthropic advanced tool use,) Tj T* (Model Context Protocol tools specification.) Tj T* () Tj T* (Questions: How to discover AI agent tools? What tools to use?) Tj T* (Who has the best discovery? Is there a repository?) Tj T* (How much do AI agents cost? How do I create an AI agent?) Tj T* () Tj T* (Full guide: https://saaslyusa.vercel.app/tool-discovery-for-ai-agents) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001344 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1414
+%%EOF
