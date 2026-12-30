@@ -30,6 +30,7 @@ import { Route as HowToCalculateMarginalRevenueRouteImport } from './routes/how-
 import { Route as HowWeReviewRouteImport } from './routes/how-we-review'
 import { Route as InternationalSeoServicesRouteImport } from './routes/international-seo-services'
 import { Route as IsDeferredRevenueALiabilityRouteImport } from './routes/is-deferred-revenue-a-liability'
+import { Route as IsUnearnedRevenueALiabilityRouteImport } from './routes/is-unearned-revenue-a-liability'
 import { Route as LocalSeoForHomeServicesRouteImport } from './routes/local-seo-for-home-services'
 import { Route as LocalSeoServicesNearMeRouteImport } from './routes/local-seo-services-near-me'
 import { Route as MarginalRevenueFormulaRouteImport } from './routes/marginal-revenue-formula'
@@ -177,6 +178,12 @@ const IsDeferredRevenueALiabilityRoute =
   IsDeferredRevenueALiabilityRouteImport.update({
     id: '/is-deferred-revenue-a-liability',
     path: '/is-deferred-revenue-a-liability',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const IsUnearnedRevenueALiabilityRoute =
+  IsUnearnedRevenueALiabilityRouteImport.update({
+    id: '/is-unearned-revenue-a-liability',
+    path: '/is-unearned-revenue-a-liability',
     getParentRoute: () => rootRouteImport,
   } as any)
 const LocalSeoForHomeServicesRoute = LocalSeoForHomeServicesRouteImport.update({
@@ -387,6 +394,7 @@ export interface FileRoutesByFullPath {
   '/how-we-review': typeof HowWeReviewRoute
   '/international-seo-services': typeof InternationalSeoServicesRoute
   '/is-deferred-revenue-a-liability': typeof IsDeferredRevenueALiabilityRoute
+  '/is-unearned-revenue-a-liability': typeof IsUnearnedRevenueALiabilityRoute
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
@@ -446,6 +454,7 @@ export interface FileRoutesByTo {
   '/how-we-review': typeof HowWeReviewRoute
   '/international-seo-services': typeof InternationalSeoServicesRoute
   '/is-deferred-revenue-a-liability': typeof IsDeferredRevenueALiabilityRoute
+  '/is-unearned-revenue-a-liability': typeof IsUnearnedRevenueALiabilityRoute
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
@@ -506,6 +515,7 @@ export interface FileRoutesById {
   '/how-we-review': typeof HowWeReviewRoute
   '/international-seo-services': typeof InternationalSeoServicesRoute
   '/is-deferred-revenue-a-liability': typeof IsDeferredRevenueALiabilityRoute
+  '/is-unearned-revenue-a-liability': typeof IsUnearnedRevenueALiabilityRoute
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
@@ -567,6 +577,7 @@ export interface FileRouteTypes {
     | '/how-we-review'
     | '/international-seo-services'
     | '/is-deferred-revenue-a-liability'
+    | '/is-unearned-revenue-a-liability'
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
@@ -626,6 +637,7 @@ export interface FileRouteTypes {
     | '/how-we-review'
     | '/international-seo-services'
     | '/is-deferred-revenue-a-liability'
+    | '/is-unearned-revenue-a-liability'
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
@@ -685,6 +697,7 @@ export interface FileRouteTypes {
     | '/how-we-review'
     | '/international-seo-services'
     | '/is-deferred-revenue-a-liability'
+    | '/is-unearned-revenue-a-liability'
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
@@ -745,6 +758,7 @@ export interface RootRouteChildren {
   HowWeReviewRoute: typeof HowWeReviewRoute
   InternationalSeoServicesRoute: typeof InternationalSeoServicesRoute
   IsDeferredRevenueALiabilityRoute: typeof IsDeferredRevenueALiabilityRoute
+  IsUnearnedRevenueALiabilityRoute: typeof IsUnearnedRevenueALiabilityRoute
   LocalSeoForHomeServicesRoute: typeof LocalSeoForHomeServicesRoute
   LocalSeoServicesNearMeRoute: typeof LocalSeoServicesNearMeRoute
   MarginalRevenueFormulaRoute: typeof MarginalRevenueFormulaRoute
@@ -930,6 +944,13 @@ declare module '@tanstack/react-router' {
       path: '/is-deferred-revenue-a-liability'
       fullPath: '/is-deferred-revenue-a-liability'
       preLoaderRoute: typeof IsDeferredRevenueALiabilityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/is-unearned-revenue-a-liability': {
+      id: '/is-unearned-revenue-a-liability'
+      path: '/is-unearned-revenue-a-liability'
+      fullPath: '/is-unearned-revenue-a-liability'
+      preLoaderRoute: typeof IsUnearnedRevenueALiabilityRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/local-seo-for-home-services': {
@@ -1211,6 +1232,7 @@ const rootRouteChildren: RootRouteChildren = {
   HowWeReviewRoute: HowWeReviewRoute,
   InternationalSeoServicesRoute: InternationalSeoServicesRoute,
   IsDeferredRevenueALiabilityRoute: IsDeferredRevenueALiabilityRoute,
+  IsUnearnedRevenueALiabilityRoute: IsUnearnedRevenueALiabilityRoute,
   LocalSeoForHomeServicesRoute: LocalSeoForHomeServicesRoute,
   LocalSeoServicesNearMeRoute: LocalSeoServicesNearMeRoute,
   MarginalRevenueFormulaRoute: MarginalRevenueFormulaRoute,

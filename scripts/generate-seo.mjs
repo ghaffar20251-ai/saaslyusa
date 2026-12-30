@@ -48,6 +48,7 @@ const routes = [
   "/is-deferred-revenue-a-liability",
   "/automotive-seo-services",
   "/seo-consultant-services",
+  "/is-unearned-revenue-a-liability",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
