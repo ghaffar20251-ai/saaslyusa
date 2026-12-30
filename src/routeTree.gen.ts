@@ -15,6 +15,7 @@ import { Route as AffordableLocalSeoServicesRouteImport } from './routes/afforda
 import { Route as AffordableSeoServicesRouteImport } from './routes/affordable-seo-services'
 import { Route as AffordableSeoServicesForSmallBusinessRouteImport } from './routes/affordable-seo-services-for-small-business'
 import { Route as AiAutomationServicesRouteImport } from './routes/ai-automation-services'
+import { Route as AiChatbotDevelopmentServicesRouteImport } from './routes/ai-chatbot-development-services'
 import { Route as AiInvoiceGeneratorRouteImport } from './routes/ai-invoice-generator'
 import { Route as AiToolsForHighFidelityUiToCodeConversionRouteImport } from './routes/ai-tools-for-high-fidelity-ui-to-code-conversion'
 import { Route as AutomotiveSeoServicesRouteImport } from './routes/automotive-seo-services'
@@ -102,6 +103,12 @@ const AiAutomationServicesRoute = AiAutomationServicesRouteImport.update({
   path: '/ai-automation-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AiChatbotDevelopmentServicesRoute =
+  AiChatbotDevelopmentServicesRouteImport.update({
+    id: '/ai-chatbot-development-services',
+    path: '/ai-chatbot-development-services',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AiInvoiceGeneratorRoute = AiInvoiceGeneratorRouteImport.update({
   id: '/ai-invoice-generator',
   path: '/ai-invoice-generator',
@@ -392,6 +399,7 @@ export interface FileRoutesByFullPath {
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
+  '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
@@ -454,6 +462,7 @@ export interface FileRoutesByTo {
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
+  '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
@@ -517,6 +526,7 @@ export interface FileRoutesById {
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
+  '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
   '/automotive-seo-services': typeof AutomotiveSeoServicesRoute
@@ -581,6 +591,7 @@ export interface FileRouteTypes {
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
     | '/ai-automation-services'
+    | '/ai-chatbot-development-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
     | '/automotive-seo-services'
@@ -643,6 +654,7 @@ export interface FileRouteTypes {
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
     | '/ai-automation-services'
+    | '/ai-chatbot-development-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
     | '/automotive-seo-services'
@@ -705,6 +717,7 @@ export interface FileRouteTypes {
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
     | '/ai-automation-services'
+    | '/ai-chatbot-development-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
     | '/automotive-seo-services'
@@ -768,6 +781,7 @@ export interface RootRouteChildren {
   AffordableSeoServicesRoute: typeof AffordableSeoServicesRoute
   AffordableSeoServicesForSmallBusinessRoute: typeof AffordableSeoServicesForSmallBusinessRoute
   AiAutomationServicesRoute: typeof AiAutomationServicesRoute
+  AiChatbotDevelopmentServicesRoute: typeof AiChatbotDevelopmentServicesRoute
   AiInvoiceGeneratorRoute: typeof AiInvoiceGeneratorRoute
   AiToolsForHighFidelityUiToCodeConversionRoute: typeof AiToolsForHighFidelityUiToCodeConversionRoute
   AutomotiveSeoServicesRoute: typeof AutomotiveSeoServicesRoute
@@ -866,6 +880,13 @@ declare module '@tanstack/react-router' {
       path: '/ai-automation-services'
       fullPath: '/ai-automation-services'
       preLoaderRoute: typeof AiAutomationServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-chatbot-development-services': {
+      id: '/ai-chatbot-development-services'
+      path: '/ai-chatbot-development-services'
+      fullPath: '/ai-chatbot-development-services'
+      preLoaderRoute: typeof AiChatbotDevelopmentServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ai-invoice-generator': {
@@ -1257,6 +1278,7 @@ const rootRouteChildren: RootRouteChildren = {
   AffordableSeoServicesForSmallBusinessRoute:
     AffordableSeoServicesForSmallBusinessRoute,
   AiAutomationServicesRoute: AiAutomationServicesRoute,
+  AiChatbotDevelopmentServicesRoute: AiChatbotDevelopmentServicesRoute,
   AiInvoiceGeneratorRoute: AiInvoiceGeneratorRoute,
   AiToolsForHighFidelityUiToCodeConversionRoute:
     AiToolsForHighFidelityUiToCodeConversionRoute,

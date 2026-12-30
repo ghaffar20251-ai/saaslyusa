@@ -51,6 +51,7 @@ const routes = [
   "/is-unearned-revenue-a-liability",
   "/healthcare-software-development-services",
   "/services-seo",
+  "/ai-chatbot-development-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
