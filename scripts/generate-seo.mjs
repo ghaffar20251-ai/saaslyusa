@@ -65,6 +65,7 @@ const routes = [
   "/seo-services-consultant",
   "/seo-services-small-business",
   "/denver-seo-services",
+  "/guaranteed-seo-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",

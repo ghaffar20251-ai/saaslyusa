@@ -31,6 +31,7 @@ import { Route as CpmCalculatorRouteImport } from './routes/cpm-calculator'
 import { Route as DenverSeoServicesRouteImport } from './routes/denver-seo-services'
 import { Route as EbayFeeCalculatorRouteImport } from './routes/ebay-fee-calculator'
 import { Route as FreelanceSeoServicesRouteImport } from './routes/freelance-seo-services'
+import { Route as GuaranteedSeoServicesRouteImport } from './routes/guaranteed-seo-services'
 import { Route as HealthcareSoftwareDevelopmentServicesRouteImport } from './routes/healthcare-software-development-services'
 import { Route as HomeServicesSeoRouteImport } from './routes/home-services-seo'
 import { Route as HoustonSeoServicesRouteImport } from './routes/houston-seo-services'
@@ -198,6 +199,11 @@ const EbayFeeCalculatorRoute = EbayFeeCalculatorRouteImport.update({
 const FreelanceSeoServicesRoute = FreelanceSeoServicesRouteImport.update({
   id: '/freelance-seo-services',
   path: '/freelance-seo-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuaranteedSeoServicesRoute = GuaranteedSeoServicesRouteImport.update({
+  id: '/guaranteed-seo-services',
+  path: '/guaranteed-seo-services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HealthcareSoftwareDevelopmentServicesRoute =
@@ -497,6 +503,7 @@ export interface FileRoutesByFullPath {
   '/denver-seo-services': typeof DenverSeoServicesRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
+  '/guaranteed-seo-services': typeof GuaranteedSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
   '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
@@ -573,6 +580,7 @@ export interface FileRoutesByTo {
   '/denver-seo-services': typeof DenverSeoServicesRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
+  '/guaranteed-seo-services': typeof GuaranteedSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
   '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
@@ -650,6 +658,7 @@ export interface FileRoutesById {
   '/denver-seo-services': typeof DenverSeoServicesRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
+  '/guaranteed-seo-services': typeof GuaranteedSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
   '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
@@ -728,6 +737,7 @@ export interface FileRouteTypes {
     | '/denver-seo-services'
     | '/ebay-fee-calculator'
     | '/freelance-seo-services'
+    | '/guaranteed-seo-services'
     | '/healthcare-software-development-services'
     | '/home-services-seo'
     | '/houston-seo-services'
@@ -804,6 +814,7 @@ export interface FileRouteTypes {
     | '/denver-seo-services'
     | '/ebay-fee-calculator'
     | '/freelance-seo-services'
+    | '/guaranteed-seo-services'
     | '/healthcare-software-development-services'
     | '/home-services-seo'
     | '/houston-seo-services'
@@ -880,6 +891,7 @@ export interface FileRouteTypes {
     | '/denver-seo-services'
     | '/ebay-fee-calculator'
     | '/freelance-seo-services'
+    | '/guaranteed-seo-services'
     | '/healthcare-software-development-services'
     | '/home-services-seo'
     | '/houston-seo-services'
@@ -957,6 +969,7 @@ export interface RootRouteChildren {
   DenverSeoServicesRoute: typeof DenverSeoServicesRoute
   EbayFeeCalculatorRoute: typeof EbayFeeCalculatorRoute
   FreelanceSeoServicesRoute: typeof FreelanceSeoServicesRoute
+  GuaranteedSeoServicesRoute: typeof GuaranteedSeoServicesRoute
   HealthcareSoftwareDevelopmentServicesRoute: typeof HealthcareSoftwareDevelopmentServicesRoute
   HomeServicesSeoRoute: typeof HomeServicesSeoRoute
   HoustonSeoServicesRoute: typeof HoustonSeoServicesRoute
@@ -1165,6 +1178,13 @@ declare module '@tanstack/react-router' {
       path: '/freelance-seo-services'
       fullPath: '/freelance-seo-services'
       preLoaderRoute: typeof FreelanceSeoServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guaranteed-seo-services': {
+      id: '/guaranteed-seo-services'
+      path: '/guaranteed-seo-services'
+      fullPath: '/guaranteed-seo-services'
+      preLoaderRoute: typeof GuaranteedSeoServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/healthcare-software-development-services': {
@@ -1560,6 +1580,7 @@ const rootRouteChildren: RootRouteChildren = {
   DenverSeoServicesRoute: DenverSeoServicesRoute,
   EbayFeeCalculatorRoute: EbayFeeCalculatorRoute,
   FreelanceSeoServicesRoute: FreelanceSeoServicesRoute,
+  GuaranteedSeoServicesRoute: GuaranteedSeoServicesRoute,
   HealthcareSoftwareDevelopmentServicesRoute:
     HealthcareSoftwareDevelopmentServicesRoute,
   HomeServicesSeoRoute: HomeServicesSeoRoute,
