@@ -23,6 +23,7 @@ import { Route as CheapestSeoServicesRouteImport } from './routes/cheapest-seo-s
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CpmCalculatorRouteImport } from './routes/cpm-calculator'
 import { Route as EbayFeeCalculatorRouteImport } from './routes/ebay-fee-calculator'
+import { Route as HomeServicesSeoRouteImport } from './routes/home-services-seo'
 import { Route as HoustonSeoServicesRouteImport } from './routes/houston-seo-services'
 import { Route as HowToCalculateMarginalRevenueRouteImport } from './routes/how-to-calculate-marginal-revenue'
 import { Route as HowWeReviewRouteImport } from './routes/how-we-review'
@@ -134,6 +135,11 @@ const CpmCalculatorRoute = CpmCalculatorRouteImport.update({
 const EbayFeeCalculatorRoute = EbayFeeCalculatorRouteImport.update({
   id: '/ebay-fee-calculator',
   path: '/ebay-fee-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HomeServicesSeoRoute = HomeServicesSeoRouteImport.update({
+  id: '/home-services-seo',
+  path: '/home-services-seo',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HoustonSeoServicesRoute = HoustonSeoServicesRouteImport.update({
@@ -348,6 +354,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
+  '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
@@ -402,6 +409,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
+  '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
@@ -457,6 +465,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
+  '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
@@ -513,6 +522,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cpm-calculator'
     | '/ebay-fee-calculator'
+    | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
@@ -567,6 +577,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cpm-calculator'
     | '/ebay-fee-calculator'
+    | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
@@ -621,6 +632,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cpm-calculator'
     | '/ebay-fee-calculator'
+    | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
@@ -676,6 +688,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   CpmCalculatorRoute: typeof CpmCalculatorRoute
   EbayFeeCalculatorRoute: typeof EbayFeeCalculatorRoute
+  HomeServicesSeoRoute: typeof HomeServicesSeoRoute
   HoustonSeoServicesRoute: typeof HoustonSeoServicesRoute
   HowToCalculateMarginalRevenueRoute: typeof HowToCalculateMarginalRevenueRoute
   HowWeReviewRoute: typeof HowWeReviewRoute
@@ -814,6 +827,13 @@ declare module '@tanstack/react-router' {
       path: '/ebay-fee-calculator'
       fullPath: '/ebay-fee-calculator'
       preLoaderRoute: typeof EbayFeeCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/home-services-seo': {
+      id: '/home-services-seo'
+      path: '/home-services-seo'
+      fullPath: '/home-services-seo'
+      preLoaderRoute: typeof HomeServicesSeoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/houston-seo-services': {
@@ -1102,6 +1122,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   CpmCalculatorRoute: CpmCalculatorRoute,
   EbayFeeCalculatorRoute: EbayFeeCalculatorRoute,
+  HomeServicesSeoRoute: HomeServicesSeoRoute,
   HoustonSeoServicesRoute: HoustonSeoServicesRoute,
   HowToCalculateMarginalRevenueRoute: HowToCalculateMarginalRevenueRoute,
   HowWeReviewRoute: HowWeReviewRoute,

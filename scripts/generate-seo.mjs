@@ -43,6 +43,7 @@ const routes = [
   "/small-seo-tools",
   "/international-seo-services",
   "/affordable-seo-services-for-small-business",
+  "/home-services-seo",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
