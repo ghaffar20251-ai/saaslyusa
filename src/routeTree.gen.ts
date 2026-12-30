@@ -53,6 +53,7 @@ import { Route as OnePagerTemplateRouteImport } from './routes/one-pager-templat
 import { Route as PlumberSeoServicesRouteImport } from './routes/plumber-seo-services'
 import { Route as SeoConsultantServicesRouteImport } from './routes/seo-consultant-services'
 import { Route as SeoCopywritingServicesRouteImport } from './routes/seo-copywriting-services'
+import { Route as SeoForHomeServicesRouteImport } from './routes/seo-for-home-services'
 import { Route as SeoPpcToolsRouteImport } from './routes/seo-ppc-tools'
 import { Route as SeoServicesConsultantRouteImport } from './routes/seo-services-consultant'
 import { Route as SeoServicesHoustonRouteImport } from './routes/seo-services-houston'
@@ -321,6 +322,11 @@ const SeoCopywritingServicesRoute = SeoCopywritingServicesRouteImport.update({
   path: '/seo-copywriting-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SeoForHomeServicesRoute = SeoForHomeServicesRouteImport.update({
+  id: '/seo-for-home-services',
+  path: '/seo-for-home-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SeoPpcToolsRoute = SeoPpcToolsRouteImport.update({
   id: '/seo-ppc-tools',
   path: '/seo-ppc-tools',
@@ -544,6 +550,7 @@ export interface FileRoutesByFullPath {
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
   '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
+  '/seo-for-home-services': typeof SeoForHomeServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-consultant': typeof SeoServicesConsultantRoute
   '/seo-services-houston': typeof SeoServicesHoustonRoute
@@ -624,6 +631,7 @@ export interface FileRoutesByTo {
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
   '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
+  '/seo-for-home-services': typeof SeoForHomeServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-consultant': typeof SeoServicesConsultantRoute
   '/seo-services-houston': typeof SeoServicesHoustonRoute
@@ -705,6 +713,7 @@ export interface FileRoutesById {
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
   '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
+  '/seo-for-home-services': typeof SeoForHomeServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-consultant': typeof SeoServicesConsultantRoute
   '/seo-services-houston': typeof SeoServicesHoustonRoute
@@ -787,6 +796,7 @@ export interface FileRouteTypes {
     | '/plumber-seo-services'
     | '/seo-consultant-services'
     | '/seo-copywriting-services'
+    | '/seo-for-home-services'
     | '/seo-ppc-tools'
     | '/seo-services-consultant'
     | '/seo-services-houston'
@@ -867,6 +877,7 @@ export interface FileRouteTypes {
     | '/plumber-seo-services'
     | '/seo-consultant-services'
     | '/seo-copywriting-services'
+    | '/seo-for-home-services'
     | '/seo-ppc-tools'
     | '/seo-services-consultant'
     | '/seo-services-houston'
@@ -947,6 +958,7 @@ export interface FileRouteTypes {
     | '/plumber-seo-services'
     | '/seo-consultant-services'
     | '/seo-copywriting-services'
+    | '/seo-for-home-services'
     | '/seo-ppc-tools'
     | '/seo-services-consultant'
     | '/seo-services-houston'
@@ -1028,6 +1040,7 @@ export interface RootRouteChildren {
   PlumberSeoServicesRoute: typeof PlumberSeoServicesRoute
   SeoConsultantServicesRoute: typeof SeoConsultantServicesRoute
   SeoCopywritingServicesRoute: typeof SeoCopywritingServicesRoute
+  SeoForHomeServicesRoute: typeof SeoForHomeServicesRoute
   SeoPpcToolsRoute: typeof SeoPpcToolsRoute
   SeoServicesConsultantRoute: typeof SeoServicesConsultantRoute
   SeoServicesHoustonRoute: typeof SeoServicesHoustonRoute
@@ -1374,6 +1387,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeoCopywritingServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/seo-for-home-services': {
+      id: '/seo-for-home-services'
+      path: '/seo-for-home-services'
+      fullPath: '/seo-for-home-services'
+      preLoaderRoute: typeof SeoForHomeServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/seo-ppc-tools': {
       id: '/seo-ppc-tools'
       path: '/seo-ppc-tools'
@@ -1665,6 +1685,7 @@ const rootRouteChildren: RootRouteChildren = {
   PlumberSeoServicesRoute: PlumberSeoServicesRoute,
   SeoConsultantServicesRoute: SeoConsultantServicesRoute,
   SeoCopywritingServicesRoute: SeoCopywritingServicesRoute,
+  SeoForHomeServicesRoute: SeoForHomeServicesRoute,
   SeoPpcToolsRoute: SeoPpcToolsRoute,
   SeoServicesConsultantRoute: SeoServicesConsultantRoute,
   SeoServicesHoustonRoute: SeoServicesHoustonRoute,
