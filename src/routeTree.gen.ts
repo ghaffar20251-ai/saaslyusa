@@ -24,6 +24,7 @@ import { Route as CheapestSeoServicesRouteImport } from './routes/cheapest-seo-s
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CpmCalculatorRouteImport } from './routes/cpm-calculator'
 import { Route as EbayFeeCalculatorRouteImport } from './routes/ebay-fee-calculator'
+import { Route as HealthcareSoftwareDevelopmentServicesRouteImport } from './routes/healthcare-software-development-services'
 import { Route as HomeServicesSeoRouteImport } from './routes/home-services-seo'
 import { Route as HoustonSeoServicesRouteImport } from './routes/houston-seo-services'
 import { Route as HowToCalculateMarginalRevenueRouteImport } from './routes/how-to-calculate-marginal-revenue'
@@ -147,6 +148,12 @@ const EbayFeeCalculatorRoute = EbayFeeCalculatorRouteImport.update({
   path: '/ebay-fee-calculator',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HealthcareSoftwareDevelopmentServicesRoute =
+  HealthcareSoftwareDevelopmentServicesRouteImport.update({
+    id: '/healthcare-software-development-services',
+    path: '/healthcare-software-development-services',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const HomeServicesSeoRoute = HomeServicesSeoRouteImport.update({
   id: '/home-services-seo',
   path: '/home-services-seo',
@@ -388,6 +395,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
+  '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
   '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
@@ -448,6 +456,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
+  '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
   '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
@@ -509,6 +518,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
+  '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
   '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
@@ -571,6 +581,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cpm-calculator'
     | '/ebay-fee-calculator'
+    | '/healthcare-software-development-services'
     | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
@@ -631,6 +642,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cpm-calculator'
     | '/ebay-fee-calculator'
+    | '/healthcare-software-development-services'
     | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
@@ -691,6 +703,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cpm-calculator'
     | '/ebay-fee-calculator'
+    | '/healthcare-software-development-services'
     | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
@@ -752,6 +765,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   CpmCalculatorRoute: typeof CpmCalculatorRoute
   EbayFeeCalculatorRoute: typeof EbayFeeCalculatorRoute
+  HealthcareSoftwareDevelopmentServicesRoute: typeof HealthcareSoftwareDevelopmentServicesRoute
   HomeServicesSeoRoute: typeof HomeServicesSeoRoute
   HoustonSeoServicesRoute: typeof HoustonSeoServicesRoute
   HowToCalculateMarginalRevenueRoute: typeof HowToCalculateMarginalRevenueRoute
@@ -902,6 +916,13 @@ declare module '@tanstack/react-router' {
       path: '/ebay-fee-calculator'
       fullPath: '/ebay-fee-calculator'
       preLoaderRoute: typeof EbayFeeCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/healthcare-software-development-services': {
+      id: '/healthcare-software-development-services'
+      path: '/healthcare-software-development-services'
+      fullPath: '/healthcare-software-development-services'
+      preLoaderRoute: typeof HealthcareSoftwareDevelopmentServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/home-services-seo': {
@@ -1226,6 +1247,8 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   CpmCalculatorRoute: CpmCalculatorRoute,
   EbayFeeCalculatorRoute: EbayFeeCalculatorRoute,
+  HealthcareSoftwareDevelopmentServicesRoute:
+    HealthcareSoftwareDevelopmentServicesRoute,
   HomeServicesSeoRoute: HomeServicesSeoRoute,
   HoustonSeoServicesRoute: HoustonSeoServicesRoute,
   HowToCalculateMarginalRevenueRoute: HowToCalculateMarginalRevenueRoute,

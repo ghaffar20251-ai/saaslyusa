@@ -49,6 +49,7 @@ const routes = [
   "/automotive-seo-services",
   "/seo-consultant-services",
   "/is-unearned-revenue-a-liability",
+  "/healthcare-software-development-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
