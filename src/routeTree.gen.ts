@@ -28,6 +28,7 @@ import { Route as BottleneckCalculatorRouteImport } from './routes/bottleneck-ca
 import { Route as CheapestSeoServicesRouteImport } from './routes/cheapest-seo-services'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CpmCalculatorRouteImport } from './routes/cpm-calculator'
+import { Route as DenverSeoServicesRouteImport } from './routes/denver-seo-services'
 import { Route as EbayFeeCalculatorRouteImport } from './routes/ebay-fee-calculator'
 import { Route as FreelanceSeoServicesRouteImport } from './routes/freelance-seo-services'
 import { Route as HealthcareSoftwareDevelopmentServicesRouteImport } from './routes/healthcare-software-development-services'
@@ -182,6 +183,11 @@ const ContactRoute = ContactRouteImport.update({
 const CpmCalculatorRoute = CpmCalculatorRouteImport.update({
   id: '/cpm-calculator',
   path: '/cpm-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DenverSeoServicesRoute = DenverSeoServicesRouteImport.update({
+  id: '/denver-seo-services',
+  path: '/denver-seo-services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EbayFeeCalculatorRoute = EbayFeeCalculatorRouteImport.update({
@@ -488,6 +494,7 @@ export interface FileRoutesByFullPath {
   '/cheapest-seo-services': typeof CheapestSeoServicesRoute
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
+  '/denver-seo-services': typeof DenverSeoServicesRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
@@ -563,6 +570,7 @@ export interface FileRoutesByTo {
   '/cheapest-seo-services': typeof CheapestSeoServicesRoute
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
+  '/denver-seo-services': typeof DenverSeoServicesRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
@@ -639,6 +647,7 @@ export interface FileRoutesById {
   '/cheapest-seo-services': typeof CheapestSeoServicesRoute
   '/contact': typeof ContactRoute
   '/cpm-calculator': typeof CpmCalculatorRoute
+  '/denver-seo-services': typeof DenverSeoServicesRoute
   '/ebay-fee-calculator': typeof EbayFeeCalculatorRoute
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
@@ -716,6 +725,7 @@ export interface FileRouteTypes {
     | '/cheapest-seo-services'
     | '/contact'
     | '/cpm-calculator'
+    | '/denver-seo-services'
     | '/ebay-fee-calculator'
     | '/freelance-seo-services'
     | '/healthcare-software-development-services'
@@ -791,6 +801,7 @@ export interface FileRouteTypes {
     | '/cheapest-seo-services'
     | '/contact'
     | '/cpm-calculator'
+    | '/denver-seo-services'
     | '/ebay-fee-calculator'
     | '/freelance-seo-services'
     | '/healthcare-software-development-services'
@@ -866,6 +877,7 @@ export interface FileRouteTypes {
     | '/cheapest-seo-services'
     | '/contact'
     | '/cpm-calculator'
+    | '/denver-seo-services'
     | '/ebay-fee-calculator'
     | '/freelance-seo-services'
     | '/healthcare-software-development-services'
@@ -942,6 +954,7 @@ export interface RootRouteChildren {
   CheapestSeoServicesRoute: typeof CheapestSeoServicesRoute
   ContactRoute: typeof ContactRoute
   CpmCalculatorRoute: typeof CpmCalculatorRoute
+  DenverSeoServicesRoute: typeof DenverSeoServicesRoute
   EbayFeeCalculatorRoute: typeof EbayFeeCalculatorRoute
   FreelanceSeoServicesRoute: typeof FreelanceSeoServicesRoute
   HealthcareSoftwareDevelopmentServicesRoute: typeof HealthcareSoftwareDevelopmentServicesRoute
@@ -1131,6 +1144,13 @@ declare module '@tanstack/react-router' {
       path: '/cpm-calculator'
       fullPath: '/cpm-calculator'
       preLoaderRoute: typeof CpmCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/denver-seo-services': {
+      id: '/denver-seo-services'
+      path: '/denver-seo-services'
+      fullPath: '/denver-seo-services'
+      preLoaderRoute: typeof DenverSeoServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ebay-fee-calculator': {
@@ -1537,6 +1557,7 @@ const rootRouteChildren: RootRouteChildren = {
   CheapestSeoServicesRoute: CheapestSeoServicesRoute,
   ContactRoute: ContactRoute,
   CpmCalculatorRoute: CpmCalculatorRoute,
+  DenverSeoServicesRoute: DenverSeoServicesRoute,
   EbayFeeCalculatorRoute: EbayFeeCalculatorRoute,
   FreelanceSeoServicesRoute: FreelanceSeoServicesRoute,
   HealthcareSoftwareDevelopmentServicesRoute:
