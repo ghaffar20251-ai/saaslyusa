@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as AffordableLocalSeoServicesRouteImport } from './routes/affordable-local-seo-services'
 import { Route as AffordableSeoServicesRouteImport } from './routes/affordable-seo-services'
 import { Route as AffordableSeoServicesForSmallBusinessRouteImport } from './routes/affordable-seo-services-for-small-business'
+import { Route as AffordableSeoServicesForSmallBusinessesRouteImport } from './routes/affordable-seo-services-for-small-businesses'
 import { Route as AiAutomationServicesRouteImport } from './routes/ai-automation-services'
 import { Route as AiChatbotDevelopmentServicesRouteImport } from './routes/ai-chatbot-development-services'
 import { Route as AiIntegrationServicesRouteImport } from './routes/ai-integration-services'
@@ -105,6 +106,12 @@ const AffordableSeoServicesForSmallBusinessRoute =
   AffordableSeoServicesForSmallBusinessRouteImport.update({
     id: '/affordable-seo-services-for-small-business',
     path: '/affordable-seo-services-for-small-business',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AffordableSeoServicesForSmallBusinessesRoute =
+  AffordableSeoServicesForSmallBusinessesRouteImport.update({
+    id: '/affordable-seo-services-for-small-businesses',
+    path: '/affordable-seo-services-for-small-businesses',
     getParentRoute: () => rootRouteImport,
   } as any)
 const AiAutomationServicesRoute = AiAutomationServicesRouteImport.update({
@@ -454,6 +461,7 @@ export interface FileRoutesByFullPath {
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
+  '/affordable-seo-services-for-small-businesses': typeof AffordableSeoServicesForSmallBusinessesRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-integration-services': typeof AiIntegrationServicesRoute
@@ -526,6 +534,7 @@ export interface FileRoutesByTo {
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
+  '/affordable-seo-services-for-small-businesses': typeof AffordableSeoServicesForSmallBusinessesRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-integration-services': typeof AiIntegrationServicesRoute
@@ -599,6 +608,7 @@ export interface FileRoutesById {
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
+  '/affordable-seo-services-for-small-businesses': typeof AffordableSeoServicesForSmallBusinessesRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-integration-services': typeof AiIntegrationServicesRoute
@@ -673,6 +683,7 @@ export interface FileRouteTypes {
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
+    | '/affordable-seo-services-for-small-businesses'
     | '/ai-automation-services'
     | '/ai-chatbot-development-services'
     | '/ai-integration-services'
@@ -745,6 +756,7 @@ export interface FileRouteTypes {
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
+    | '/affordable-seo-services-for-small-businesses'
     | '/ai-automation-services'
     | '/ai-chatbot-development-services'
     | '/ai-integration-services'
@@ -817,6 +829,7 @@ export interface FileRouteTypes {
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
+    | '/affordable-seo-services-for-small-businesses'
     | '/ai-automation-services'
     | '/ai-chatbot-development-services'
     | '/ai-integration-services'
@@ -890,6 +903,7 @@ export interface RootRouteChildren {
   AffordableLocalSeoServicesRoute: typeof AffordableLocalSeoServicesRoute
   AffordableSeoServicesRoute: typeof AffordableSeoServicesRoute
   AffordableSeoServicesForSmallBusinessRoute: typeof AffordableSeoServicesForSmallBusinessRoute
+  AffordableSeoServicesForSmallBusinessesRoute: typeof AffordableSeoServicesForSmallBusinessesRoute
   AiAutomationServicesRoute: typeof AiAutomationServicesRoute
   AiChatbotDevelopmentServicesRoute: typeof AiChatbotDevelopmentServicesRoute
   AiIntegrationServicesRoute: typeof AiIntegrationServicesRoute
@@ -992,6 +1006,13 @@ declare module '@tanstack/react-router' {
       path: '/affordable-seo-services-for-small-business'
       fullPath: '/affordable-seo-services-for-small-business'
       preLoaderRoute: typeof AffordableSeoServicesForSmallBusinessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/affordable-seo-services-for-small-businesses': {
+      id: '/affordable-seo-services-for-small-businesses'
+      path: '/affordable-seo-services-for-small-businesses'
+      fullPath: '/affordable-seo-services-for-small-businesses'
+      preLoaderRoute: typeof AffordableSeoServicesForSmallBusinessesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ai-automation-services': {
@@ -1459,6 +1480,8 @@ const rootRouteChildren: RootRouteChildren = {
   AffordableSeoServicesRoute: AffordableSeoServicesRoute,
   AffordableSeoServicesForSmallBusinessRoute:
     AffordableSeoServicesForSmallBusinessRoute,
+  AffordableSeoServicesForSmallBusinessesRoute:
+    AffordableSeoServicesForSmallBusinessesRoute,
   AiAutomationServicesRoute: AiAutomationServicesRoute,
   AiChatbotDevelopmentServicesRoute: AiChatbotDevelopmentServicesRoute,
   AiIntegrationServicesRoute: AiIntegrationServicesRoute,
