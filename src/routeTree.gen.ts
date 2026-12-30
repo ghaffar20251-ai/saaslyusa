@@ -39,6 +39,7 @@ import { Route as SeoPpcToolsRouteImport } from './routes/seo-ppc-tools'
 import { Route as SeoServicesNearMeRouteImport } from './routes/seo-services-near-me'
 import { Route as SmallSeoToolsRouteImport } from './routes/small-seo-tools'
 import { Route as SmallToolsSeoRouteImport } from './routes/small-tools-seo'
+import { Route as SwissFadpVsEuGdprAiServicesComparisonRouteImport } from './routes/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
 import { Route as ToolDiscoveryForAiAgentsRouteImport } from './routes/tool-discovery-for-ai-agents'
 import { Route as TopAiAgenticToolsTwitterDiscussionsRouteImport } from './routes/top-ai-agentic-tools-twitter-discussions'
 import { Route as WhatAreFreeAiToolsForStudentsRouteImport } from './routes/what-are-free-ai-tools-for-students'
@@ -219,6 +220,12 @@ const SmallToolsSeoRoute = SmallToolsSeoRouteImport.update({
   path: '/small-tools-seo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SwissFadpVsEuGdprAiServicesComparisonRoute =
+  SwissFadpVsEuGdprAiServicesComparisonRouteImport.update({
+    id: '/swiss-fadp-vs-eu-gdpr-ai-services-comparison',
+    path: '/swiss-fadp-vs-eu-gdpr-ai-services-comparison',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ToolDiscoveryForAiAgentsRoute =
   ToolDiscoveryForAiAgentsRouteImport.update({
     id: '/tool-discovery-for-ai-agents',
@@ -370,6 +377,7 @@ export interface FileRoutesByFullPath {
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
+  '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
   '/top-ai-agentic-tools-twitter-discussions': typeof TopAiAgenticToolsTwitterDiscussionsRoute
   '/what-are-free-ai-tools-for-students': typeof WhatAreFreeAiToolsForStudentsRoute
@@ -425,6 +433,7 @@ export interface FileRoutesByTo {
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
+  '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
   '/top-ai-agentic-tools-twitter-discussions': typeof TopAiAgenticToolsTwitterDiscussionsRoute
   '/what-are-free-ai-tools-for-students': typeof WhatAreFreeAiToolsForStudentsRoute
@@ -481,6 +490,7 @@ export interface FileRoutesById {
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
+  '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
   '/top-ai-agentic-tools-twitter-discussions': typeof TopAiAgenticToolsTwitterDiscussionsRoute
   '/what-are-free-ai-tools-for-students': typeof WhatAreFreeAiToolsForStudentsRoute
@@ -538,6 +548,7 @@ export interface FileRouteTypes {
     | '/seo-services-near-me'
     | '/small-seo-tools'
     | '/small-tools-seo'
+    | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
     | '/top-ai-agentic-tools-twitter-discussions'
     | '/what-are-free-ai-tools-for-students'
@@ -593,6 +604,7 @@ export interface FileRouteTypes {
     | '/seo-services-near-me'
     | '/small-seo-tools'
     | '/small-tools-seo'
+    | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
     | '/top-ai-agentic-tools-twitter-discussions'
     | '/what-are-free-ai-tools-for-students'
@@ -648,6 +660,7 @@ export interface FileRouteTypes {
     | '/seo-services-near-me'
     | '/small-seo-tools'
     | '/small-tools-seo'
+    | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
     | '/top-ai-agentic-tools-twitter-discussions'
     | '/what-are-free-ai-tools-for-students'
@@ -704,6 +717,7 @@ export interface RootRouteChildren {
   SeoServicesNearMeRoute: typeof SeoServicesNearMeRoute
   SmallSeoToolsRoute: typeof SmallSeoToolsRoute
   SmallToolsSeoRoute: typeof SmallToolsSeoRoute
+  SwissFadpVsEuGdprAiServicesComparisonRoute: typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   ToolDiscoveryForAiAgentsRoute: typeof ToolDiscoveryForAiAgentsRoute
   TopAiAgenticToolsTwitterDiscussionsRoute: typeof TopAiAgenticToolsTwitterDiscussionsRoute
   WhatAreFreeAiToolsForStudentsRoute: typeof WhatAreFreeAiToolsForStudentsRoute
@@ -941,6 +955,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SmallToolsSeoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': {
+      id: '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
+      path: '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
+      fullPath: '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
+      preLoaderRoute: typeof SwissFadpVsEuGdprAiServicesComparisonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tool-discovery-for-ai-agents': {
       id: '/tool-discovery-for-ai-agents'
       path: '/tool-discovery-for-ai-agents'
@@ -1138,6 +1159,8 @@ const rootRouteChildren: RootRouteChildren = {
   SeoServicesNearMeRoute: SeoServicesNearMeRoute,
   SmallSeoToolsRoute: SmallSeoToolsRoute,
   SmallToolsSeoRoute: SmallToolsSeoRoute,
+  SwissFadpVsEuGdprAiServicesComparisonRoute:
+    SwissFadpVsEuGdprAiServicesComparisonRoute,
   ToolDiscoveryForAiAgentsRoute: ToolDiscoveryForAiAgentsRoute,
   TopAiAgenticToolsTwitterDiscussionsRoute:
     TopAiAgenticToolsTwitterDiscussionsRoute,

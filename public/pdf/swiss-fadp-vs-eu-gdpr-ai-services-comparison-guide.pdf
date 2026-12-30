@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2667 >>
+stream
+BT /F1 20 Tf 56 780 Td (Swiss FADP vs EU GDPR for AI Services) Tj ET
+BT /F1 11 Tf 56 748 Td (SaaSly USA free guide, checked 30 December 2026. Not legal advice.) Tj ET
+BT /F1 11 Tf 56 729 Td () Tj ET
+BT /F1 13 Tf 56 710 Td (THE SHORT ANSWER) Tj ET
+BT /F1 11 Tf 56 691 Td (FADP and GDPR share principles but differ on who is fined, breach timing,) Tj ET
+BT /F1 11 Tf 56 672 Td (automated decisions, representatives and the AI layer. Serving Switzerland and) Tj ET
+BT /F1 11 Tf 56 653 Td (the EU usually means both apply. Run one baseline with two annexes.) Tj ET
+BT /F1 11 Tf 56 634 Td () Tj ET
+BT /F1 13 Tf 56 615 Td (KEY DIFFERENCES) Tj ET
+BT /F1 11 Tf 56 596 Td (Fines: FADP up to CHF 250,000 on responsible individuals \(Art 60-63\).) Tj ET
+BT /F1 11 Tf 56 577 Td (GDPR up to EUR 20 million or 4% of worldwide turnover on the company \(Art 83\).) Tj ET
+BT /F1 11 Tf 56 558 Td (Breach: FADP as quickly as possible at high risk to the FDPIC \(Art 24\).) Tj ET
+BT /F1 11 Tf 56 539 Td (GDPR within 72 hours where feasible unless risk is unlikely \(Art 33\).) Tj ET
+BT /F1 11 Tf 56 520 Td (Automated decisions: FADP Art 21 inform, express view, human review.) Tj ET
+BT /F1 11 Tf 56 501 Td (GDPR Art 22 right not to be subject, with exceptions.) Tj ET
+BT /F1 11 Tf 56 482 Td (DPO: optional adviser under FADP Art 10; mandatory DPO in GDPR Art 37 cases.) Tj ET
+BT /F1 11 Tf 56 463 Td (Representative: FADP Art 14 four conditions; GDPR Art 27 with exceptions.) Tj ET
+BT /F1 11 Tf 56 444 Td (One representative does not cover the other market.) Tj ET
+BT /F1 11 Tf 56 425 Td () Tj ET
+BT /F1 13 Tf 56 406 Td (AI LAYER) Tj ET
+BT /F1 11 Tf 56 387 Td (Switzerland has no standalone AI act as of December 2026; FADP and sector) Tj ET
+BT /F1 11 Tf 56 368 Td (rules apply, draft consultation expected in 2027. EU AI Act prohibitions and) Tj ET
+BT /F1 11 Tf 56 349 Td (transparency duties already apply; Annex III high-risk duties apply from) Tj ET
+BT /F1 11 Tf 56 330 Td (2 December 2027 after the Digital Omnibus.) Tj ET
+BT /F1 11 Tf 56 311 Td () Tj ET
+BT /F1 13 Tf 56 292 Td (DUAL COMPLIANCE CHECKLIST) Tj ET
+BT /F1 11 Tf 56 273 Td (1. Map where users are: Switzerland, EU, or both.) Tj ET
+BT /F1 11 Tf 56 254 Td (2. One DPIA core, Swiss and EU annexes for notices and representatives.) Tj ET
+BT /F1 11 Tf 56 235 Td (3. Run the 72 hour breach clock, apply the Swiss high risk test too.) Tj ET
+BT /F1 11 Tf 56 216 Td (4. Automated decision notice plus human review route in both markets.) Tj ET
+BT /F1 11 Tf 56 197 Td (5. Audit US model API transfers and vendor terms under both laws.) Tj ET
+BT /F1 11 Tf 56 178 Td (6. Name who carries personal FADP exposure before launch.) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002960 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3030
+%%EOF

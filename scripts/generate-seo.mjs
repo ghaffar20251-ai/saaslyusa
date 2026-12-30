@@ -44,6 +44,7 @@ const routes = [
   "/international-seo-services",
   "/affordable-seo-services-for-small-business",
   "/home-services-seo",
+  "/swiss-fadp-vs-eu-gdpr-ai-services-comparison",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
