@@ -7,32 +7,32 @@
     {
       "source": "/seo-services-houston",
       "destination": "/houston-seo-services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/affordable-seo-services-for-small-businesses",
       "destination": "/affordable-seo-services-for-small-business",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/seo-services-consultant",
       "destination": "/seo-consultant-services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/home-services-seo",
       "destination": "/local-seo-for-home-services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/seo-for-home-services",
       "destination": "/local-seo-for-home-services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/small-seo-tools",
       "destination": "/small-tools-seo",
-      "permanent": true
+      "statusCode": 301
     }
   ]
 }
