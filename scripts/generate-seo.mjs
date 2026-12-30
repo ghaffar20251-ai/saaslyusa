@@ -50,6 +50,7 @@ const routes = [
   "/seo-consultant-services",
   "/is-unearned-revenue-a-liability",
   "/healthcare-software-development-services",
+  "/services-seo",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",

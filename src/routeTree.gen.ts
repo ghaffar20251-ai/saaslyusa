@@ -42,6 +42,7 @@ import { Route as SeoConsultantServicesRouteImport } from './routes/seo-consulta
 import { Route as SeoCopywritingServicesRouteImport } from './routes/seo-copywriting-services'
 import { Route as SeoPpcToolsRouteImport } from './routes/seo-ppc-tools'
 import { Route as SeoServicesNearMeRouteImport } from './routes/seo-services-near-me'
+import { Route as ServicesSeoRouteImport } from './routes/services-seo'
 import { Route as SmallSeoToolsRouteImport } from './routes/small-seo-tools'
 import { Route as SmallToolsSeoRouteImport } from './routes/small-tools-seo'
 import { Route as SwissFadpVsEuGdprAiServicesComparisonRouteImport } from './routes/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
@@ -243,6 +244,11 @@ const SeoServicesNearMeRoute = SeoServicesNearMeRouteImport.update({
   path: '/seo-services-near-me',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesSeoRoute = ServicesSeoRouteImport.update({
+  id: '/services-seo',
+  path: '/services-seo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SmallSeoToolsRoute = SmallSeoToolsRouteImport.update({
   id: '/small-seo-tools',
   path: '/small-seo-tools',
@@ -413,6 +419,7 @@ export interface FileRoutesByFullPath {
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
+  '/services-seo': typeof ServicesSeoRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
@@ -474,6 +481,7 @@ export interface FileRoutesByTo {
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
+  '/services-seo': typeof ServicesSeoRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
@@ -536,6 +544,7 @@ export interface FileRoutesById {
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
+  '/services-seo': typeof ServicesSeoRoute
   '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
@@ -599,6 +608,7 @@ export interface FileRouteTypes {
     | '/seo-copywriting-services'
     | '/seo-ppc-tools'
     | '/seo-services-near-me'
+    | '/services-seo'
     | '/small-seo-tools'
     | '/small-tools-seo'
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
@@ -660,6 +670,7 @@ export interface FileRouteTypes {
     | '/seo-copywriting-services'
     | '/seo-ppc-tools'
     | '/seo-services-near-me'
+    | '/services-seo'
     | '/small-seo-tools'
     | '/small-tools-seo'
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
@@ -721,6 +732,7 @@ export interface FileRouteTypes {
     | '/seo-copywriting-services'
     | '/seo-ppc-tools'
     | '/seo-services-near-me'
+    | '/services-seo'
     | '/small-seo-tools'
     | '/small-tools-seo'
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
@@ -783,6 +795,7 @@ export interface RootRouteChildren {
   SeoCopywritingServicesRoute: typeof SeoCopywritingServicesRoute
   SeoPpcToolsRoute: typeof SeoPpcToolsRoute
   SeoServicesNearMeRoute: typeof SeoServicesNearMeRoute
+  ServicesSeoRoute: typeof ServicesSeoRoute
   SmallSeoToolsRoute: typeof SmallSeoToolsRoute
   SmallToolsSeoRoute: typeof SmallToolsSeoRoute
   SwissFadpVsEuGdprAiServicesComparisonRoute: typeof SwissFadpVsEuGdprAiServicesComparisonRoute
@@ -1044,6 +1057,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeoServicesNearMeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services-seo': {
+      id: '/services-seo'
+      path: '/services-seo'
+      fullPath: '/services-seo'
+      preLoaderRoute: typeof ServicesSeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/small-seo-tools': {
       id: '/small-seo-tools'
       path: '/small-seo-tools'
@@ -1266,6 +1286,7 @@ const rootRouteChildren: RootRouteChildren = {
   SeoCopywritingServicesRoute: SeoCopywritingServicesRoute,
   SeoPpcToolsRoute: SeoPpcToolsRoute,
   SeoServicesNearMeRoute: SeoServicesNearMeRoute,
+  ServicesSeoRoute: ServicesSeoRoute,
   SmallSeoToolsRoute: SmallSeoToolsRoute,
   SmallToolsSeoRoute: SmallToolsSeoRoute,
   SwissFadpVsEuGdprAiServicesComparisonRoute:
