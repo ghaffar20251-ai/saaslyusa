@@ -70,6 +70,7 @@ const routes = [
   "/best-ai-photo-restoration-tools",
   "/ai-video-creation-tools",
   "/seo-for-home-services",
+  "/marketing-and-seo-services",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
