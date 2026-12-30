@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AffordableLocalSeoServicesRouteImport } from './routes/affordable-local-seo-services'
 import { Route as AffordableSeoServicesRouteImport } from './routes/affordable-seo-services'
+import { Route as AffordableSeoServicesForSmallBusinessRouteImport } from './routes/affordable-seo-services-for-small-business'
 import { Route as AiAutomationServicesRouteImport } from './routes/ai-automation-services'
 import { Route as AiInvoiceGeneratorRouteImport } from './routes/ai-invoice-generator'
 import { Route as AiToolsForHighFidelityUiToCodeConversionRouteImport } from './routes/ai-tools-for-high-fidelity-ui-to-code-conversion'
@@ -82,6 +83,12 @@ const AffordableSeoServicesRoute = AffordableSeoServicesRouteImport.update({
   path: '/affordable-seo-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AffordableSeoServicesForSmallBusinessRoute =
+  AffordableSeoServicesForSmallBusinessRouteImport.update({
+    id: '/affordable-seo-services-for-small-business',
+    path: '/affordable-seo-services-for-small-business',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AiAutomationServicesRoute = AiAutomationServicesRouteImport.update({
   id: '/ai-automation-services',
   path: '/ai-automation-services',
@@ -331,6 +338,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
+  '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
@@ -384,6 +392,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
+  '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
@@ -438,6 +447,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
+  '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-invoice-generator': typeof AiInvoiceGeneratorRoute
   '/ai-tools-for-high-fidelity-ui-to-code-conversion': typeof AiToolsForHighFidelityUiToCodeConversionRoute
@@ -493,6 +503,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
+    | '/affordable-seo-services-for-small-business'
     | '/ai-automation-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
@@ -546,6 +557,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
+    | '/affordable-seo-services-for-small-business'
     | '/ai-automation-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
@@ -599,6 +611,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
+    | '/affordable-seo-services-for-small-business'
     | '/ai-automation-services'
     | '/ai-invoice-generator'
     | '/ai-tools-for-high-fidelity-ui-to-code-conversion'
@@ -653,6 +666,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AffordableLocalSeoServicesRoute: typeof AffordableLocalSeoServicesRoute
   AffordableSeoServicesRoute: typeof AffordableSeoServicesRoute
+  AffordableSeoServicesForSmallBusinessRoute: typeof AffordableSeoServicesForSmallBusinessRoute
   AiAutomationServicesRoute: typeof AiAutomationServicesRoute
   AiInvoiceGeneratorRoute: typeof AiInvoiceGeneratorRoute
   AiToolsForHighFidelityUiToCodeConversionRoute: typeof AiToolsForHighFidelityUiToCodeConversionRoute
@@ -730,6 +744,13 @@ declare module '@tanstack/react-router' {
       path: '/affordable-seo-services'
       fullPath: '/affordable-seo-services'
       preLoaderRoute: typeof AffordableSeoServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/affordable-seo-services-for-small-business': {
+      id: '/affordable-seo-services-for-small-business'
+      path: '/affordable-seo-services-for-small-business'
+      fullPath: '/affordable-seo-services-for-small-business'
+      preLoaderRoute: typeof AffordableSeoServicesForSmallBusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ai-automation-services': {
@@ -1069,6 +1090,8 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   AffordableLocalSeoServicesRoute: AffordableLocalSeoServicesRoute,
   AffordableSeoServicesRoute: AffordableSeoServicesRoute,
+  AffordableSeoServicesForSmallBusinessRoute:
+    AffordableSeoServicesForSmallBusinessRoute,
   AiAutomationServicesRoute: AiAutomationServicesRoute,
   AiInvoiceGeneratorRoute: AiInvoiceGeneratorRoute,
   AiToolsForHighFidelityUiToCodeConversionRoute:
