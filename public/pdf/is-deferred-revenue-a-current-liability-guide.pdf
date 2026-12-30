@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1685 >>
+stream
+BT /F1 13 Tf 56 780 Td 19 TL (Is Deferred Revenue a Current Liability? Guide) Tj T* (Usually yes. The part earned within the next 12 months, or one) Tj T* (operating cycle if longer, is a current liability. The rest is) Tj T* (noncurrent until reclassified as delivery approaches.) Tj T* () Tj T* (The test) Tj T* (ASC 210: current means settled within one year or the operating) Tj T* (cycle. For deferred revenue, settled means delivered and) Tj T* (recognised as revenue, not repaid in cash.) Tj T* (ASC 606-10-45-2 and IFRS 15 paragraph 106: contract liability) Tj T* (when payment is made or due, whichever is earlier.) Tj T* () Tj T* (Worked example) Tj T* ($24,000 prepaid for 24 months is $1,000 a month.) Tj T* (Day one: $12,000 current, $12,000 noncurrent.) Tj T* (After 6 months: $18,000 remains, $12,000 current, $6,000 noncurrent.) Tj T* (After 12 months: $12,000 remains, all current.) Tj T* ($2,400 over 24 months after 3 months: $2,100 remains,) Tj T* ($1,200 current and $900 noncurrent.) Tj T* () Tj T* (Working capital) Tj T* (Current deferred revenue sits in working capital and pulls the) Tj T* (current ratio toward 1.0, even though it is settled by service.) Tj T* (Example: current assets $500,000, current liabilities $280,000) Tj T* (including $180,000 current deferred, working capital $220,000,) Tj T* (current ratio 1.79.) Tj T* () Tj T* (Checklist) Tj T* (Split multi year prepayments, never leave them all current.) Tj T* (Reclassify every period from the balance sheet date.) Tj T* (Track cancellations, credits and upgrades in the schedule.) Tj T* (Independent guide by SaaSly USA. General information only,) Tj T* (not accounting or tax advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001978 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2048
+%%EOF
