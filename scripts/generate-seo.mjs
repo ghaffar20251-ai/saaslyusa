@@ -62,6 +62,7 @@ const routes = [
   "/is-deferred-revenue-a-current-liability",
   "/youtube-seo-services",
   "/affordable-seo-services-for-small-businesses",
+  "/seo-services-consultant",
   "/marginal-revenue-formula",
   "/about",
   "/how-we-review",
