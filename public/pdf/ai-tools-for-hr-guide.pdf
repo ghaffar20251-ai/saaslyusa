@@ -1,60 +1,194 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 1862 >>
-stream
-BT /F2 20 Tf 56 770 Td (AI Tools for HR Guide) Tj ET
-BT /F1 12 Tf 56 742 Td () Tj ET
-BT /F1 12 Tf 56 722 Td (Three buckets: general assistants for drafting, recruiting platforms) Tj ET
-BT /F1 12 Tf 56 702 Td (for sourcing and matching, employee service agents for policy questions.) Tj ET
-BT /F1 12 Tf 56 682 Td () Tj ET
-BT /F2 15 Tf 56 662 Td (Published prices checked December 2026) Tj ET
-BT /F1 12 Tf 56 639 Td (ChatGPT Plus and Claude Pro: $20 a month. Team seats: $25.) Tj ET
-BT /F1 12 Tf 56 619 Td (Microsoft Copilot Business: $21 per user a month billed annually.) Tj ET
-BT /F1 12 Tf 56 599 Td (Fetcher sourcing from $115 a month, SeekOut from $149 a month.) Tj ET
-BT /F1 12 Tf 56 579 Td (Eightfold: quote only, estimates $7 to $10 per employee a month.) Tj ET
-BT /F1 12 Tf 56 559 Td (Phenom: quote only, directories from about $10,000 a month.) Tj ET
-BT /F1 12 Tf 56 539 Td (Leena AI: quote only, reports about $150 per employee a year.) Tj ET
-BT /F1 12 Tf 56 519 Td () Tj ET
-BT /F2 15 Tf 56 499 Td (Guardrails) Tj ET
-BT /F1 12 Tf 56 476 Td (Keep names, pay and disciplinary notes out of consumer chats.) Tj ET
-BT /F1 12 Tf 56 456 Td (Bias-test screening tools on your own applicants before use.) Tj ET
-BT /F1 12 Tf 56 436 Td (The employer can be liable for vendor tool outcomes under Title VII.) Tj ET
-BT /F1 12 Tf 56 416 Td (Human approval stays on hiring, pay and discipline decisions.) Tj ET
-BT /F1 12 Tf 56 396 Td () Tj ET
-BT /F2 15 Tf 56 376 Td (Worked check) Tj ET
-BT /F1 12 Tf 56 353 Td (200 employees at $8 = $1,600 a month, $19,200 a year.) Tj ET
-BT /F1 12 Tf 56 333 Td (40 hours saved at $50 = $2,000 a month. Net about $4,800 a year.) Tj ET
-BT /F1 12 Tf 56 313 Td () Tj ET
-BT /F1 11 Tf 56 293 Td (Independent guide by SaaSly USA. Confirm prices before signing.) Tj ET
-BT /F1 11 Tf 56 274 Td (General information only, not legal advice.) Tj ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
-6 0 obj
+2 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
+3 0 obj
+<< /Length 3597 >>
+stream
+BT /F2 20 Tf 48 770 Td (AI Tools for HR) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (AI tools for HR fall into three buckets: general assistants for drafting and analysis,) Tj ET
+BT /F1 10.5 Tf 48 688 Td (recruiting platforms for sourcing and matching, and employee service agents for policy) Tj ET
+BT /F1 10.5 Tf 48 673 Td (questions and tickets. Assistants cost about $20 a user a month. Enterprise platforms quote) Tj ET
+BT /F1 10.5 Tf 48 658 Td (per employee and need volume to pay. Confirm the exact scope, current price, contract term) Tj ET
+BT /F1 10.5 Tf 48 643 Td (and ownership in writing before you hire or buy.) Tj ET
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F2 14 Tf 48 613 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 591 Td (What Are AI Tools for HR?. Best AI Tools for HR by Job. How Much Do AI Tools for HR Cost?.) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Which AI Tools for HR Features Matter?. Privacy, Bias and Legal Checks. How to Choose AI) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Tools for HR. HR AI Cost Helper. Related AI Buying Guides. AI Tools for HR Prices, Jobs and) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Risk Checks Compared.) Tj ET
+BT /F1 10.5 Tf 48 531 Td () Tj ET
+BT /F2 14 Tf 48 516 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 494 Td (Line | Estimate) Tj ET
+BT /F1 10.5 Tf 48 479 Td () Tj ET
+BT /F1 10.5 Tf 48 464 Td (Tool | Job | Published price | Fit | Source and date) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (ChatGPT | Drafting and analysis | Plus $20/mo, Business $25/seat | Any team | Pricing) Tj ET
+BT /F1 10.5 Tf 48 419 Td (trackers and vendor pages checked Dec 2026; confirm current seat price) Tj ET
+BT /F1 10.5 Tf 48 404 Td () Tj ET
+BT /F1 10.5 Tf 48 389 Td (Claude | Long documents | Pro $20/mo, Team $25/seat | Policy-heavy teams | Pricing trackers) Tj ET
+BT /F1 10.5 Tf 48 374 Td (and vendor pages checked Dec 2026; confirm current seat price) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Perplexity | Cited research | Pro $20/mo | Pay and rules research | Guide reads, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (Microsoft Copilot | Office drafting | Business $21/user/mo annual | Microsoft 365 shops |) Tj ET
+BT /F1 10.5 Tf 48 299 Td (Pricing trackers and vendor pages checked Dec 2026; confirm current seat price) Tj ET
+BT /F1 10.5 Tf 48 284 Td () Tj ET
+BT /F1 10.5 Tf 48 269 Td (Fetcher | Sourcing | From $115/mo | Lean recruiting teams | Guide checked Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 254 Td () Tj ET
+BT /F1 10.5 Tf 48 239 Td (Eightfold AI | Talent intelligence | Quote, est. $7-$10/employee/mo | Enterprise | Guide) Tj ET
+BT /F1 10.5 Tf 48 224 Td (estimates, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 209 Td () Tj ET
+BT /F1 10.5 Tf 48 194 Td (Phenom | Candidate experience | Quote, dirs from ~$10,000/mo | Enterprise | Directory reads,) Tj ET
+BT /F1 10.5 Tf 48 179 Td (Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 164 Td () Tj ET
+BT /F1 10.5 Tf 48 149 Td (Leena AI | Employee service desk | Quote, reports ~$150/employee/yr | 1,000+ employees |) Tj ET
+BT /F1 10.5 Tf 48 134 Td (Marketplace reads, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (Source | Figure | What it means) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (Pricing trackers and vendor pages checked Dec 2026; confirm current seat price | Assistants) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 3942 >>
+stream
+BT /F1 10.5 Tf 48 770 Td ($20/mo, team seats $25 | Small teams start near $100/mo) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (Recruitment guide, Dec 2026 | Fetcher $115/mo, SeekOut $149/mo | Sourcing without enterprise) Tj ET
+BT /F1 10.5 Tf 48 725 Td (contract) Tj ET
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (HR tools guides, Dec 2026 | Eightfold est. $7-$10/employee/mo | 1,000 staff implies) Tj ET
+BT /F1 10.5 Tf 48 680 Td ($84,000-$120,000/yr) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F1 10.5 Tf 48 650 Td (Buyer data reads, Dec 2026 | Phenom median about $98,313/yr | Directory entry near) Tj ET
+BT /F1 10.5 Tf 48 635 Td ($10,000/mo differs) Tj ET
+BT /F1 10.5 Tf 48 620 Td () Tj ET
+BT /F1 10.5 Tf 48 605 Td (Marketplace reads, Dec 2026 | Leena about $150/employee/yr | 1,000-seat floor near) Tj ET
+BT /F1 10.5 Tf 48 590 Td ($150,000/yr) Tj ET
+BT /F1 10.5 Tf 48 575 Td () Tj ET
+BT /F1 10.5 Tf 48 560 Td (Marketplace listing, Dec 2026 | Leena enterprise $300,000/yr + $50,000 setup | List price,) Tj ET
+BT /F1 10.5 Tf 48 545 Td (negotiated deals differ) Tj ET
+BT /F1 10.5 Tf 48 530 Td () Tj ET
+BT /F2 14 Tf 48 515 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 493 Td (200 employees at $8 is $1,600 a month and $19,200 a year. Saving 40 hours at $50 is $2,000 a) Tj ET
+BT /F1 10.5 Tf 48 478 Td (month, so the net is about $4,800 a year before setup and training.) Tj ET
+BT /F1 10.5 Tf 48 463 Td () Tj ET
+BT /F2 14 Tf 48 448 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 426 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 411 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 396 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 381 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 366 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 351 Td () Tj ET
+BT /F2 14 Tf 48 336 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 314 Td (What are the best AI tools for HR? For most teams the best start is a general assistant such) Tj ET
+BT /F1 10.5 Tf 48 299 Td (as ChatGPT, Claude, Gemini or Microsoft Copilot for drafting and analysis, plus Perplexity) Tj ET
+BT /F1 10.5 Tf 48 284 Td (for cited research. Recruiting platforms like Eightfold, Phenom and Fetcher fit high-volume) Tj ET
+BT /F1 10.5 Tf 48 269 Td (hiring. Employee service agents like Leena AI fit large companies with heavy ticket volume.) Tj ET
+BT /F1 10.5 Tf 48 254 Td () Tj ET
+BT /F1 10.5 Tf 48 239 Td (Is ChatGPT good for HR? Yes for drafting job descriptions, interview questions, policy) Tj ET
+BT /F1 10.5 Tf 48 224 Td (outlines and summaries. Keep employee names, pay data and disciplinary notes out of consumer) Tj ET
+BT /F1 10.5 Tf 48 209 Td (chats, check every fact, and treat screening or levelling output as a draft for a human) Tj ET
+BT /F1 10.5 Tf 48 194 Td (decision.) Tj ET
+BT /F1 10.5 Tf 48 179 Td () Tj ET
+BT /F1 10.5 Tf 48 164 Td (Is Claude better than ChatGPT for HR? Claude often suits long policy documents and careful) Tj ET
+BT /F1 10.5 Tf 48 149 Td (rewriting, while ChatGPT suits varied drafting and analysis. Both cost $20 a month for the) Tj ET
+BT /F1 10.5 Tf 48 134 Td (main paid plan, checked December 2026. Pick by the documents your team handles most.) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (What are some free AI tools for HR professionals? ChatGPT, Claude, Gemini, Microsoft Copilot) Tj ET
+BT /F1 10.5 Tf 48 89 Td (and Perplexity all have free tiers that cover drafting, summaries and research. Free tiers) Tj ET
+BT /F1 10.5 Tf 48 74 Td (limit usage and may lack enterprise retention controls, so keep personal employee data out.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 4437 >>
+stream
+BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F1 10.5 Tf 48 755 Td (What AI is used in HR? Three kinds: general assistants for writing and analysis, recruiting) Tj ET
+BT /F1 10.5 Tf 48 740 Td (platforms for sourcing, matching and scheduling, and HR service agents that answer employee) Tj ET
+BT /F1 10.5 Tf 48 725 Td (questions inside chat tools. Each kind carries different cost and risk.) Tj ET
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (Which software is best for HR? There is no single best. Small teams usually need an) Tj ET
+BT /F1 10.5 Tf 48 680 Td (assistant subscription, growing teams add sourcing or applicant tracking help, and) Tj ET
+BT /F1 10.5 Tf 48 665 Td (enterprises buy talent intelligence or service desk platforms. Match the tool to your) Tj ET
+BT /F1 10.5 Tf 48 650 Td (bottleneck and headcount.) Tj ET
+BT /F1 10.5 Tf 48 635 Td () Tj ET
+BT /F1 10.5 Tf 48 620 Td (How much do AI tools for HR cost? General assistants run about $20 per user a month, team) Tj ET
+BT /F1 10.5 Tf 48 605 Td (plans $25 a seat. Sourcing tools start near $115 a month. Enterprise platforms quote per) Tj ET
+BT /F1 10.5 Tf 48 590 Td (employee, with estimates of $7 to $10 per employee a month for Eightfold and about $150 per) Tj ET
+BT /F1 10.5 Tf 48 575 Td (employee a year reported for Leena AI.) Tj ET
+BT /F1 10.5 Tf 48 560 Td () Tj ET
+BT /F1 10.5 Tf 48 545 Td (Are AI tools for HR free? The assistant layer can start free, and paid plans near $20 a) Tj ET
+BT /F1 10.5 Tf 48 530 Td (month cover most small teams. Recruiting and service desk platforms are rarely free and) Tj ET
+BT /F1 10.5 Tf 48 515 Td (usually quote by headcount, so budget before a demo.) Tj ET
+BT /F1 10.5 Tf 48 500 Td () Tj ET
+BT /F1 10.5 Tf 48 485 Td (Can my boss tell if I use ChatGPT? Detectors are unreliable, but generic wording, invented) Tj ET
+BT /F1 10.5 Tf 48 470 Td (facts and identical phrasing give it away. Use AI for drafts, add your company specifics,) Tj ET
+BT /F1 10.5 Tf 48 455 Td (check facts, and follow your employer policy on AI use and employee data.) Tj ET
+BT /F1 10.5 Tf 48 440 Td () Tj ET
+BT /F1 10.5 Tf 48 425 Td (Are HR jobs in danger from AI? Routine drafting, scheduling and ticket answers automate) Tj ET
+BT /F1 10.5 Tf 48 410 Td (first. Judgement work, employee relations, investigations and hiring decisions still need) Tj ET
+BT /F1 10.5 Tf 48 395 Td (people, and employers stay legally responsible for AI screening outcomes.) Tj ET
+BT /F1 10.5 Tf 48 380 Td () Tj ET
+BT /F1 10.5 Tf 48 365 Td (What are the best AI solutions for HR recruitment? Fetcher and SeekOut cover sourcing from) Tj ET
+BT /F1 10.5 Tf 48 350 Td (about $115 to $149 a month in published reads. Eightfold and Phenom cover enterprise) Tj ET
+BT /F1 10.5 Tf 48 335 Td (matching and candidate experience by quote. Any screening tool needs bias testing before) Tj ET
+BT /F1 10.5 Tf 48 320 Td (use.) Tj ET
+BT /F1 10.5 Tf 48 305 Td () Tj ET
+BT /F1 10.5 Tf 48 290 Td (What AI tools for HR features matter most? Data retention controls, integrations with your) Tj ET
+BT /F1 10.5 Tf 48 275 Td (HR system, audit trails, bias testing evidence, human approval steps and clear per-employee) Tj ET
+BT /F1 10.5 Tf 48 260 Td (pricing. Features that touch hiring decisions need the strongest proof.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (Are AI tools for HR for small businesses worth it? Yes at assistant level: five seats at $20) Tj ET
+BT /F1 10.5 Tf 48 215 Td (is $100 a month and saves drafting hours weekly. Enterprise per-employee platforms rarely) Tj ET
+BT /F1 10.5 Tf 48 200 Td (pay back under a few hundred employees.) Tj ET
+BT /F1 10.5 Tf 48 185 Td () Tj ET
+BT /F1 10.5 Tf 48 170 Td (Can AI screen resumes safely? Only with validation. Under Title VII, a neutral tool that) Tj ET
+BT /F1 10.5 Tf 48 155 Td (disproportionately excludes a protected group must be job-related and consistent with) Tj ET
+BT /F1 10.5 Tf 48 140 Td (business necessity, and the employer can be liable even when a vendor built the tool.) Tj ET
+BT /F1 10.5 Tf 48 125 Td () Tj ET
+BT /F1 10.5 Tf 48 110 Td (How do I choose AI tools for HR professionals? Name the bottleneck first, hiring, policy) Tj ET
+BT /F1 10.5 Tf 48 95 Td (questions, onboarding or reviews. Trial an assistant for drafting, measure hours saved, then) Tj ET
+BT /F1 10.5 Tf 48 80 Td (buy specialist platforms only when volume proves the per-employee maths.) Tj ET
+BT /F1 10.5 Tf 48 65 Td () Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
+endobj
 xref
-0 7
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000002165 00000 n 
-0000002235 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003803 00000 n 
+0000003935 00000 n 
+0000007929 00000 n 
+0000008061 00000 n 
+0000012550 00000 n 
+0000012682 00000 n 
+0000012751 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 11 /Root 10 0 R >>
 startxref
-2310
+12801
 %%EOF

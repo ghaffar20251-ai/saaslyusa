@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "How much does Houston SEO cost?", answer: "Published figures read in December 2026 start at $395 a month at Greener SEO for narrow local work, with Spade Design tiers at $800, $1,500 and $2,500, ASTOUNDZ Foundation at $1,495 for one location, and FOG Digital Marketing at $1,500, $3,000 and $5,000. Guides put single-location Houston businesses at $800 to $2,000 a month and competitive categories at $2,000 to $5,000." },
   { question: "How much should SEO services cost in Houston?", answer: "Match the fee to locations, competition and work counted each month. A one-location foundation plan near $1,495 can be fair when profile, citations, technical fixes and reporting are named. A $395 entry range only helps if the written scope covers your bottleneck. Compare first year totals and exact deliverables, not headlines." },
-  { question: "Which SEO agency in Houston is considered the best?", answer: "There is no single best for every business. ASTOUNDZ suits a one-location firm wanting published pricing and no long-term contract. TopSpot suits B2B and industrial firms wanting a Houston team and quote-based scope. Greener SEO suits a lower entry local test. SaaSly USA has not bought these services; verify examples yourself." },
+  { question: "Which SEO agency in Houston is considered the best?", answer: "There is no single best for every business. ASTOUNDZ suits a one-location firm wanting published pricing and no long-term contract. TopSpot, acquired by OuterBox in June 2024, suits B2B and industrial firms wanting a Houston team and quote-based scope; it is not independent of OuterBox. Greener SEO suits a lower entry local test. SaaSly USA has not bought these services; verify examples yourself." },
   { question: "Is SEO still a thing in 2027?", answer: "Yes. Houston buyers still search Google, Maps and AI answers before calling. The work now covers profile, reviews, service pages, technical health and being named in AI answers. Any provider guaranteeing a number one ranking is a red flag; Google says no one can guarantee that." },
   { question: "What do Houston SEO services include?", answer: "Real Houston SEO services include Google Business Profile work, categories and services, reviews routine, service and suburb pages with local proof, citations, technical fixes, content and call reporting. Ask for exact monthly counts, locations covered and who owns every account." },
   { question: "Are Houston SEO services worth it?", answer: "They can be when Houston searches bring profitable customers. At $500 profit per customer, a $1,495 monthly plan needs about three extra customers a month to cover itself. It is not worth it if reports show rankings only and never calls, enquiries or booked work." },
@@ -180,7 +180,7 @@ function HoustonSeoServices() {
             { name: "Spade Design", tag: "$800, $1,500, $2,500 tiers", text: "Hosting and profile at foundation, content, citations and map pack work higher up. Confirm what each tier counts monthly." },
             { name: "ASTOUNDZ", tag: "Foundation $1,495 a month", text: "One location, technical fixes, profile setup and optimization, citations and monthly local visibility review. No long-term contract stated." },
             { name: "FOG Digital Marketing", tag: "$1,500, $3,000, $5,000 tiers", text: "Foundation, growth and market leader tiers with no long-term contract stated. Built for firms that judge SEO by calls." },
-            { name: "TopSpot", tag: "Custom quote, Houston team", text: "Houston based since 2003, strong B2B and industrial angle, monthly journal of work. No published starting price, so budget starts with a proposal." },
+            { name: "TopSpot", tag: "Custom quote, Houston team", text: "Houston based since 2003, acquired by OuterBox in June 2024, strong B2B and industrial angle. No published starting price, so budget starts with a proposal." },
             { name: "Coalition Technologies", tag: "Metro local average $2,000", text: "Custom retainer model. A December 2026 guide read metropolitan local SEO at an average of $2,000 a month; confirm your written scope." },
           ]}
         />
@@ -191,15 +191,15 @@ function HoustonSeoServices() {
             <tbody>
               <tr><td>Greener SEO</td><td>Local $395 to $3,000+ a month</td><td>Profile, citations, reviews, content, local links</td><td>Wide range; entry scope must be written</td><td>Vendor pricing page, December 2026</td></tr>
               <tr><td>Spade Design</td><td>$800 / $1,500 / $2,500 a month</td><td>Hosting, profile, content and map pack tiers</td><td>Confirm exit ownership of site and hosting</td><td>Houston cost guide checked 3 Dec 2026</td></tr>
-              <tr><td>ASTOUNDZ</td><td>Foundation $1,495, Growth $2,495</td><td>One then two locations, technical, profile, citations, reporting</td><td>Confirm any strategy fee before budgeting</td><td>Vendor Houston page, December 2026</td></tr>
+              <tr><td>ASTOUNDZ</td><td>Foundation $1,495, Growth $2,495</td><td>One then two locations, technical, profile, citations, reporting</td><td>Confirm any strategy fee before budgeting</td><td>Vendor Houston page, December 2026; OuterBox acquisition announced June 2024</td></tr>
               <tr><td>FOG Digital Marketing</td><td>$1,500 / $3,000 / $5,000 a month</td><td>Foundation to market leader local programs</td><td>Top tier needs call volume to justify</td><td>Houston cost guide checked 3 Dec 2026</td></tr>
-              <tr><td>TopSpot</td><td>Custom quote, no starting price</td><td>B2B and industrial SEO with work journal</td><td>Total cost unknown until proposal</td><td>Vendor Houston page, December 2026</td></tr>
+              <tr><td>TopSpot</td><td>Custom quote, no starting price</td><td>B2B and industrial SEO with work journal</td><td>Total cost unknown until proposal</td><td>Vendor Houston page, December 2026; OuterBox acquisition announced June 2024</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
           { question: "How much does Houston SEO cost?", answer: "Published December 2026 figures run $395 to $5,000 a month, with single-location guides at $800 to $2,000. Compare twelve month totals." },
-          { question: "Which SEO agency in Houston is considered the best?", answer: "ASTOUNDZ for published one-location pricing, TopSpot for B2B quote-based work, Greener SEO for a lower entry local test. Verify examples yourself." },
+          { question: "Which SEO agency in Houston is considered the best?", answer: "ASTOUNDZ for published one-location pricing, TopSpot, now part of OuterBox, for B2B quote-based work, Greener SEO for a lower entry local test. Verify examples yourself." },
           { question: "Are Houston SEO services worth it?", answer: "At $500 profit per customer, a $1,495 plan needs about three extra customers a month. Judge on calls and booked work, not rankings alone." },
         ]} />
       </section>
@@ -408,6 +408,7 @@ function HoustonSeoServices() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Houston SEO Services by Business Type</h2><p>Industrial and B2B firms should judge Houston providers on technical depth, case proof and proposal scope. One-location local firms should judge map pack work, reviews and published starting price first. TopSpot is part of OuterBox since June 2024, so compare it as one group, not two independent choices.</p></div></div></section>
       <MascotChat pageTitle="Houston SEO Services" summary="Houston SEO services compared by published monthly cost, contract terms, exact work included and customers needed to break even." faqs={faqs} />
     </main>
   );

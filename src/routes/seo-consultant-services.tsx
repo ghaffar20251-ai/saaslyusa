@@ -17,14 +17,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Independent buying guide. Prices are named vendor and survey figures
 // checked December 2026, never from a search summary.
 const faqs = [
-  { question: "What does SEO consultant services include?", answer: "Senior judgment on your search problem: a technical and content audit, a ranked fix list, keyword and page strategy, migration or recovery guidance, AI answer visibility advice, and coaching for your team. Whether they also ship the work depends on the engagement, so ask who writes, codes and publishes." },
+  { question: "What do SEO consultant services include?", answer: "Senior judgment on your search problem: a technical and content audit, a ranked fix list, keyword and page strategy, migration or recovery guidance, AI answer visibility advice, and coaching for your team. Whether they also ship the work depends on the engagement, so ask who writes, codes and publishes." },
   { question: "How much does an SEO consultant cost?", answer: "Published plans checked December 2026 run from $300 a month basic tiers to $5,000 a month fractional advisors. An Ahrefs survey of 439 providers put consultants at $171.18 an hour and $3,250 a month on average, with the most common retainer across all providers at $501 to $1,000." },
-  { question: "How long does SEO consultant services take?", answer: "A focused audit takes days to weeks. Early movement after fixes ship commonly takes three to six months, and Google hiring guidance warns results can take four months to a year. Advice that never gets implemented takes forever, which is the most common failure." },
-  { question: "Is SEO consultant services worth it?", answer: "Yes when a senior diagnosis stops expensive wrong work and your team can ship the fixes. At $500 profit per customer, a $1,500 plan needs three extra customers a month and a $3,250 retainer needs seven. If nobody can implement, buy execution instead." },
+  { question: "How long do SEO consultant services take?", answer: "A focused audit takes days to weeks. Early movement after fixes ship commonly takes three to six months, and Google current hiring guidance gives no fixed timeframe; a 2017 Google video suggested four months to a year as a rough benchmark, not a promise" },
+  { question: "Are SEO consultant services worth it?", answer: "Yes when a senior diagnosis stops expensive wrong work and your team can ship the fixes. At $500 profit per customer, a $1,500 plan needs three extra customers a month and a $3,250 retainer needs seven. If nobody can implement, buy execution instead." },
   { question: "What is the best SEO consultant services company?", answer: "Best depends on the problem. Published price options checked December 2026 include SEO Services Consultants tiers from $300, Coalition Technologies averages from $1,000 local to $3,800 ecommerce, and Bruce Clay retainers from $3,000. SaaSly USA has not bought these services." },
   { question: "How do I choose SEO consultant services?", answer: "Match the person to your exact problem, read their public work, ask who ships code and content, demand counted monthly deliverables, check references, and keep the term short. Google advises read-only Search Console access for an audit and warns nobody can guarantee number one." },
-  { question: "What is affordable SEO consultant services?", answer: "Affordable means a published tier with counted scope: basic plans from $300 a month, or a fixed audit before any retainer. Cheap advice with no implementation owner is not affordable, it is a report that gathers dust." },
-  { question: "What is professional SEO consultant services?", answer: "Professional consulting is a named senior person, a written diagnosis tied to your data, ranked fixes with owners and dates, and reporting on revenue or leads. It is priced for judgment, not for a bundle of blog posts." },
+  { question: "What are affordable SEO consultant services?", answer: "Affordable means a published tier with counted scope: basic plans from $300 a month, or a fixed audit before any retainer. Cheap advice with no implementation owner is not affordable, it is a report that gathers dust." },
+  { question: "What are professional SEO consultant services?", answer: "Professional consulting is a named senior person, a written diagnosis tied to your data, ranked fixes with owners and dates, and reporting on revenue or leads. It is priced for judgment, not for a bundle of blog posts." },
   { question: "Do I need an SEO agency or a consultant?", answer: "Hire a consultant when your team can write, publish and brief developers but needs direction. Hire an agency when nobody has time to act. Hire a fractional lead when SEO must sit inside weekly product and marketing decisions." },
   { question: "Can I do SEO on my own?", answer: "Google says a small local business can probably do much of the work itself, starting with Search Console, a correct business profile, reviews and service pages. Hire a consultant for migrations, traffic losses, penalties or a redesign, where one mistake costs more than the fee." },
   { question: "Can ChatGPT do my SEO?", answer: "AI tools can draft, cluster keywords and summarise audits, but they cannot own your migration, read your Search Console with judgment, or be accountable when traffic falls. Unchecked AI advice repeats generic checklists. A consultant checks the tool, not the other way round." },
@@ -206,14 +206,14 @@ function SeoConsultantServices() {
               <tr><td>Bruce Clay</td><td>Retainer from $3,000; training $149</td><td>Senior consulting</td><td>Site audit starts $20,000; six-month program $49,000</td><td>Vendor prices page read 30 Dec 2026</td></tr>
               <tr><td>Independent consultants</td><td>Average $3,250; $171.18 an hour</td><td>Advice and direction</td><td>Survey average assumes top of bracket</td><td>Ahrefs survey, 439 providers</td></tr>
               <tr><td>Fractional advisors</td><td>From $5,000; fractional from $10,000</td><td>Part-time leadership</td><td>Enterprise fit, not small business upkeep</td><td>Published offers read 23 Dec 2026</td></tr>
-              <tr><td>Eric Schwartzman, Toptal</td><td>Not printed</td><td>Consultant, marketplace</td><td>No price to test until a call or match</td><td>Service pages in SERP, 30 Dec 2026</td></tr>
+              <tr><td>Eric Schwartzman, Toptal</td><td>Not printed</td><td>Consultant, marketplace</td><td>No price to test until a call or match</td><td>Company service pages, checked 30 Dec 2026; no price printed</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
           { question: "How much does an SEO consultant cost?", answer: "Published tiers from $300, survey average retainer $3,250, fractional advisors from $5,000 a month, checked December 2026." },
-          { question: "Is SEO consultant services worth it?", answer: "At $500 profit per customer, $1,500 needs three extra customers a month. Only if the fixes actually ship." },
-          { question: "How long does SEO consultant services take?", answer: "Audit in days to weeks, early movement three to six months after fixes, up to a year by Google guidance." },
+          { question: "Are SEO consultant services worth it?", answer: "At $500 profit per customer, $1,500 needs three extra customers a month. Only if the fixes actually ship." },
+          { question: "How long do SEO consultant services take?", answer: "Audit in days to weeks, early movement three to six months after fixes, up to a year by Google guidance." },
         ]} />
       </section>
 
@@ -264,7 +264,7 @@ function SeoConsultantServices() {
           first, then compare price.
         </p>
         <InlineQuestions items={[
-          { question: "What is affordable SEO consultant services?", answer: "A published tier with counted scope, or a fixed audit first. Cheap advice nobody implements is not affordable." },
+          { question: "What are affordable SEO consultant services?", answer: "A published tier with counted scope, or a fixed audit first. Cheap advice nobody implements is not affordable." },
           { question: "Can ChatGPT do my SEO?", answer: "It drafts and summarises. It cannot own a migration or answer for a traffic loss. Human checking stays." },
         ]} />
       </section>
@@ -412,6 +412,7 @@ function SeoConsultantServices() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Hiring an SEO Services Consultant</h2><p>A consultant fits when your team can ship fixes and needs direction, prioritisation and review. Ask for a written audit scope, implementation list, reporting cadence and what results they expect in what timeframe. Google current guidance gives no fixed timeframe, so treat any date promise with care.</p></div></div></section>
       <MascotChat pageTitle="SEO Consultant Services" summary="SEO consultant services compared by company, hourly and retainer cost, what is included and who ships the work, before you sign." faqs={faqs} />
     </main>
   );

@@ -75,6 +75,11 @@ const categories = [
   { id: "sneakers", label: "Athletic shoes $150+, 8%", rate: 8, cap: 999999, over: 8 },
   { id: "heavy", label: "Heavy equipment, 3%", rate: 3, cap: 15000, over: 0.5 },
   { id: "nft", label: "NFTs, 5%", rate: 5, cap: 999999, over: 5 },
+  { id: "jewelry", label: "Jewelry (not watches), 15% / 9% whole sale over $5,000", rate: 15, cap: 5000, over: 9 },
+  { id: "watches", label: "Watches, 15% / 6.5% / 3% bands", rate: 15, cap: 1000, over: 6.5 },
+  { id: "handbags", label: "Women's bags and handbags, 15% / 9% whole sale over $2,000", rate: 15, cap: 2000, over: 9 },
+  { id: "coins", label: "Coins and paper money (not bullion), 13.25%", rate: 13.25, cap: 7500, over: 2.35 },
+  { id: "bullion", label: "Bullion, 13.6% / 7% whole sale over $7,500", rate: 13.6, cap: 7500, over: 7 },
 ];
 
 function money(n: number) { return `$${n.toFixed(2)}`; }
@@ -94,7 +99,11 @@ function FeeCalculator() {
     const rate = catId === "sneakers" && total < 150 ? 13.6 : cat.rate;
     const cap = catId === "sneakers" && total < 150 ? 7500 : cat.cap;
     const over = catId === "sneakers" && total < 150 ? 2.35 : cat.over;
-    const fvf = Math.min(total, cap) * rate / 100 + Math.max(0, total - cap) * over / 100;
+    const wholeSale = (catId === "jewelry" && total > 5000) || (catId === "handbags" && total > 2000) || (catId === "bullion" && total > 7500);
+    const fvf = catId === "watches"
+      ? Math.min(total, 1000) * 0.15 + Math.max(0, Math.min(total, 7500) - 1000) * 0.065 + Math.max(0, total - 7500) * 0.03
+      : wholeSale ? total * over / 100
+      : Math.min(total, cap) * rate / 100 + Math.max(0, total - cap) * over / 100;
     const perOrder = sneakersDeal ? 0 : total <= 10 ? 0.3 : 0.4;
     const promoFee = total * promo / 100;
     const fees = fvf + perOrder + promoFee;
@@ -169,8 +178,7 @@ function EbayFeeCalculator() {
             the sale, meaning item price plus shipping charged plus
             sales tax, plus $0.40 per order over $10. On a $100
             total that is $14.00 in fees and $86.00 kept before
-            your costs. Category, Store level and promotion move
-            the number from there.
+            your costs. Category and promotion move it.
           </p>
         </div></div>
         <ImageBand
@@ -270,7 +278,11 @@ function EbayFeeCalculator() {
               <tr><td>Athletic shoes $150+</td><td>8% of total</td><td>8%</td><td>None</td></tr>
               <tr><td>Heavy equipment</td><td>3% up to $15,000</td><td>0.5%</td><td>$0.30 / $0.40</td></tr>
               <tr><td>NFTs</td><td>5% of total</td><td>5%</td><td>$0.30 / $0.40</td></tr>
-              <tr><td>Most jewelry and watches</td><td>15% up to $5,000</td><td>9% over $5,000</td><td>$0.30 / $0.40</td></tr>
+              <tr><td>Jewelry, except watches</td><td>15% if total is $5,000 or less</td><td>9% on the whole sale if over $5,000</td><td>$0.30 / $0.40</td></tr>
+              <tr><td>Watches, parts and accessories</td><td>15% on first $1,000</td><td>6.5% from $1,000 to $7,500, then 3% above</td><td>$0.30 / $0.40</td></tr>
+              <tr><td>Women's bags and handbags</td><td>15% if total is $2,000 or less</td><td>9% on the whole sale if over $2,000</td><td>$0.30 / $0.40</td></tr>
+              <tr><td>Coins and paper money, except bullion</td><td>13.25% up to $7,500</td><td>2.35% on portion above</td><td>$0.30 / $0.40</td></tr>
+              <tr><td>Bullion</td><td>13.6% if total is $7,500 or less</td><td>7% on the whole sale if over $7,500</td><td>$0.30 / $0.40</td></tr>
             </tbody>
           </table>
         </div>

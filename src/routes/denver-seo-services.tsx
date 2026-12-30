@@ -13,13 +13,13 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "What are some reputable SEO services in Denver?", answer: "Reputable means verifiable: recent reviews, a real Denver address, counted monthly deliverables and accounts in your name. Map results show Top Denver SEO Company, BSM and Epidemic Marketing at 5.0 stars, but stars alone do not prove scope or terms, so interview two or three." },
   { question: "How much should I pay for SEO services in Denver?", answer: "Denver companies that print prices start between $250 and $2,499 a month, and most print nothing at all. Established local programs commonly run $1,500 to $4,000, with practitioner floors near $2,000 to $3,000 when link building is included." },
-  { question: "What does denver seo services include?", answer: "Counted work: Business Profile and listings, neighbourhood service pages, technical fixes, content, internal links, review process, ethical links, AI search visibility work and reporting against calls and forms. Ask for monthly counts before you sign." },
-  { question: "How much does denver seo services cost?", answer: "Published Denver entry points include $500 budget plans, $1,500 Firestarter and Peaks entry tiers, $2,000 BSM, and $2,499 Epidemic Marketing. Contract length changes the real price: $1,500 for 12 months is $18,000." },
-  { question: "How to choose denver seo services providers?", answer: "Compare counted scope, total commitment, ownership and recent reviews, not star ratings alone. Check whether the agency is truly in Denver, who edits your site and profile, and how calls are tracked from month one." },
-  { question: "How long does denver seo services take?", answer: "Google says changes take hours to several months to reflect. Denver guides often quote 90 to 120 days for early movement. Judge shipped work monthly and enquiries over three to six months." },
-  { question: "Is denver seo services worth it?", answer: "Worth it when customer profit covers the commitment. At $2,000 a month and $500 profit per customer you need four customers a month. Below that, fix your profile, reviews and service pages first." },
-  { question: "What are affordable denver seo services?", answer: "Affordable Denver plans print from $250 to $999 a month, but scope is thin and counts matter. A $500 plan with counted profile and page work beats a $250 plan with vague optimisation promises." },
-  { question: "What is professional denver seo services work?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
+  { question: "What do Denver SEO services include?", answer: "Counted work: Business Profile and listings, neighbourhood service pages, technical fixes, content, internal links, review process, ethical links, AI search visibility work and reporting against calls and forms. Ask for monthly counts before you sign." },
+  { question: "How much do Denver SEO services cost?", answer: "Published Denver entry points include $500 budget plans, $1,500 Firestarter and Peaks entry tiers, $2,000 BSM, and $2,499 Epidemic Marketing. Contract length changes the real price: $1,500 for 12 months is $18,000." },
+  { question: "How do I choose Denver SEO services providers?", answer: "Compare counted scope, total commitment, ownership and recent reviews, not star ratings alone. Check whether the agency is truly in Denver, who edits your site and profile, and how calls are tracked from month one." },
+  { question: "How long do Denver SEO services take?", answer: "Google says changes take hours to several months to reflect. Denver guides often quote 90 to 120 days for early movement. Judge shipped work monthly and enquiries over three to six months." },
+  { question: "Are Denver SEO services worth it?", answer: "Worth it when customer profit covers the commitment. At $2,000 a month and $500 profit per customer you need four customers a month. Below that, fix your profile, reviews and service pages first." },
+  { question: "What are affordable Denver SEO services?", answer: "Affordable Denver plans print from $250 to $999 a month, but scope is thin and counts matter. A $500 plan with counted profile and page work beats a $250 plan with vague optimisation promises." },
+  { question: "What is professional Denver SEO services work?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
   { question: "Local or national SEO: which does a Denver business need?", answer: "One Denver location needs local first: profile, reviews, neighbourhood pages and local links. Multi-location and national brands need broader content and authority work, which is why prices climb past $2,500." },
   { question: "Why do most Denver SEO companies print no price?", answer: "A December 2026 census of 99 Denver companies found only 24 showing a price. Quote-only pricing is common, so ask every candidate for the same counted scope and compare written totals." },
   { question: "What contract length is fair in Denver?", answer: "Month-to-month or six months then monthly suits most local businesses. Twelve-month terms need a clear discount, because $1,500 a month for a year is an $18,000 decision." },
@@ -165,7 +165,7 @@ function DenverSeoServices() {
         <p className="copy-body">Denver neighbourhood scope matters. Ranking in Cherry Creek, Aurora and Boulder at once is a metro program, not a single-location package. Ask which areas, pages and profile work the price actually covers, because metro-wide promises at budget prices usually mean uncounted work.</p>
         <InlineQuestions items={[
           { question: "How much should I pay for SEO services in Denver?", answer: "Printed starts $250 to $2,499. Established local programs $1,500 to $4,000." },
-          { question: "Is denver seo services worth it?", answer: "When customer profit covers the commitment. Count customers needed first." },
+          { question: "Are Denver SEO services worth it?", answer: "When customer profit covers the commitment. Count customers needed first." },
         ]} />
       </section>
 
@@ -228,7 +228,7 @@ function DenverSeoServices() {
         </div></div>
         <div className="tool-related-grid">
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map-pack scope, prices and vetting for one location.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
-          <Link to="/home-services-seo" className="glass hub-related-card"><Store size={24} /><h3>Home Services SEO</h3><p>Trade pages, reviews and booked-job maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
+          <Link to="/local-seo-for-home-services" className="glass hub-related-card"><Store size={24} /><h3>Home Services SEO</h3><p>Trade pages, reviews and booked-job maths.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/monthly-seo-services" className="glass hub-related-card"><CalendarClock size={24} /><h3>Monthly SEO Services</h3><p>Retainer scope, contract length and cancellation terms.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
           <Link to="/category/seo-services" className="glass hub-related-card"><FileText size={24} /><h3>SEO Services Hub</h3><p>Every SEO service guide in one place.</p><span className="text-link">Read the guide <ArrowRight size={15} /></span></Link>
         </div>
@@ -252,6 +252,7 @@ function DenverSeoServices() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">HOW THIS GUIDE DIFFERS</span><h2>Denver SEO Services: Mile High Market Notes</h2><p>Denver buyers should ask for proof in Denver and nearby suburbs, profile categories for each real location, and review flow from local customers. A provider strong nationally but thin in Colorado local proof is a weaker fit than a smaller team with Denver case work.</p></div></div></section>
       <MascotChat pageTitle="Denver SEO Services" summary="Denver seo services compared: $500 budget plans, $1,500 entry tiers, $2,000 BSM and $2,499 Epidemic, with contract totals counted." faqs={faqs} />
     </main>
   );

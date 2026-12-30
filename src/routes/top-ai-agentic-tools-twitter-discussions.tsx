@@ -32,7 +32,7 @@ export const Route = createFileRoute("/top-ai-agentic-tools-twitter-discussions"
   head: () => ({
     ...pageHead("Top AI Agentic Tools Twitter Discussions 2027", "Top AI agentic tools from Twitter discussions compared: builders, schedulers, prices, X automation rules and an API cost helper.", "/top-ai-agentic-tools-twitter-discussions"),
     scripts: [
-      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools", path: "/tools" }, { name: "Top AI Agentic Tools Twitter Discussions", path: "/top-ai-agentic-tools-twitter-discussions" }])),
+      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "Top AI Agentic Tools Twitter Discussions", path: "/top-ai-agentic-tools-twitter-discussions" }])),
       jsonLdScript(faqSchema(faqs)),
       jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "Top AI agentic tools discussed for Twitter by job", itemListElement: ["n8n and Make workflow builders", "CrewAI agent framework", "TweetHunter and Typefully growth and scheduling", "Ghosti reply drafting", "OpenTweet publishing API", "NoimosAI autonomous marketing", "Brandwatch Sprinklr Talkwalker listening"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
@@ -77,7 +77,7 @@ function Page() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Top AI Agentic Tools Twitter Discussions</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Top AI Agentic Tools Twitter Discussions</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="Top AI Agentic Tools Twitter Discussions"
         subcopy="The tools builders and creators actually discuss for X, split by job: workflow builders, frameworks, schedulers, reply drafting, publishing APIs and listening, with prices and X rules checked."

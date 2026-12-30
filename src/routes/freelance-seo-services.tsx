@@ -18,20 +18,20 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // are named source figures checked December 2026.
 const faqs = [
   { question: "How much do freelance SEO services cost?", answer: "Upwork SEO experts mostly list $15 to $35 an hour with a median near $21, while established freelancers in the Ahrefs survey of 439 providers averaged $71.59 an hour and $1,348.63 a month on retainer. Fiverr gigs start at $5. Marketplace fees sit on top of the rate." },
-  { question: "What does freelance seo services include?", answer: "One specialist doing technical fixes, keyword and page work, local profile and review work, content briefs, internal linking and reporting. Scope is whatever the contract counts: hours, pages, audits or links. If it is not counted in writing, it is not included." },
+  { question: "What do freelance SEO services include?", answer: "One specialist doing technical fixes, keyword and page work, local profile and review work, content briefs, internal linking and reporting. Scope is whatever the contract counts: hours, pages, audits or links. If it is not counted in writing, it is not included." },
   { question: "Is a freelancer cheaper than an SEO agency?", answer: "Usually. The Ahrefs survey put freelancer retainers at $1,348.63 a month on average against $3,209 for agencies and $3,250 for consultancies. You trade team cover and breadth for one person who knows your site and answers directly." },
   { question: "Where is the best place to hire a freelance SEO expert?", answer: "Upwork for hourly or monthly work you interview for, Fiverr or Legiit for one fixed job with a clear finish line, Toptal or MarketerHire for vetted senior help at premium rates, and directories like Clutch for reviewed shortlists. Match the route to the job size." },
   { question: "What fees do freelance marketplaces add?", answer: "Upwork charges clients 5% on its Basic plan. Fiverr charges buyers 5.5% plus $3.50 on orders under $200, and sellers 20%. Legiit adds a 3% processing fee on card or PayPal payments. A $500 Fiverr order costs the buyer $527.50 and pays the seller $400." },
-  { question: "How long do freelance seo services take to show results?", answer: "Judge movement over a quarter. Technical and local fixes can show in weeks, while content and authority work compounds over 6 to 12 months. Anyone promising page one in 30 days is selling a guarantee Google itself warns against." },
+  { question: "How long do freelance SEO services take to show results?", answer: "Judge movement over a quarter. Technical and local fixes can show in weeks, while content and authority work compounds over 6 to 12 months. Anyone promising page one in 30 days is selling a guarantee Google itself warns against." },
   { question: "How do I vet a freelance SEO before hiring?", answer: "Ask for case studies tied to leads or revenue, not impressions, references you can contact, who actually does the work, and a small paid trial job first. Check that your Analytics, Search Console and Business Profile stay in your accounts." },
   { question: "Are cheap Fiverr SEO gigs safe?", answer: "Small checkable tasks can be fine: an audit, keyword list or profile setup. Bulk link packages and guaranteed ranking gigs are the risk, because paid link schemes break Google spam policies and the penalty lands on your site, not the seller." },
-  { question: "What is affordable freelance seo services for a small business?", answer: "A counted monthly scope near the common freelancer retainer band of $251 to $500, or a few hours a month at a marketplace rate, aimed at local pages, reviews and technical basics first. Affordable stops working when scope is vague." },
+  { question: "What are affordable freelance SEO services for a small business?", answer: "A counted monthly scope near the common freelancer retainer band of $251 to $500, or a few hours a month at a marketplace rate, aimed at local pages, reviews and technical basics first. Affordable stops working when scope is vague." },
   { question: "Should I pay hourly, per project or monthly?", answer: "Fixed price for a named deliverable like an audit. Hourly for diagnosis and fixes you can review. Monthly retainer for ongoing content, local and authority work, with counted deliverables each month and a cancellation route." },
   { question: "What happens if my SEO freelancer disappears?", answer: "With accounts, files and documentation in your hands, you lose time, not the asset. Keep logins, keyword maps, content and reports in your own drive, and agree notice and handover terms before the first payment." },
   { question: "Can a freelancer do local SEO for my business?", answer: "Yes. Local work suits a solo specialist: Business Profile, categories, reviews, service area pages and citations. The Ahrefs survey found local retainers average $1,557 a month across provider types, with freelancers below that." },
   { question: "Do freelance SEO services cover AI search visibility?", answer: "Good specialists now structure pages so answer engines can cite them: clear entities, direct answers, structured data and original proof. Ask how they measure AI citations, and treat any guaranteed AI placement claim as a red flag." },
   { question: "What should a freelance SEO proposal show?", answer: "Counted scope, hours or deliverables, rate and platform fees, reporting with Search Console data, account ownership, minimum term, cancellation and handover. All in writing before you fund the first milestone." },
-  { question: "Is freelance seo services worth it?", answer: "Worth it when customer profit covers the retainer with room to spare and the scope targets searches that bring enquiries. Run the break even helper below with your own numbers before you sign a monthly plan." },
+  { question: "Are freelance SEO services worth it?", answer: "Worth it when customer profit covers the retainer with room to spare and the scope targets searches that bring enquiries. Run the break even helper below with your own numbers before you sign a monthly plan." },
 ];
 
 export const Route = createFileRoute("/freelance-seo-services")({
@@ -155,7 +155,7 @@ function FreelanceSeo() {
             and links. You pay hourly, per project or monthly,
             usually below agency retainers, with scope counted in
             writing.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/freelance-seo-services.webp"

@@ -30,9 +30,9 @@ const faqs = [
 
 export const Route = createFileRoute("/ai-tools-for-high-fidelity-ui-to-code-conversion")({
   head: () => ({
-    ...pageHead("High Fidelity UI to Code Conversion Tools 2027", "AI tools for high fidelity UI to code conversion compared: Figma MCP, Builder.io, Anima, Locofy, v0, free tiers, costs and a cleanup helper.", "/ai-tools-for-high-fidelity-ui-to-code-conversion"),
+    ...pageHead("AI Tools for High Fidelity UI to Code Conversion", "AI tools for high fidelity UI to code conversion compared: Figma MCP, Builder.io, Anima, Locofy, v0, free tiers, costs and a cleanup helper.", "/ai-tools-for-high-fidelity-ui-to-code-conversion"),
     scripts: [
-      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools", path: "/tools" }, { name: "AI Tools for High Fidelity UI to Code Conversion", path: "/ai-tools-for-high-fidelity-ui-to-code-conversion" }])),
+      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "AI Tools for High Fidelity UI to Code Conversion", path: "/ai-tools-for-high-fidelity-ui-to-code-conversion" }])),
       jsonLdScript(faqSchema(faqs)),
       jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "AI tools for high fidelity UI to code conversion by lane", itemListElement: ["Figma MCP with Claude Code or Cursor for existing codebases", "Builder.io Visual Copilot for component mapping", "Anima for fast Figma export", "Locofy for multi-framework conversion", "Subframe for a canvas synced to React and Tailwind", "v0 and Lovable for screenshot and prompt prototypes"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
@@ -90,7 +90,7 @@ function Page() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">AI Tools for High Fidelity UI to Code Conversion</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">AI Tools for High Fidelity UI to Code Conversion</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="AI Tools for High Fidelity UI to Code Conversion"
         subcopy="Figma MCP agents, dedicated converters and screenshot builders compared by input, component reuse, free tier limits, entry costs and the cleanup time nobody demos."

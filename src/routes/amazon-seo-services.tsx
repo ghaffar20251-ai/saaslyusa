@@ -18,19 +18,19 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // figures checked December 2026.
 const faqs = [
   { question: "How much does Amazon SEO cost?", answer: "Published prices split by model. Listing copy runs $99 per product at eStore Factory and $50 to $200 freelance. WebFX monthly plans run $1,350 for up to 15 child ASINs to $4,775 for up to 50, plus an initial fee. Olifant Digital full service starts at $2,000 a month." },
-  { question: "What does amazon seo services include?", answer: "Keyword research, title and Item Highlights within Amazon limits, bullet points, description or A+ Content, backend search terms, image and Brand Store checks, indexing validation, Search Query Performance reporting, and a handoff between PPC search terms and organic terms." },
+  { question: "What do Amazon SEO services include?", answer: "Keyword research, title and Item Highlights within Amazon limits, bullet points, description or A+ Content, backend search terms, image and Brand Store checks, indexing validation, Search Query Performance reporting, and a handoff between PPC search terms and organic terms." },
   { question: "Does Amazon use SEO?", answer: "Yes. Amazon search matches listing text and attributes to shopper queries, then weighs how well the offer converts. Relevant keywords get a product considered. Price, reviews, stock, delivery and conversion decide whether it holds a strong position." },
   { question: "Is it worth paying for SEO services?", answer: "Yes when listings get impressions but weak clicks or conversion, the catalog is large enough to spread the fee, and break even units are realistic. It is not worth it when the product, price or reviews are the real problem." },
   { question: "How to do Amazon SEO?", answer: "Mine shopper queries from Brand Analytics and ads, place the main phrase in a 75 character title, use Item Highlights for detail, write five factual bullets, fill backend search terms under 250 bytes with synonyms, fix images and attributes, then measure indexing and conversion." },
   { question: "Can I run my own SEO?", answer: "Yes for a small catalog. Amazon gives sellers Search Query Performance and Product Opportunity Explorer data. You still need time for keyword research, compliant copy, image briefs and weekly checks. Agencies earn their fee on scale and testing discipline." },
-  { question: "How long does amazon seo services take?", answer: "Indexing and listing fixes can show within days to weeks. Rank and conversion movement needs sales data on the new version, so judge a provider over a quarter, not a week. Guaranteed page one dates are a red flag." },
-  { question: "How do I choose amazon seo services?", answer: "Ask how they validate indexing, which Search Query Performance numbers they report, how PPC terms feed backend terms, who writes copy, what is counted each month, and whether you keep Seller Central control and raw exports at exit." },
+  { question: "How long do Amazon SEO services take?", answer: "Indexing and listing fixes can show within days to weeks. Rank and conversion movement needs sales data on the new version, so judge a provider over a quarter, not a week. Guaranteed page one dates are a red flag." },
+  { question: "How do I choose Amazon SEO services?", answer: "Ask how they validate indexing, which Search Query Performance numbers they report, how PPC terms feed backend terms, who writes copy, what is counted each month, and whether you keep Seller Central control and raw exports at exit." },
   { question: "What is the best SEO tool for Amazon?", answer: "Start with Amazon Brand Analytics, because Search Query Performance is Amazon own query data. Third party tools add reverse ASIN and rank tracking. A tool without execution time only produces reports, so budget the work, not just the subscription." },
   { question: "What are the most searched keywords on Amazon?", answer: "They change by category and season, so a generic list is useless. Use Search Query Performance for your ASINs and Product Opportunity Explorer for category demand, then target queries where your product can convert, not only the biggest terms." },
   { question: "Is AI replacing SEO?", answer: "AI shopping assistants change how shoppers ask, not whether listings must be accurate. Structured attributes, clear bullets and A+ Content help both Amazon search and AI answers describe your product correctly." },
   { question: "Can ChatGPT do my SEO?", answer: "AI can draft copy, but unchecked drafts stuff keywords, invent claims and break title and bullet rules. A human must check every field against Amazon limits, your product facts and prohibited claims before publishing." },
   { question: "How much does Amazon take from a $100 sale?", answer: "It depends on category referral fee, FBA fulfilment, storage and advertising. There is no single percentage. Model your own ASIN in Seller Central revenue calculator before judging whether an SEO retainer can pay." },
-  { question: "Affordable amazon seo services vs professional amazon seo services?", answer: "Affordable usually means per product copy for a few ASINs. Professional retainers add keyword tracking, testing, PPC handoff and catalog monitoring. Compare cost per ASIN per month and counted deliverables, not the label." },
+  { question: "How do Affordable Amazon SEO services and professional Amazon SEO services compare?", answer: "Affordable usually means per product copy for a few ASINs. Professional retainers add keyword tracking, testing, PPC handoff and catalog monitoring. Compare cost per ASIN per month and counted deliverables, not the label." },
   { question: "What should an Amazon SEO report show?", answer: "Impressions, clicks, cart adds and purchases by query from Search Query Performance, organic rank for target terms, conversion by ASIN, indexing fixes, work completed and next tests. Screenshots of rank alone prove very little." },
 ];
 
@@ -144,7 +144,7 @@ function AmazonSeo() {
             A+ Content and backend search terms, fix indexing and
             catalog errors, and report query level impressions,
             clicks and purchases from Seller Central data.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/amazon-seo-services.webp"
@@ -246,7 +246,7 @@ function AmazonSeo() {
               <tr><td>Olifant Digital pricing, Nov 2026</td><td>From $2,000/mo; consulting $250/hr</td><td>Month to month, no percent of ad spend</td></tr>
               <tr><td>Per product guides, Dec 2026</td><td>Copy $99 to $500; full package $1,000 to $3,000</td><td>Images and A+ Content move the price</td></tr>
               <tr><td>SupplyKick via 595 Agency, Dec 2026</td><td>Freelancers $2,000 to $8,000/mo; agencies $3,000 to $15,000+</td><td>Hourly consultants $75 to $200, audits $500 to $5,000</td></tr>
-              <tr><td>DesignRush guide, Dec 2026</td><td>Small catalogs $1,500 to $3,000/mo</td><td>Catalog management $4,000 to $10,000 or more</td></tr>
+              <tr><td>DesignRush guide, Dec 2026</td><td>Small catalogs $1,500 to $3,000/mo</td><td>Catalog work priced by ASIN count; confirm in writing</td></tr>
             </tbody>
           </table>
         </div>
@@ -259,7 +259,7 @@ function AmazonSeo() {
           not affordable. It is a suppression waiting to happen.
         </p>
         <InlineQuestions items={[
-          { question: "What does amazon seo services include?", answer: "Keyword research, compliant listing copy, backend terms, indexing checks and query reporting." },
+          { question: "What do Amazon SEO services include?", answer: "Keyword research, compliant listing copy, backend terms, indexing checks and query reporting." },
           { question: "Can I run my own SEO?", answer: "Yes for a small catalog with Brand Analytics data and weekly time. Scale is the agency case." },
         ]} />
       </section>

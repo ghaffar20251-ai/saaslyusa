@@ -33,7 +33,7 @@ const faqs = [
   { question: "Is SEO becoming obsolete?", answer: "No. Search behaviour is splitting across Google, Maps, AI assistants and marketplaces, which makes accurate local data more valuable, not less. The obsolete part is trick based SEO. Businesses with complete profiles, steady reviews and useful local pages are visible on every surface buyers use." },
   { question: "How do I do SEO on my own?", answer: "Start with Google guidance on local ranking: relevance, distance and prominence. Complete your profile, earn and answer reviews, publish service pages with prices and areas served, fix titles and internal links, keep listings consistent, and review Search Console and profile calls monthly. Three months of basics teaches you enough to judge any provider." },
   { question: "Which tool is best for SEO?", answer: "Start with free Google tools: Business Profile shows calls, direction requests and searches, Search Console shows queries and pages, and Analytics shows what visitors do next. Paid local tools help track rankings by area and audit citations. Buy one only when a monthly decision depends on its data." },
-  { question: "What does local seo services near me include?", answer: "Good local SEO near you includes Google Business Profile work, accurate categories and services, review generation and replies, citation consistency, service and area pages, technical fixes, real local links and reporting on calls and bookings. It should not include guaranteed map pack rankings, bought reviews, fake locations or a profile you do not own. Get the monthly list in writing." },
+  { question: "What do local SEO services near me include?", answer: "Good local SEO near you includes Google Business Profile work, accurate categories and services, review generation and replies, citation consistency, service and area pages, technical fixes, real local links and reporting on calls and bookings. It should not include guaranteed map pack rankings, bought reviews, fake locations or a profile you do not own. Get the monthly list in writing." },
 ];
 
 export const Route = createFileRoute("/local-seo-services-near-me")({
@@ -80,7 +80,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 const plans = [
   { name: "BrightLocal Essentials", price: 499, unit: "per location" },
   { name: "WebFX local plans from", price: 575, unit: "per location" },
-  { name: "Vertical Web small local area", price: 1000, unit: "per month" },
+  { name: "Vertical Web rate card", price: 1000, unit: "small area; larger area $1,500 plus $500 per extra location" },
   { name: "BrightLocal Fully Managed", price: 1299, unit: "per location" },
 ];
 
@@ -88,8 +88,8 @@ function BudgetHelper() {
   const [locations, setLocations] = useState(2);
   const rows = useMemo(() => plans.map((p) => ({
     ...p,
-    monthly: p.price * Math.max(1, locations),
-    year: p.price * Math.max(1, locations) * 12,
+    monthly: p.name.startsWith("Vertical Web") ? (locations <= 1 ? 1000 : 1500 + (locations - 1) * 500) : p.unit === "per location" ? p.price * Math.max(1, locations) : p.price,
+    year: (p.name.startsWith("Vertical Web") ? (locations <= 1 ? 1000 : 1500 + (locations - 1) * 500) : p.unit === "per location" ? p.price * Math.max(1, locations) : p.price) * 12,
   })), [locations]);
   return (
     <div className="glass copy-widget">
@@ -112,7 +112,7 @@ function BudgetHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Worked check: 2 locations cost $998 a month and $11,976 a year at $499 per location, and $2,598 a month and $31,176 a year at $1,299 per location. Setup fees and add-ons are not included.</p>
+      <p className="tool-note">Worked check: 2 locations cost $998 a month at $499 per location and $2,598 at $1,299 per location. Vertical Web larger area for 3 locations is $1,500 plus 2 x $500, which is $2,500 a month. Setup fees and add-ons are not included.</p>
     </div>
   );
 }
@@ -138,7 +138,7 @@ function LocalSeoServicesNearMe() {
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>Local SEO Services Near Me?</span></h2>
           <p className="hub-direct-answer">
-            Local SEO services near me are providers who help nearby buyers
+            Local SEO services near me means the map pack work itself: profile, categories, reviews, citations and service pages. Providers help nearby buyers
             find you in the Google map pack, Search and AI answers through
             your Business Profile, reviews, citations and service pages.
             Published managed plans checked 30 December 2026 start at $499

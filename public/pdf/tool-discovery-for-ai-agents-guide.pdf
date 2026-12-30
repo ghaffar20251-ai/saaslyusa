@@ -1,31 +1,212 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 1051 >>
-stream
-BT /F1 13 Tf 56 780 Td 18 TL (Tool Discovery for AI Agents - SaaSly USA Guide) Tj T* () Tj T* (What it is: agents find, filter and load relevant tools on demand) Tj T* (instead of carrying every schema in context.) Tj T* () Tj T* (Pipeline: register metadata, authorize before surfacing,) Tj T* (retrieve a shortlist, validate and execute, log everything.) Tj T* () Tj T* (Patterns: static list, MCP tools/list, search based discovery,) Tj T* (code based discovery, governed registry.) Tj T* () Tj T* (Context check: 58 tools x 950 tokens = 55,100 upfront.) Tj T* (Discovery: 500 + 5 x 950 = 5,250. Saving 49,850 90.5%.) Tj T* () Tj T* (Sources checked 30 December 2026: Anthropic advanced tool use,) Tj T* (Model Context Protocol tools specification.) Tj T* () Tj T* (Questions: How to discover AI agent tools? What tools to use?) Tj T* (Who has the best discovery? Is there a repository?) Tj T* (How much do AI agents cost? How do I create an AI agent?) Tj T* () Tj T* (Full guide: https://saaslyusa.vercel.app/tool-discovery-for-ai-agents) Tj T* ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3765 >>
+stream
+BT /F2 20 Tf 48 770 Td (Tool Discovery for AI Agents) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (Tool discovery for AI agents is the mechanism that lets an agent find, filter and load) Tj ET
+BT /F1 10.5 Tf 48 688 Td (relevant APIs, functions or MCP actions on demand instead of carrying every tool schema in) Tj ET
+BT /F1 10.5 Tf 48 673 Td (its context window. Finding a capability stays separate from executing it, which cuts token) Tj ET
+BT /F1 10.5 Tf 48 658 Td (cost, reduces wrong tool picks and keeps permissions enforceable as catalogs grow.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 606 Td (What Is Tool Discovery for AI Agents?. Best Tool Discovery for AI Agents Compared. MCP Tool) Tj ET
+BT /F1 10.5 Tf 48 591 Td (Discovery for AI Agents. How Tool Discovery for AI Agents Works. Tool Discovery for AI) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Agents Context Estimator. How to Choose Tool Discovery for AI Agents. Related AI Tools) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Guides. Tool Discovery for AI Agents Pattern and Context Comparison.) Tj ET
+BT /F1 10.5 Tf 48 546 Td () Tj ET
+BT /F2 14 Tf 48 531 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 509 Td (Approach | Tokens in context | Saving) Tj ET
+BT /F1 10.5 Tf 48 494 Td () Tj ET
+BT /F1 10.5 Tf 48 479 Td (Load every tool upfront | Baseline) Tj ET
+BT /F1 10.5 Tf 48 464 Td () Tj ET
+BT /F1 10.5 Tf 48 449 Td (Search, then load shortlist | tokens, %) Tj ET
+BT /F1 10.5 Tf 48 434 Td () Tj ET
+BT /F1 10.5 Tf 48 419 Td (Pattern | How it works | Best fit | Main trade-off) Tj ET
+BT /F1 10.5 Tf 48 404 Td () Tj ET
+BT /F1 10.5 Tf 48 389 Td (Static curated list | Fixed tools bound to the agent at build time | Small, narrow agents) Tj ET
+BT /F1 10.5 Tf 48 374 Td (with stable tasks | Does not scale; manual upkeep) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Protocol listing | MCP tools/list queried at runtime, refreshed on change | Small to medium) Tj ET
+BT /F1 10.5 Tf 48 329 Td (dynamic server sets | Loads everything listed unless filtered) Tj ET
+BT /F1 10.5 Tf 48 314 Td () Tj ET
+BT /F1 10.5 Tf 48 299 Td (Search based discovery | Keyword, semantic or hybrid search returns a shortlist | Large) Tj ET
+BT /F1 10.5 Tf 48 284 Td (catalogs, hundreds to thousands of tools | Extra round trip; description quality decides) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (Code based discovery | Agent reads definitions and writes invocation code | Multi step) Tj ET
+BT /F1 10.5 Tf 48 239 Td (workflows over big APIs | Needs sandbox, runtime limits and review) Tj ET
+BT /F1 10.5 Tf 48 224 Td () Tj ET
+BT /F1 10.5 Tf 48 209 Td (Governed registry | Approved catalog with owners, versions and access policy | Enterprise) Tj ET
+BT /F1 10.5 Tf 48 194 Td (apps and shared agent platforms | Platform cost and vendor lock in risk) Tj ET
+BT /F1 10.5 Tf 48 179 Td () Tj ET
+BT /F1 10.5 Tf 48 164 Td (Source | Claim or mechanism | Limit | Source and date) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (Anthropic Tool Search Tool | Deferred tools stay out of context until searched; 85 percent) Tj ET
+BT /F1 10.5 Tf 48 119 Td (token reduction in the published example; Opus 4 accuracy 49% to 74% and Opus 4.5 79.5% to) Tj ET
+BT /F1 10.5 Tf 48 104 Td (88.1% on internal MCP evaluations | Vendor internal evaluations; extra search round trip) Tj ET
+BT /F1 10.5 Tf 48 89 Td (adds latency | Anthropic advanced tool use , checked 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 74 Td () Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4378 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (Model Context Protocol | tools/list for listing, tools/call for execution, list changed) Tj ET
+BT /F1 10.5 Tf 48 755 Td (notifications, user consent in the interaction model | Protocol defines listing and calling,) Tj ET
+BT /F1 10.5 Tf 48 740 Td (not ranking or enterprise authorization | MCP specification, tools , checked 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F1 10.5 Tf 48 710 Td (StackOne tool discovery | Semantic tool search across enterprise apps with approved access) Tj ET
+BT /F1 10.5 Tf 48 695 Td (and deferred loading | Vendor reported benchmarks; test accuracy on your own tools |) Tj ET
+BT /F1 10.5 Tf 48 680 Td (StackOne platform page, checked 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F2 14 Tf 48 650 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 628 Td (58 tools at 950 tokens load 55,100 tokens upfront. Discovery loads 500 plus 5 times 950,) Tj ET
+BT /F1 10.5 Tf 48 613 Td (which is 5,250 tokens, saving 49,850 tokens or 90.5%.) Tj ET
+BT /F1 10.5 Tf 48 598 Td () Tj ET
+BT /F1 10.5 Tf 48 583 Td (200 tools at 800 tokens each load 160,000 tokens upfront. Discovery loads 500 plus 5 times) Tj ET
+BT /F1 10.5 Tf 48 568 Td (800, which is 4,500 tokens, saving 155,500 tokens or 97.2% of definition context. Latency) Tj ET
+BT /F1 10.5 Tf 48 553 Td (and search quality still need measuring.) Tj ET
+BT /F1 10.5 Tf 48 538 Td () Tj ET
+BT /F2 14 Tf 48 523 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 501 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 486 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 471 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 456 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 441 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 426 Td () Tj ET
+BT /F2 14 Tf 48 411 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 389 Td (How to discover AI agent tools? Register every tool with a clear name, description, input) Tj ET
+BT /F1 10.5 Tf 48 374 Td (schema, owner and permission scope, then let the agent search that registry at runtime and) Tj ET
+BT /F1 10.5 Tf 48 359 Td (load only the few schemas that match the task. Keep a small core set always loaded,) Tj ET
+BT /F1 10.5 Tf 48 344 Td (authorize before anything surfaces, validate inputs and outputs, and log the full chain from) Tj ET
+BT /F1 10.5 Tf 48 329 Td (discovery to execution.) Tj ET
+BT /F1 10.5 Tf 48 314 Td () Tj ET
+BT /F1 10.5 Tf 48 299 Td (What tools to use for AI agents? Use tools that match the job: a model with tool calling, an) Tj ET
+BT /F1 10.5 Tf 48 284 Td (MCP client or agent framework, a registry or tool search layer once the catalog grows,) Tj ET
+BT /F1 10.5 Tf 48 269 Td (sandboxed execution for code and file actions, and observability for every call. Start with) Tj ET
+BT /F1 10.5 Tf 48 254 Td (the smallest set that completes real tasks, then add discovery when definitions start) Tj ET
+BT /F1 10.5 Tf 48 239 Td (crowding the context window.) Tj ET
+BT /F1 10.5 Tf 48 224 Td () Tj ET
+BT /F1 10.5 Tf 48 209 Td (Who has the best AI agent discovery capabilities? There is no single verified winner.) Tj ET
+BT /F1 10.5 Tf 48 194 Td (Anthropic publishes a Tool Search Tool with measured token savings on its own evaluations,) Tj ET
+BT /F1 10.5 Tf 48 179 Td (MCP standardises listing and calling tools across servers, and vendors such as StackOne sell) Tj ET
+BT /F1 10.5 Tf 48 164 Td (semantic tool search across enterprise apps. Judge any claim on your own catalog: selection) Tj ET
+BT /F1 10.5 Tf 48 149 Td (accuracy, tokens loaded, latency and permission control.) Tj ET
+BT /F1 10.5 Tf 48 134 Td () Tj ET
+BT /F1 10.5 Tf 48 119 Td (What are the 5 components of an AI agent? A practical split is model, memory, planning,) Tj ET
+BT /F1 10.5 Tf 48 104 Td (tools and guardrails. Tool discovery sits inside the tools component: it decides which) Tj ET
+BT /F1 10.5 Tf 48 89 Td (capabilities the model can see for the current task, while execution, permissions and) Tj ET
+BT /F1 10.5 Tf 48 74 Td (logging decide whether a discovered tool may actually run.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 4725 >>
+stream
+BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F1 10.5 Tf 48 755 Td (What are the 7 types of AI agents? Common labels include simple reflex, model based, goal) Tj ET
+BT /F1 10.5 Tf 48 740 Td (based, utility based, learning, multi agent and autonomous workflow agents. The label) Tj ET
+BT /F1 10.5 Tf 48 725 Td (matters less than the tool surface: the more tools an agent can reach, the more it needs) Tj ET
+BT /F1 10.5 Tf 48 710 Td (discovery, authorization and audit trails instead of one giant static list.) Tj ET
+BT /F1 10.5 Tf 48 695 Td () Tj ET
+BT /F1 10.5 Tf 48 680 Td (Can ChatGPT do AI agents? ChatGPT and similar assistants can plan steps and call connected) Tj ET
+BT /F1 10.5 Tf 48 665 Td (tools inside their product limits. Building your own agent gives you control over the tool) Tj ET
+BT /F1 10.5 Tf 48 650 Td (catalog, discovery method, permissions, data residency and logs. For a business workflow) Tj ET
+BT /F1 10.5 Tf 48 635 Td (with many internal tools, that control is usually the deciding factor.) Tj ET
+BT /F1 10.5 Tf 48 620 Td () Tj ET
+BT /F1 10.5 Tf 48 605 Td (What are the top 3 AI agents? Rankings change monthly and depend on the job, so treat any) Tj ET
+BT /F1 10.5 Tf 48 590 Td (top three list as opinion. Compare agents on tasks like yours: tool selection accuracy,) Tj ET
+BT /F1 10.5 Tf 48 575 Td (recovery from failed calls, permission handling, cost per completed task and how clearly) Tj ET
+BT /F1 10.5 Tf 48 560 Td (each run can be audited afterwards.) Tj ET
+BT /F1 10.5 Tf 48 545 Td () Tj ET
+BT /F1 10.5 Tf 48 530 Td (Is ChatGPT an agent or LLM? ChatGPT is a product built on large language models, with agent) Tj ET
+BT /F1 10.5 Tf 48 515 Td (features layered on top for browsing, code and connected tools. An LLM predicts text; an) Tj ET
+BT /F1 10.5 Tf 48 500 Td (agent wraps a model with tools, memory, planning and guardrails so it can act. Tool) Tj ET
+BT /F1 10.5 Tf 48 485 Td (discovery is one of the layers that turns a model into a usable agent.) Tj ET
+BT /F1 10.5 Tf 48 470 Td () Tj ET
+BT /F1 10.5 Tf 48 455 Td (What are the 5 types of AI agents? A shorter taxonomy is reflex, model based, goal based,) Tj ET
+BT /F1 10.5 Tf 48 440 Td (utility based and learning agents. Whichever type you build, keep the visible tool set small) Tj ET
+BT /F1 10.5 Tf 48 425 Td (and task specific. A goal based agent with hundreds of loaded schemas still picks worse) Tj ET
+BT /F1 10.5 Tf 48 410 Td (tools than one searching a governed registry.) Tj ET
+BT /F1 10.5 Tf 48 395 Td () Tj ET
+BT /F1 10.5 Tf 48 380 Td (Which AI agent is better than ChatGPT? Better depends on your tools and data. An agent) Tj ET
+BT /F1 10.5 Tf 48 365 Td (connected to your CRM, docs and billing system with strict permissions can beat a general) Tj ET
+BT /F1 10.5 Tf 48 350 Td (assistant for your workflow, even on a smaller model. Test on real tasks with real failure) Tj ET
+BT /F1 10.5 Tf 48 335 Td (cases before believing any comparison chart.) Tj ET
+BT /F1 10.5 Tf 48 320 Td () Tj ET
+BT /F1 10.5 Tf 48 305 Td (Which database is best for AI agents? For tool discovery you need a registry you can search:) Tj ET
+BT /F1 10.5 Tf 48 290 Td (a relational database for metadata and permissions, plus keyword or vector search over names) Tj ET
+BT /F1 10.5 Tf 48 275 Td (and descriptions. Hybrid search usually wins, because exact terms like invoice and refund) Tj ET
+BT /F1 10.5 Tf 48 260 Td (matter as much as semantic similarity. Keep schemas versioned beside the index.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (Is there a repository for AI agents? There are MCP server registries, framework catalogs and) Tj ET
+BT /F1 10.5 Tf 48 215 Td (vendor connector libraries, but no single trusted repository for every agent tool. Treat any) Tj ET
+BT /F1 10.5 Tf 48 200 Td (third party registry as untrusted input: pin versions, review descriptions and schemas,) Tj ET
+BT /F1 10.5 Tf 48 185 Td (scope permissions, and test in a sandbox before production use.) Tj ET
+BT /F1 10.5 Tf 48 170 Td () Tj ET
+BT /F1 10.5 Tf 48 155 Td (What are the four pillars of an AI agent? One useful framing is perception, reasoning,) Tj ET
+BT /F1 10.5 Tf 48 140 Td (action and learning. Tool discovery strengthens action: the agent finds the right capability) Tj ET
+BT /F1 10.5 Tf 48 125 Td (at the moment of need instead of carrying every schema. Permissions and logging are the) Tj ET
+BT /F1 10.5 Tf 48 110 Td (guardrails that keep that action safe.) Tj ET
+BT /F1 10.5 Tf 48 95 Td () Tj ET
+BT /F1 10.5 Tf 48 80 Td (How much do AI agents cost? Cost is model tokens plus tool calls, infrastructure and human) Tj ET
+BT /F1 10.5 Tf 48 65 Td (review. Tool definitions loaded on every turn are a silent line item: Anthropic reports an) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 770 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (85 percent token reduction in its Tool Search example, checked 30 December 2026. Estimate) Tj ET
+BT /F1 10.5 Tf 48 755 Td (your own catalog with the context estimator on this page before scaling.) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F1 10.5 Tf 48 725 Td (How do I create an AI agent? Pick one narrow workflow, connect the few tools it needs, write) Tj ET
+BT /F1 10.5 Tf 48 710 Td (clear tool descriptions and schemas, add permission checks and logging, then test failure) Tj ET
+BT /F1 10.5 Tf 48 695 Td (cases. Add tool discovery when the catalog outgrows a short static list, not before. A small) Tj ET
+BT /F1 10.5 Tf 48 680 Td (agent that finishes tasks beats a broad one that misroutes calls.) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+11 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 11 0 R >>
+endobj
 xref
-0 6
+0 13
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000001344 00000 n 
-trailer << /Size 6 /Root 1 0 R >>
+0000000079 00000 n 
+0000000154 00000 n 
+0000003971 00000 n 
+0000004104 00000 n 
+0000008534 00000 n 
+0000008667 00000 n 
+0000013444 00000 n 
+0000013577 00000 n 
+0000014398 00000 n 
+0000014532 00000 n 
+0000014609 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
 startxref
-1414
+14660
 %%EOF

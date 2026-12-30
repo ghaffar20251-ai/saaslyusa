@@ -19,7 +19,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // guide. Every price is a named vendor or survey figure with source and
 // check date, never a quote.
 const faqs = [
-  { question: "How much does SEO usually cost?", answer: "Published local figures checked 30 December 2026: BrightLocal managed local SEO is $499 a month per location for Essentials, which needs your own web team, and $1,299 per location fully managed. WebFX puts local retainers at $500 to $3,000 a month, with small businesses often around $1,000, and its own plans start at $575 a month. Your quote depends on locations, competition and who builds the pages." },
+  { question: "How much does SEO usually cost?", answer: "Published local figures checked 30 December 2026: BrightLocal managed local SEO is $499 a month per location for Essentials, which needs your own web team, and $1,299 per location fully managed. WebFX puts local retainers at $500 to $3,000 a month, with small businesses often around $1,000, and its own plans start at $575 a month per location. Your quote depends on locations, competition and who builds the pages." },
   { question: "Is SEO dead or evolving in 2027?", answer: "Evolving. Nearby buyers still search, call and ask AI assistants, and every surface needs the same foundations: a complete Google Business Profile, real reviews, clear service pages, accurate listings and proof. A nearby provider who only sells keywords and links is behind. Judge them on profile, pages, reviews and calls, not on promises about beating the algorithm." },
   { question: "How much should I expect to pay for SEO?", answer: "For one location, expect a few hundred dollars a month for narrow help and $500 to $3,000 for managed local work, based on the WebFX local pricing guide checked 30 December 2026. In the Ahrefs survey of 439 providers, the most common monthly fee was $501 to $1,000 and the average was $2,917. Per location pricing multiplies, so model every location before signing." },
   { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can help research, draft service pages and summarise reviews, but it cannot own your Google Business Profile, earn real reviews, fix listings, publish pages or measure calls. A nearby provider may use AI inside the work. Ask what is automated, who checks facts and local details, and what you approve before anything goes live." },
@@ -33,7 +33,7 @@ const faqs = [
   { question: "Why is SEO so expensive?", answer: "Because real local work is skilled human time: profile and listing fixes, service pages, review systems, technical repairs, local outreach and reporting. Per location pricing reflects repeated work for each profile and area. A very cheap everything promise usually means automation, thin content or bought links, which can cost more later." },
   { question: "Which AI tool is best for SEO?", answer: "Start with free Google tools: Business Profile, Search Console and Analytics show how nearby buyers find you and what they do next. AI assistants help with drafts and research, but no tool replaces reviews, accurate listings and useful service pages. Buy a paid tool only when a monthly decision depends on its data." },
   { question: "How do I learn SEO as a beginner?", answer: "Start with Google guidance on local ranking: relevance, distance and prominence. Complete your profile, earn and answer reviews, publish service pages with prices and areas, fix titles and internal links, and review Search Console monthly. Three months of basics teaches you enough to judge any nearby provider." },
-  { question: "What does seo services near me include?", answer: "Good nearby SEO includes Google Business Profile work, accurate categories and services, review generation and replies, listing consistency, service and area pages, technical fixes, real local links and reporting on calls and bookings. It should not include guaranteed rankings, bought reviews, spam links or a profile you do not own. Get the monthly list in writing." },
+  { question: "What do SEO services near me include?", answer: "Good nearby SEO includes Google Business Profile work, accurate categories and services, review generation and replies, listing consistency, service and area pages, technical fixes, real local links and reporting on calls and bookings. It should not include guaranteed rankings, bought reviews, spam links or a profile you do not own. Get the monthly list in writing." },
 ];
 
 export const Route = createFileRoute("/seo-services-near-me")({
@@ -79,7 +79,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 
 const plans = [
   { name: "BrightLocal Essentials", price: 499, unit: "per location" },
-  { name: "WebFX local plans from", price: 575, unit: "per month" },
+  { name: "WebFX local plans from", price: 575, unit: "per location" },
   { name: "BrightLocal Fully Managed", price: 1299, unit: "per location" },
   { name: "Freelancer average, Ahrefs survey", price: 1348, unit: "per month" },
 ];
@@ -88,13 +88,13 @@ function BudgetHelper() {
   const [locations, setLocations] = useState(2);
   const rows = useMemo(() => plans.map((p) => ({
     ...p,
-    monthly: p.price * Math.max(1, locations),
-    year: p.price * Math.max(1, locations) * 12,
+    monthly: p.unit === "per location" ? p.price * Math.max(1, locations) : p.price,
+    year: (p.unit === "per location" ? p.price * Math.max(1, locations) : p.price) * 12,
   })), [locations]);
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">SEO Services Near Me Location Cost Helper</h3>
-      <p>Enter your number of locations. The helper multiplies each published per location or monthly figure, because nearby SEO is usually priced per profile and area. Figures checked 30 December 2026; confirm scope, contract and current price with each provider.</p>
+      <p>Enter your number of locations. The helper multiplies only figures published per location; monthly averages stay flat, because nearby SEO is usually priced per profile and area. Figures checked 30 December 2026; confirm scope, contract and current price with each provider.</p>
       <label>
         Number of locations
         <input type="number" min={1} max={50} value={locations}
@@ -138,7 +138,7 @@ function SeoServicesNearMe() {
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>SEO Services Near Me?</span></h2>
           <p className="hub-direct-answer">
-            SEO services near me are local providers, freelancers and
+            SEO services near me means choosing who to hire nearby: a local agency, a freelancer, a marketplace seller or a national firm with local plans. They are local providers, freelancers and
             marketplaces that help nearby buyers find you on Google Search,
             Maps and AI answers. Published managed local plans checked
             30 December 2026 start at $499 a month per location at
@@ -187,7 +187,7 @@ function SeoServicesNearMe() {
           items={[
             { name: "BrightLocal Essentials", tag: "$499 per location", text: "Managed local strategy, profile, listings and reporting. Your own web team builds the pages, so budget that time honestly." },
             { name: "BrightLocal Fully Managed", tag: "$1,299 per location", text: "Pages written and built for you, website fixes, profile, listings and reporting. A 12-month commitment is asked, so read exit terms." },
-            { name: "WebFX Local Plans", tag: "From $575 a month", text: "Large agency with many locations and published local guidance. Ask for proof in your market, not only national brand weight." },
+            { name: "WebFX Local Plans", tag: "From $575 a month per location", text: "Large agency with many locations and published local guidance. Ask for proof in your market, not only national brand weight." },
             { name: "Local Agency Near You", tag: "Quote based", text: "Knows neighbourhoods, competitors and local link sources, and you can meet in person. Smaller teams may lack technical depth." },
             { name: "Marketplace Estimates", tag: "Free to request", text: "Marketplaces collect nearby pros and reviews fast. Reviews live on the platform, and the cheapest quote still needs vetting." },
           ]}

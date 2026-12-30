@@ -32,7 +32,7 @@ export const Route = createFileRoute("/best-ai-video-generator-tools")({
   head: () => ({
     ...pageHead("Best AI Video Generator Tools 2027 Compared", "Best AI video generator tools in 2027 compared by job: Veo, Runway, Firefly, avatars, editors, free tiers, credit costs and a clip cost helper.", "/best-ai-video-generator-tools"),
     scripts: [
-      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools", path: "/tools" }, { name: "Best AI Video Generator Tools 2027", path: "/best-ai-video-generator-tools" }])),
+      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "Best AI Video Generator Tools 2027", path: "/best-ai-video-generator-tools" }])),
       jsonLdScript(faqSchema(faqs)),
       jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "Best AI video generator tools by job", itemListElement: ["Google Veo in Flow for all round clips with audio", "Runway for cinematic control and editing", "Adobe Firefly for commercially cautious brand work", "Kling and Seedance models for raw generation", "Synthesia and HeyGen for avatar presenter video", "Descript and invideo for editing and repurposing"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
@@ -84,7 +84,7 @@ function Page() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Best AI Video Generator Tools 2027</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Best AI Video Generator Tools 2027</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="Best AI Video Generator Tools 2027"
         subcopy="Generators, avatar tools and editors compared by job, with free tier reality, credit maths, commercial rights checks and prices from named vendor sources."
@@ -192,7 +192,7 @@ function Page() {
             <tr><td>Synthesia</td><td>Starter $19 a month in most reads</td><td>1,250 credits; one 25 Dec read showed $29 during a New Year offer, confirm live card</td><td>Synthesia pricing page, read 23 to 25 Dec 2026</td></tr>
             <tr><td>HeyGen</td><td>Creator $29, Pro $49 a month</td><td>600 or 1,000 credits; free plan 3 watermarked videos a month</td><td>HeyGen pricing page, read 23 to 25 Dec 2026</td></tr>
             <tr><td>Descript</td><td>Hobbyist $24, Creator $35 per person</td><td>10 or 30 media hours, 400 or 800 AI credits; free plan watermarked</td><td>Descript pricing page, read 23 to 28 Dec 2026</td></tr>
-            <tr><td>invideo AI</td><td>Starter $20, Plus $60, Max $150 per seat</td><td>400, 2,000 or 5,000 credits; no free plan listed; annual billing much lower</td><td>invideo pricing page, read Dec 2026</td></tr>
+            <tr><td>invideo AI</td><td>Two entry ladders shown: Basic $9 per seat for 190 credits, and Starter $20 for 400 credits</td><td>invideo pricing page and billing help show different ladders; check which your account is offered</td><td>invideo pricing and billing help, checked 30 Dec 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "Which AI model is currently the strongest for video?", answer: "It depends on realism, motion, lip sync, continuity or speed. Test the same three prompts on your shortlist." },

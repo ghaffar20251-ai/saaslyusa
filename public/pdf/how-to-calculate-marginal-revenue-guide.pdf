@@ -1,71 +1,208 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 1843 >>
-stream
-BT /F1 11 Tf 48 800 Td 15 TL
-(How to Calculate Marginal Revenue - SaaSly USA) Tj T*
-() Tj T*
-(Formula: Marginal revenue = change in total revenue / change in quantity.) Tj T*
-(Total revenue = price x quantity.) Tj T*
-() Tj T*
-(Four steps) Tj T*
-(1. Find total revenue before and after.) Tj T*
-(2. Subtract: change in total revenue \(new minus old\).) Tj T*
-(3. Subtract: change in quantity \(new minus old\).) Tj T*
-(4. Divide revenue change by quantity change.) Tj T*
-(5. Compare with marginal cost: expand while MR is above MC, stop where MR = MC.) Tj T*
-() Tj T*
-(Worked example \(example numbers only\)) Tj T*
-(1,000 units at $50 = $50,000. 1,100 units at $48 = $52,800.) Tj T*
-(MR = \($52,800 - $50,000\) / 100 = $28 per extra unit.) Tj T*
-(MR is below the $48 price because the price cut applies to earlier units too.) Tj T*
-() Tj T*
-(From a table) Tj T*
-(Total revenue per row first, then divide each revenue step by its quantity step.) Tj T*
-(80 units $45 = $3,600; 100 units $42 = $4,200, MR $30;) Tj T*
-(120 units $35 = $4,200, MR $0; 140 units $28 = $3,920, MR -$14.) Tj T*
-() Tj T*
-(Demand function) Tj T*
-(P = 100 - 2Q, TR = 100Q - 2Q^2, MR = 100 - 4Q. At Q=10, P=$80, MR=$60.) Tj T*
-() Tj T*
-(Excel) Tj T*
-(Quantity in column A, total revenue in column B. In C3: =\(B3-B2\)/\(A3-A2\), copy down.) Tj T*
-() Tj T*
-(Marginal revenue product) Tj T*
-(MRP = marginal product x marginal revenue. Example: 12 x $85 = $1,020 a day.) Tj T*
-(Hire while MRP stays above the wage.) Tj T*
-() Tj T*
-(Mistakes to avoid) Tj T*
-(Using price instead of MR; dividing by one on a big step; reading monopoly) Tj T*
-(price off the MR curve; producing where MR is negative.) Tj T*
-() Tj T*
-(Source: OpenStax Principles of Economics 2e, section 9.2 \(MR = MC rule\).) Tj T*
-(Guide: https://saaslyusa.vercel.app/how-to-calculate-marginal-revenue) Tj T*
-ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3298 >>
+stream
+BT /F2 20 Tf 48 770 Td (How to Calculate Marginal Revenue) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (To calculate marginal revenue, find total revenue before and after the change, subtract to) Tj ET
+BT /F1 10.5 Tf 48 688 Td (get the change in total revenue, subtract the quantities, then divide the revenue change by) Tj ET
+BT /F1 10.5 Tf 48 673 Td (the quantity change. Example: revenue rises from $50,000 to $52,800 as sales grow by 100) Tj ET
+BT /F1 10.5 Tf 48 658 Td (units, so marginal revenue is $28 per extra unit.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 606 Td (How to Calculate Marginal Revenue. How to Calculate Marginal Revenue With Example. How to) Tj ET
+BT /F1 10.5 Tf 48 591 Td (Calculate Marginal Revenue From a Table. How to Calculate Marginal Revenue in Economics. How) Tj ET
+BT /F1 10.5 Tf 48 576 Td (to Calculate Marginal Revenue in Excel. How to Calculate Marginal Revenue in a Monopoly.) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Marginal Revenue and Marginal Cost. How to Calculate Marginal Revenue Product. Marginal) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Revenue Calculator. Related Revenue Guides.) Tj ET
+BT /F1 10.5 Tf 48 531 Td () Tj ET
+BT /F2 14 Tf 48 516 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 494 Td (Change in quantity | units) Tj ET
+BT /F1 10.5 Tf 48 479 Td () Tj ET
+BT /F1 10.5 Tf 48 464 Td (Marginal revenue | per extra unit`}) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (Against marginal cost | : extra units add profit` : r.mr === mc ? "Marginal revenue equals) Tj ET
+BT /F1 10.5 Tf 48 419 Td (marginal cost: this is the stopping point" : `Marginal revenue is below marginal cost of $ :) Tj ET
+BT /F1 10.5 Tf 48 404 Td (extra units cut profit`}) Tj ET
+BT /F1 10.5 Tf 48 389 Td () Tj ET
+BT /F1 10.5 Tf 48 374 Td (Units sold | Price per unit | Total revenue | Marginal revenue from previous row) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (80 | $45 | $3,600 | First row, nothing to compare) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (100 | $42 | $4,200 | \($4,200 ? $3,600\) ÷ 20 = $30) Tj ET
+BT /F1 10.5 Tf 48 299 Td () Tj ET
+BT /F1 10.5 Tf 48 284 Td (120 | $35 | $4,200 | \($4,200 ? $4,200\) ÷ 20 = $0) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (140 | $28 | $3,920 | \($3,920 ? $4,200\) ÷ 20 = ?$14) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (Row | A: Units sold | B: Total revenue | C: Marginal revenue formula | Result) Tj ET
+BT /F1 10.5 Tf 48 209 Td () Tj ET
+BT /F1 10.5 Tf 48 194 Td (2 | 80 | 3600 | Leave blank, first row | None) Tj ET
+BT /F1 10.5 Tf 48 179 Td () Tj ET
+BT /F1 10.5 Tf 48 164 Td (3 | 100 | 4200 | =\(B3-B2\)/\(A3-A2\) | $30) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (4 | 120 | 4200 | =\(B4-B3\)/\(A4-A3\) | $0) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (5 | 140 | 3920 | =\(B5-B4\)/\(A5-A4\) | ?$14) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F2 14 Tf 48 74 Td (Worked examples) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4424 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (1,000 units at $50 is $50,000 and 1,100 units at $48 is $52,800. Change in revenue $2,800) Tj ET
+BT /F1 10.5 Tf 48 755 Td (divided by 100 extra units gives marginal revenue of $28, below the $48 price because the) Tj ET
+BT /F1 10.5 Tf 48 740 Td (price cut also applies to the first 1,000 units.) Tj ET
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F1 10.5 Tf 48 710 Td (Demand P = 100 ? 2Q. Total revenue TR = P × Q = 100Q ? 2Q². Differentiate: MR = 100 ? 4Q. At) Tj ET
+BT /F1 10.5 Tf 48 695 Td (Q = 10, price is $80 but marginal revenue is $60, because selling more means a lower price) Tj ET
+BT /F1 10.5 Tf 48 680 Td (on all ten units.) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F1 10.5 Tf 48 650 Td (Set MR = 100 ? 4Q to zero and quantity is 25 units, where total revenue reaches its maximum.) Tj ET
+BT /F1 10.5 Tf 48 635 Td (Past that point marginal revenue is negative and total revenue falls, exactly like the last) Tj ET
+BT /F1 10.5 Tf 48 620 Td (row of the table above.) Tj ET
+BT /F1 10.5 Tf 48 605 Td () Tj ET
+BT /F1 10.5 Tf 48 590 Td (Marginal revenue is $28 per extra unit and marginal cost is $20, so each extra unit adds $8) Tj ET
+BT /F1 10.5 Tf 48 575 Td (of profit. Keep expanding while that gap stays positive.) Tj ET
+BT /F1 10.5 Tf 48 560 Td () Tj ET
+BT /F2 14 Tf 48 545 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 523 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 508 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 493 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 478 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 463 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 448 Td () Tj ET
+BT /F2 14 Tf 48 433 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 411 Td (How do I calculate marginal revenue? Find total revenue before and after the change,) Tj ET
+BT /F1 10.5 Tf 48 396 Td (subtract to get the change in total revenue, subtract the quantities to get the change in) Tj ET
+BT /F1 10.5 Tf 48 381 Td (quantity, then divide: marginal revenue equals change in total revenue divided by change in) Tj ET
+BT /F1 10.5 Tf 48 366 Td (quantity. Example: revenue rises from $50,000 at 1,000 units to $52,800 at 1,100 units, so) Tj ET
+BT /F1 10.5 Tf 48 351 Td (marginal revenue is $2,800 divided by 100, which is $28 per extra unit.) Tj ET
+BT /F1 10.5 Tf 48 336 Td () Tj ET
+BT /F1 10.5 Tf 48 321 Td (What is the marginal revenue formula? Marginal revenue equals change in total revenue) Tj ET
+BT /F1 10.5 Tf 48 306 Td (divided by change in quantity sold, written MR = ?TR ÷ ?Q. Total revenue itself is price) Tj ET
+BT /F1 10.5 Tf 48 291 Td (multiplied by quantity. With a demand function, marginal revenue is the derivative of total) Tj ET
+BT /F1 10.5 Tf 48 276 Td (revenue with respect to quantity.) Tj ET
+BT /F1 10.5 Tf 48 261 Td () Tj ET
+BT /F1 10.5 Tf 48 246 Td (How to calculate marginal revenue from a table? Multiply price by quantity in each row to) Tj ET
+BT /F1 10.5 Tf 48 231 Td (get total revenue, then for each step divide the change in total revenue by the change in) Tj ET
+BT /F1 10.5 Tf 48 216 Td (quantity. If quantity rises one unit at a time, the revenue difference alone is the marginal) Tj ET
+BT /F1 10.5 Tf 48 201 Td (revenue. The first row has no marginal revenue because there is no earlier row to compare) Tj ET
+BT /F1 10.5 Tf 48 186 Td (with.) Tj ET
+BT /F1 10.5 Tf 48 171 Td () Tj ET
+BT /F1 10.5 Tf 48 156 Td (How to calculate MR and MC? Marginal revenue is change in total revenue divided by change in) Tj ET
+BT /F1 10.5 Tf 48 141 Td (quantity. Marginal cost is change in total cost divided by change in quantity, using the) Tj ET
+BT /F1 10.5 Tf 48 126 Td (same quantity step. Compare the two at the same output: sell more while marginal revenue is) Tj ET
+BT /F1 10.5 Tf 48 111 Td (above marginal cost, stop where they are equal.) Tj ET
+BT /F1 10.5 Tf 48 96 Td () Tj ET
+BT /F1 10.5 Tf 48 81 Td (How do I calculate MC? Marginal cost equals change in total cost divided by change in) Tj ET
+BT /F1 10.5 Tf 48 66 Td (quantity produced. Example: total cost rises from $30,000 at 1,000 units to $32,000 at 1,100) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 4575 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (units, so marginal cost is $2,000 divided by 100, which is $20 per extra unit.) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (When does MC equal MR? At the profit maximizing quantity. While marginal revenue is above) Tj ET
+BT /F1 10.5 Tf 48 725 Td (marginal cost, extra units add profit. Once marginal cost rises above marginal revenue,) Tj ET
+BT /F1 10.5 Tf 48 710 Td (extra units cut profit. The crossing point, MR = MC, is where a firm should stop expanding,) Tj ET
+BT /F1 10.5 Tf 48 695 Td (as OpenStax Principles of Economics explains.) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (What is marginal revenue \(MR\)? Marginal revenue is the extra revenue from selling additional) Tj ET
+BT /F1 10.5 Tf 48 650 Td (units: the change in total revenue per extra unit sold. It is not the price. When selling) Tj ET
+BT /F1 10.5 Tf 48 635 Td (more means cutting price on every unit, marginal revenue comes out below the price, and it) Tj ET
+BT /F1 10.5 Tf 48 620 Td (can even turn negative.) Tj ET
+BT /F1 10.5 Tf 48 605 Td () Tj ET
+BT /F1 10.5 Tf 48 590 Td (What is the difference between revenue and marginal revenue? Revenue, or total revenue, is) Tj ET
+BT /F1 10.5 Tf 48 575 Td (all the money from sales: price multiplied by quantity. Marginal revenue is only the change) Tj ET
+BT /F1 10.5 Tf 48 560 Td (in that total when quantity changes, divided by the quantity change. Average revenue is) Tj ET
+BT /F1 10.5 Tf 48 545 Td (total revenue divided by quantity, which equals price when one price applies to all units.) Tj ET
+BT /F1 10.5 Tf 48 530 Td () Tj ET
+BT /F1 10.5 Tf 48 515 Td (What is the formula for calculating revenue? Total revenue equals price multiplied by) Tj ET
+BT /F1 10.5 Tf 48 500 Td (quantity sold. Example: 100 units at $42 gives total revenue of $4,200. Marginal revenue) Tj ET
+BT /F1 10.5 Tf 48 485 Td (then compares two such totals: change in total revenue divided by change in quantity.) Tj ET
+BT /F1 10.5 Tf 48 470 Td () Tj ET
+BT /F1 10.5 Tf 48 455 Td (How to find the MR equation? Start from the demand equation, multiply price by quantity to) Tj ET
+BT /F1 10.5 Tf 48 440 Td (get total revenue as a function of quantity, then differentiate. Example: demand P = 100 ?) Tj ET
+BT /F1 10.5 Tf 48 425 Td (2Q gives total revenue TR = 100Q ? 2Q², so marginal revenue MR = 100 ? 4Q. Same intercept as) Tj ET
+BT /F1 10.5 Tf 48 410 Td (demand, twice the slope.) Tj ET
+BT /F1 10.5 Tf 48 395 Td () Tj ET
+BT /F1 10.5 Tf 48 380 Td (How is MRP calculated? Marginal revenue product equals marginal product multiplied by) Tj ET
+BT /F1 10.5 Tf 48 365 Td (marginal revenue. Example: one more worker adds 12 units a day and each unit adds $85 of) Tj ET
+BT /F1 10.5 Tf 48 350 Td (marginal revenue, so marginal revenue product is 12 × $85 = $1,020 a day. Hire while that) Tj ET
+BT /F1 10.5 Tf 48 335 Td (figure is above the wage.) Tj ET
+BT /F1 10.5 Tf 48 320 Td () Tj ET
+BT /F1 10.5 Tf 48 305 Td (What is the MRP formula? MRP = marginal product × marginal revenue. In perfect competition) Tj ET
+BT /F1 10.5 Tf 48 290 Td (marginal revenue equals price, so MRP is often written as marginal product multiplied by) Tj ET
+BT /F1 10.5 Tf 48 275 Td (price. With market power, use marginal revenue, not price, because extra output pushes price) Tj ET
+BT /F1 10.5 Tf 48 260 Td (down.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (How to calculate MRP in Excel? Put marginal product in one cell and marginal revenue in) Tj ET
+BT /F1 10.5 Tf 48 215 Td (another, then multiply them. If marginal product is in B2 and marginal revenue in C2, enter) Tj ET
+BT /F1 10.5 Tf 48 200 Td (=B2*C2. For marginal revenue itself, with quantity in column A and total revenue in column) Tj ET
+BT /F1 10.5 Tf 48 185 Td (B, enter =\(B3-B2\)/\(A3-A2\) in row 3 and copy down.) Tj ET
+BT /F1 10.5 Tf 48 170 Td () Tj ET
+BT /F1 10.5 Tf 48 155 Td (How do you calculate the marginal revenue product? Work out how many extra units the added) Tj ET
+BT /F1 10.5 Tf 48 140 Td (input produces, that is marginal product, then multiply by the marginal revenue each extra) Tj ET
+BT /F1 10.5 Tf 48 125 Td (unit brings in. Example: 12 extra units at $85 marginal revenue each gives a marginal) Tj ET
+BT /F1 10.5 Tf 48 110 Td (revenue product of $1,020.) Tj ET
+BT /F1 10.5 Tf 48 95 Td () Tj ET
+BT /F1 10.5 Tf 48 80 Td (Can you show me a graph of marginal revenue? For a firm that must cut price to sell more,) Tj ET
+BT /F1 10.5 Tf 48 65 Td (marginal revenue slopes downward and sits below the demand curve, starting at the same) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 266 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (intercept with twice the slope for straight line demand. It crosses zero where total revenue) Tj ET
+BT /F1 10.5 Tf 48 755 Td (is at its maximum. In perfect competition it is flat at the market price.) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+11 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 11 0 R >>
+endobj
 xref
-0 6
+0 13
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000002136 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003504 00000 n 
+0000003637 00000 n 
+0000008113 00000 n 
+0000008246 00000 n 
+0000012873 00000 n 
+0000013006 00000 n 
+0000013323 00000 n 
+0000013457 00000 n 
+0000013534 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 13 /Root 12 0 R >>
 startxref
-2206
+13585
 %%EOF

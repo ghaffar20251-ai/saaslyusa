@@ -18,18 +18,18 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // integration work. Independent buying guide. Prices are named vendor
 // and directory figures checked December 2026.
 const faqs = [
-  { question: "What is ai integration service?", answer: "AI integration services connect AI models, agents and data pipelines into the software you already run, such as a CRM, ERP, ticketing system or data warehouse. The work covers data access, APIs, permissions, evaluation, human approval and monitoring, so AI acts inside real workflows instead of sitting in a demo." },
-  { question: "What does ai integration services include?", answer: "Readiness and data audit, architecture, model and retrieval setup, API and middleware connections, identity and permission rules, guardrails and human approval, evaluation testing, launch, monitoring and tuning. Good scope names each system, each action the AI may take, and who owns code, prompts, logs and data." },
-  { question: "How much does ai integration services cost?", answer: "Published ranges disagree by systems count. One modern system reads $20,000 to $80,000 depending on source, several systems $40,000 to $250,000, plus care at 15 to 25 percent of build cost a year. A legacy system with no API can add far more than the AI itself." },
-  { question: "How long does ai integration services take?", answer: "Teamvoy publishes 8 to 12 weeks for a single system with defined requirements and 16 to 20 weeks for multi system work. A paid discovery sprint of about two weeks comes first in strong offers, because data access and permissions decide the real timeline." },
-  { question: "Is ai integration services worth it?", answer: "Yes when one workflow repeats at volume, the systems of record are clear, and a person approves consequential actions. It is not worth it when data is stale, permissions are unresolved, or a built in AI feature in your current software already does the job." },
-  { question: "How do I choose ai integration services?", answer: "Ask for named production integrations, a data boundary map, permission design per user, evaluation results on real cases, fallback and rollback plan, written rate card and minimum, ownership of code and logs, and monthly model, hosting and care cost in writing." },
-  { question: "What are examples of ai integration?", answer: "A support copilot grounded in help docs and order data, invoice processing into an ERP, CRM ticket routing and drafting, document search over internal files with permissions, forecasting from warehouse data, and agents that prepare actions for human approval." },
-  { question: "What are the best ai integration platforms?", answer: "Platforms such as AWS Glue, Azure Logic Apps, Composio, Merge and Pipedream connect systems and tools, while cloud AI platforms host models. A platform is plumbing, not a finished workflow. You still need data rules, evaluation, approval steps and an owner." },
-  { question: "What is generative ai integration services?", answer: "Connecting generative AI, such as large language models and retrieval over your documents, into existing products and workflows. It is the most common current form of AI integration, and it carries the same grounding, permission and evaluation duties." },
+  { question: "What is AI integration service?", answer: "AI integration services connect AI models, agents and data pipelines into the software you already run, such as a CRM, ERP, ticketing system or data warehouse. The work covers data access, APIs, permissions, evaluation, human approval and monitoring, so AI acts inside real workflows instead of sitting in a demo." },
+  { question: "What do AI integration services include?", answer: "Readiness and data audit, architecture, model and retrieval setup, API and middleware connections, identity and permission rules, guardrails and human approval, evaluation testing, launch, monitoring and tuning. Good scope names each system, each action the AI may take, and who owns code, prompts, logs and data." },
+  { question: "How much do AI integration services cost?", answer: "Published ranges disagree by systems count. One modern system reads $20,000 to $80,000 depending on source, several systems $40,000 to $250,000, plus care at 15 to 25 percent of build cost a year. A legacy system with no API can add far more than the AI itself." },
+  { question: "How long do AI integration services take?", answer: "Teamvoy publishes 8 to 12 weeks for a single system with defined requirements and 16 to 20 weeks for multi system work. A paid discovery sprint of about two weeks comes first in strong offers, because data access and permissions decide the real timeline." },
+  { question: "Are AI integration services worth it?", answer: "Yes when one workflow repeats at volume, the systems of record are clear, and a person approves consequential actions. It is not worth it when data is stale, permissions are unresolved, or a built in AI feature in your current software already does the job." },
+  { question: "How do I choose AI integration services?", answer: "Ask for named production integrations, a data boundary map, permission design per user, evaluation results on real cases, fallback and rollback plan, written rate card and minimum, ownership of code and logs, and monthly model, hosting and care cost in writing." },
+  { question: "What are examples of AI integration?", answer: "A support copilot grounded in help docs and order data, invoice processing into an ERP, CRM ticket routing and drafting, document search over internal files with permissions, forecasting from warehouse data, and agents that prepare actions for human approval." },
+  { question: "What are the best AI integration platforms?", answer: "Platforms such as AWS Glue, Azure Logic Apps, Composio, Merge and Pipedream connect systems and tools, while cloud AI platforms host models. A platform is plumbing, not a finished workflow. You still need data rules, evaluation, approval steps and an owner." },
+  { question: "What are generative AI integration services?", answer: "Connecting generative AI, such as large language models and retrieval over your documents, into existing products and workflows. It is the most common current form of AI integration, and it carries the same grounding, permission and evaluation duties." },
   { question: "How to integrate with AI safely?", answer: "Start read only on one workflow, enforce each user permissions in the system around the model, require human approval for sends, payments and deletes, log every action, test on unselected real cases including refusals, and keep a named owner who can switch it off." },
-  { question: "What is an ai integration company?", answer: "A firm that designs and builds the connection between AI and your systems of record. Enterprise consultancies such as IBM sell governance first programs, specialized engineering shops publish fixed tiers, and smaller studios price one feature at a time." },
-  { question: "What is an ai integration specialist?", answer: "The engineer or consultant who maps data, APIs, permissions and evaluation for an AI workflow. Hire for production integration proof, security design and monitoring, not prompt demos. Salary and course searches are a different intent from buying the service." },
+  { question: "What is an AI integration company?", answer: "A firm that designs and builds the connection between AI and your systems of record. Enterprise consultancies such as IBM sell governance first programs, specialized engineering shops publish fixed tiers, and smaller studios price one feature at a time." },
+  { question: "What is an AI integration specialist?", answer: "The engineer or consultant who maps data, APIs, permissions and evaluation for an AI workflow. Hire for production integration proof, security design and monitoring, not prompt demos. Salary and course searches are a different intent from buying the service." },
   { question: "Will our data train the AI model?", answer: "With the OpenAI API, data is not used to train models unless you explicitly opt in, and abuse monitoring logs are kept up to 30 days by default. Every provider and integration vendor differs, so retention, residency and subcontractors belong in the contract." },
   { question: "Pilot or full build first?", answer: "Pilot first, but a real one: live data with real permissions, unselected cases, measured wrong answer rate and cost per task. A demo on clean exports with one powerful login proves the model can do the task, not that production is safe." },
   { question: "What should an AI integration quote include?", answer: "Counted systems and actions, data preparation, permission design, evaluation set, approval and rollback steps, rate card and minimum, model and hosting fees, care percentage, ownership and exit terms. Missing care and data lines are where budgets break." },
@@ -141,7 +141,7 @@ function AiIntegration() {
             The work covers data access, APIs, permissions, evaluation,
             human approval and monitoring, so AI acts on real records
             safely instead of performing in a demo.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/ai-integration-services.webp"
@@ -205,9 +205,9 @@ function AiIntegration() {
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does ai integration services cost?", answer: "One system $20,000 to $80,000 by source, several systems $40,000 to $250,000, plus care yearly." },
-          { question: "Is ai integration services worth it?", answer: "Yes at repeat volume with clear systems of record. No when data and permissions are unresolved." },
-          { question: "How long does ai integration services take?", answer: "Published single system timelines read 8 to 12 weeks, multi system 16 to 20 weeks." },
+          { question: "How much do AI integration services cost?", answer: "One system $20,000 to $80,000 by source, several systems $40,000 to $250,000, plus care yearly." },
+          { question: "Are AI integration services worth it?", answer: "Yes at repeat volume with clear systems of record. No when data and permissions are unresolved." },
+          { question: "How long do AI integration services take?", answer: "Published single system timelines read 8 to 12 weeks, multi system 16 to 20 weeks." },
         ]} />
       </section>
 
@@ -256,7 +256,7 @@ function AiIntegration() {
         </p>
         <InlineQuestions items={[
           { question: "What should an AI integration quote include?", answer: "Systems, actions, data prep, permissions, evaluation, approval, fees, care, ownership and exit terms." },
-          { question: "What are the best ai integration platforms?", answer: "Glue, Logic Apps, Composio, Merge and Pipedream are plumbing. Workflow, rules and owner still decide." },
+          { question: "What are the best AI integration platforms?", answer: "Glue, Logic Apps, Composio, Merge and Pipedream are plumbing. Workflow, rules and owner still decide." },
         ]} />
       </section>
 

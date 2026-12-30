@@ -137,7 +137,7 @@ function NationalSeoServices() {
             technical health, content hubs, earned links and AI answer
             visibility. Published floors read in late 2026 run $500 to
             $5,000 a month by scope. SaaSly USA does not sell SEO.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/national-seo-services.webp"
@@ -193,7 +193,7 @@ function NationalSeoServices() {
               <tr><td>Thrive Agency</td><td>Entry SEO from $500 a month</td><td>Narrow starter scope, month-to-month</td><td>Not a full national program at the floor</td><td>National guides checked Dec 2026</td></tr>
               <tr><td>Straight North</td><td>From $1,500, most $4,000 to $8,000</td><td>Custom mid-size program</td><td>Floor is below typical spend</td><td>National guide checked Dec 2026</td></tr>
               <tr><td>WebFX</td><td>Packages $2,900 to $9,200 a month</td><td>Fixed package scope, large team</td><td>Six-month commitment listed</td><td>Comparisons checked Nov to Dec 2026</td></tr>
-              <tr><td>Searchbloom</td><td>SEO from $3,000 a month</td><td>Technical, content, links, analyst</td><td>Custom scope; counts not published</td><td>Vendor pricing read 21 to 28 Dec 2026</td></tr>
+              <tr><td>Searchbloom</td><td>SEO from $3,000 a month</td><td>Technical, content, links, analyst</td><td>Custom scope; counts not published</td><td>Pricing guides Tekenza, Velavix and SapphireKit, read 21 to 28 Dec 2026; confirm on vendor site</td></tr>
               <tr><td>Victorious</td><td>From $5,000 a month</td><td>Search-only SEO plus AI search</td><td>One guide said about $8,000; confirm</td><td>Guides checked Nov to Dec 2026</td></tr>
             </tbody>
           </table>

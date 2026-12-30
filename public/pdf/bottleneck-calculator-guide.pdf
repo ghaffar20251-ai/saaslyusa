@@ -1,57 +1,188 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [4 0 R] /Count 1 >>
-endobj
-3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
-4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
-5 0 obj
-<< /Length 1403 >>
+3 0 obj
+<< /Length 3614 >>
 stream
-BT /F1 13 Tf 50 790 Td 18 TL
-(Bottleneck Calculator Guide - SaaSly USA) Tj T*
-T*
-(Formula: delivered FPS is the lower of the CPU ceiling and GPU ceiling.) Tj T*
-(Unused capability = \(faster ceiling - slower ceiling\) / faster ceiling x 100.) Tj T*
-(Worked check: CPU 110, GPU 180 delivers 110 FPS, unused 38.9 percent, CPU limit.) Tj T*
-T*
-(Good percentage bands \(published models disagree\):) Tj T*
-(IObit: below 10 percent good, 10 to 20 percent acceptable.) Tj T*
-(BottleneckCalculator.si: 0-10 balanced, 10-20 minor, 20-35 noticeable, 35+ severe.) Tj T*
-(PCPartGuide Sep 2026: under 10 balanced, 10-25 mild, 25-45 significant, over 45 severe.) Tj T*
-T*
-(Real usage test:) Tj T*
-(1. Overlay GPU usage, per core CPU usage, frame rate, frame time \(MSI Afterburner\).) Tj T*
-(2. Turn off V-Sync and every frame cap.) Tj T*
-(3. Play a busy scene for three to five minutes.) Tj T*
-(4. GPU 95 to 99 percent means GPU bound, which is healthy.) Tj T*
-(5. Low GPU usage plus one pinned CPU core means CPU bound.) Tj T*
-(6. Confirm: drop resolution. FPS jumps = GPU limit. Barely moves = CPU limit.) Tj T*
-T*
-(Before upgrading: check temperatures, memory capacity and channels,) Tj T*
-(background apps, and delivered FPS against your actual target.) Tj T*
-(Resolution pixels: 1080p 2,073,600; 1440p 3,686,400; 4K 8,294,400.) Tj T*
-T*
-(Full guide: https://saaslyusa.vercel.app/bottleneck-calculator) Tj T*
-ET
+BT /F2 20 Tf 48 770 Td (Bottleneck Calculator) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (A bottleneck calculator estimates whether your CPU or GPU limits frame rate at a chosen) Tj ET
+BT /F1 10.5 Tf 48 688 Td (resolution. This one uses benchmark frame rate ceilings you enter, so the maths is visible:) Tj ET
+BT /F1 10.5 Tf 48 673 Td (delivered frame rate is the lower ceiling, and the percentage is the faster part capability) Tj ET
+BT /F1 10.5 Tf 48 658 Td (left unused. Below about 10 percent is balanced; above 20 percent, confirm with live usage) Tj ET
+BT /F1 10.5 Tf 48 643 Td (before upgrading.) Tj ET
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F2 14 Tf 48 613 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 591 Td (What Is a Bottleneck Calculator?. CPU and GPU Bottleneck Calculator. Bottleneck Calculator) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Formula. What Is a Good Bottleneck Percentage?. CPU Bottleneck vs GPU Bottleneck. Bottleneck) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Calculator by Resolution. Best Bottleneck Calculator Tools Compared. Are Bottleneck) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Calculators Accurate?. How to Check a Bottleneck With GPU Usage. Related Calculator and Tool) Tj ET
+BT /F1 10.5 Tf 48 531 Td (Guides.) Tj ET
+BT /F1 10.5 Tf 48 516 Td () Tj ET
+BT /F2 14 Tf 48 501 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 479 Td (Delivered FPS | Limiter | Unused capability | Band | Target) Tj ET
+BT /F1 10.5 Tf 48 464 Td () Tj ET
+BT /F1 10.5 Tf 48 449 Td (Source | Balanced | Minor | Noticeable | Severe) Tj ET
+BT /F1 10.5 Tf 48 434 Td () Tj ET
+BT /F1 10.5 Tf 48 419 Td (IObit calculator page | Below 10% | 10 to 20% acceptable | Not stated | Not stated) Tj ET
+BT /F1 10.5 Tf 48 404 Td () Tj ET
+BT /F1 10.5 Tf 48 389 Td (BottleneckCalculator.si model | 0 to 10% | 10 to 20% | 20 to 35% | 35% and above) Tj ET
+BT /F1 10.5 Tf 48 374 Td () Tj ET
+BT /F1 10.5 Tf 48 359 Td (PCPartGuide methodology, Sep 2026 | Under 10% | 10 to 25% mild | 25 to 45% significant |) Tj ET
+BT /F1 10.5 Tf 48 344 Td (Over 45%) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (This page calculator | Under 10% | 10 to 20% | 20 to 35% | 35% and above) Tj ET
+BT /F1 10.5 Tf 48 299 Td () Tj ET
+BT /F1 10.5 Tf 48 284 Td (Approach | Inputs | Strength | Watch out | Source and date) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (PC-Builds | CPU, GPU, resolution | Clear accuracy disclaimer | Scores and game weights) Tj ET
+BT /F1 10.5 Tf 48 239 Td (hidden | Vendor page read Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 224 Td () Tj ET
+BT /F1 10.5 Tf 48 209 Td (IObit | CPU, GPU, RAM, storage, use | Wider system inputs | 90 to 95% accuracy is a vendor) Tj ET
+BT /F1 10.5 Tf 48 194 Td (claim | Vendor page read 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 179 Td () Tj ET
+BT /F1 10.5 Tf 48 164 Td (Methodology models | Part indexes, game, resolution | Formula and bands published | Laptops) Tj ET
+BT /F1 10.5 Tf 48 149 Td (and VRAM overflow often excluded | PCPartGuide, Sep 2026) Tj ET
+BT /F1 10.5 Tf 48 134 Td () Tj ET
+BT /F1 10.5 Tf 48 119 Td (Ceiling calculator here | Your benchmark FPS ceilings | Every number traceable | Needs) Tj ET
+BT /F1 10.5 Tf 48 104 Td (benchmark figures from reviews | Formula on this page) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (Live usage overlay | Your PC, your game, your settings | Actual measurement | Only after you) Tj ET
 endstream
 endobj
+4 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4272 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (own the parts | MSI Afterburner method) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F2 14 Tf 48 740 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 718 Td (CPU ceiling 110 and GPU ceiling 180 delivers 110 FPS. Unused capability is \(180 minus 110\)) Tj ET
+BT /F1 10.5 Tf 48 703 Td (divided by 180, which is 38.9 percent, a CPU limit. Swap the numbers and the same 38.9) Tj ET
+BT /F1 10.5 Tf 48 688 Td (percent becomes a GPU limit. Equal ceilings give 0 percent.) Tj ET
+BT /F1 10.5 Tf 48 673 Td () Tj ET
+BT /F2 14 Tf 48 658 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 636 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 621 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 606 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 591 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 576 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 561 Td () Tj ET
+BT /F2 14 Tf 48 546 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 524 Td (What is a bottleneck calculator? A bottleneck calculator estimates whether your CPU or your) Tj ET
+BT /F1 10.5 Tf 48 509 Td (GPU limits frame rate in games. It compares what each part can deliver at your resolution) Tj ET
+BT /F1 10.5 Tf 48 494 Td (and settings, then reports the gap as a percentage. Treat that percentage as a balance) Tj ET
+BT /F1 10.5 Tf 48 479 Td (estimate, not a measured frame rate loss.) Tj ET
+BT /F1 10.5 Tf 48 464 Td () Tj ET
+BT /F1 10.5 Tf 48 449 Td (How do I calculate a CPU bottleneck? Take the frame rate your CPU can sustain and the frame) Tj ET
+BT /F1 10.5 Tf 48 434 Td (rate your GPU can sustain at the same resolution. If the CPU figure is lower, unused GPU) Tj ET
+BT /F1 10.5 Tf 48 419 Td (capability equals GPU ceiling minus CPU ceiling, divided by GPU ceiling, times 100. A 110) Tj ET
+BT /F1 10.5 Tf 48 404 Td (FPS CPU ceiling against a 180 FPS GPU ceiling is a 38.9 percent CPU limit.) Tj ET
+BT /F1 10.5 Tf 48 389 Td () Tj ET
+BT /F1 10.5 Tf 48 374 Td (What is a good bottleneck percentage? Sources disagree on the bands. IObit calls below 10) Tj ET
+BT /F1 10.5 Tf 48 359 Td (percent good and 10 to 20 percent acceptable. Other published models call under 10 percent) Tj ET
+BT /F1 10.5 Tf 48 344 Td (balanced and 10 to 25 percent mild. Below about 10 percent, most players notice nothing;) Tj ET
+BT /F1 10.5 Tf 48 329 Td (above 20 percent, check real usage before spending.) Tj ET
+BT /F1 10.5 Tf 48 314 Td () Tj ET
+BT /F1 10.5 Tf 48 299 Td (Is a 20 percent bottleneck bad? Not automatically. A 20 percent GPU limit at high resolution) Tj ET
+BT /F1 10.5 Tf 48 284 Td (is normal gaming, because the graphics card should be the busy part. A 20 percent CPU limit) Tj ET
+BT /F1 10.5 Tf 48 269 Td (at 1080p with high refresh targets matters more, because frame rate stops rising when you) Tj ET
+BT /F1 10.5 Tf 48 254 Td (lower settings.) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (Are bottleneck calculators accurate? Only as a rough balance check. Calculators compare) Tj ET
+BT /F1 10.5 Tf 48 209 Td (stored average scores, while real limits move with the game engine, settings, frame caps,) Tj ET
+BT /F1 10.5 Tf 48 194 Td (thermals, background apps and memory speed. Different sites regularly give different) Tj ET
+BT /F1 10.5 Tf 48 179 Td (percentages for the same pair, so never buy a part from one decimal place.) Tj ET
+BT /F1 10.5 Tf 48 164 Td () Tj ET
+BT /F1 10.5 Tf 48 149 Td (Why do bottleneck calculators disagree? Each site hides different part scores, resolution) Tj ET
+BT /F1 10.5 Tf 48 134 Td (weights and band thresholds. One model may call 15 percent normal while another calls it a) Tj ET
+BT /F1 10.5 Tf 48 119 Td (warning. The direction, CPU limit or GPU limit, is usually more trustworthy than the exact) Tj ET
+BT /F1 10.5 Tf 48 104 Td (number.) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (How can I tell if my CPU is bottlenecking my GPU? Play a demanding scene with an overlay) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 3942 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (such as MSI Afterburner and watch GPU usage with no frame cap. GPU usage well below 95) Tj ET
+BT /F1 10.5 Tf 48 755 Td (percent while one CPU core sits near 100 percent points to a CPU limit. Confirm by lowering) Tj ET
+BT /F1 10.5 Tf 48 740 Td (resolution: if frame rate barely moves, the CPU is the ceiling.) Tj ET
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F1 10.5 Tf 48 710 Td (What GPU usage is normal while gaming? GPU usage of 95 to 99 percent in a demanding,) Tj ET
+BT /F1 10.5 Tf 48 695 Td (uncapped game is normal and healthy: the graphics card is the limit and the CPU is keeping) Tj ET
+BT /F1 10.5 Tf 48 680 Td (up. Low GPU usage is only a warning when frame rate is lower than you want and no cap or) Tj ET
+BT /F1 10.5 Tf 48 665 Td (sync limit explains it.) Tj ET
+BT /F1 10.5 Tf 48 650 Td () Tj ET
+BT /F1 10.5 Tf 48 635 Td (Does resolution change the bottleneck? Yes, more than almost anything else. At 1080p the CPU) Tj ET
+BT /F1 10.5 Tf 48 620 Td (prepares frames quickly and often limits high frame rates. At 1440p and 4K each frame costs) Tj ET
+BT /F1 10.5 Tf 48 605 Td (the GPU far more, so most systems become GPU limited and the CPU matters less.) Tj ET
+BT /F1 10.5 Tf 48 590 Td () Tj ET
+BT /F1 10.5 Tf 48 575 Td (Can RAM cause a bottleneck? Yes. Too little system memory causes stutter, paging and long) Tj ET
+BT /F1 10.5 Tf 48 560 Td (loads, and slow or single channel memory can hold back CPU frame preparation. A RAM) Tj ET
+BT /F1 10.5 Tf 48 545 Td (bottleneck calculator result only means something alongside capacity, speed and channel) Tj ET
+BT /F1 10.5 Tf 48 530 Td (checks in your real games.) Tj ET
+BT /F1 10.5 Tf 48 515 Td () Tj ET
+BT /F1 10.5 Tf 48 500 Td (Does a laptop bottleneck calculator work the same way? Not reliably. Laptop parts share) Tj ET
+BT /F1 10.5 Tf 48 485 Td (names with desktop parts but run at lower power limits with tighter cooling, so desktop) Tj ET
+BT /F1 10.5 Tf 48 470 Td (scores mislead. For a gaming laptop, measure GPU usage and temperatures in your own games) Tj ET
+BT /F1 10.5 Tf 48 455 Td (instead of trusting a desktop database.) Tj ET
+BT /F1 10.5 Tf 48 440 Td () Tj ET
+BT /F1 10.5 Tf 48 425 Td (Is this bottleneck calculator free? Yes. The ceiling calculator on this page is free, needs) Tj ET
+BT /F1 10.5 Tf 48 410 Td (no signup and runs in your browser. You enter benchmark frame rate ceilings from reviews or) Tj ET
+BT /F1 10.5 Tf 48 395 Td (your own testing, and the maths is shown in full.) Tj ET
+BT /F1 10.5 Tf 48 380 Td () Tj ET
+BT /F1 10.5 Tf 48 365 Td (Should I upgrade my CPU or GPU first? Upgrade the part that limits the games you actually) Tj ET
+BT /F1 10.5 Tf 48 350 Td (play. GPU pinned near 100 percent and you want higher settings or resolution: GPU first. GPU) Tj ET
+BT /F1 10.5 Tf 48 335 Td (usage low, one CPU core pinned, settings changes do not help: CPU first, after checking) Tj ET
+BT /F1 10.5 Tf 48 320 Td (memory, cooling and background apps.) Tj ET
+BT /F1 10.5 Tf 48 305 Td () Tj ET
+BT /F1 10.5 Tf 48 290 Td (Can settings fix a bottleneck without buying parts? Often, partly. For a GPU limit, lower) Tj ET
+BT /F1 10.5 Tf 48 275 Td (resolution, shadows, ray tracing or use upscaling. For a CPU limit, reduce crowd density,) Tj ET
+BT /F1 10.5 Tf 48 260 Td (view distance, physics and background apps, and cap frame rate near what the CPU can sustain) Tj ET
+BT /F1 10.5 Tf 48 245 Td (for steadier frame times.) Tj ET
+BT /F1 10.5 Tf 48 230 Td () Tj ET
+BT /F1 10.5 Tf 48 215 Td (What is the difference between CPU bound and GPU bound? CPU bound means the processor cannot) Tj ET
+BT /F1 10.5 Tf 48 200 Td (prepare frames fast enough, so the GPU waits and its usage drops. GPU bound means the) Tj ET
+BT /F1 10.5 Tf 48 185 Td (graphics card renders as fast as it can, usage sits near maximum, and raising settings costs) Tj ET
+BT /F1 10.5 Tf 48 170 Td (frame rate while CPU strain barely changes.) Tj ET
+BT /F1 10.5 Tf 48 155 Td () Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
+endobj
 xref
-0 6
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000185 00000 n 
-0000000311 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003820 00000 n 
+0000003952 00000 n 
+0000008276 00000 n 
+0000008408 00000 n 
+0000012402 00000 n 
+0000012534 00000 n 
+0000012603 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 11 /Root 10 0 R >>
 startxref
-1766
+12653
 %%EOF

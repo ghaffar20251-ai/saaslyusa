@@ -19,19 +19,19 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // checked December 2026. Not legal advice.
 const faqs = [
   { question: "What is medical SEO?", answer: "Medical SEO services help a practice appear when nearby patients search for a doctor, specialty, condition or procedure. The work covers Google Business Profile and listings, service and provider pages, medically reviewed content, reviews, technical fixes and measurement that respects patient privacy." },
-  { question: "How much does medical seo services cost?", answer: "Published figures disagree by scope. Intrepy lists starter SEO from $750 a month for solo physicians and $3,000 to $5,000 or more for multi physician practices. Coalition averages $1,000 for neighborhood local and $4,200 for regulated fields. WebFX puts local healthcare SEO at $300 to $2,000 a month." },
-  { question: "What does medical seo services include?", answer: "Local profile and citation cleanup, specialty and procedure pages, clinician bios, schema, fast mobile pages, review workflows, technical fixes, content with named medical review, and reporting on calls and booked patients. Tracking setup must be checked for patient data before launch." },
+  { question: "How much do medical SEO services cost?", answer: "Published figures disagree by scope. Intrepy lists starter SEO from $750 a month for solo physicians and $3,000 to $5,000 or more for multi physician practices. Coalition averages $1,000 for neighborhood local and $4,200 for regulated fields. WebFX puts local healthcare SEO at $300 to $2,000 a month." },
+  { question: "What do medical SEO services include?", answer: "Local profile and citation cleanup, specialty and procedure pages, clinician bios, schema, fast mobile pages, review workflows, technical fixes, content with named medical review, and reporting on calls and booked patients. Tracking setup must be checked for patient data before launch." },
   { question: "What SEO services are available for the healthcare industry?", answer: "Local SEO for map results, service and condition page SEO, provider profile optimization, reputation and review management, technical SEO, content, digital PR and AI search visibility. Hospitals, groups and solo practices buy different mixes at different prices." },
   { question: "Is it worth paying for SEO services?", answer: "Yes when patients search for your specialty locally, your profiles and pages are weak, and new patient value covers the retainer. Count break even patients first. It is not worth it when capacity is full, tracking leaks patient data, or the seller guarantees rankings." },
   { question: "Can I do SEO on my own?", answer: "Partly. Claim and complete your Google Business Profile, keep name, address and phone consistent, ask every patient for a review the same neutral way, and keep service pages accurate. Technical fixes, content review and privacy safe tracking are where practices usually need help." },
   { question: "What is SEO in healthcare?", answer: "Search optimization held to a higher trust bar. Google weighs experience, expertise, authority and trust on medical pages, so named clinician review, accurate claims and clean listings matter more than volume of pages. Patient privacy rules shape tracking and review replies too." },
-  { question: "How long does medical seo services take?", answer: "Profile and listing fixes can show in weeks. Competitive specialty rankings and content programs usually need several months of steady work. Any seller promising a fixed ranking date is guessing, because Google says no one can guarantee a number one ranking." },
-  { question: "How do I choose medical seo services?", answer: "Ask who medically reviews content, which tracking tools touch patient data and who signs a business associate agreement, how reviews are collected, what monthly deliverables are counted, and whether you own the site, profiles, analytics and content if you leave." },
+  { question: "How long do medical SEO services take?", answer: "Profile and listing fixes can show in weeks. Competitive specialty rankings and content programs usually need several months of steady work. Any seller promising a fixed ranking date is guessing, because Google says no one can guarantee a number one ranking." },
+  { question: "How do I choose medical SEO services?", answer: "Ask who medically reviews content, which tracking tools touch patient data and who signs a business associate agreement, how reviews are collected, what monthly deliverables are counted, and whether you own the site, profiles, analytics and content if you leave." },
   { question: "What are the top healthcare SEO agencies in the US?", answer: "Names that recur in December 2026 lists include Intrepy Healthcare Marketing, Target Patients MD, Coalition Technologies, WebFX and SmartSites. Best depends on practice size and specialty. Compare published price, medical review process and ownership terms, not list position." },
   { question: "Can ChatGPT do SEO?", answer: "AI tools can draft outlines and summaries, but unchecked AI condition pages risk wrong medical claims and scaled content problems. A clinician must review patient facing content, and listings, reviews and tracking still need human ownership." },
   { question: "Is AI replacing SEO?", answer: "AI answers change where patients start, not whether accurate pages and profiles matter. Practices now need citable service pages, clean provider entities and strong local profiles so both Google and AI answers can name them correctly." },
   { question: "Can medical SEO violate HIPAA?", answer: "Yes. Tracking pixels on booking, intake or portal pages, forms sending patient details to ad platforms, and review replies confirming someone is a patient can all create risk. HHS guidance expects a business associate agreement when a vendor receives protected health information." },
-  { question: "Medical spa seo services vs medical seo services?", answer: "Medical spa SEO targets elective, cash pay searches with heavy review and before and after content rules. General medical SEO covers insurance and referral driven specialties too. The privacy, review and claims checks apply to both." },
+  { question: "How do Medical spa SEO services and medical SEO services compare?", answer: "Medical spa SEO targets elective, cash pay searches with heavy review and before and after content rules. General medical SEO covers insurance and referral driven specialties too. The privacy, review and claims checks apply to both." },
   { question: "What should a medical SEO report show?", answer: "Calls, form enquiries and booked new patients by service and location, profile actions, ranking movement for patient searches, work completed, and next month plan. Traffic and impressions alone do not prove the retainer paid." },
 ];
 
@@ -145,7 +145,7 @@ function MedicalSeo() {
             pairs accurate profiles and medically reviewed pages with
             privacy safe tracking, lawful reviews and reporting on
             booked patients, not traffic alone.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/medical-seo-services.webp"
@@ -208,7 +208,7 @@ function MedicalSeo() {
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does medical seo services cost?", answer: "Solo starter from $750 a month at Intrepy. Regulated average $4,200 at Coalition. Scope decides." },
+          { question: "How much do medical SEO services cost?", answer: "Solo starter from $750 a month at Intrepy. Regulated average $4,200 at Coalition. Scope decides." },
           { question: "What are the top healthcare SEO agencies in the US?", answer: "Intrepy, Target Patients MD, Coalition and WebFX recur in lists. Fit beats list position." },
           { question: "Is it worth paying for SEO services?", answer: "Yes when break even patients are realistic and privacy checks pass. Count patients first." },
         ]} />
@@ -260,7 +260,7 @@ function MedicalSeo() {
           They are unfinished.
         </p>
         <InlineQuestions items={[
-          { question: "What does medical seo services include?", answer: "Profiles, listings, service pages, clinician bios, schema, reviews, technical fixes and patient reporting." },
+          { question: "What do medical SEO services include?", answer: "Profiles, listings, service pages, clinician bios, schema, reviews, technical fixes and patient reporting." },
           { question: "Can I do SEO on my own?", answer: "Profiles, consistency and neutral review asks, yes. Technical and privacy work usually needs help." },
         ]} />
       </section>

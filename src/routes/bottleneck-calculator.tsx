@@ -177,7 +177,6 @@ function BottleneckCalculator() {
         </div></div>
         <CeilingCalculator />
         <InlineQuestions items={[
-          { question: "Is this bottleneck calculator free?", answer: "Yes, free with no signup. It runs in your browser on ceilings you enter, with the formula shown." },
           { question: "How do I calculate a CPU bottleneck?", answer: "GPU ceiling minus CPU ceiling, divided by GPU ceiling, times 100, when the CPU figure is lower. 110 against 180 is 38.9 percent." },
           { question: "What is a good bottleneck percentage?", answer: "Below about 10 percent is balanced in most published bands. Sources disagree above that, so check the band table below." },
         ]} />
@@ -367,7 +366,6 @@ function BottleneckCalculator() {
         />
         <InlineQuestions items={[
           { question: "Are bottleneck calculators accurate?", answer: "Rough balance yes, precise prediction no. Averages in, estimate out. Confirm with GPU usage in your games." },
-          { question: "Does a laptop bottleneck calculator work the same way?", answer: "No. Laptop power and cooling limits break desktop scores. Measure usage and temperatures on the laptop itself." },
         ]} />
       </section>
 

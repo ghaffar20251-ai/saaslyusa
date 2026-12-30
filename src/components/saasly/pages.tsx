@@ -44,7 +44,7 @@ function Disclosure() {
     <div className="disclosure glass">
       <ShieldCheck size={18} />
       <p>
-        <strong>Affiliate disclosure:</strong> some outbound buttons are affiliate links. If you buy
+        <strong>Affiliate disclosure:</strong> some outbound buttons may be affiliate links. If you buy
         through them, SaaSly USA may earn a commission at no extra cost to you. Commercial
         relationships do not buy rankings or conclusions.
       </p>
@@ -676,7 +676,7 @@ export function About() {
       <div className="container page-body">
         <div className="info-cards">
           <div className="glass info-card"><h2>What we publish</h2><p>Independent guides to SaaS, SEO services, SEO tools and SaaS revenue metrics, with sources named and working shown.</p></div>
-          <div className="glass info-card"><h2>How we earn</h2><p>Some outbound links are affiliate links, disclosed on the page. We do not accept guest posts, sponsored articles or paid links.</p></div>
+          <div className="glass info-card"><h2>How we earn</h2><p>Any affiliate links will be disclosed on the page. We do not accept guest posts, sponsored articles or paid links.</p></div>
           <div className="glass info-card"><h2>What we will not sell</h2><p>Rankings, ratings, links or conclusions. Coverage cannot be bought.</p></div>
         </div>
         <section className="section"><SectionTitle eyebrow="EXPLORE" title="Start with these guides" />
@@ -684,6 +684,9 @@ export function About() {
           <Link to="/category/seo-services" className="glass review-card"><h3>SEO Services</h3><p>Types, sourced cost figures and how to choose a provider.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/seo-ppc-tools" className="glass review-card"><h3>SEO PPC Tools</h3><p>Paid and organic search tools compared by job.</p><span className="text-link">Compare tools <ArrowRight size={15} /></span></Link>
           <Link to="/marginal-revenue-formula" className="glass review-card"><h3>Marginal Revenue Formula</h3><p>The formula, worked examples and a free calculator.</p><span className="text-link">Learn the formula <ArrowRight size={15} /></span></Link>
+          <Link to="/ai-automation-services" className="glass review-card"><h3>AI Automation Services</h3><p>Pilot and retainer costs, platforms and a payback helper.</p><span className="text-link">Compare services <ArrowRight size={15} /></span></Link>
+          <Link to="/cheapest-seo-services" className="glass review-card"><h3>Cheapest SEO Services</h3><p>Lowest published prices judged by exact monthly work.</p><span className="text-link">Compare prices <ArrowRight size={15} /></span></Link>
+          <Link to="/ebay-fee-calculator" className="glass review-card"><h3>eBay Fee Calculator</h3><p>Category fees, per order fee and profit before you list.</p><span className="text-link">Calculate fees <ArrowRight size={15} /></span></Link>
         </div>
       </section>
       </div>
@@ -693,10 +696,10 @@ export function About() {
 
 export function LegalPage({ info }: { info: { title: string; page: string } }) {
   const copy: Record<string, string[]> = {
-    privacy: ["SaaSly USA does not run accounts or a contact form on this site, and no contact address is published yet. Standard technical data your browser sends when you visit may be logged by our hosting provider.", "When a contact address is published, this page will say what happens to messages sent to it. Until then, there is no channel here for sending personal information to SaaSly USA."],
-    terms: ["By using SaaSly USA you agree to use its guides for general information when comparing software and services.", "Content is general information, not professional advice. Verify pricing, features and contract terms with the vendor before buying."],
-    "affiliate-disclosure": ["Some links are affiliate links. SaaSly USA may earn a commission if you buy through them, at no extra cost to you.", "Affiliate relationships do not buy rankings or conclusions."],
-    "advertising-disclosure": ["SaaSly USA does not accept guest posts, sponsored articles, paid links or paid rankings.", "Some outbound links are affiliate links and are disclosed as such. If display advertising ever runs on this site, it will be labelled as advertising and kept separate from editorial content."],
+    privacy: ["Effective date: 30 December 2026. SaaSly USA does not run accounts or a contact form on this site, and no contact address is published yet. Standard technical data your browser sends when you visit may be logged by our hosting provider.", "The Ask SaaSly chatbot runs in your browser and answers only from the page you are reading. Questions you type into it are not sent to SaaSly USA and are not stored by us. The Listen button uses your browser speech service; text is read aloud on your device and the voice may be provided by your browser or operating system.", "This site does not set advertising or analytics cookies. Your browser or hosting provider may use strictly necessary technical storage to deliver pages securely. If analytics or advertising is added later, this policy will be updated and consent will be requested where required before non-essential cookies are used.", "When a contact address is published, this page will say what happens to messages sent to it. Until then, there is no channel here for sending personal information to SaaSly USA."],
+    terms: ["Effective date: 30 December 2026. By using SaaSly USA you agree to use its guides for general information when comparing software and services.", "Content is general information, not professional advice. Verify pricing, features and contract terms with the vendor before buying."],
+    "affiliate-disclosure": ["Some links may be affiliate links. If affiliate programmes are live on a page, SaaSly USA may earn a commission if you buy through them, at no extra cost to you.", "Affiliate relationships do not buy rankings or conclusions."],
+    "advertising-disclosure": ["SaaSly USA does not accept guest posts, sponsored articles, paid links or paid rankings.", "Some outbound links may be affiliate links; where they are used, they will be disclosed as such. If display advertising ever runs on this site, it will be labelled as advertising and kept separate from editorial content."],
   };
   return (
     <main>

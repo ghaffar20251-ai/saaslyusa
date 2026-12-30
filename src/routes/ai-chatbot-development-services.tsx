@@ -17,14 +17,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // build chatbots. Independent buying guide. Rates are named vendor,
 // directory and compilation figures checked December 2026.
 const faqs = [
-  { question: "What does ai chatbot development services include?", answer: "Discovery, conversation design, knowledge base preparation, model and retrieval setup, channel and system integration, guardrails, human handoff, evaluation testing, launch and ongoing tuning. Good scope names data sources, actions the bot may take, fallback behaviour and who owns code, prompts and logs." },
-  { question: "How much does ai chatbot development services cost?", answer: "Published estimates disagree by route. A scripted bot is commonly put at $5,000 to $15,000, an AI chatbot answering from your own content at $15,000 to $120,000 depending on source, and an enterprise agent that takes actions at $80,000 to $250,000, plus 15 to 20 percent of build cost a year for upkeep." },
-  { question: "How long does ai chatbot development services take?", answer: "A focused pilot can take one to a few weeks. A production bot with retrieval, integrations, evaluation and handoff commonly takes 4 to 12 weeks in published timelines, and regulated or multi system work takes longer. Content readiness decides more than coding speed." },
-  { question: "Is ai chatbot development services worth it?", answer: "Yes when repeat questions are frequent, answers live in documents you control, and a human handoff protects exceptions. It is not worth it when volume is low, content is stale, or a $33 a month platform bot already answers the same questions well." },
-  { question: "What is the best ai chatbot development company?", answer: "Best depends on route. BotsCrew is chatbot focused at a $50 to $99 guide rate, Itransition suits regulated and enterprise work at $25 to $49 with a $25,000 minimum, Cleveroad fits tighter budgets, and Toptal suits high stakes hiring at $100 to $149. SaaSly USA has not bought these services." },
-  { question: "How do I choose ai chatbot development services?", answer: "Ask for named chatbot launches, retrieval and citation method, evaluation test set, hallucination and fallback handling, data retention terms, integration proof, rate card and minimum, ownership of code prompts and logs, and monthly token, hosting and tuning cost in writing." },
-  { question: "What is custom ai chatbot development services?", answer: "A chatbot built around your content, channels and systems instead of a rented platform widget. Custom buys grounding, actions, data control and ownership, and it also buys hosting, model fees, evaluation and maintenance duty every month after launch." },
-  { question: "What is ai chatbot app development services?", answer: "Chatbot development inside a mobile or web app, with app authentication, push and in app actions beside the conversation. The same grounding, guardrail and handoff rules apply, plus app store, accessibility and release testing." },
+  { question: "What do AI chatbot development services include?", answer: "Discovery, conversation design, knowledge base preparation, model and retrieval setup, channel and system integration, guardrails, human handoff, evaluation testing, launch and ongoing tuning. Good scope names data sources, actions the bot may take, fallback behaviour and who owns code, prompts and logs." },
+  { question: "How much do AI chatbot development services cost?", answer: "Published estimates disagree by route. A scripted bot is commonly put at $5,000 to $15,000, an AI chatbot answering from your own content at $15,000 to $120,000 depending on source, and an enterprise agent that takes actions at $80,000 to $250,000, plus 15 to 20 percent of build cost a year for upkeep." },
+  { question: "How long do AI chatbot development services take?", answer: "A focused pilot can take one to a few weeks. A production bot with retrieval, integrations, evaluation and handoff commonly takes 4 to 12 weeks in published timelines, and regulated or multi system work takes longer. Content readiness decides more than coding speed." },
+  { question: "Are AI chatbot development services worth it?", answer: "Yes when repeat questions are frequent, answers live in documents you control, and a human handoff protects exceptions. It is not worth it when volume is low, content is stale, or a $33 a month platform bot already answers the same questions well." },
+  { question: "What is the best AI chatbot development company?", answer: "Best depends on route. BotsCrew is chatbot focused at a $50 to $99 guide rate, Itransition suits regulated and enterprise work at $25 to $49 with a $25,000 minimum, Cleveroad fits tighter budgets, and Toptal suits high stakes hiring at $100 to $149. SaaSly USA has not bought these services." },
+  { question: "How do I choose AI chatbot development services?", answer: "Ask for named chatbot launches, retrieval and citation method, evaluation test set, hallucination and fallback handling, data retention terms, integration proof, rate card and minimum, ownership of code prompts and logs, and monthly token, hosting and tuning cost in writing." },
+  { question: "What are custom AI chatbot development services?", answer: "A chatbot built around your content, channels and systems instead of a rented platform widget. Custom buys grounding, actions, data control and ownership, and it also buys hosting, model fees, evaluation and maintenance duty every month after launch." },
+  { question: "What is AI chatbot app development services?", answer: "Chatbot development inside a mobile or web app, with app authentication, push and in app actions beside the conversation. The same grounding, guardrail and handoff rules apply, plus app store, accessibility and release testing." },
   { question: "Will an AI chatbot hallucinate wrong answers?", answer: "It can. Grounding in approved sources, live system calls for prices and order status, citations, an allowed I do not know answer and human handoff make wrong answers rarer, never impossible. Test real questions before launch and review conversations after it." },
   { question: "Does my data train the AI model?", answer: "With the OpenAI API, data is not used to train models unless you explicitly opt in, and abuse monitoring logs are kept up to 30 days by default. Zero data retention needs prior approval. Every provider differs, so get retention terms in writing." },
   { question: "Platform chatbot or custom build, which is better?", answer: "Start on a platform for standard website FAQs and lead capture, where entry plans run about $20 to $400 a month. Build custom when you need private data grounding, system actions, strict retention, voice, or volume that makes per conversation fees dwarf build cost." },
@@ -77,8 +77,8 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 const bands = [
-  { name: "Lower guide band", low: 25, high: 49, minimum: 25000 },
-  { name: "Mid guide band", low: 50, high: 99, minimum: 10000 },
+  { name: "Lower guide band (company minimums $10,000 to $25,000 listed separately)", low: 25, high: 49, minimum: 0 },
+  { name: "Mid guide band (company minimums $5,000 to $10,000 listed separately)", low: 50, high: 99, minimum: 0 },
   { name: "Premium hiring band", low: 100, high: 149, minimum: 0 },
 ];
 
@@ -93,7 +93,7 @@ function CostHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Chatbot Build and Upkeep Helper</h3>
-      <p>Enter estimated build hours and a build price. Bands are directory guide rates checked December 2026, not quotes, and listed minimums override hourly maths. Model, hosting and channel fees sit on top.</p>
+      <p>Enter estimated build hours and a build price. Bands are directory guide rates checked December 2026, not quotes, and company minimums are shown per company in the table below, not applied to a whole band. Model, hosting and channel fees sit on top.</p>
       <label>Estimated build hours
         <input type="number" min={10} max={100000} value={hours}
           onChange={(e) => setHours(Math.min(100000, Math.max(10, Number(e.target.value) || 10)))} />
@@ -114,7 +114,7 @@ function CostHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Worked check: 300 hours costs $15,000 to $29,700 in the mid band, while the lower band hourly maths of $7,500 to $14,700 is overridden by a $25,000 listed minimum. Upkeep at 15 to 20 percent of a ${build.toLocaleString("en-US")} build is ${Math.round(build * 0.15).toLocaleString("en-US")} to ${Math.round(build * 0.2).toLocaleString("en-US")} a year, before model and hosting fees.</p>
+      <p className="tool-note">Worked check: 300 hours costs $15,000 to $29,700 in the mid band, and the lower band hourly maths is $7,500 to $14,700 before any company minimum, such as Cleveroad at $10,000 or Itransition at $25,000. Upkeep at 15 to 20 percent of a ${build.toLocaleString("en-US")} build is ${Math.round(build * 0.15).toLocaleString("en-US")} to ${Math.round(build * 0.2).toLocaleString("en-US")} a year, before model and hosting fees.</p>
     </div>
   );
 }
@@ -146,7 +146,7 @@ function AiChatbot() {
             model setup, system actions, guardrails, human handoff and
             evaluation, so the bot answers from your approved content
             instead of guessing in your name.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/ai-chatbot-development-services.webp"
@@ -204,14 +204,14 @@ function AiChatbot() {
               <tr><td>Cleveroad</td><td>$25 to $49, $10,000 minimum</td><td>Budget custom builds</td><td>Prove evaluation and handoff depth</td><td>DevOpsFirm Clutch check, 25 Dec 2026</td></tr>
               <tr><td>ScienceSoft</td><td>$50 to $99, $5,000 minimum</td><td>Enterprise and regulated assistants</td><td>FAQ bot sample $20,000 to $70,000</td><td>DevOpsFirm, 25 Dec 2026</td></tr>
               <tr><td>Toptal</td><td>$100 to $149 an hour</td><td>Senior vetted engineers</td><td>You manage product and quality</td><td>DevOpsFirm platform check, 24 Dec 2026</td></tr>
-              <tr><td>EffectiveSoft, Appinventiv, IT Rex</td><td>Not printed</td><td>Custom assistants, agentic workflows</td><td>No price to test until a sales call</td><td>Service pages in Dec 2026 search results</td></tr>
+              <tr><td>EffectiveSoft, Appinventiv, IT Rex</td><td>Not printed</td><td>Custom assistants, agentic workflows</td><td>No price to test until a sales call</td><td>Company service pages, checked Dec 2026; no price printed</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does ai chatbot development services cost?", answer: "Scripted $5,000 to $15,000, AI on your content $15,000 to $120,000 by source, enterprise agent $80,000 to $250,000, plus upkeep." },
-          { question: "Is ai chatbot development services worth it?", answer: "Yes with frequent repeat questions and clean content. No when a platform bot already answers well." },
-          { question: "How long does ai chatbot development services take?", answer: "Pilot in weeks, production commonly 4 to 12 weeks in published timelines, content readiness permitting." },
+          { question: "How much do AI chatbot development services cost?", answer: "Scripted $5,000 to $15,000, AI on your content $15,000 to $120,000 by source, enterprise agent $80,000 to $250,000, plus upkeep." },
+          { question: "Are AI chatbot development services worth it?", answer: "Yes with frequent repeat questions and clean content. No when a platform bot already answers well." },
+          { question: "How long do AI chatbot development services take?", answer: "Pilot in weeks, production commonly 4 to 12 weeks in published timelines, content readiness permitting." },
         ]} />
       </section>
 
@@ -245,7 +245,7 @@ function AiChatbot() {
               <tr><td>Tidio benchmark, Sep to Nov 2026</td><td>Scripted $5,000 to $15,000; AI on your content $30,000 to $120,000; agent $80,000 to $250,000</td><td>Median of 11 firm estimates, compiled by a platform vendor</td></tr>
               <tr><td>Reverbico guide, Dec 2026</td><td>Rule FAQ $5,000 to $15,000; retrieval bot $15,000 to $50,000</td><td>Lower retrieval range, run cost $400 to $2,000 a month</td></tr>
               <tr><td>ProLaps small business guide, Dec 2026</td><td>Basic $300 to $2,000; integrated $2,000 to $10,000</td><td>Small studio pricing, far below agency medians</td></tr>
-              <tr><td>Convocore Clutch read, 4 Nov 2026</td><td>Most firms $50 to $99 an hour, minimums $1,000 to $75,000+</td><td>Directory bands, final price quoted per project</td></tr>
+              <tr><td>Convocore Clutch read, 4 Nov 2026</td><td>Most firms $50 to $99 an hour, company minimums vary by firm; check the named company row</td><td>Directory bands, final price quoted per project</td></tr>
               <tr><td>Tidio benchmark upkeep, 2026</td><td>15 to 20 percent of build cost a year</td><td>Tuning, monitoring and content updates, before model fees</td></tr>
             </tbody>
           </table>
@@ -260,7 +260,7 @@ function AiChatbot() {
         </p>
         <InlineQuestions items={[
           { question: "What should an AI chatbot quote include?", answer: "Scope, channels, integrations, knowledge prep, evaluation, guardrails, handoff, fees, tuning, ownership and exit terms." },
-          { question: "What is custom ai chatbot development services?", answer: "A bot built on your content and systems. Grounding and ownership improve, monthly duty becomes yours." },
+          { question: "What are custom AI chatbot development services?", answer: "A bot built on your content and systems. Grounding and ownership improve, monthly duty becomes yours." },
         ]} />
       </section>
 

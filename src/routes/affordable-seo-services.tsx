@@ -18,7 +18,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // 23 to 30 December 2026, never from a search summary.
 const faqs = [
   { question: "How much should SEO services cost?", answer: "Affordable published plans checked in December 2026 start at $99 a month for Ranked AI and $299 a month for counted starter tiers, with fuller affordable plans at $599 to $999. In the Ahrefs survey of 439 providers, the most common monthly fee was $501 to $1,000, agencies averaged $3,209 and freelancers $1,348. That survey is global, so use it as context, not a US quote." },
-  { question: "What does affordable seo services include?", answer: "A real affordable plan names counted monthly work: audit and fixes, pages optimized, keywords tracked, content pieces, links earned and reporting. The $299 starter tier from The Affordable SEO Services covers an audit, 5 to 8 keywords and on-page work on up to 5 pages, checked 30 December 2026. Vague ongoing optimization with no counts is not a plan." },
+  { question: "What do affordable SEO services include?", answer: "A real affordable plan names counted monthly work: audit and fixes, pages optimized, keywords tracked, content pieces, links earned and reporting. The $299 starter tier from The Affordable SEO Services covers an audit, 5 to 8 keywords and on-page work on up to 5 pages, checked 30 December 2026. Vague ongoing optimization with no counts is not a plan." },
   { question: "Is it worth paying for SEO services?", answer: "Yes if customers search for what you sell, one customer is worth real money, and you can wait months for compounding results. It is a poor fit if you need customers next week, or if the plan promises guaranteed rankings. Judge renewal on delivered work and enquiries, not ranking screenshots." },
   { question: "Can I do SEO on my own for free?", answer: "Yes. Google Search Console is free, and a small local business can fix its Google Business Profile, earn reviews, improve page titles and copy, and check Search Console monthly. Under about $300 a month, that do-it-yourself routine plus a one-off audit often beats a thin retainer." },
   { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can help with keyword ideas, outlines and first drafts. It cannot own your accounts, check facts about your business, publish fixes, earn links or take responsibility for strategy. Ask any provider what is automated, who reviews it, and what a human checks before it goes live." },
@@ -434,6 +434,7 @@ function AffordableSeoServices() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">HOW THIS GUIDE DIFFERS</span><h2>Affordable SEO Services: Price Bands First</h2><p>This guide compares the cheapest published bands and what narrow scope they buy. If you run a small business and need a buying order, use the small business guide linked below; here the job is judging whether a low price still includes real monthly work.</p></div></div></section>
       <MascotChat pageTitle="Affordable SEO Services" summary="Affordable SEO services compared by published monthly price, counted pages and keywords, first year total, contract terms and red flags, with a budget helper." faqs={faqs} />
     </main>
   );

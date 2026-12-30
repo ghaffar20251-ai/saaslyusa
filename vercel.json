@@ -2,5 +2,37 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "bun install",
   "buildCommand": "bun run build",
-  "outputDirectory": ".output/public"
+  "outputDirectory": ".output/public",
+  "redirects": [
+    {
+      "source": "/seo-services-houston",
+      "destination": "/houston-seo-services",
+      "permanent": true
+    },
+    {
+      "source": "/affordable-seo-services-for-small-businesses",
+      "destination": "/affordable-seo-services-for-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/seo-services-consultant",
+      "destination": "/seo-consultant-services",
+      "permanent": true
+    },
+    {
+      "source": "/home-services-seo",
+      "destination": "/local-seo-for-home-services",
+      "permanent": true
+    },
+    {
+      "source": "/seo-for-home-services",
+      "destination": "/local-seo-for-home-services",
+      "permanent": true
+    },
+    {
+      "source": "/small-seo-tools",
+      "destination": "/small-tools-seo",
+      "permanent": true
+    }
+  ]
 }

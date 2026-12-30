@@ -19,18 +19,18 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // are named vendor and guide figures checked December 2026.
 const faqs = [
   { question: "How much do website design and SEO services cost together?", answer: "Published small business builds run $499 to $2,997 one time at Sleek Web Designs and Vexel Growth, with SEO at $300 to $1,497 a month. A December 2026 survey of 24 agencies put the middle build near $1,997 plus $39 to $199 a month care. Larger agency guides quote $5,000 to $25,000 builds." },
-  { question: "What does website design and seo services include?", answer: "A designed site on a named platform, page structure built around services and searches, copy or copy editing, titles and headings, speed and mobile checks, Analytics and Search Console setup, local profile links, and monthly SEO work with counted pages, fixes and reporting after launch." },
+  { question: "What do website design and SEO services include?", answer: "A designed site on a named platform, page structure built around services and searches, copy or copy editing, titles and headings, speed and mobile checks, Analytics and Search Console setup, local profile links, and monthly SEO work with counted pages, fixes and reporting after launch." },
   { question: "Is it better to hire one company for design and SEO?", answer: "One team avoids the classic handoff where a pretty site launches with no search structure and an SEO later rebuilds it. It only helps when the same contract names migration safety, ownership and monthly SEO scope. One invoice with vague scope is worse than two clear ones." },
   { question: "Do I need SEO for my website?", answer: "If customers search for what you sell, yes, at least the foundation: service pages that match searches, a Google Business Profile, reviews, and titles that say what each page offers. Ongoing SEO earns its fee when search demand and customer value cover the monthly cost." },
-  { question: "How long do website design and seo services take?", answer: "Small template builds publish in days to a few weeks. Custom small business sites commonly take two to eight weeks depending on copy and revisions. SEO movement is judged over a quarter, because Google needs time to crawl, index and test new pages." },
+  { question: "How long do website design and SEO services take?", answer: "Small template builds publish in days to a few weeks. Custom small business sites commonly take two to eight weeks depending on copy and revisions. SEO movement is judged over a quarter, because Google needs time to crawl, index and test new pages." },
   { question: "WordPress, Shopify or a website builder: which is best for SEO?", answer: "WordPress suits service businesses that will grow pages and want full control. Shopify suits stores. Builders like Squarespace and GoDaddy suit simple sites fast, with less control and a design that does not transfer if you leave. Platform matters less than structure, copy and ownership." },
   { question: "Will a redesign hurt my Google rankings?", answer: "It can. Rankings drop when old URLs break, ranked content is cut, everything redirects to the home page, or a staging noindex reaches the live site. A redirect map, kept content and launch checks usually hold rankings, with some fluctuation while Google recrawls." },
   { question: "Who should own the domain and website?", answer: "You. The domain should be registered in your business name on your email, with hosting, site admin, Analytics, Search Console and Business Profile in your accounts and the agency added as a user. Get a written answer on what you keep if you cancel." },
   { question: "Are website subscription plans worth it?", answer: "A $99 to $249 a month subscription can suit a business that wants one bill and no upfront cost. The catch is exit: many subscription sites do not transfer, so cancelling can mean rebuilding. Compare three year cost and ownership against paying once." },
-  { question: "What is affordable website design and seo services for a small business?", answer: "A template or small agency build under about $2,000, local SEO setup, and a modest monthly plan with counted work. Affordable stops being affordable when the domain, files or data are held by the vendor, or monthly reports show no completed work." },
+  { question: "What are affordable website design and SEO services for a small business?", answer: "A template or small agency build under about $2,000, local SEO setup, and a modest monthly plan with counted work. Affordable stops being affordable when the domain, files or data are held by the vendor, or monthly reports show no completed work." },
   { question: "Can I design my own website and hire SEO later?", answer: "Yes, with a builder at $9.99 to $19 a month to start. Write service pages around real searches, keep URLs simple, and set up Search Console from day one so a later SEO inherits data instead of guessing." },
   { question: "What should a website design and SEO proposal show?", answer: "Page count, platform, who writes copy, revision rounds, migration and redirect plan, ownership of domain and files, launch checks, monthly SEO deliverables counted, reporting, total first year cost, minimum term and cancellation terms. All in writing before a deposit." },
-  { question: "How do I choose website design and seo services near me?", answer: "Local help suits businesses that want meetings and local knowledge, and map results show nearby firms. Judge any local website design and seo services company on live client sites, references, ownership terms and counted monthly work, not office distance alone." },
+  { question: "How do I choose website design and SEO services near me?", answer: "Local help suits businesses that want meetings and local knowledge, and map results show nearby firms. Judge any local website design and SEO services company on live client sites, references, ownership terms and counted monthly work, not office distance alone." },
   { question: "Does a new website rank faster with SEO built in?", answer: "A site launched with search based structure, titles, internal links and Search Console data gives Google a clean start and avoids a later rebuild. It does not skip competition. Authority, reviews and content still decide how far pages climb." },
   { question: "What are the red flags in website design and SEO packages?", answer: "Guaranteed rankings, no written scope, the agency registering your domain, unlimited SEO with no counted deliverables, reports with no Search Console data, and a site you cannot take with you. Any one of these deserves a written answer before you pay." },
 ];
@@ -149,7 +149,7 @@ function WebsiteDesignSeo() {
             designs pages around your services and searches, sets
             up titles, speed, Analytics and Search Console, then
             keeps improving rankings and enquiries each month.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/website-design-and-seo-services.webp"
@@ -194,7 +194,7 @@ function WebsiteDesignSeo() {
             { name: "Squarespace", tag: "From $19 a month", text: "Design led templates for simple sites. The design does not transfer out." },
             { name: "Sleek Web Designs", tag: "Builds $499 to $1,399", text: "Published page based builds, SEO $300 a month, bundles from $59." },
             { name: "Vexel Growth", tag: "Builds $697 to $2,997", text: "One time builds with on page SEO, monthly SEO from $797." },
-            { name: "Dat Design Lab", tag: "Sites $1,200 to $4,500", text: "Contractor sites with local SEO setup from $600 and care plans." },
+            { name: "Dat Design Lab", tag: "Sites $1,200 to $3,000", text: "Contractor sites with local SEO setup from $600 and care plans." },
             { name: "Network Solutions", tag: "Design quoted", text: "Custom design with one revision round, hosting and email bundled." },
             { name: "Coalition Technologies", tag: "Local SEO avg $1,000/mo", text: "Design plus search for stores and larger campaigns. Design quoted." },
             { name: "Local Map Firms", tag: "Quote by city", text: "Nearby design and SEO firms. Judge live client sites and ownership." },
@@ -207,9 +207,9 @@ function WebsiteDesignSeo() {
             <tbody>
               <tr><td>GoDaddy / Squarespace</td><td>$9.99 / $19 a month billed annually</td><td>Fastest cheap launch</td><td>You do structure and copy; design stays behind</td><td>Vendor pricing reads, Dec 2026</td></tr>
               <tr><td>Sleek Web Designs</td><td>Builds $499-$1,399; SEO $300/mo; bundles $59-$1,199/mo</td><td>Every package priced in public</td><td>Check keyword and page counts per tier</td><td>Vendor pricing page, Dec 2026</td></tr>
-              <tr><td>Vexel Growth</td><td>Builds $697-$2,997; SEO $797-$1,497/mo</td><td>Fixed tiers, month to month SEO</td><td>Hosting management adds $49/mo</td><td>Vendor pricing page, Dec 2026</td></tr>
+              <tr><td>Vexel Growth</td><td>Builds $697-$2,997; SEO $797-$1,497/mo</td><td>Fixed tiers, month to month SEO</td><td>Hosting management priced separately; confirm renewal</td><td>Vendor pricing page, Dec 2026</td></tr>
               <tr><td>Dat Design Lab</td><td>Simple site $1,200-$2,500; redesign $1,500-$3,000</td><td>Fixed quote, local SEO setup from $600</td><td>Care plans $39-$199/mo on top</td><td>Vendor pricing, Nov 2026</td></tr>
-              <tr><td>Network Solutions</td><td>Design by quote; builder $4.99/mo first term</td><td>Domain, hosting, email in one place</td><td>One revision round; renewal prices rise</td><td>Vendor pages read, Dec 2026</td></tr>
+              <tr><td>Network Solutions</td><td>Design by quote; builder price by term; confirm renewal</td><td>Domain, hosting, email in one place</td><td>One revision round; renewal prices rise</td><td>Vendor pages read, Dec 2026</td></tr>
               <tr><td>Coalition Technologies</td><td>No design list; local SEO avg $1,000/mo</td><td>Design plus campaign scale</td><td>Averages are not your quote</td><td>Vendor pricing reads, Dec 2026</td></tr>
             </tbody>
           </table>
@@ -243,7 +243,7 @@ function WebsiteDesignSeo() {
             { label: "Sleek Premium, up to 40 pages", value: 1399, display: "$1,399" },
             { label: "Middle agency build, 24 firm survey", value: 1997, display: "$1,997" },
             { label: "Vexel Ecommerce build", value: 2997, display: "$2,997" },
-            { label: "Dat larger business site, top", value: 4500, display: "$4,500" },
+            { label: "Dat redesign, top", value: 3000, display: "$3,000" },
           ]}
           caption="Vendor and survey figures, not quotes. Monthly SEO, hosting and care sit on top where stated."
         />
@@ -272,7 +272,7 @@ function WebsiteDesignSeo() {
           counted scope and ownership, not the label.
         </p>
         <InlineQuestions items={[
-          { question: "What does website design and seo services include?", answer: "Design, search based structure, copy, titles, speed, tracking setup and monthly SEO." },
+          { question: "What do website design and SEO services include?", answer: "Design, search based structure, copy, titles, speed, tracking setup and monthly SEO." },
           { question: "Are website subscription plans worth it?", answer: "Only when three year cost and exit terms beat paying once. Ask what transfers." },
         ]} />
       </section>

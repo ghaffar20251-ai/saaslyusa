@@ -48,27 +48,27 @@ import {
 // with source and date, and there are no affiliate links on this page.
 const faqs = [
   {
-    question: "What does SEO copywriting services include?",
+    question: "What do SEO copywriting services include?",
     answer:
       "A complete service should name its parts in writing: keyword and intent research, a brief you approve, writing in your voice, editing and fact checking, title and meta description, internal link suggestions, and an agreed number of revision rounds. Some providers sell writing only, so check whether research, briefs and publishing are included or charged as extras.",
   },
   {
-    question: "How much does SEO copywriting services cost?",
+    question: "How much do SEO copywriting services cost?",
     answer:
       "Tekenza, vendor pages read 20 December 2026, put the low per word floor at $0.04 a word for blog posts, with a flat $0.30 a word at the top published end. AEOLists, December 2026, put fixed price posts at $50 to $110 a post. Per page figures need care: Embarque, November 2026, lists ContentWriters from $99 a piece, which is not a page price, and WebFX expert pages at $300 to $450 a page, while AEOLists, December 2026, lists WebFX expert copy from $550 a page, so $550 is a starting price, not a ceiling. Managed programs are $640 to $2,500 or more a month in Embarque, November 2026, and $900 to $10,000 a month in AEOLists, December 2026. Sources disagree on the same vendors, so treat these as market signals, not quotes, and confirm current pricing and scope with each vendor.",
   },
   {
-    question: "How to choose SEO copywriting services?",
+    question: "How do I choose SEO copywriting services?",
     answer:
       "Start from the page job, not the price. Ask for samples in your industry, who writes and edits, how keywords and intent are researched, whether a brief is approved before drafting, how AI is used, how many revisions are included, and what you keep if you leave. Order one sample page before you commit to a website or a monthly program.",
   },
   {
-    question: "How long does SEO copywriting services take?",
+    question: "How long do SEO copywriting services take?",
     answer:
       "Draft turnaround is often days, and comparison sources report vendor claims of one to four days for a typical post. Ranking and enquiries take longer, usually months, and depend on competition and your site authority. Be wary of any provider that guarantees rankings or a traffic timeline.",
   },
   {
-    question: "Is SEO copywriting services worth it?",
+    question: "Are SEO copywriting services worth it?",
     answer:
       "It can be, if buyers already search for what you sell and one new customer has real value. It is rarely worth it if nobody owns keyword choices, proof and prices, because the result is generic copy. Test with one important service page, measure enquiries, then decide on a bigger program.",
   },
@@ -322,7 +322,7 @@ const toolRows = [
 const namedModelRows = [
   ["Get A Copywriter", "On demand and white label production", "No verified price figure is shown here. Check the vendor for current per deliverable pricing, checked 26 December 2026 at getacopywriter.com/seo-copywriting-services", "Briefs already done and steady volume needed, including agency white label work", "Check whether research, briefs and publishing are in your order or extras"],
   ["Toptal", "Vetted freelance marketplace", "No per page price published in the sources checked 26 December 2026. Ask for the freelancer hourly rate and marketplace terms before you compare totals", "A named freelancer hourly, part time or full time, matched for refreshes, local pages or link worthy assets", "Ask the hourly rate, marketplace terms, trial terms and who edits"],
-  ["uSERP", "Managed SEO, content and link program", "Managed program from $10,000 a month on a six month term, link building from $5,000 a month, fractional SEO leadership from $6,500 a month, not sold per word or per article. Source: userp.io/content-marketing/seo-copywriting-services, read 26 December 2026", "B2B and SaaS brands buying content, authority and pipeline reporting together", "A high monthly floor. Confirm fit, term and deliverables before a call"],
+  ["uSERP", "Managed SEO, content and link program", "Managed program from $10,000 a month on a six month term, link building from $5,000 a month, not sold per word or per article. Source: userp.io/content-marketing/seo-copywriting-services, read 26 December 2026", "B2B and SaaS brands buying content, authority and pipeline reporting together", "A high monthly floor. Confirm fit, term and deliverables before a call"],
   ["Salted Pages", "Boutique website copywriting studio", "No verified price figure is shown here. Check the vendor for current package pricing, checked 26 December 2026 at saltedpages.com/website-copywriting-services", "A small website where positioning and page copy matter more than volume", "Check page count, messaging scope, design scope and revision rounds"],
   ["Nathan Ojaokomo", "B2B SaaS specialist copywriter", "No price published in the sources checked 26 December 2026. Check the vendor at nathanojaokomo.com/seo-copywriter", "Comparison and alternatives pages, and rewrites of pages that rank but do not bring demos", "Ask for SaaS samples, demo focused proof and who owns keyword research"],
   ["OrynVision", "SEO copywriting guide and list", "No provider price published in the sources checked 26 December 2026. Check the vendor at orynvision.com", "A starting list of companies to research, not proof of quality by itself", "Treat any best list as a shortlist. Verify samples, scope and prices yourself"],

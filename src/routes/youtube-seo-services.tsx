@@ -11,16 +11,16 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Primary keyword: youtube seo services. Independent buying guide.
 // Prices named source checked December 2026. No price from AI Overview.
 const faqs = [
-  { question: "How much do youtube seo services cost?", answer: "Published retainers start at $529 a month for metadata on 10 videos, channel management starts at $1,490 a month paid quarterly, and full agency management starts at $2,900. One-off audits and freelancer optimisation sit below retainers." },
-  { question: "What does youtube seo services include?", answer: "Topic and keyword research, titles, thumbnails, descriptions, chapters, captions checks, playlists, end screens and reporting. Stronger plans add scripting, editing and lead tracking. Tags alone are the weakest part, because YouTube says tags play a minimal role." },
-  { question: "How long does youtube seo services take to show results?", answer: "Judge over a publishing run, not one upload. Search relevance can improve at once, but engagement and channel quality build over months of videos viewers choose and keep watching. Any fixed ranking date is a red flag." },
-  { question: "Is youtube seo services worth it?", answer: "Worth it when you publish regularly, a lead or sale is worth real money, and the provider reports enquiries beside views. It is not worth it for a channel that uploads twice a year or cannot keep viewers past the opening." },
-  { question: "What are affordable youtube seo services?", answer: "A counted metadata plan near $529 a month, a one-off audit, or a freelancer per video. Affordable only works when scope counts videos, thumbnails and reporting, not when the deliverable is a tag list." },
-  { question: "What are professional youtube seo services?", answer: "A team covering topic strategy, packaging, publishing operations, analytics and conversion tracking, with channel access through YouTube Studio permissions, never your password. Professional plans publish scope, term and reporting before you sign." },
-  { question: "How to choose youtube seo services?", answer: "Compare counted videos per month, who makes thumbnails, whether editing is included, minimum term, and how views become leads. Ask for a sample report and refuse guaranteed rankings, views or subscribers." },
+  { question: "How much do YouTube SEO services cost?", answer: "Published retainers start at $529 a month for metadata on 10 videos, channel management starts at $1,490 a month paid quarterly, and full agency management starts at $2,900. One-off audits and freelancer optimisation sit below retainers." },
+  { question: "What do YouTube SEO services include?", answer: "Topic and keyword research, titles, thumbnails, descriptions, chapters, captions checks, playlists, end screens and reporting. Stronger plans add scripting, editing and lead tracking. Tags alone are the weakest part, because YouTube says tags play a minimal role." },
+  { question: "How long do YouTube SEO services take to show results?", answer: "Judge over a publishing run, not one upload. Search relevance can improve at once, but engagement and channel quality build over months of videos viewers choose and keep watching. Any fixed ranking date is a red flag." },
+  { question: "Are YouTube SEO services worth it?", answer: "Worth it when you publish regularly, a lead or sale is worth real money, and the provider reports enquiries beside views. It is not worth it for a channel that uploads twice a year or cannot keep viewers past the opening." },
+  { question: "What are affordable YouTube SEO services?", answer: "A counted metadata plan near $529 a month, a one-off audit, or a freelancer per video. Affordable only works when scope counts videos, thumbnails and reporting, not when the deliverable is a tag list." },
+  { question: "What are professional YouTube SEO services?", answer: "A team covering topic strategy, packaging, publishing operations, analytics and conversion tracking, with channel access through YouTube Studio permissions, never your password. Professional plans publish scope, term and reporting before you sign." },
+  { question: "How do I choose YouTube SEO services?", answer: "Compare counted videos per month, who makes thumbnails, whether editing is included, minimum term, and how views become leads. Ask for a sample report and refuse guaranteed rankings, views or subscribers." },
   { question: "Can anyone guarantee a number one YouTube ranking?", answer: "No. YouTube says it does not accept payment for better placement in organic search results, and results vary by viewer. A guarantee of position, views or subscribers is a reason to walk away." },
   { question: "Do tags still matter for YouTube SEO?", answer: "Only a little. YouTube says title, thumbnail and description are more important for discovery, and tags play a minimal role, mainly for commonly misspelled words. A package built on tags is selling the weakest lever." },
-  { question: "What are the best youtube seo tools?", answer: "Start free inside YouTube Studio Analytics and Search terms, then add a keyword and thumbnail tool such as vidIQ if you publish often. Tools suggest topics; they cannot fix a video viewers leave early." },
+  { question: "What are the best YouTube SEO tools?", answer: "Start free inside YouTube Studio Analytics and Search terms, then add a keyword and thumbnail tool such as vidIQ if you publish often. Tools suggest topics; they cannot fix a video viewers leave early." },
   { question: "Should a YouTube SEO agency get my password?", answer: "Never. Use YouTube Studio channel permissions so access can be removed. A password request, or bought views and subscribers, puts the whole channel at risk under fake engagement policy." },
   { question: "What should a YouTube SEO report show?", answer: "Search terms bringing views, click-through rate, average view duration, watch time, subscribers from search, and clicks, calls or sales from descriptions and pinned links. Views alone do not prove the retainer earns." },
   { question: "Is YouTube SEO different from website SEO?", answer: "Yes. YouTube search weighs relevance, engagement such as watch time for the query, and channel quality. Packaging and retention matter as much as keywords, so metadata cannot rescue a weak opening." },
@@ -90,7 +90,7 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>YouTube SEO Services?</span></h2>
-          <p className="hub-direct-answer">YouTube SEO services help videos get found in YouTube search, suggested videos and Google: topic research, titles, thumbnails, descriptions, chapters and reporting. Published retainers run from $529 metadata plans to $2,900 agency management and up, depending on videos covered and production.</p>
+          <p className="hub-direct-answer">YouTube SEO services help videos get found in YouTube search, suggested videos and Google: topic research, titles, thumbnails, descriptions, chapters and reporting. Published retainers run from $529 metadata plans to $2,900 agency management and up, depending on videos covered and production. Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand src="/pages/youtube-seo-services.webp" alt="Video play button over search charts and thumbnail frames" title="Metadata gets you considered. Watch time keeps you there" text="YouTube search weighs relevance, engagement and channel quality. Buy the whole chain, not tags alone." chips={["Metadata plans from $529/mo", "Channel management from $1,490/mo", "Agency plans from $2,900/mo"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#company">Compare Plans</a><a href="#cost">Cost</a><a href="#included">What Is Included</a><a href="#risk">Risk and Ownership</a><a href="#choose">How to Choose</a><a href="#budget">Commitment Helper</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
@@ -126,10 +126,10 @@ function YoutubeSeo() {
             <tr><td>HawkSEM</td><td>From $1,500/mo</td><td>YouTube SEO scope by quote</td><td>Month to month reported</td><td>Breaking B2B comparison, Nov 2026</td></tr>
             <tr><td>SellOnTube</td><td>From $2,500/mo</td><td>Buyer-intent channel work</td><td>Confirm before signing</td><td>Breaking B2B comparison, Nov 2026</td></tr>
             <tr><td>WebFX</td><td>From $2,900/mo</td><td>Management plus website SEO tiers</td><td>6-month commitment</td><td>WebFX page, Dec 2026</td></tr>
-            <tr><td>Vireo Video</td><td>$4,000-$15,000/mo</td><td>Strategy, production, ads</td><td>Starter projects from $2,500</td><td>Agency comparisons, Dec 2026</td></tr>
+            <tr><td>Vireo Video</td><td>From $4,000/mo; upper price by quote</td><td>Strategy, production, ads</td><td>Starter projects from $2,500</td><td>Agency comparisons, Dec 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
-          { question: "How much do youtube seo services cost?", answer: "From $529 metadata retainers to $2,900 agency management, with channel management near $1,490 a month." },
+          { question: "How much do YouTube SEO services cost?", answer: "From $529 metadata retainers to $2,900 agency management, with channel management near $1,490 a month." },
           { question: "What contract length should YouTube SEO have?", answer: "Month-to-month or a 3-month start. Price any 6-month lock in full before signing." },
           { question: "Can anyone guarantee a number one YouTube ranking?", answer: "No. YouTube does not sell organic placement, and results vary by viewer." },
         ]} />
@@ -162,8 +162,8 @@ function YoutubeSeo() {
           </tbody></table></div>
         <p className="copy-body">Affordable youtube seo services means a counted scope you can test: a one-off audit, a freelancer per video, or a $529 metadata plan on a 3-month start risking $1,587. Professional youtube seo services cost more because a team owns topics, packaging, publishing and lead tracking. Compare cost per covered video and the full minimum term, never the monthly sticker alone.</p>
         <InlineQuestions items={[
-          { question: "Is youtube seo services worth it?", answer: "When publishing is regular and lead value covers the fee, judged on enquiries beside views." },
-          { question: "What are affordable youtube seo services?", answer: "Counted metadata plans, audits or per-video freelancers, with thumbnails and reporting included." },
+          { question: "Are YouTube SEO services worth it?", answer: "When publishing is regular and lead value covers the fee, judged on enquiries beside views." },
+          { question: "What are affordable YouTube SEO services?", answer: "Counted metadata plans, audits or per-video freelancers, with thumbnails and reporting included." },
         ]} />
       </section>
 

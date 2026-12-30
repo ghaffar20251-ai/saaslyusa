@@ -1,31 +1,186 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 1022 >>
-stream
-BT /F1 13 Tf 56 780 Td 18 TL (Is Unearned Revenue a Liability? Yes, Explained) Tj T* () Tj T* (Yes. Unearned revenue is a liability until you deliver the goods or) Tj T* (services the customer paid for in advance. It is also called deferred) Tj T* (revenue, and ASC 606 and IFRS 15 call it a contract liability.) Tj T* () Tj T* (Journal entries) Tj T* (On payment: debit Cash, credit Unearned Revenue.) Tj T* (As you deliver: debit Unearned Revenue, credit Revenue.) Tj T* (On refund of the unearned part: debit Unearned Revenue, credit Cash.) Tj T* () Tj T* (Worked example \(example only\)) Tj T* ($6,000 for 20 sessions = $300 a session.) Tj T* (After 5 sessions: $1,500 earned, $4,500 still unearned liability.) Tj T* () Tj T* (Current vs noncurrent) Tj T* (Deliver within 12 months: current liability.) Tj T* (Deliver beyond 12 months: noncurrent for that part.) Tj T* () Tj T* (General information only, not accounting or tax advice.) Tj T* (SaaSlyUSA - saaslyusa.vercel.app/is-unearned-revenue-a-liability) Tj T* ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3233 >>
+stream
+BT /F2 20 Tf 48 770 Td (Is Unearned Revenue a Liability) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (Yes, unearned revenue is a liability on the balance sheet because the company has collected) Tj ET
+BT /F1 10.5 Tf 48 688 Td (cash upfront and still owes the customer a good, a service, or a refund. It is also called) Tj ET
+BT /F1 10.5 Tf 48 673 Td (deferred revenue, and the standards call it a contract liability. It becomes revenue only as) Tj ET
+BT /F1 10.5 Tf 48 658 Td (delivery happens.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 606 Td (Is Unearned Revenue a Liability?. Why Is Unearned Revenue a Liability?. What Type of Account) Tj ET
+BT /F1 10.5 Tf 48 591 Td (Is Unearned Revenue?. Unearned Revenue Journal Entry. Unearned Revenue vs Deferred Revenue.) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Accrued Revenue vs Unearned Revenue. Common Mistakes with Unearned Revenue. Unearned Service) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Revenue Helper. Related Revenue Guides. Is Unearned Revenue a Liability Yes, Until You) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Deliver.) Tj ET
+BT /F1 10.5 Tf 48 531 Td () Tj ET
+BT /F2 14 Tf 48 516 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 494 Td (Account | Type | Normal balance) Tj ET
+BT /F1 10.5 Tf 48 479 Td () Tj ET
+BT /F1 10.5 Tf 48 464 Td (Unearned revenue | Liability | Credit) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (Cash received | Asset | Debit) Tj ET
+BT /F1 10.5 Tf 48 419 Td () Tj ET
+BT /F1 10.5 Tf 48 404 Td (Accounts receivable | Asset | Debit) Tj ET
+BT /F1 10.5 Tf 48 389 Td () Tj ET
+BT /F1 10.5 Tf 48 374 Td (Earned revenue | Income statement revenue | Credit) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Accrued revenue, contract asset | Asset | Debit) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (When | Debit | Credit | Amount) Tj ET
+BT /F1 10.5 Tf 48 299 Td () Tj ET
+BT /F1 10.5 Tf 48 284 Td (Customer pays upfront | Cash | Unearned Revenue | $6,000) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (Each session delivered | Unearned Revenue | Service Revenue | $300) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (After 5 sessions | Earned $1,500, still unearned $4,500 | $4,500) Tj ET
+BT /F1 10.5 Tf 48 209 Td () Tj ET
+BT /F1 10.5 Tf 48 194 Td (Cancel after 5, refund rest | Unearned Revenue | Cash | $4,500) Tj ET
+BT /F1 10.5 Tf 48 179 Td () Tj ET
+BT /F1 10.5 Tf 48 164 Td (Label | Where you see it | Treatment) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (Unearned revenue | Textbooks, services, older statements | Liability until delivered) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (Deferred revenue | Software reports, subscriptions, board decks | Liability until delivered) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (Contract liability | ASC 606 and IFRS 15, footnote disclosures | Liability until delivered) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 3899 >>
+stream
+BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F1 10.5 Tf 48 755 Td (Term | What happened first | Balance sheet side) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F1 10.5 Tf 48 725 Td (Unearned revenue | Customer paid, delivery later | Liability) Tj ET
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (Accrued revenue, contract asset | Delivered, billing or payment later | Asset) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (Accrued liability | Expense incurred, payment later | Liability) Tj ET
+BT /F1 10.5 Tf 48 650 Td () Tj ET
+BT /F1 10.5 Tf 48 635 Td (Accounts receivable | Delivered and billed, cash later | Asset) Tj ET
+BT /F1 10.5 Tf 48 620 Td () Tj ET
+BT /F2 14 Tf 48 605 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 583 Td ($6,000 for 20 sessions is $300 a session. After 5 sessions, $1,500 is earned and $4,500) Tj ET
+BT /F1 10.5 Tf 48 568 Td (stays unearned as a liability. If delivery is by time instead of units, the same maths runs) Tj ET
+BT /F1 10.5 Tf 48 553 Td (by month: $1,200 over 12 months earns $100 a month.) Tj ET
+BT /F1 10.5 Tf 48 538 Td () Tj ET
+BT /F2 14 Tf 48 523 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 501 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 486 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 471 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 456 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 441 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 426 Td () Tj ET
+BT /F2 14 Tf 48 411 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 389 Td (What type of account is unearned revenue? A balance sheet liability account with a normal) Tj ET
+BT /F1 10.5 Tf 48 374 Td (credit balance. It is not a revenue account, even though revenue is in the name. The earned) Tj ET
+BT /F1 10.5 Tf 48 359 Td (part moves to a revenue account only as you deliver.) Tj ET
+BT /F1 10.5 Tf 48 344 Td () Tj ET
+BT /F1 10.5 Tf 48 329 Td (What is accrued revenue vs unearned revenue? They are mirror images. Unearned revenue is) Tj ET
+BT /F1 10.5 Tf 48 314 Td (payment received before delivery, so it is a liability. Accrued revenue is delivery done) Tj ET
+BT /F1 10.5 Tf 48 299 Td (before billing or payment, so it is an asset, often called a contract asset or unbilled) Tj ET
+BT /F1 10.5 Tf 48 284 Td (receivable.) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (Is deferred revenue a liability? Yes, and it is the same balance. Deferred revenue, unearned) Tj ET
+BT /F1 10.5 Tf 48 239 Td (revenue and contract liability are three labels for money received, or due, before the goods) Tj ET
+BT /F1 10.5 Tf 48 224 Td (or services are delivered.) Tj ET
+BT /F1 10.5 Tf 48 209 Td () Tj ET
+BT /F1 10.5 Tf 48 194 Td (Why is unearned revenue under liabilities? Because the business owes the customer delivery,) Tj ET
+BT /F1 10.5 Tf 48 179 Td (or a refund if it cannot deliver. A liability is an obligation to give up resources in the) Tj ET
+BT /F1 10.5 Tf 48 164 Td (future, and prepaid work fits that exactly until it is earned.) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (What are common mistakes with unearned revenue? Booking the advance as revenue on day one,) Tj ET
+BT /F1 10.5 Tf 48 119 Td (leaving earned amounts sitting in the liability, putting multi year balances all in current) Tj ET
+BT /F1 10.5 Tf 48 104 Td (liabilities, ignoring the refund obligation, and mixing it up with accrued liabilities.) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (What is another name for unearned revenue? Deferred revenue is the common other name. The) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 3643 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (accounting standards, ASC 606 in the United States and IFRS 15 internationally, call the) Tj ET
+BT /F1 10.5 Tf 48 755 Td (same balance a contract liability.) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F1 10.5 Tf 48 725 Td (What is the double entry for unearned revenue? On payment: debit Cash, credit Unearned) Tj ET
+BT /F1 10.5 Tf 48 710 Td (Revenue. As you deliver: debit Unearned Revenue, credit Revenue. Example: $6,000 for 20) Tj ET
+BT /F1 10.5 Tf 48 695 Td (sessions is $300 a session, so each delivered session debits Unearned Revenue $300 and) Tj ET
+BT /F1 10.5 Tf 48 680 Td (credits Revenue $300.) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F1 10.5 Tf 48 650 Td (How do you account for accrued revenue? The opposite way round. When you deliver before) Tj ET
+BT /F1 10.5 Tf 48 635 Td (billing, debit Accrued Revenue or a contract asset and credit Revenue. When you later bill,) Tj ET
+BT /F1 10.5 Tf 48 620 Td (debit Accounts Receivable and credit the accrued asset. No new revenue at billing.) Tj ET
+BT /F1 10.5 Tf 48 605 Td () Tj ET
+BT /F1 10.5 Tf 48 590 Td (Is unearned revenue a credit or a debit? It normally carries a credit balance. A credit) Tj ET
+BT /F1 10.5 Tf 48 575 Td (increases unearned revenue when the customer pays in advance. A debit reduces it as you earn) Tj ET
+BT /F1 10.5 Tf 48 560 Td (the revenue or refund the customer.) Tj ET
+BT /F1 10.5 Tf 48 545 Td () Tj ET
+BT /F1 10.5 Tf 48 530 Td (Is unearned revenue the same as deferred revenue? Yes, in substance they are the same) Tj ET
+BT /F1 10.5 Tf 48 515 Td (liability and the accounting treatment is identical. Some writers use unearned for services) Tj ET
+BT /F1 10.5 Tf 48 500 Td (and deferred for subscriptions, but that is naming habit, not a different rule.) Tj ET
+BT /F1 10.5 Tf 48 485 Td () Tj ET
+BT /F1 10.5 Tf 48 470 Td (What are the four current liabilities? Common examples are accounts payable, accrued) Tj ET
+BT /F1 10.5 Tf 48 455 Td (expenses such as wages owed, unearned revenue to be delivered within 12 months, and the) Tj ET
+BT /F1 10.5 Tf 48 440 Td (current portion of long term debt. The exact list depends on the business.) Tj ET
+BT /F1 10.5 Tf 48 425 Td () Tj ET
+BT /F1 10.5 Tf 48 410 Td (Does unearned revenue count as a liability? Yes, it counts in total liabilities until it is) Tj ET
+BT /F1 10.5 Tf 48 395 Td (earned. Lenders and analysts read it differently from bank debt because it is settled by) Tj ET
+BT /F1 10.5 Tf 48 380 Td (delivery, not by cash repayment, unless a refund is triggered.) Tj ET
+BT /F1 10.5 Tf 48 365 Td () Tj ET
+BT /F1 10.5 Tf 48 350 Td (Is unearned revenue considered an asset or a liability? A liability. The cash you received,) Tj ET
+BT /F1 10.5 Tf 48 335 Td (or the receivable when payment is due, is the asset. Unearned revenue is the delivery you) Tj ET
+BT /F1 10.5 Tf 48 320 Td (still owe on the other side of that entry.) Tj ET
+BT /F1 10.5 Tf 48 305 Td () Tj ET
+BT /F1 10.5 Tf 48 290 Td (Where do you put unearned revenue on a balance sheet? Under liabilities. The part to be) Tj ET
+BT /F1 10.5 Tf 48 275 Td (delivered within 12 months goes in current liabilities. Any part beyond 12 months goes in) Tj ET
+BT /F1 10.5 Tf 48 260 Td (noncurrent or long term liabilities.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (Is unearned revenue a current liability? Usually yes, because most prepayments are delivered) Tj ET
+BT /F1 10.5 Tf 48 215 Td (within a year. Only the portion scheduled beyond 12 months is noncurrent, and that portion) Tj ET
+BT /F1 10.5 Tf 48 200 Td (moves into current as the delivery date approaches.) Tj ET
+BT /F1 10.5 Tf 48 185 Td () Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
+endobj
 xref
-0 6
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000001315 00000 n 
-trailer << /Size 6 /Root 1 0 R >>
+0000000079 00000 n 
+0000000154 00000 n 
+0000003439 00000 n 
+0000003571 00000 n 
+0000007522 00000 n 
+0000007654 00000 n 
+0000011349 00000 n 
+0000011481 00000 n 
+0000011550 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R >>
 startxref
-1385
+11600
 %%EOF

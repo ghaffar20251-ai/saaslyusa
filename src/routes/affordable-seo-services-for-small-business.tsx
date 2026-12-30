@@ -439,6 +439,7 @@ function AffordableSeoSmallBusiness() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Affordable SEO for Small Businesses: What to Buy First</h2><p>Small businesses should buy profile accuracy, reviews, service pages and reporting before link packages. Percepture Launch starts at $3,000 a month on its pricing page updated 29 November 2026, which shows how wide the word affordable stretches. Compare exact monthly work, term and ownership at every price.</p></div></div></section>
       <MascotChat pageTitle="Affordable SEO Services for Small Business" summary="Affordable SEO services for small business compared by monthly price, exact work included, break-even customers and contract terms, with a budget helper." faqs={faqs} />
     </main>
   );

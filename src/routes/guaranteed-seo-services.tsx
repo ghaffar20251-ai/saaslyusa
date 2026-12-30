@@ -11,14 +11,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Primary keyword: guaranteed seo services. Independent buying guide.
 // Prices and terms named source checked December 2026. No price from AI Overview.
 const faqs = [
-  { question: "Can guaranteed seo services promise first place?", answer: "No. Google hiring guidance says no one can guarantee a number one ranking, and to find someone else if first place is promised. A provider controls its work, not Google, competitors or searcher location." },
-  { question: "What does guaranteed seo services include?", answer: "Honest versions include counted deliverables, a refund window, or a milestone remedy written before payment. Dishonest versions promise page one for keywords the provider picks after you sign." },
-  { question: "How much does guaranteed seo services cost?", answer: "Published offers checked in December 2026 start at $199 a month at SearchBerg and EUR 750 one-time or EUR 1,500 a month at Guaranteed SEO Services. WebFX charges $2,900 to $9,200 monthly with no ranking guarantee." },
-  { question: "How to choose guaranteed seo services?", answer: "Choose the written terms, not the headline. Demand target URLs you pick, a miss definition, measurement source and date, cash refund maths, counted scope, link method and accounts in your name." },
-  { question: "How long does guaranteed seo services take?", answer: "Refund windows run 30 days, but SEO itself usually needs three to six months to judge. A 30-day guarantee protects one month of fees, not your quarter." },
-  { question: "Is guaranteed seo services worth it?", answer: "Only when the remedy is real money, the targets carry real search demand, and scope is counted. A refund on worthless keywords is worth nothing, however large the badge." },
-  { question: "What are affordable guaranteed seo services?", answer: "SearchBerg prints from $199 a month with a 30-day ranking-improvement refund. Read its terms first: conditions apply and refunds stop at 90 days from payment." },
-  { question: "What is professional guaranteed seo services work?", answer: "Written scope, KPIs, review date and remedy agreed before work starts, reported in Search Console and analytics you own. Professional shows in terms, not guarantee badges." },
+  { question: "Can guaranteed SEO services promise first place?", answer: "No. Google hiring guidance says no one can guarantee a number one ranking, and to find someone else if first place is promised. A provider controls its work, not Google, competitors or searcher location." },
+  { question: "What do guaranteed SEO services include?", answer: "Honest versions include counted deliverables, a refund window, or a milestone remedy written before payment. Dishonest versions promise page one for keywords the provider picks after you sign." },
+  { question: "How much do guaranteed SEO services cost?", answer: "Published offers checked in December 2026 start at $199 a month at SearchBerg and EUR 750 one-time or EUR 1,500 a month at Guaranteed SEO Services. WebFX charges $2,900 to $9,200 monthly with no ranking guarantee." },
+  { question: "How do I choose guaranteed SEO services?", answer: "Choose the written terms, not the headline. Demand target URLs you pick, a miss definition, measurement source and date, cash refund maths, counted scope, link method and accounts in your name." },
+  { question: "How long do guaranteed SEO services take?", answer: "Refund windows run 30 days, but SEO itself usually needs three to six months to judge. A 30-day guarantee protects one month of fees, not your quarter." },
+  { question: "Are guaranteed SEO services worth it?", answer: "Only when the remedy is real money, the targets carry real search demand, and scope is counted. A refund on worthless keywords is worth nothing, however large the badge." },
+  { question: "What are affordable guaranteed SEO services?", answer: "SearchBerg prints from $199 a month with a 30-day ranking-improvement refund. Read its terms first: conditions apply and refunds stop at 90 days from payment." },
+  { question: "What is professional guaranteed SEO services work?", answer: "Written scope, KPIs, review date and remedy agreed before work starts, reported in Search Console and analytics you own. Professional shows in terms, not guarantee badges." },
   { question: "What is a money-back SEO guarantee?", answer: "A promise to refund fees if a defined result misses by a defined date. Check whether the refund is cash or credit, full or partial, and what conditions can void it." },
   { question: "Why do guaranteed keywords bring no customers?", answer: "Providers remove their risk by picking phrases almost nobody searches, or your own brand name you already rank for. Ask for search demand on every guaranteed keyword." },
   { question: "Does a money-back guarantee prove the claim?", answer: "No. FTC advertising guidance says a money-back guarantee is not a substitute for substantiation. The seller still needs proof before the claim runs." },
@@ -127,7 +127,7 @@ function GuaranteedSeoServices() {
             <tr><td>WebFX</td><td>$2,900-$9,200/mo</td><td>No ranking guarantee</td><td>Six-month commitment on SEO plans</td><td>Pricing read, 28 Dec 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
-          { question: "Can guaranteed seo services promise first place?", answer: "No. Google says find someone else if first place is promised." },
+          { question: "Can guaranteed SEO services promise first place?", answer: "No. Google says find someone else if first place is promised." },
           { question: "What is a money-back SEO guarantee?", answer: "Refund if a defined result misses by a defined date. Check cash versus credit." },
           { question: "Is performance-based SEO the same as guaranteed SEO?", answer: "Related models. Both need targets, counting and exit in writing." },
         ]} />
@@ -155,8 +155,8 @@ function GuaranteedSeoServices() {
           </tbody></table></div>
         <p className="copy-body">Guaranteed seo rankings and seo guaranteed first page ranking searches attract the cheapest offers because the promise does the selling. Price the clause instead: months covered, cash or credit, claim deadline and keyword demand. A $199 plan with a real one-month refund can be safer than a $2,900 plan with a six-month lock and no remedy.</p>
         <InlineQuestions items={[
-          { question: "How much does guaranteed seo services cost?", answer: "From $199 monthly, or EUR 750 one-time. Terms decide value." },
-          { question: "Is guaranteed seo services worth it?", answer: "When remedy is cash, targets have demand and scope is counted." },
+          { question: "How much do guaranteed SEO services cost?", answer: "From $199 monthly, or EUR 750 one-time. Terms decide value." },
+          { question: "Are guaranteed SEO services worth it?", answer: "When remedy is cash, targets have demand and scope is counted." },
         ]} />
       </section>
 

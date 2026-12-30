@@ -246,7 +246,7 @@ function ServicesSeo() {
             { label: "Agency average, Ahrefs survey", value: 3209, display: "$3,209" },
             { label: "Coalition ecommerce average", value: 3800, display: "$3,800" },
           ]}
-          caption="Ahrefs survey of 439 providers, updated August 2026 and re-read December 2026. Coalition Technologies figures are published campaign averages, not quotes."
+          caption="Ahrefs survey of 439 providers, published December 2023, page updated August 2026, re-read December 2026; treat figures as survey data from publication, not a 2026 poll. Coalition Technologies figures are published campaign averages, not quotes."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -254,7 +254,7 @@ function ServicesSeo() {
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
               <tr><td>Ahrefs survey, 439 providers, updated Aug 2026</td><td>Average $2,917/mo; most common $501 to $1,000; hourly average $111; project $2,501 to $5,000</td><td>Sellers reporting their own prices, averages pulled up by large agencies</td></tr>
-              <tr><td>Backlinko survey, 300+ professionals</td><td>Typical retainer $1,000 to $2,500/mo</td><td>Lower than the Ahrefs average, same market, different sample</td></tr>
+              <tr><td>Backlinko survey, 300+ professionals, updated 29 Dec 2025</td><td>Average retainer $1,000 to $2,500/mo; largest US/UK/Australia tier $2,501 to $5,000 at 34 percent</td><td>Scope differs by sample; both ranges shown</td></tr>
               <tr><td>Coalition Technologies pricing page, Dec 2026</td><td>Averages $1,000 local to $4,700 restricted industries</td><td>Campaign averages by type, final scope quoted</td></tr>
               <tr><td>Thrive and Boostability, checked Dec 2026</td><td>From $500 month to month; local starter $299</td><td>Packaged entry scope, counted deliverables decide value</td></tr>
               <tr><td>GoDaddy, Dec 2026 reads</td><td>SEO tool bundled from $21.99/mo; managed service quoted, no flat price</td><td>Tool access is not a managed program. Older $4.99 to $19.99 package reads look stale</td></tr>

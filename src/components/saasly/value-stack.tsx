@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { Download, MessageCircle, Printer, Send, Share2, Volume2, X } from "lucide-react";
+import { Download, MessageCircle, Printer, Send, Share2, Square, Volume2, X } from "lucide-react";
+import { useLocation } from "@tanstack/react-router";
+import { guides, guideSources } from "@/lib/guides";
 
 // Value stack for the 5 sample pages (Master 50-Point Formula point 42):
 // free PDF download, share, print, listen, and the SaaSly mascot chatbot.
@@ -7,12 +9,46 @@ import { Download, MessageCircle, Printer, Send, Share2, Volume2, X } from "luci
 
 export type PageFaq = { question: string; answer: string };
 
-function speak(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+function speak(text: string, onEnd?: () => void) {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) { onEnd?.(); return; }
   window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.rate = 1;
-  window.speechSynthesis.speak(utterance);
+  const chunks = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [text];
+  chunks.forEach((chunk, i) => {
+    const utterance = new SpeechSynthesisUtterance(chunk.trim());
+    utterance.rate = 1;
+    if (i === chunks.length - 1) { utterance.onend = () => onEnd?.(); utterance.onerror = () => onEnd?.(); }
+    window.speechSynthesis.speak(utterance);
+  });
+}
+function pageText(title: string, summary: string) {
+  const main = document.querySelector("main");
+  if (!main) return `${title}. ${summary}`;
+  const parts = Array.from(main.querySelectorAll("h1,h2,h3,p,li,td,th,summary"))
+    .map((el) => (el as HTMLElement).innerText?.trim()).filter(Boolean);
+  const unique = [...new Set(parts)];
+  return unique.length > 5 ? unique.join(". ") : `${title}. ${summary}`;
+}
+export function RelatedGuides() {
+  const { pathname } = useLocation();
+  const idx = Math.max(0, guides.findIndex((g) => g.href === pathname));
+  const current = guides[idx];
+  const same = guides.filter((g) => g.category === current?.category && g.href !== pathname);
+  const picks: typeof guides[number][] = [];
+  const add = (g?: typeof guides[number]) => { if (g && g.href !== pathname && !picks.includes(g)) picks.push(g); };
+  add(guides[(idx + 1) % guides.length]); add(guides[(idx + guides.length - 1) % guides.length]);
+  add(same[idx % Math.max(1, same.length)]); add(same[(idx + 3) % Math.max(1, same.length)]);
+  const sources = guideSources[pathname] ?? [];
+  return (
+    <section className="container section related-guides" aria-label="Related guides and sources">
+      <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>Guides</span></h2></div></div>
+      <div className="related-guides-grid">
+        {picks.slice(0, 4).map((g) => (
+          <a key={g.href} href={g.href} className="glass related-guide-card"><h3>{g.title}</h3><p>{g.category} guide from SaaSly USA.</p><span className="text-link">Read the guide</span></a>
+        ))}
+      </div>
+      {sources.length ? (<div><h3>Sources checked for this guide</h3><p>Vendor and official pages behind the named figures. Confirm current pricing and terms before you buy.</p><div className="source-links">{sources.map((x) => <a key={x.url} href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a>)}</div></div>) : null}
+    </section>
+  );
 }
 
 export function PageTools({
@@ -27,6 +63,7 @@ export function PageTools({
   pdfLabel: string;
 }) {
   const [note, setNote] = useState("");
+  const [speaking, setSpeaking] = useState(false);
   async function share() {
     const url = window.location.href;
     if (navigator.share) {
@@ -56,9 +93,16 @@ export function PageTools({
       <button type="button" className="page-tool" onClick={() => window.print()}>
         <Printer size={15} /> Print
       </button>
-      <button type="button" className="page-tool" onClick={() => speak(`${title}. ${summary}`)}>
-        <Volume2 size={15} /> Listen
-      </button>
+      {speaking ? (
+        <button type="button" className="page-tool" onClick={() => { window.speechSynthesis?.cancel(); setSpeaking(false); }}>
+          <Square size={15} /> Stop
+        </button>
+      ) : (
+        <button type="button" className="page-tool" onClick={() => { setSpeaking(true); speak(pageText(title, summary), () => setSpeaking(false)); }}>
+          <Volume2 size={15} /> Listen
+        </button>
+      )}
+      <span className="page-tools-note">Last updated 30 December 2026</span>
       {note ? (
         <span className="page-tools-note" role="status">
           {note}
@@ -68,6 +112,13 @@ export function PageTools({
   );
 }
 
+export function AllGuides() {
+  const cats = [...new Set(guides.map((g) => g.category))];
+  return (<section className="container section" aria-label="All SaaSly USA guides">
+    <div className="hub-section-head"><div><span className="section-eyebrow">ALL GUIDES</span><h2>Every <span>Guide</span> by Category</h2><p>Open any guide below. Each one compares published prices or explains the formula, with checks before you hire or buy.</p></div></div>
+    {cats.map((cat) => (<div key={cat}><h3>{cat}</h3><div className="related-guides-grid">{guides.filter((g) => g.category === cat).map((g) => (<a key={g.href} href={g.href} className="glass related-guide-card"><h3>{g.title}</h3><span className="text-link">Read the guide</span></a>))}</div></div>))}
+  </section>);
+}
 type ChatMessage = { from: "mascot" | "visitor"; text: string };
 
 const stopWords = new Set([
@@ -84,15 +135,19 @@ function matchFaq(input: string, faqs: PageFaq[]): PageFaq | null {
   if (!words.length) return null;
   let best: PageFaq | null = null;
   let bestScore = 0;
+  let bestQuestionScore = 0;
   for (const faq of faqs) {
+    const question = faq.question.toLowerCase();
     const haystack = `${faq.question} ${faq.answer}`.toLowerCase();
     const score = words.filter((w) => haystack.includes(w)).length;
-    if (score > bestScore) {
-      bestScore = score;
-      best = faq;
+    const questionScore = words.filter((w) => question.includes(w)).length;
+    if (score + questionScore * 2 > bestScore + bestQuestionScore * 2) {
+      bestScore = score; bestQuestionScore = questionScore; best = faq;
     }
   }
-  return bestScore > 0 ? best : null;
+  const exact = faqs.some((f) => f.question.toLowerCase() === input.trim().toLowerCase());
+  if (exact) return best;
+  return bestQuestionScore >= 2 && bestScore / words.length >= 0.5 ? best : null;
 }
 
 // SaaSly mascot: a small twilight cloud with a smile. SaaSly only.
@@ -139,12 +194,14 @@ export function MascotChat({
     const hit = matchFaq(q, faqs);
     const answer = hit
       ? hit.answer
-      : `I do not have that on this page yet. This page covers: ${summary} Try one of the suggested questions, or read the FAQ section below.`;
+      : `I do not know that from this page. I do not have that on this page yet. This page covers: ${summary} Try one of the suggested questions, or read the FAQ section below.`;
     setMessages((m) => [...m, { from: "visitor", text: q }, { from: "mascot", text: answer }]);
     setInput("");
   }
 
   return (
+    <>
+    <RelatedGuides />
     <div className="mascot-wrap">
       {open ? (
         <div className="mascot-panel glass" role="dialog" aria-label="SaaSly mascot chat">
@@ -212,5 +269,6 @@ export function MascotChat({
         </span>
       </button>
     </div>
+    </>
   );
 }

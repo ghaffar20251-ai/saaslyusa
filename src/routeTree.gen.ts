@@ -14,7 +14,6 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as AffordableLocalSeoServicesRouteImport } from './routes/affordable-local-seo-services'
 import { Route as AffordableSeoServicesRouteImport } from './routes/affordable-seo-services'
 import { Route as AffordableSeoServicesForSmallBusinessRouteImport } from './routes/affordable-seo-services-for-small-business'
-import { Route as AffordableSeoServicesForSmallBusinessesRouteImport } from './routes/affordable-seo-services-for-small-businesses'
 import { Route as AiAutomationServicesRouteImport } from './routes/ai-automation-services'
 import { Route as AiChatbotDevelopmentServicesRouteImport } from './routes/ai-chatbot-development-services'
 import { Route as AiIntegrationServicesRouteImport } from './routes/ai-integration-services'
@@ -35,7 +34,6 @@ import { Route as EbayFeeCalculatorRouteImport } from './routes/ebay-fee-calcula
 import { Route as FreelanceSeoServicesRouteImport } from './routes/freelance-seo-services'
 import { Route as GuaranteedSeoServicesRouteImport } from './routes/guaranteed-seo-services'
 import { Route as HealthcareSoftwareDevelopmentServicesRouteImport } from './routes/healthcare-software-development-services'
-import { Route as HomeServicesSeoRouteImport } from './routes/home-services-seo'
 import { Route as HoustonSeoServicesRouteImport } from './routes/houston-seo-services'
 import { Route as HowToCalculateMarginalRevenueRouteImport } from './routes/how-to-calculate-marginal-revenue'
 import { Route as HowWeReviewRouteImport } from './routes/how-we-review'
@@ -54,14 +52,10 @@ import { Route as OnePagerTemplateRouteImport } from './routes/one-pager-templat
 import { Route as PlumberSeoServicesRouteImport } from './routes/plumber-seo-services'
 import { Route as SeoConsultantServicesRouteImport } from './routes/seo-consultant-services'
 import { Route as SeoCopywritingServicesRouteImport } from './routes/seo-copywriting-services'
-import { Route as SeoForHomeServicesRouteImport } from './routes/seo-for-home-services'
 import { Route as SeoPpcToolsRouteImport } from './routes/seo-ppc-tools'
-import { Route as SeoServicesConsultantRouteImport } from './routes/seo-services-consultant'
-import { Route as SeoServicesHoustonRouteImport } from './routes/seo-services-houston'
 import { Route as SeoServicesNearMeRouteImport } from './routes/seo-services-near-me'
 import { Route as SeoServicesSmallBusinessRouteImport } from './routes/seo-services-small-business'
 import { Route as ServicesSeoRouteImport } from './routes/services-seo'
-import { Route as SmallSeoToolsRouteImport } from './routes/small-seo-tools'
 import { Route as SmallToolsSeoRouteImport } from './routes/small-tools-seo'
 import { Route as SwissFadpVsEuGdprAiServicesComparisonRouteImport } from './routes/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
 import { Route as ToolDiscoveryForAiAgentsRouteImport } from './routes/tool-discovery-for-ai-agents'
@@ -115,12 +109,6 @@ const AffordableSeoServicesForSmallBusinessRoute =
   AffordableSeoServicesForSmallBusinessRouteImport.update({
     id: '/affordable-seo-services-for-small-business',
     path: '/affordable-seo-services-for-small-business',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const AffordableSeoServicesForSmallBusinessesRoute =
-  AffordableSeoServicesForSmallBusinessesRouteImport.update({
-    id: '/affordable-seo-services-for-small-businesses',
-    path: '/affordable-seo-services-for-small-businesses',
     getParentRoute: () => rootRouteImport,
   } as any)
 const AiAutomationServicesRoute = AiAutomationServicesRouteImport.update({
@@ -228,11 +216,6 @@ const HealthcareSoftwareDevelopmentServicesRoute =
     path: '/healthcare-software-development-services',
     getParentRoute: () => rootRouteImport,
   } as any)
-const HomeServicesSeoRoute = HomeServicesSeoRouteImport.update({
-  id: '/home-services-seo',
-  path: '/home-services-seo',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const HoustonSeoServicesRoute = HoustonSeoServicesRouteImport.update({
   id: '/houston-seo-services',
   path: '/houston-seo-services',
@@ -328,24 +311,9 @@ const SeoCopywritingServicesRoute = SeoCopywritingServicesRouteImport.update({
   path: '/seo-copywriting-services',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SeoForHomeServicesRoute = SeoForHomeServicesRouteImport.update({
-  id: '/seo-for-home-services',
-  path: '/seo-for-home-services',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const SeoPpcToolsRoute = SeoPpcToolsRouteImport.update({
   id: '/seo-ppc-tools',
   path: '/seo-ppc-tools',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SeoServicesConsultantRoute = SeoServicesConsultantRouteImport.update({
-  id: '/seo-services-consultant',
-  path: '/seo-services-consultant',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SeoServicesHoustonRoute = SeoServicesHoustonRouteImport.update({
-  id: '/seo-services-houston',
-  path: '/seo-services-houston',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SeoServicesNearMeRoute = SeoServicesNearMeRouteImport.update({
@@ -362,11 +330,6 @@ const SeoServicesSmallBusinessRoute =
 const ServicesSeoRoute = ServicesSeoRouteImport.update({
   id: '/services-seo',
   path: '/services-seo',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SmallSeoToolsRoute = SmallSeoToolsRouteImport.update({
-  id: '/small-seo-tools',
-  path: '/small-seo-tools',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SmallToolsSeoRoute = SmallToolsSeoRouteImport.update({
@@ -517,7 +480,6 @@ export interface FileRoutesByFullPath {
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
-  '/affordable-seo-services-for-small-businesses': typeof AffordableSeoServicesForSmallBusinessesRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-integration-services': typeof AiIntegrationServicesRoute
@@ -538,7 +500,6 @@ export interface FileRoutesByFullPath {
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
   '/guaranteed-seo-services': typeof GuaranteedSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
-  '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
@@ -557,14 +518,10 @@ export interface FileRoutesByFullPath {
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
   '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
-  '/seo-for-home-services': typeof SeoForHomeServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
-  '/seo-services-consultant': typeof SeoServicesConsultantRoute
-  '/seo-services-houston': typeof SeoServicesHoustonRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
   '/seo-services-small-business': typeof SeoServicesSmallBusinessRoute
   '/services-seo': typeof ServicesSeoRoute
-  '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
@@ -599,7 +556,6 @@ export interface FileRoutesByTo {
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
-  '/affordable-seo-services-for-small-businesses': typeof AffordableSeoServicesForSmallBusinessesRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-integration-services': typeof AiIntegrationServicesRoute
@@ -620,7 +576,6 @@ export interface FileRoutesByTo {
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
   '/guaranteed-seo-services': typeof GuaranteedSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
-  '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
@@ -639,14 +594,10 @@ export interface FileRoutesByTo {
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
   '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
-  '/seo-for-home-services': typeof SeoForHomeServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
-  '/seo-services-consultant': typeof SeoServicesConsultantRoute
-  '/seo-services-houston': typeof SeoServicesHoustonRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
   '/seo-services-small-business': typeof SeoServicesSmallBusinessRoute
   '/services-seo': typeof ServicesSeoRoute
-  '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
@@ -682,7 +633,6 @@ export interface FileRoutesById {
   '/affordable-local-seo-services': typeof AffordableLocalSeoServicesRoute
   '/affordable-seo-services': typeof AffordableSeoServicesRoute
   '/affordable-seo-services-for-small-business': typeof AffordableSeoServicesForSmallBusinessRoute
-  '/affordable-seo-services-for-small-businesses': typeof AffordableSeoServicesForSmallBusinessesRoute
   '/ai-automation-services': typeof AiAutomationServicesRoute
   '/ai-chatbot-development-services': typeof AiChatbotDevelopmentServicesRoute
   '/ai-integration-services': typeof AiIntegrationServicesRoute
@@ -703,7 +653,6 @@ export interface FileRoutesById {
   '/freelance-seo-services': typeof FreelanceSeoServicesRoute
   '/guaranteed-seo-services': typeof GuaranteedSeoServicesRoute
   '/healthcare-software-development-services': typeof HealthcareSoftwareDevelopmentServicesRoute
-  '/home-services-seo': typeof HomeServicesSeoRoute
   '/houston-seo-services': typeof HoustonSeoServicesRoute
   '/how-to-calculate-marginal-revenue': typeof HowToCalculateMarginalRevenueRoute
   '/how-we-review': typeof HowWeReviewRoute
@@ -722,14 +671,10 @@ export interface FileRoutesById {
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
   '/seo-consultant-services': typeof SeoConsultantServicesRoute
   '/seo-copywriting-services': typeof SeoCopywritingServicesRoute
-  '/seo-for-home-services': typeof SeoForHomeServicesRoute
   '/seo-ppc-tools': typeof SeoPpcToolsRoute
-  '/seo-services-consultant': typeof SeoServicesConsultantRoute
-  '/seo-services-houston': typeof SeoServicesHoustonRoute
   '/seo-services-near-me': typeof SeoServicesNearMeRoute
   '/seo-services-small-business': typeof SeoServicesSmallBusinessRoute
   '/services-seo': typeof ServicesSeoRoute
-  '/small-seo-tools': typeof SmallSeoToolsRoute
   '/small-tools-seo': typeof SmallToolsSeoRoute
   '/swiss-fadp-vs-eu-gdpr-ai-services-comparison': typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   '/tool-discovery-for-ai-agents': typeof ToolDiscoveryForAiAgentsRoute
@@ -766,7 +711,6 @@ export interface FileRouteTypes {
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
-    | '/affordable-seo-services-for-small-businesses'
     | '/ai-automation-services'
     | '/ai-chatbot-development-services'
     | '/ai-integration-services'
@@ -787,7 +731,6 @@ export interface FileRouteTypes {
     | '/freelance-seo-services'
     | '/guaranteed-seo-services'
     | '/healthcare-software-development-services'
-    | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
@@ -806,14 +749,10 @@ export interface FileRouteTypes {
     | '/plumber-seo-services'
     | '/seo-consultant-services'
     | '/seo-copywriting-services'
-    | '/seo-for-home-services'
     | '/seo-ppc-tools'
-    | '/seo-services-consultant'
-    | '/seo-services-houston'
     | '/seo-services-near-me'
     | '/seo-services-small-business'
     | '/services-seo'
-    | '/small-seo-tools'
     | '/small-tools-seo'
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
@@ -848,7 +787,6 @@ export interface FileRouteTypes {
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
-    | '/affordable-seo-services-for-small-businesses'
     | '/ai-automation-services'
     | '/ai-chatbot-development-services'
     | '/ai-integration-services'
@@ -869,7 +807,6 @@ export interface FileRouteTypes {
     | '/freelance-seo-services'
     | '/guaranteed-seo-services'
     | '/healthcare-software-development-services'
-    | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
@@ -888,14 +825,10 @@ export interface FileRouteTypes {
     | '/plumber-seo-services'
     | '/seo-consultant-services'
     | '/seo-copywriting-services'
-    | '/seo-for-home-services'
     | '/seo-ppc-tools'
-    | '/seo-services-consultant'
-    | '/seo-services-houston'
     | '/seo-services-near-me'
     | '/seo-services-small-business'
     | '/services-seo'
-    | '/small-seo-tools'
     | '/small-tools-seo'
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
@@ -930,7 +863,6 @@ export interface FileRouteTypes {
     | '/affordable-local-seo-services'
     | '/affordable-seo-services'
     | '/affordable-seo-services-for-small-business'
-    | '/affordable-seo-services-for-small-businesses'
     | '/ai-automation-services'
     | '/ai-chatbot-development-services'
     | '/ai-integration-services'
@@ -951,7 +883,6 @@ export interface FileRouteTypes {
     | '/freelance-seo-services'
     | '/guaranteed-seo-services'
     | '/healthcare-software-development-services'
-    | '/home-services-seo'
     | '/houston-seo-services'
     | '/how-to-calculate-marginal-revenue'
     | '/how-we-review'
@@ -970,14 +901,10 @@ export interface FileRouteTypes {
     | '/plumber-seo-services'
     | '/seo-consultant-services'
     | '/seo-copywriting-services'
-    | '/seo-for-home-services'
     | '/seo-ppc-tools'
-    | '/seo-services-consultant'
-    | '/seo-services-houston'
     | '/seo-services-near-me'
     | '/seo-services-small-business'
     | '/services-seo'
-    | '/small-seo-tools'
     | '/small-tools-seo'
     | '/swiss-fadp-vs-eu-gdpr-ai-services-comparison'
     | '/tool-discovery-for-ai-agents'
@@ -1013,7 +940,6 @@ export interface RootRouteChildren {
   AffordableLocalSeoServicesRoute: typeof AffordableLocalSeoServicesRoute
   AffordableSeoServicesRoute: typeof AffordableSeoServicesRoute
   AffordableSeoServicesForSmallBusinessRoute: typeof AffordableSeoServicesForSmallBusinessRoute
-  AffordableSeoServicesForSmallBusinessesRoute: typeof AffordableSeoServicesForSmallBusinessesRoute
   AiAutomationServicesRoute: typeof AiAutomationServicesRoute
   AiChatbotDevelopmentServicesRoute: typeof AiChatbotDevelopmentServicesRoute
   AiIntegrationServicesRoute: typeof AiIntegrationServicesRoute
@@ -1034,7 +960,6 @@ export interface RootRouteChildren {
   FreelanceSeoServicesRoute: typeof FreelanceSeoServicesRoute
   GuaranteedSeoServicesRoute: typeof GuaranteedSeoServicesRoute
   HealthcareSoftwareDevelopmentServicesRoute: typeof HealthcareSoftwareDevelopmentServicesRoute
-  HomeServicesSeoRoute: typeof HomeServicesSeoRoute
   HoustonSeoServicesRoute: typeof HoustonSeoServicesRoute
   HowToCalculateMarginalRevenueRoute: typeof HowToCalculateMarginalRevenueRoute
   HowWeReviewRoute: typeof HowWeReviewRoute
@@ -1053,14 +978,10 @@ export interface RootRouteChildren {
   PlumberSeoServicesRoute: typeof PlumberSeoServicesRoute
   SeoConsultantServicesRoute: typeof SeoConsultantServicesRoute
   SeoCopywritingServicesRoute: typeof SeoCopywritingServicesRoute
-  SeoForHomeServicesRoute: typeof SeoForHomeServicesRoute
   SeoPpcToolsRoute: typeof SeoPpcToolsRoute
-  SeoServicesConsultantRoute: typeof SeoServicesConsultantRoute
-  SeoServicesHoustonRoute: typeof SeoServicesHoustonRoute
   SeoServicesNearMeRoute: typeof SeoServicesNearMeRoute
   SeoServicesSmallBusinessRoute: typeof SeoServicesSmallBusinessRoute
   ServicesSeoRoute: typeof ServicesSeoRoute
-  SmallSeoToolsRoute: typeof SmallSeoToolsRoute
   SmallToolsSeoRoute: typeof SmallToolsSeoRoute
   SwissFadpVsEuGdprAiServicesComparisonRoute: typeof SwissFadpVsEuGdprAiServicesComparisonRoute
   ToolDiscoveryForAiAgentsRoute: typeof ToolDiscoveryForAiAgentsRoute
@@ -1125,13 +1046,6 @@ declare module '@tanstack/react-router' {
       path: '/affordable-seo-services-for-small-business'
       fullPath: '/affordable-seo-services-for-small-business'
       preLoaderRoute: typeof AffordableSeoServicesForSmallBusinessRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/affordable-seo-services-for-small-businesses': {
-      id: '/affordable-seo-services-for-small-businesses'
-      path: '/affordable-seo-services-for-small-businesses'
-      fullPath: '/affordable-seo-services-for-small-businesses'
-      preLoaderRoute: typeof AffordableSeoServicesForSmallBusinessesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ai-automation-services': {
@@ -1274,13 +1188,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HealthcareSoftwareDevelopmentServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/home-services-seo': {
-      id: '/home-services-seo'
-      path: '/home-services-seo'
-      fullPath: '/home-services-seo'
-      preLoaderRoute: typeof HomeServicesSeoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/houston-seo-services': {
       id: '/houston-seo-services'
       path: '/houston-seo-services'
@@ -1407,32 +1314,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeoCopywritingServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/seo-for-home-services': {
-      id: '/seo-for-home-services'
-      path: '/seo-for-home-services'
-      fullPath: '/seo-for-home-services'
-      preLoaderRoute: typeof SeoForHomeServicesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/seo-ppc-tools': {
       id: '/seo-ppc-tools'
       path: '/seo-ppc-tools'
       fullPath: '/seo-ppc-tools'
       preLoaderRoute: typeof SeoPpcToolsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/seo-services-consultant': {
-      id: '/seo-services-consultant'
-      path: '/seo-services-consultant'
-      fullPath: '/seo-services-consultant'
-      preLoaderRoute: typeof SeoServicesConsultantRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/seo-services-houston': {
-      id: '/seo-services-houston'
-      path: '/seo-services-houston'
-      fullPath: '/seo-services-houston'
-      preLoaderRoute: typeof SeoServicesHoustonRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/seo-services-near-me': {
@@ -1454,13 +1340,6 @@ declare module '@tanstack/react-router' {
       path: '/services-seo'
       fullPath: '/services-seo'
       preLoaderRoute: typeof ServicesSeoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/small-seo-tools': {
-      id: '/small-seo-tools'
-      path: '/small-seo-tools'
-      fullPath: '/small-seo-tools'
-      preLoaderRoute: typeof SmallSeoToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/small-tools-seo': {
@@ -1662,8 +1541,6 @@ const rootRouteChildren: RootRouteChildren = {
   AffordableSeoServicesRoute: AffordableSeoServicesRoute,
   AffordableSeoServicesForSmallBusinessRoute:
     AffordableSeoServicesForSmallBusinessRoute,
-  AffordableSeoServicesForSmallBusinessesRoute:
-    AffordableSeoServicesForSmallBusinessesRoute,
   AiAutomationServicesRoute: AiAutomationServicesRoute,
   AiChatbotDevelopmentServicesRoute: AiChatbotDevelopmentServicesRoute,
   AiIntegrationServicesRoute: AiIntegrationServicesRoute,
@@ -1686,7 +1563,6 @@ const rootRouteChildren: RootRouteChildren = {
   GuaranteedSeoServicesRoute: GuaranteedSeoServicesRoute,
   HealthcareSoftwareDevelopmentServicesRoute:
     HealthcareSoftwareDevelopmentServicesRoute,
-  HomeServicesSeoRoute: HomeServicesSeoRoute,
   HoustonSeoServicesRoute: HoustonSeoServicesRoute,
   HowToCalculateMarginalRevenueRoute: HowToCalculateMarginalRevenueRoute,
   HowWeReviewRoute: HowWeReviewRoute,
@@ -1706,14 +1582,10 @@ const rootRouteChildren: RootRouteChildren = {
   PlumberSeoServicesRoute: PlumberSeoServicesRoute,
   SeoConsultantServicesRoute: SeoConsultantServicesRoute,
   SeoCopywritingServicesRoute: SeoCopywritingServicesRoute,
-  SeoForHomeServicesRoute: SeoForHomeServicesRoute,
   SeoPpcToolsRoute: SeoPpcToolsRoute,
-  SeoServicesConsultantRoute: SeoServicesConsultantRoute,
-  SeoServicesHoustonRoute: SeoServicesHoustonRoute,
   SeoServicesNearMeRoute: SeoServicesNearMeRoute,
   SeoServicesSmallBusinessRoute: SeoServicesSmallBusinessRoute,
   ServicesSeoRoute: ServicesSeoRoute,
-  SmallSeoToolsRoute: SmallSeoToolsRoute,
   SmallToolsSeoRoute: SmallToolsSeoRoute,
   SwissFadpVsEuGdprAiServicesComparisonRoute:
     SwissFadpVsEuGdprAiServicesComparisonRoute,

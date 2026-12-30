@@ -18,7 +18,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // are named source figures checked December 2026.
 const faqs = [
   { question: "How much does monthly SEO cost?", answer: "Published entry plans start at $199 a month for basic on-page work, counted local plans run $595 to $995, and full-service agency plans start at $2,900. The Ahrefs survey of 439 providers found the most common retainer was $501 to $1,000 a month." },
-  { question: "What does monthly seo services include?", answer: "A solid retainer counts monthly work: technical fixes, page and content updates, local profile and review work, authority links and reporting tied to enquiries. If deliverables are not counted in writing, the month can fill with filler tasks." },
+  { question: "What do monthly SEO services include?", answer: "A solid retainer counts monthly work: technical fixes, page and content updates, local profile and review work, authority links and reporting tied to enquiries. If deliverables are not counted in writing, the month can fill with filler tasks." },
   { question: "Is SEO still worth it in 2027?", answer: "Yes, when searches in your market bring buyers and the scope targets those searches. Google results and AI answers both draw on clear, useful pages. Worth it depends on customer profit against the retainer, not on traffic alone." },
   { question: "How much should I expect to pay for SEO?", answer: "Budget by scope. Lean local work sits near $500 to $1,000 a month, growth plans near $995 to $2,500, and enterprise retainers $2,900 and up. Coalition publishes averages from $1,000 local to $3,800 ecommerce a month." },
   { question: "Is it worth paying for SEO services monthly?", answer: "Monthly beats one-off when competitors keep publishing and your pages need steady technical, content and authority work. It is not worth it when scope is vague, reporting shows impressions only, or customer profit cannot cover the fee." },
@@ -26,12 +26,12 @@ const faqs = [
   { question: "Can I do SEO on my own instead of a monthly plan?", answer: "Yes, for a small local site with time to learn: Business Profile, service pages, reviews and Search Console basics. A monthly plan buys specialist hours and consistency when your time earns more elsewhere." },
   { question: "Is AI replacing SEO?", answer: "No. AI answers change where clicks land, but answer engines cite pages that rank and prove expertise. Monthly work now adds AI visibility tracking beside rankings, clicks and conversions." },
   { question: "Why is SEO so expensive?", answer: "You pay for specialist hours across technical work, content, links and reporting, plus tools. Cheap plans cut scope, usually links or senior time. Compare counted deliverables per month, not the headline price." },
-  { question: "How long do monthly seo services take to show results?", answer: "Judge over months, not weeks. Google says changes can take hours to several months to show, and whole-site improvement can take several months to confirm. Technical and local fixes usually move first." },
+  { question: "How long do monthly SEO services take to show results?", answer: "Judge over months, not weeks. Google says changes can take hours to several months to show, and whole-site improvement can take several months to confirm. Technical and local fixes usually move first." },
   { question: "What contract length should monthly SEO have?", answer: "Month-to-month or a short 3-month start protects you while results build. Six-month commitments, like every WebFX SEO plan, need counted scope and a clear exit. Always ask the cancellation notice in writing." },
-  { question: "What is affordable monthly seo services?", answer: "A counted plan near $500 to $995 a month aimed at local pages, reviews and technical basics first. Entry $199 plans cover on-page basics only, with no link building listed, so they suit low-competition niches." },
+  { question: "What are affordable monthly SEO services?", answer: "A counted plan near $500 to $995 a month aimed at local pages, reviews and technical basics first. Entry $199 plans cover on-page basics only, with no link building listed, so they suit low-competition niches." },
   { question: "What should a monthly SEO report show?", answer: "Work shipped with counts, Search Console clicks and queries, rankings for money searches, calls and enquiries, and next month priorities. Impressions and keyword counts alone do not prove the retainer earns." },
   { question: "Who owns the accounts and content in a monthly plan?", answer: "You should. Analytics, Search Console, Business Profile, content and files stay in your accounts with the provider as a removable user. Confirm ownership before the first payment, not at cancellation." },
-  { question: "Is monthly seo services worth it for a small business?", answer: "Worth it when a few extra customers a month cover the fee and scope targets buying searches. Run the commitment helper below with your price, term and customer profit before you sign." },
+  { question: "Are monthly SEO services worth it for a small business?", answer: "Worth it when a few extra customers a month cover the fee and scope targets buying searches. Run the commitment helper below with your price, term and customer profit before you sign." },
 ];
 
 export const Route = createFileRoute("/monthly-seo-services")({
@@ -151,7 +151,7 @@ function MonthlySeo() {
             technical fixes, pages and content, local profile work,
             authority links and reporting. Published plans run
             from $199 basic to $2,900 full-service and up.
-          </p>
+           Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand
           src="/pages/monthly-seo-services.webp"
@@ -338,7 +338,7 @@ function MonthlySeo() {
           caption="Results take months. Your exit should not."
         />
         <InlineQuestions items={[
-          { question: "How long do monthly seo services take to show results?", answer: "Months, not weeks. Google says changes can take hours to several months to show." },
+          { question: "How long do monthly SEO services take to show results?", answer: "Months, not weeks. Google says changes can take hours to several months to show." },
           { question: "Who owns the accounts and content in a monthly plan?", answer: "You should, from day one, with the provider as a removable user." },
         ]} />
       </section>

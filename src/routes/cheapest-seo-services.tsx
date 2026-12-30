@@ -31,8 +31,8 @@ const faqs = [
   { question: "Is there a free SEO tool?", answer: "Yes. Google Search Console, Google Business Profile and Google Analytics are free, and together they show queries, indexing, calls, directions and visits. Start there before paying for any tool or service. A cheap provider should set these up in accounts you own and report from them, not lock your data inside its own dashboard." },
   { question: "How much does SEO cost in 2027?", answer: "Published figures checked 30 December 2026 run from $49 a month for listings only at Boostability and $99 a month managed plans at Ranked AI and SEO Rank My Business, through $299 starter plans, to the Ahrefs survey most common band of $501 to $1,000 a month. WebFX puts small business retainers at $1,500 to $3,500. The right figure depends on scope, competition and who does the work." },
   { question: "Can I learn SEO in 3 months?", answer: "You can learn and apply the basics in three months: profile and reviews, service pages, titles, internal links, Search Console and simple reporting. Ranking against established competitors usually takes longer. Use the three months to fix foundations and publish useful pages, then judge movement in impressions, calls and enquiries rather than expecting page one on a deadline." },
-  { question: "What does cheapest SEO services include?", answer: "It depends on the model. Listings plans clean and manage directory and map listings. Starter managed plans add an audit, on-page fixes, profile setup, rank tracking and reports. Content-led cheap plans add articles and some outreach. What is usually missing at the lowest price is strategy, senior editing, technical development and meaningful link earning, so get the monthly deliverables in writing." },
-  { question: "Is cheapest SEO services worth it?", answer: "A cheap plan is worth it when its narrow job matches your bottleneck: wrong listings, an unfinished profile, no tracking, or no steady publishing. It is not worth it when it promises everything, guarantees rankings, or reports activity with no calls or bookings. Google warns that no one can guarantee a number one ranking, so treat any such promise as a reason to walk away." },
+  { question: "What do cheapest SEO services include?", answer: "It depends on the model. Listings plans clean and manage directory and map listings. Starter managed plans add an audit, on-page fixes, profile setup, rank tracking and reports. Content-led cheap plans add articles and some outreach. What is usually missing at the lowest price is strategy, senior editing, technical development and meaningful link earning, so get the monthly deliverables in writing." },
+  { question: "Are cheapest SEO services worth it?", answer: "A cheap plan is worth it when its narrow job matches your bottleneck: wrong listings, an unfinished profile, no tracking, or no steady publishing. It is not worth it when it promises everything, guarantees rankings, or reports activity with no calls or bookings. Google warns that no one can guarantee a number one ranking, so treat any such promise as a reason to walk away." },
 ];
 
 export const Route = createFileRoute("/cheapest-seo-services")({
@@ -147,7 +147,7 @@ function CheapestSeoServices() {
           </p>
         </div></div>
         <ImageBand
-          src="/pages/seo-services.webp"
+          src="/pages/cheapest-seo-services.webp"
           alt="Small business owner comparing low cost SEO plans, monthly work lists and contract terms"
           title="Cheap is a scope, not a strategy"
           text="At the lowest prices you are buying one slice of SEO. Name the slice, the monthly deliverables and the exit terms before you pay."

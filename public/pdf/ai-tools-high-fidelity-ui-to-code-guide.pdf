@@ -1,112 +1,218 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Length 3628 >>
+stream
+BT /F2 20 Tf 48 770 Td (AI Tools for High Fidelity UI to Code Conversion) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (The best AI tools for high fidelity UI to code conversion split by input. Figma MCP with) Tj ET
+BT /F1 10.5 Tf 48 688 Td (Claude Code or Cursor suits existing codebases, Builder.io Visual Copilot maps designs to) Tj ET
+BT /F1 10.5 Tf 48 673 Td (your components, Anima and Locofy export Figma frames fast, Subframe syncs a canvas to) Tj ET
+BT /F1 10.5 Tf 48 658 Td (React, and v0 or Lovable turn screenshots and prompts into prototypes.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 606 Td (Best AI Tools for High Fidelity UI to Code Conversion. Top UI to Code AI Tools Compared.) Tj ET
+BT /F1 10.5 Tf 48 591 Td (Figma to Code AI Workflow. Free AI Tools for High Fidelity UI to Code Conversion. UI to Code) Tj ET
+BT /F1 10.5 Tf 48 576 Td (AI Tools Cost Compared. Screenshot to Code AI and Image to HTML. AI Tools for High Fidelity) Tj ET
+BT /F1 10.5 Tf 48 561 Td (UI to Code Conversion for Small Businesses. How to Choose UI to Code AI Tools. Related AI) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Tools Guides. AI Tools for High Fidelity UI to Code Conversion.) Tj ET
+BT /F1 10.5 Tf 48 531 Td () Tj ET
+BT /F2 14 Tf 48 516 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 494 Td (Measure | Estimate) Tj ET
+BT /F1 10.5 Tf 48 479 Td () Tj ET
+BT /F1 10.5 Tf 48 464 Td (Tool | Primary input | Best output | Main limit) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (Figma MCP + agent | Live Figma frames and tokens | Your framework, your components | Needs) Tj ET
+BT /F1 10.5 Tf 48 419 Td (clean files and Code Connect setup) Tj ET
+BT /F1 10.5 Tf 48 404 Td () Tj ET
+BT /F1 10.5 Tf 48 389 Td (Builder.io Visual Copilot | Figma files | React, Vue, Angular, Svelte, mobile | Mapping) Tj ET
+BT /F1 10.5 Tf 48 374 Td (quality depends on your library) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Anima | Figma frames, prompts, images | React, Vue, HTML, Tailwind | Unmapped parts come out) Tj ET
+BT /F1 10.5 Tf 48 329 Td (as new markup) Tj ET
+BT /F1 10.5 Tf 48 314 Td () Tj ET
+BT /F1 10.5 Tf 48 299 Td (Locofy | Figma, Penpot, XD, URLs | Web and mobile frameworks | Tagging step on every screen) Tj ET
+BT /F1 10.5 Tf 48 284 Td () Tj ET
+BT /F1 10.5 Tf 48 269 Td (Subframe | Its own visual canvas | React and Tailwind components | Web UI focus, per editor) Tj ET
+BT /F1 10.5 Tf 48 254 Td (pricing) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (v0 by Vercel | Prompts, screenshots, Figma | Next.js, React, Tailwind | Figma import and) Tj ET
+BT /F1 10.5 Tf 48 209 Td (credits on paid plans) Tj ET
+BT /F1 10.5 Tf 48 194 Td () Tj ET
+BT /F1 10.5 Tf 48 179 Td (Lovable | Prompts, Figma exports | Full-stack React app | Prototype fidelity, credit metered) Tj ET
+BT /F1 10.5 Tf 48 164 Td () Tj ET
+BT /F1 10.5 Tf 48 149 Td (Tool | Entry price | Allowance and limit | Source and date) Tj ET
+BT /F1 10.5 Tf 48 134 Td () Tj ET
+BT /F1 10.5 Tf 48 119 Td (Figma MCP | No separate fee; Dev seat $12, Full $16 billed annually | Starter 20 read calls) Tj ET
+BT /F1 10.5 Tf 48 104 Td (a month; Dev 200 a day; Full Professional 5,000 a day after a December raise, older reads) Tj ET
+BT /F1 10.5 Tf 48 89 Td (say 200 | Figma docs and pricing read 18 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 74 Td () Tj ET
+endstream
 endobj
 4 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 4200 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (Builder.io Visual Copilot | Pro $24 per user billed annually, $30 monthly | Free 60 agent) Tj ET
+BT /F1 10.5 Tf 48 755 Td (credits a month; Pro 500 credits; Team $40 billed annually | Vendor pricing reads 11 to 29) Tj ET
+BT /F1 10.5 Tf 48 740 Td (Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F1 10.5 Tf 48 710 Td (Anima | Growth $20 per seat billed annually, $25 monthly | Free 3 builds and 5 Figma imports) Tj ET
+BT /F1 10.5 Tf 48 695 Td (a month; Pro $40 per seat billed annually | Vendor pricing reads Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (Locofy | Hobby $40 a month, Pro $80 | 2,000 or 4,000 conversion tokens; 10 or 25 frames per) Tj ET
+BT /F1 10.5 Tf 48 650 Td (project; trial auto-converts | Vendor pricing reads Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 635 Td () Tj ET
+BT /F1 10.5 Tf 48 620 Td (Subframe | Pro $20 per editor, one read $20 to $29 | Free 1 project; viewers free; unlimited) Tj ET
+BT /F1 10.5 Tf 48 605 Td (projects on Pro | Vendor pricing reads Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 590 Td () Tj ET
+BT /F1 10.5 Tf 48 575 Td (v0 by Vercel | Plus disagreed: $30 or $90 per user | Free $5 one time credits, 7 messages a) Tj ET
+BT /F1 10.5 Tf 48 560 Td (day; Plus includes $30 monthly credits; confirm live price | Vendor pricing reads 11 to 28) Tj ET
+BT /F1 10.5 Tf 48 545 Td (Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 530 Td () Tj ET
+BT /F1 10.5 Tf 48 515 Td (Lovable | Pro $25 a month, about $21 billed annually | Free 5 credits a day capped near 30 a) Tj ET
+BT /F1 10.5 Tf 48 500 Td (month; Pro 100 monthly credits, pooled workspace | Vendor pricing reads Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 485 Td () Tj ET
+BT /F2 14 Tf 48 470 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 448 Td (20 screens at 2 hours each is 40 hours by hand. A draft saving 50 percent saves 20 hours,) Tj ET
+BT /F1 10.5 Tf 48 433 Td (cleanup at 0.5 hours a screen takes 10 hours, net saved is 10 hours. At $50 an hour that is) Tj ET
+BT /F1 10.5 Tf 48 418 Td ($500, minus $100 of tools leaves $400.) Tj ET
+BT /F1 10.5 Tf 48 403 Td () Tj ET
+BT /F2 14 Tf 48 388 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 366 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 351 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 336 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 321 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 306 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 291 Td () Tj ET
+BT /F2 14 Tf 48 276 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 254 Td (Which AI is best for UI coding? For production work, a coding agent such as Claude Code or) Tj ET
+BT /F1 10.5 Tf 48 239 Td (Cursor connected to Figma through the Figma MCP server usually wins because it reads layout,) Tj ET
+BT /F1 10.5 Tf 48 224 Td (variables and component mappings instead of guessing from a picture. For one-click export,) Tj ET
+BT /F1 10.5 Tf 48 209 Td (Anima and Locofy are simpler. For Next.js prototypes, v0 is fastest.) Tj ET
+BT /F1 10.5 Tf 48 194 Td () Tj ET
+BT /F1 10.5 Tf 48 179 Td (How to convert UI design to code? Clean the Figma file first with auto layout, named layers,) Tj ET
+BT /F1 10.5 Tf 48 164 Td (components and variables. Then either connect Figma MCP to your coding agent, export with a) Tj ET
+BT /F1 10.5 Tf 48 149 Td (converter such as Anima or Locofy, or rebuild from a screenshot in v0 or Lovable. Budget) Tj ET
+BT /F1 10.5 Tf 48 134 Td (cleanup time for responsive rules, states and accessibility.) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (What is the best AI tool for UI design? Design generation and design to code are different) Tj ET
+BT /F1 10.5 Tf 48 89 Td (jobs. Figma with its AI features suits teams already in Figma, while v0, Lovable and) Tj ET
+BT /F1 10.5 Tf 48 74 Td (Subframe generate interfaces closer to code. If the design already exists, judge tools on) Tj ET
+endstream
 endobj
 6 0 obj
-<<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Length 4481 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (component reuse and cleanup time, not demo screens.) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (Is Claude Code good at making UI? Yes, especially when it can read the real design through) Tj ET
+BT /F1 10.5 Tf 48 725 Td (Figma MCP and reuse your components through Code Connect mappings. From a screenshot alone) Tj ET
+BT /F1 10.5 Tf 48 710 Td (it guesses spacing, tokens and breakpoints like every other agent, so fidelity drops and) Tj ET
+BT /F1 10.5 Tf 48 695 Td (cleanup rises.) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (Which AI is strongest in coding? Rankings rotate monthly and depend on the test. For UI) Tj ET
+BT /F1 10.5 Tf 48 650 Td (conversion the stronger setup matters more than the model name: structured design context,) Tj ET
+BT /F1 10.5 Tf 48 635 Td (your component library, clear instructions and a visual check loop beat a stronger model) Tj ET
+BT /F1 10.5 Tf 48 620 Td (reading a flat screenshot.) Tj ET
+BT /F1 10.5 Tf 48 605 Td () Tj ET
+BT /F1 10.5 Tf 48 590 Td (Can ChatGPT create UI design? ChatGPT can describe layouts, write component code and) Tj ET
+BT /F1 10.5 Tf 48 575 Td (critique screenshots, and it can generate images of interfaces. It does not read your Figma) Tj ET
+BT /F1 10.5 Tf 48 560 Td (file structure natively, so for high fidelity conversion use it beside Figma MCP, a) Tj ET
+BT /F1 10.5 Tf 48 545 Td (converter plugin or a UI generator.) Tj ET
+BT /F1 10.5 Tf 48 530 Td () Tj ET
+BT /F1 10.5 Tf 48 515 Td (Can ChatGPT create a code? Yes, it writes front-end code from prompts and screenshots. The) Tj ET
+BT /F1 10.5 Tf 48 500 Td (limit is fidelity: without design tokens, component mappings and breakpoint rules, output) Tj ET
+BT /F1 10.5 Tf 48 485 Td (looks close at one width and drifts at others. Review accessibility, semantics and) Tj ET
+BT /F1 10.5 Tf 48 470 Td (responsive behaviour before shipping.) Tj ET
+BT /F1 10.5 Tf 48 455 Td () Tj ET
+BT /F1 10.5 Tf 48 440 Td (How to make Claude Code better at UI design? Give it structure, not pictures. Connect Figma) Tj ET
+BT /F1 10.5 Tf 48 425 Td (MCP, map components with Code Connect, share design tokens, name layers clearly, use auto) Tj ET
+BT /F1 10.5 Tf 48 410 Td (layout everywhere, and instruct it to reuse existing components and list anything it could) Tj ET
+BT /F1 10.5 Tf 48 395 Td (not map. Then compare screenshots at mobile and desktop widths.) Tj ET
+BT /F1 10.5 Tf 48 380 Td () Tj ET
+BT /F1 10.5 Tf 48 365 Td (Is AI replacing UI designers? It is replacing some production handoff work, not design) Tj ET
+BT /F1 10.5 Tf 48 350 Td (judgement. Tools convert frames faster, but someone still decides hierarchy, states, edge) Tj ET
+BT /F1 10.5 Tf 48 335 Td (cases, accessibility and whether the screen solves the user problem. Designers who learn the) Tj ET
+BT /F1 10.5 Tf 48 320 Td (conversion workflow gain speed rather than lose relevance.) Tj ET
+BT /F1 10.5 Tf 48 305 Td () Tj ET
+BT /F1 10.5 Tf 48 290 Td (Which AI is the best for UI? By lane: Figma MCP with a coding agent for existing codebases,) Tj ET
+BT /F1 10.5 Tf 48 275 Td (Builder.io Visual Copilot for component mapping, Anima for fast Figma export, Locofy for) Tj ET
+BT /F1 10.5 Tf 48 260 Td (many frameworks, Subframe for a canvas synced to React, and v0 or Lovable for prototypes) Tj ET
+BT /F1 10.5 Tf 48 245 Td (from prompts or screenshots.) Tj ET
+BT /F1 10.5 Tf 48 230 Td () Tj ET
+BT /F1 10.5 Tf 48 215 Td (Is Claude or ChatGPT better at UI? Both can write good interface code. Claude Code inside) Tj ET
+BT /F1 10.5 Tf 48 200 Td (your repo with Figma MCP context is usually stronger for conversion work, while ChatGPT is) Tj ET
+BT /F1 10.5 Tf 48 185 Td (handy for exploring layout ideas and code snippets. Test both on one real screen with your) Tj ET
+BT /F1 10.5 Tf 48 170 Td (tokens before choosing.) Tj ET
+BT /F1 10.5 Tf 48 155 Td () Tj ET
+BT /F1 10.5 Tf 48 140 Td (Is there a free AI tool for UI to code conversion? Yes, with small allowances. Anima free) Tj ET
+BT /F1 10.5 Tf 48 125 Td (includes 5 Figma imports a month, Builder.io free includes 60 agent credits, Figma Starter) Tj ET
+BT /F1 10.5 Tf 48 110 Td (allows 20 MCP read calls a month, and v0 and Lovable give limited free credits. Locofy has) Tj ET
+BT /F1 10.5 Tf 48 95 Td (no free plan, only a 7 day trial.) Tj ET
+BT /F1 10.5 Tf 48 80 Td () Tj ET
+BT /F1 10.5 Tf 48 65 Td (What is the best Figma to code plugin? Anima is the common first test for speed, Locofy for) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20261230104137+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261230104137+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (AI Tools for High Fidelity UI to Code Conversion Guide) /Trapped /False
->>
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<<
-/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
->>
+<< /Length 1279 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (structured multi-framework output, and Builder.io Visual Copilot when output must reuse your) Tj ET
+BT /F1 10.5 Tf 48 755 Td (components. Run the same three screens through each and measure cleanup minutes, because) Tj ET
+BT /F1 10.5 Tf 48 740 Td (that decides the real winner.) Tj ET
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F1 10.5 Tf 48 710 Td (Can AI convert a screenshot to code? Yes. v0, Lovable and screenshot converters turn images) Tj ET
+BT /F1 10.5 Tf 48 695 Td (into React, Tailwind or HTML quickly. Fidelity is lower than Figma based routes because) Tj ET
+BT /F1 10.5 Tf 48 680 Td (spacing, tokens, hover states and breakpoints must be guessed. Use it for prototypes and) Tj ET
+BT /F1 10.5 Tf 48 665 Td (landing pages, not design-system production work.) Tj ET
+BT /F1 10.5 Tf 48 650 Td () Tj ET
+BT /F1 10.5 Tf 48 635 Td (How much do UI to code AI tools cost? Entry paid plans read in December 2026 ran from a $12) Tj ET
+BT /F1 10.5 Tf 48 620 Td (Figma Dev seat for MCP access to $40 a month for Locofy Hobby, with Anima at $20 a seat,) Tj ET
+BT /F1 10.5 Tf 48 605 Td (Builder.io and Subframe at $20 to $24, and Lovable Pro at $25. Credits and seats decide the) Tj ET
+BT /F1 10.5 Tf 48 590 Td (real bill.) Tj ET
+BT /F1 10.5 Tf 48 575 Td () Tj ET
+endstream
 endobj
 10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2209
->>
-stream
-GatU49lo&I&A@7.m(iq9UTc"4IJD<3S\">bP"?V#SK8pePRrr[$]n9Zn,!kC.61m>ZoakA,mqF?p:YmdX,'+?7IE#bM1/XU&,-Z)0s,JROs$IK#Pr`=k3k6+[rSn__K\,&Beb[$ja8+X+2/6@f4OUY-UbkGfO!RQR%blK(rq$Z1^Rd;H*kB]X,O3"+)%Kn@4Bf_hQ+nemStSAeK!iJ#AQ*OktL*5g.Pq@Y.g[]='C#JD]bSR-\'+m;iW3H77UkV-uL*;Rla-Dmu<R=C#KQ`7[Na9LbAqeqJmP%6^>bsih^B<eR^=kZFZKdeZDE>V0"6:S]p;g9P(c#L>jnY#P:TOaE(?0d7>`d[Bi/KU&VVg]Ejh0jcj]QoR_$?/9haBf;l#!]@Ec%;;$RYQ^sPjV\a3ho;CWJ2Pm(-GG",mRP!>1U34iB"k__?`o<V-<F\W"UMQ^*%:YgK[BS(SkbhGrR5BKCoS9`S.'U*[Kl3h'[A?Q#[Ab]*1Jf>*U(BLABQ^!6,EQnAkmF*B]\?&p*DpD?6)Qb._J%2Vn8@AXPe]!i[[GL/G3qJW4]\O.6)ggVJo/nR;P[F2a6Z1KUGj5TUEB,7X:%ToCFZV=#ZW&'\0.uY6)kjl<J>M`U!_,iQ=CadT>eVt\lh/=M"rkI(;,S<pBp?>7Y9$^6,%Uk(P$"K>>]dqlI2a+Q>Tn0Tb'Jg+eoR`-e1Xi<^'J%UGB%T)K7fTV3*!M#qng,3F=rNlAV9bjA</t%?i;"C5p<AVUfpDrRl5eCAW2W90KI$/u!ASZ&KG8ko:0j!m"o.;QZ`8iQl!45Put;R1Q^R3FlofEcN?+S8Vg1(_>cNX$-6VfAIr[?sAV3!g)ae?$D,d_YicnjF"/I]Eq20g4G\)=aP6S87Pc-)Q7p75Va;;9(I:Gp>rNABu@70TQmaBedMi9cr:s0VK3upM-nTY:5D[\OH;#i"7$OiCRMM5V)0.d3Pq\-&OaejH</seS(Y%(AHMUIeX.RD[R_gag%;42?Zn#h9eT]LcN<l:m`A)>kmEJ38G?suoM=V&fG2JC;,rE'g'u&dCSjYM=4j/r>JEEJ;+%PHOD;;nG5Ij/%BfRAJlDLAD"Or#Aua6*3%q?3lbn5->.f7C90dngo.+I+Xb/Mn<WsB5`UpiMYE*c/VK6&@>dQ]K8/#RR#)+a@Wa&9/B%#4(3#H5cYB"2HoLF6gU)54K'J,Gmp,lENRpj.V\8kYA;7/:OoiQ"?'OGrr\l`4EpC'E>:"L\1FCNsuBgLR-e<@2&K\Z_uFpmG_%$VWl2e9n!o7,o>QuZ,_-d\[!gOZ#@=2D-QT)gp$T'37B?[(-;%D++S:Wh=;rto@!*,LJS4n'a1$h,^;:oPppI2.GZ(Fn"66%lE""M4h@KHlSLc;Cpbl-6QU:=7hj$XSSSYH>1ehY7HDS)4f]3K7?S0QG/dS\[P"$6Wg36(HN1mID//%N8RppZ#i6nKP\\qDmA_.J/s0S%=W?ff\4?esRkiEI;KZ*X_bm?$Y]C%X<LVc-'4q27gc:emO/M:Bln`XcUVNQdB'W%VT-em8P4G8N!%Qpi^RrC*FW76ga0^g7uZ#"5rNK%CpYWR@m`[BX4<rHs(98RhdL0FZo[:c+ZG'ZDsu68>"Z.8cI0A?gUu@5%3PNIKfd],7#59QSEfT*q/cQ6^tYI[p`b@G/?Jfj;<Jfa87oL31W,S8NGC@BJ=,b7Q#1#cCkPWh=9R-dl@$#$tV\k/M!":/dM@aTUeP<*8F8#-SeHn;9U!JUV_/VA#Y4sW-L3Ir78qHQSLe+T@eCW\j.K)U\/2WMdNoD`:`-B-kseYSRldkMZQ;D/XQlNPNUH4<FU[AW1)`P<^_kh^cWt_?<A'_-Q9H)^>\Cr_fK>k2^7\[?H8%LSqk*MFq\<9fU]:rAQ,Js*2=DBp8_L%IugjeO@OW,SteqENnSBl7nT,(BYe.s"?>RcHPB1e;`@%T@jZ<M1+2gp07=AJD@E(1kFUaC>+/^+hd?f99ha_[5S(C5AES8WfDX2!JA3iS*`)7-FqN'9K-V>V$KbmaN&+!3bsPs>qsln%(,m:tjQ3anGV%;_X^*__MB/VAmggWK0csgd8tI<H?^qVI&"+oNm@<@doFqqt)JTa;h@p&`\k6s7HB+VYj>XiroP96KI5LBao`3e<U48K`U;.*%L+<hZ0gDICB%/oqebM)Xg=9B3V*aRFs$bn9B[N<!!M.6YbQ~>endstream
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 11 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2246
->>
-stream
-Gatm<?$"aY&:F5U\4=$'W044m-SM%CD%b/S1MNRAdmoLQ6pr06!2(&*qsFJ1-)L$s<BHf)O[&o%gV(9(V_l692#L)VU:W;]oO^_E)6GhSSWDs@I\^?&='r/.m?<IYGVZm6c=jVSNGk0,.HY&`&r,fI$7egI7BoMu(S$-^B>!$-n[Z"P[^,NMEeZJ%P?Rd:12A@0U<G%9;Nu;m<]TEa5LB67XafCsI`'K1_9AM^AfcSmiEROngCVTl>bsHoIN[anH#(R)FIlH'WQA,MrHZ38PKEEQ=?`",(R+B"ZC3C"GbFA`U>00I8(MqD,o*<L\Sa_t10I3H0dRuej:UC=hAAo#59S6l0<J1?=F16F:3n1i&Dgn2Mcn9I7<kamdj49a(o3cr;92g$]2!ck-#`%tQIAZVq$fSHVRH8!<2Ke;UfClXD+4OUMhK'K#U:NABWkYm1o7`VGGL4t\o"Va.6J[86]D[[.6-?)fP$5Ue4NlTh"UpF03?J0n21.=8BH94r7_`t_N(.2,W-Wl!;Oajm=jJ*pU_UNm$Cn@8C@Qbp238'Wt<E.hk6a'V1A[?[?`0H_W*bQHrpc!,qY`V'rWk=BAIBS'$.9h.;F_]4CpuC.ZFt<NrZplgB%@'/WX-:2n[j;h8F%3m;fVZO(E[T^tM?i,=213Sn?SodJ*AW&81ksih/oq>8/",':eYPDIWq0]m0@#g'?Xi6?3<]]iZg="oD(%OH>k1X.p,kmpC$*#@-f(TF/F`+04Q-gG,g-elifU%?9YYre_3.kMSs6W8?kpA(2n)8=`(H<=fpP3Ph,-PlVQ>es`AN)ASQ(L$fq\f`4@'+/WM&bi_iQXP.W,pn#GD6%+uE,nKrl+pFs98ef;MT#a6_?DVX;.igrri"29<MnNSs-$$nljDl!0)Zom&q=Hl\qE&a`IZTAVUjF\.V#6hUSk)mP51[KJq>'FU;B!40*!"'o[RQti.MY,iXnS\DAa8NUA,tLa#@)dB7c-CfD!(kfN:D,NLYf==c#/0R\)[fEcPj\Q+UC"C2&EBnOe4$c,Z12Y!AM\t='BJ(_"!YS4@+EpcEgcJKZ4O<I!sjY7+q@*T4E@*[EcXOEN6h@1+^62T5^A6.87T.'YC!lGuI-q%^?--`Ua?uc'/IR?GO]UMj.`>H%Cn`TuM2).=.F$&#$Xs4$*PCTF"cfWeB6"RE^Hr`pP$dg;<kfB3SL=!9DTGm5frTWW6laL2\:2Lm#=Sk*d+L$3u5fA"aU:iZROu@%6:`^hc;%(l>ZJ<?2&=XMt>r+A)'C_0?+X&@UG*.K0N.Z2K\B8YTcNVI-oV@Q#V>%S#K!dREqe)i^<B$M4R)8_=VsL:@oh4(skD>4+hIaoQn"\c"bZ+\.s)459u%21Q/qo1Q4Eoj*2j/7HYH-&@g>>%8KLEsUm''Jl.FXR9i"1MOnPcl^Yjh4%#N'5-qpH_qSMq'rC5gFu+h\lA##0S;sHL*FB4`^4eh9klR\(kpU$O_tRJ[f9;SiF<]>CeOI'rji,8)/I;`.3MmQlU45>$/:#$ZPO`WQjhhrj-qMVc"!*YctS[`JAq.YM[3$jRg(e<]YeIL(r1gXnm\59LR&m<?*o8hA$Vkl$^d"$RMt6*eK!rrjMXIC*,3n`H=h9Dbg=U3(-4r,8TIjnYbX8eEgHc"B1ZiA$<Gk_k$Zq2&:nMuEZC8ndH+pn1\00?XqNu;en6F`0@?>HKS[MH@cQat6CJkRL7*bKc(tp?+]Q$a?arBY>l5YSg/^AC2]V(LScS=V?iE"I(_Yg8J496G%]k"JAm:lIV(,DLZ\U8<W)^ZF$4Po_nk9\AB.PE-9MWQ7\QI-YTe(acVYH#\Qi5u60^g.n8$beF<4G2hq!M\-[\!:j=3t0[5JbK/#!rmglJko>c4qK=Hp*;sU+M]#W[2#.BgnG'aBKt_!%L[/Qhn_Ji;/l4`uK18L_lF%nBW_1N"P&-#3[t.M`ZGX/A>mgTg>:7n]<Z&W3o\[H>RQUIRN@;9qj;bY#uasTX>ShU3=7.J*68%pbksXD]`*QIEmANlHGkoNU%c&5Md[n-j)dt?<#X&4bYBOi&MF<$JraCp,d30Ws=J@.(J+WGJoh&kOZmbLp%nH+!jZC9o&\/<s&QuT?dJ9k/XEk;-u<GGJ`A\)L8=@TAiS;]0b+QBe>Q=W\X!Fn(-qLl"dELSSlI*E-lM)a*.Wajj%+"MR/:mkq\2g%u@9<2'$g`:!1_Ph_YM?ptb>c7D:#qqAQM6B&=h&=+:7e>n;n~>endstream
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
 endobj
 12 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1142
->>
-stream
-Gatn%?#SIU'Sc)J/'^R9Z9cqb797j;+nZa15WX"CK4:13FDS:L8<'G3qVV%D5#Nb&B#,;m(pZ^S*BrXL+#-4Z`8,W7'>7c"n$b$j#q_GWVdW2UHhss+qtDW_G0[8-.(RP7]"1MNlR[s6%a._YCfY2Q&3h%dRCY<oFTrLtmc)VL8OlEjW%m"?[r9o^:aK-:P%mFF=Kr<+Bh'IR\Pg2q]ldTWrFK1mW>4g-fn@,ei[ZU0oe-6'cYIEqa5'F92\XuVF7Ztao:t/>h%jcU2*KfYdo>Ool,GsQb2Sb1InXf(MN2c#?3U!f3O8r!=],>YQ4/\7UnU)ai&YL<8VEj.-s@NpPFuue]ToO$@*=ieM]VJfq.C=/_:JHuS>Qt-eloVl?QH=hEN]b`gs\cakPKdQ'$E4+_A95C-iT&`(sr.\<[F53l7Q`\D8%j$k&Hl?6]qZ0g:c@#]OL_RFMBqb$JEDRE%,'7G]24YeqF68[q:-=MK2j"'1/3p*@Lc2Lqg#;ierUb90(`J(1N7g6\Z8+S'=]&Jt(^F"K<p'e*\IDK2j$Rr9Yq'#0dB?4RhMF/&0Be)Jp%OD:JO^$g5C1p)pc?+A>PTOtUUh(&31'3e[GX`b]@hFsYZAP-]AQ4c%S=;0Ge6h/1&7#)@0!1LSfQIO8:6;Wt^>b-O%^=q9d1$]C!D<%M#':b>]5:mb'pp:C3b-FPVPC'rKoFt2$(9Ckc_!'']e='CqSIql7YP'O^0!]3VIPib3?oF!hY*:5kVCSeO[+l3!H1S@icT>hUZqRXCU;.j:2OrGb)1.kZHnL;95j$(4`X?4ZU][6HomMj1p`!O6-GM.hgk$BcJ"tX<hV:D=9+YWJmdAn'[+[Rn/8Dm8o-ugb_#LNl;FMo/QE78J,3tqCcg$pTj-U.lqT.)F+kKmk[!R`DFe*@ZEr_rrOB=d\J)l*J,3k^+:JhC=<-AOb><+nW^2aLY^>P&IK#@XDs(0=Zu;]s*#SUWG2&Oqur<$N[.3%BkmAZUa%*%VHn'U2P9LUYId@G)"mm6*F;Hr*,>lPbP<>#Z6=`KnWsris'>*qW2UN"=lL>(+4G&pUgap(Ng"T%p(?V^_!'j@29@@K$+X2"r6GM]qBKM%"GD?p/U1NQ563Zd+dALX*U91kcc*~>endstream
+<< /Type /Catalog /Pages 11 0 R >>
 endobj
 xref
 0 13
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000525 00000 n 
-0000000729 00000 n 
-0000000933 00000 n 
-0000001001 00000 n 
-0000001322 00000 n 
-0000001393 00000 n 
-0000003694 00000 n 
-0000006032 00000 n 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003834 00000 n 
+0000003967 00000 n 
+0000008219 00000 n 
+0000008352 00000 n 
+0000012885 00000 n 
+0000013018 00000 n 
+0000014349 00000 n 
+0000014483 00000 n 
+0000014560 00000 n 
 trailer
-<<
-/ID 
-[<3b8d930d5732e98ea76b24eb1c5665fe><3b8d930d5732e98ea76b24eb1c5665fe>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 13
->>
+<< /Size 13 /Root 12 0 R >>
 startxref
-7266
+14611
 %%EOF

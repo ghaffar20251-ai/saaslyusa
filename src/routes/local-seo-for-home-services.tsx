@@ -12,10 +12,10 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // SEO services. Independent comparison guide. Prices are named published
 // figures read November to December 2026, never a quote.
 const faqs = [
-  { question: "What does local SEO for home services include?", answer: "A complete program covers your Google Business Profile with the right categories and service area, a steady flow of real reviews with replies, one strong page per core service and town you truly serve, consistent name, address and phone citations, trade schema, and reporting on calls and booked jobs." },
+  { question: "What do local SEO for home services include?", answer: "A complete program covers your Google Business Profile with the right categories and service area, a steady flow of real reviews with replies, one strong page per core service and town you truly serve, consistent name, address and phone citations, trade schema, and reporting on calls and booked jobs." },
   { question: "How much should I pay for local SEO?", answer: "Published managed tiers read in late 2026 run from $399 a month at BizIQ plus setup, to $499 per location at BrightLocal Essentials and $1,299 fully managed. Doing it yourself with BrightLocal software runs $41 to $65 a month plus your time. Match price to exact monthly work." },
   { question: "What is the average cost of local SEO?", answer: "There is no single average worth trusting, because floors buy different scope. Published entry points cluster near $500 a month per location, fully managed work near $1,299, and wider retainer ranges run $501 to $3,000. Compare deliverables, term and ownership, not the headline number." },
-  { question: "How much does local SEO for home services cost in 2027?", answer: "Budget from published late 2026 figures: DIY tools $41 to $65 a month, managed profile and local work $399 to $575 a month per location, fully managed with pages written for you about $1,299. Confirm current price, setup fees and contract term before you sign." },
+  { question: "How much do local SEO for home services cost in 2027?", answer: "Budget from published late 2026 figures: DIY tools $41 to $65 a month, managed profile and local work $399 to $575 a month per location, fully managed with pages written for you about $1,299. Confirm current price, setup fees and contract term before you sign." },
   { question: "Can I do local SEO myself?", answer: "Yes, the foundations are owner friendly: complete your Google Business Profile, hide your home address and set your service area, ask every customer for a review, reply to each one, and publish one solid page per core service. Hire help when content, citations and tracking outgrow your week." },
   { question: "Is doing local SEO worth it?", answer: "It is worth it when the maths works: at $750 a month and $450 profit per booked job, you need about 1.7 extra jobs a month to break even. Homeowners search on phones for urgent trades, so map pack visibility turns into calls when reviews and pages back it up." },
   { question: "Is it worth paying for SEO services?", answer: "Pay when a provider names exact monthly work, shows trade examples, lets you own your profile and data, and reports calls and booked jobs. Walk away from guaranteed number one rankings; Google says nobody can guarantee that." },
@@ -200,7 +200,7 @@ function LocalSeoHomeServices() {
         </div>
         <InlineQuestions items={[
           { question: "How much should I pay for local SEO?", answer: "Published managed tiers run $399 to $1,299 a month per location; owner software runs $41 to $65. Match price to exact monthly work." },
-          { question: "What does local SEO for home services include?", answer: "Profile and categories, service area, reviews with replies, service and town pages, citations, trade schema and booked job reporting." },
+          { question: "What do local SEO for home services include?", answer: "Profile and categories, service area, reviews with replies, service and town pages, citations, trade schema and booked job reporting." },
           { question: "Can I do local SEO myself?", answer: "Yes, foundations are owner friendly. Hire when content, citations and tracking outgrow your week." },
         ]} />
       </section>
@@ -406,6 +406,7 @@ function LocalSeoHomeServices() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Home Services SEO and SEO for Home Services</h2><p>Home services SEO covers plumbers, HVAC, roofers, electricians and other trades that win jobs by town and service. The work that matters is one page per job, a complete profile per real location, reviews after every job, citations that match, and reporting on calls and booked jobs. At $450 profit a job, a $1,499 plan needs 4 booked jobs a month, or 16 leads at a 25 percent close rate.</p></div></div></section>
       <MascotChat pageTitle="Local SEO for Home Services" summary="Compare local SEO for home services by published monthly cost, Google Business Profile work, reviews, service pages and booked job maths." faqs={faqs} />
     </main>
   );

@@ -17,13 +17,13 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // does not build healthcare software. Independent buying guide. Rates are
 // named directory and vendor figures checked December 2026.
 const faqs = [
-  { question: "What does healthcare software development services include?", answer: "Discovery, product design, build, EHR integration with HL7 or FHIR, security and HIPAA safeguards, testing, launch and support. Good scope names the patient data touched, the business associate agreement, integrations, accessibility and who owns code, data and hosting." },
-  { question: "How much does healthcare software development services cost?", answer: "No major firm publishes a fixed list. Directory guide rates checked December 2026 run $25 to $149 an hour. A compliant minimum viable product guide range is $45,000 to $120,000, while one vendor samples telemedicine at $150,000 to $400,000." },
-  { question: "How long does healthcare software development services take?", answer: "A narrow pilot can take a few months. A patient facing product with EHR integration, security review and clinical workflow testing commonly needs longer, and medical device software adds quality system and premarket work. Timelines without integration access are guesses." },
-  { question: "Is healthcare software development services worth it?", answer: "Yes when off the shelf software cannot fit the clinical workflow, integration or data model, and the budget covers compliance and support after launch. It is not worth it for a standard booking, billing or record need a proven product already covers." },
+  { question: "What do healthcare software development services include?", answer: "Discovery, product design, build, EHR integration with HL7 or FHIR, security and HIPAA safeguards, testing, launch and support. Good scope names the patient data touched, the business associate agreement, integrations, accessibility and who owns code, data and hosting." },
+  { question: "How much do healthcare software development services cost?", answer: "No major firm publishes a fixed list. Directory guide rates checked December 2026 run $25 to $149 an hour. A compliant minimum viable product guide range is $45,000 to $120,000, while one vendor samples telemedicine at $150,000 to $400,000." },
+  { question: "How long do healthcare software development services take?", answer: "A narrow pilot can take a few months. A patient facing product with EHR integration, security review and clinical workflow testing commonly needs longer, and medical device software adds quality system and premarket work. Timelines without integration access are guesses." },
+  { question: "Are healthcare software development services worth it?", answer: "Yes when off the shelf software cannot fit the clinical workflow, integration or data model, and the budget covers compliance and support after launch. It is not worth it for a standard booking, billing or record need a proven product already covers." },
   { question: "What is the best healthcare software development company?", answer: "Best depends on product type. ScienceSoft is certification dense for enterprise and device work at a $50 to $99 guide rate, Itransition and Chetu publish lower guide bands, and United States product studios such as HTD Health sit near $100 to $149. SaaSly USA has not bought these services." },
   { question: "How do I choose healthcare software development services?", answer: "Ask for named healthcare projects, EHR integrations shipped, a signed business associate agreement, security evidence, accessibility practice, FDA device experience if relevant, rate card, minimum project, code and data ownership, and post launch support terms in writing." },
-  { question: "What is custom healthcare software development services?", answer: "Software designed around your workflow instead of a generic product: patient portals, telehealth, remote monitoring, revenue cycle tools, analytics or EHR modules. Custom buys fit and ownership, and it also buys maintenance, security and compliance duty for years." },
+  { question: "What are custom healthcare software development services?", answer: "Software designed around your workflow instead of a generic product: patient portals, telehealth, remote monitoring, revenue cycle tools, analytics or EHR modules. Custom buys fit and ownership, and it also buys maintenance, security and compliance duty for years." },
   { question: "What is medical software development services?", answer: "Development for clinical and medical device software, where intended use may make the product a regulated medical device. That path can require a quality management system, IEC 62304 software lifecycle work, risk management and FDA premarket review." },
   { question: "Does a developer need to sign a HIPAA business associate agreement?", answer: "If the developer creates, receives, maintains or transmits protected health information for a covered entity, yes. HHS guidance treats even a cloud provider storing encrypted electronic protected health information as a business associate. Confirm your facts with counsel." },
   { question: "Is HIPAA compliance a certificate a vendor can sell me?", answer: "No. HIPAA has no official vendor certificate. A vendor can support safeguards and sign a business associate agreement, but compliance belongs to your organisation, your risk analysis, contracts, training and day to day operation. This page is not legal advice." },
@@ -198,14 +198,14 @@ function HealthcareSoftware() {
               <tr><td>Chetu</td><td>$25 to $49, $10,000 minimum listed</td><td>Staffing speed, many verticals</td><td>Generalist, prove healthcare team assigned</td><td>Directory guides checked Dec 2026</td></tr>
               <tr><td>HTD Health</td><td>$100 to $149 an hour</td><td>Regulated provider platforms</td><td>Studio rate needs tight scope</td><td>MindStack guide, Dec 2026</td></tr>
               <tr><td>Dogtown Media</td><td>$100 to $149 an hour</td><td>HIPAA aware mobile products</td><td>Mobile strength is not EHR depth</td><td>Softaims guide, Dec 2026</td></tr>
-              <tr><td>Star, A&I, Abstracta, DOOR3</td><td>Not printed</td><td>Custom EHR, telehealth, AI and operations</td><td>No price to test until a sales call</td><td>Service pages in Dec 2026 search results</td></tr>
+              <tr><td>Star, A&I, Abstracta, DOOR3</td><td>Not printed</td><td>Custom EHR, telehealth, AI and operations</td><td>No price to test until a sales call</td><td>Company service pages, checked Dec 2026; no price printed</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does healthcare software development services cost?", answer: "Guide rates run $25 to $149 an hour. A compliant minimum viable product guide range is $45,000 to $120,000." },
-          { question: "Is healthcare software development services worth it?", answer: "Yes when workflow or integration cannot fit proven software and support is funded. No for standard needs already covered." },
-          { question: "How long does healthcare software development services take?", answer: "A pilot can take months. EHR access, security review, clinical testing and device rules decide the real date." },
+          { question: "How much do healthcare software development services cost?", answer: "Guide rates run $25 to $149 an hour. A compliant minimum viable product guide range is $45,000 to $120,000." },
+          { question: "Are healthcare software development services worth it?", answer: "Yes when workflow or integration cannot fit proven software and support is funded. No for standard needs already covered." },
+          { question: "How long do healthcare software development services take?", answer: "A pilot can take months. EHR access, security review, clinical testing and device rules decide the real date." },
         ]} />
       </section>
 
@@ -252,7 +252,7 @@ function HealthcareSoftware() {
         </p>
         <InlineQuestions items={[
           { question: "What should a healthcare software quote include?", answer: "Scope, rate card, integrations, security testing, accessibility, documentation, migration, training, support and agreement terms." },
-          { question: "What is custom healthcare software development services?", answer: "Software built around your workflow and record. Fit and ownership improve, maintenance duty becomes yours." },
+          { question: "What are custom healthcare software development services?", answer: "Software built around your workflow and record. Fit and ownership improve, maintenance duty becomes yours." },
         ]} />
       </section>
 

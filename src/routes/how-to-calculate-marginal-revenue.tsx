@@ -186,7 +186,7 @@ function HowToCalculateMarginalRevenue() {
           </p>
         </div></div>
         <FlowSteps
-          title="The four steps"
+          title="The five steps"
           note="Example numbers only"
           steps={[
             [Calculator, "Total revenue twice", "Price × quantity, before and after"],

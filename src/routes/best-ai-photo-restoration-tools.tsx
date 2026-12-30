@@ -32,7 +32,7 @@ export const Route = createFileRoute("/best-ai-photo-restoration-tools")({
   head: () => ({
     ...pageHead("Best AI Photo Restoration Tools 2027 Compared", "Best AI photo restoration tools in 2027 by job: Topaz, ON1, Gemini, MyHeritage, Remini, Palette.fm, free tiers, per photo costs and a credit helper.", "/best-ai-photo-restoration-tools"),
     scripts: [
-      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools", path: "/tools" }, { name: "Best AI Photo Restoration Tools 2027", path: "/best-ai-photo-restoration-tools" }])),
+      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "Best AI Photo Restoration Tools 2027", path: "/best-ai-photo-restoration-tools" }])),
       jsonLdScript(faqSchema(faqs)),
       jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "Best AI photo restoration tools by job", itemListElement: ["Topaz Photo for desktop repair and print enlargements", "ON1 Photo RAW MAX for owned software with Restore AI", "Google Gemini for prompt based color and face recovery", "MyHeritage for family archives and genealogy", "Remini for one tap phone face repair", "Palette.fm for colorizing black and white photos", "VanceAI and ImageColorizer for credit priced batches"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
@@ -48,7 +48,7 @@ function CreditHelper() {
   const [photos, setPhotos] = useState(100);
   const [perPhoto, setPerPhoto] = useState(4);
   const [packCredits, setPackCredits] = useState(260);
-  const [packPrice, setPackPrice] = useState(15);
+  const [packPrice, setPackPrice] = useState(20);
   const r = useMemo(() => {
     const p = Math.max(0, photos); const c = Math.max(0, perPhoto);
     const needed = p * c;
@@ -60,7 +60,7 @@ function CreditHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Restoration Credit Helper</h3>
-      <p>Estimate only. Enter photos to restore, credits charged per photo, and one pack or monthly plan with its credits. Defaults use VanceAI reads from December 2026: 4 credits a restoration and a 260 credit Starter month at $15 billed annually.</p>
+      <p>Estimate only. Enter photos to restore, credits charged per photo, and one pack or monthly plan with its credits. Defaults use VanceAI reads from December 2026: 4 credits a restoration and a 260 credit Starter month at $20 month to month, or $15 a month billed annually at $180 upfront.</p>
       <label>Photos to restore<input type="number" min={0} max={100000} value={photos} onChange={(e) => setPhotos(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
       <label>Credits per photo<input type="number" min={0} max={1000} value={perPhoto} onChange={(e) => setPerPhoto(Math.min(1000, Math.max(0, Number(e.target.value) || 0)))} /></label>
       <label>Credits in one pack or month<input type="number" min={1} max={1000000} value={packCredits} onChange={(e) => setPackCredits(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} /></label>
@@ -74,7 +74,7 @@ function CreditHelper() {
           <tr><td>Total cost</td><td>{money(r.cost)}</td></tr>
           <tr><td>Cost per restored photo</td><td>{money(r.each)}</td></tr>
         </tbody></table></div>
-      <p className="tool-note">Worked check: 100 photos times 4 credits is 400 credits. One 260 credit month covers 65 photos, so 2 months at $15 cost $30, which is $0.30 per photo if unused credits expire.</p>
+      <p className="tool-note">Worked check: 100 photos times 4 credits is 400 credits. One 260 credit month covers 65 photos, so 2 months month to month at $20 cost $40, which is $0.40 per photo; the $15 rate needs $180 paid upfront for a year if unused credits expire.</p>
     </div>
   );
 }
@@ -83,7 +83,7 @@ function Page() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Best AI Photo Restoration Tools 2027</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Best AI Photo Restoration Tools 2027</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="Best AI Photo Restoration Tools 2027"
         subcopy="Desktop, web, phone and credit tools compared by damage type, with free tier reality, per photo costs, scan first workflow and prices from named sources."

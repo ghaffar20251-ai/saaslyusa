@@ -16,6 +16,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { categories, comparisons, searchIndex, tools } from "@/lib/catalog";
+import { guides } from "@/lib/guides";
 
 export function Brand() {
   return (
@@ -67,9 +68,6 @@ export function Header() {
           >
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
-          <span data-testid={ready ? "site-ready" : "site-loading"} className="sr-only">
-            Navigation ready
-          </span>
         </div>
       </div>
     </header>
@@ -121,7 +119,7 @@ export function Footer() {
       </div>
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} SaaSly USA. All rights reserved.</span>
-        <span>Independent software guides · Affiliate links disclosed</span>
+        <span>Independent software guides · Affiliate links, if any, are disclosed</span>
       </div>
     </footer>
   );
@@ -143,13 +141,7 @@ export function SearchBar({
   const suggestions = useMemo(() => {
     const needle = query.trim().toLowerCase();
     if (!needle) return [];
-    const planEntries = [
-      { title: "SaaS", description: "what SaaS means, examples, pricing and top products.", href: "/", type: "Guide", category: "SaaS Revenue & Metrics", keywords: "saas software as a service examples pricing" },
-      { title: "SEO Services", description: "types, United States cost ranges and how to choose a provider.", href: "/category/seo-services", type: "Category", category: "SEO Services", keywords: "seo services local seo technical seo hire agency cost" },
-      { title: "SEO PPC Tools", description: "tools for paid and organic search, compared by job.", href: "/seo-ppc-tools", type: "Tool guide", category: "SEO Tools", keywords: "seo ppc tools keyword research rank tracking audits" },
-      { title: "SEO Copywriting Services", description: "deliverables, cost factors and how to choose a provider.", href: "/seo-copywriting-services", type: "Service guide", category: "SEO Services", keywords: "seo copywriting services content writing cost" },
-      { title: "Marginal Revenue Formula", description: "the formula, worked examples and a free calculator.", href: "/marginal-revenue-formula", type: "Metric guide", category: "Calculators & Templates", keywords: "marginal revenue formula calculator arr deferred revenue" },
-    ];
+    const planEntries = guides.map((g) => ({ title: g.title, description: `${g.category} guide with published prices, checks and a free PDF.`, href: g.href, type: "Guide", category: g.category, keywords: g.title.toLowerCase() }));
     return planEntries
       .filter((entry) => !category || entry.category === category)
       .filter((entry) => `${entry.title} ${entry.description} ${entry.keywords}`.toLowerCase().includes(needle))
@@ -177,7 +169,7 @@ export function SearchBar({
           onChange={(e) => setCategory(e.target.value)}
         >
           <option value="">All categories</option>
-          {["SEO Services", "SaaS Revenue & Metrics", "SEO Tools", "Calculators & Templates"].map((name) => (
+          {["SEO Services", "AI Tools and Services", "Software Development Services", "SEO Tools", "Calculators, Templates and Metrics"].map((name) => (
             <option key={name}>{name}</option>
           ))}
         </select>
@@ -306,7 +298,7 @@ export function DisclosureNote() {
       <ShieldCheck size={17} />
       <span>
         Independent guidance: confirm current pricing, limits and terms on the vendor site before
-        you buy. Affiliate links are disclosed and do not buy rankings.
+        you buy. Any affiliate links will be disclosed and do not buy rankings.
       </span>
     </div>
   );

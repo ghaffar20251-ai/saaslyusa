@@ -33,7 +33,7 @@ export const Route = createFileRoute("/ai-automation-services")({
   head: () => ({
     ...pageHead("AI Automation Services: Cost and Providers 2027", "AI automation services compared: what is included, pilot and retainer costs, platforms, ROI helper and questions to ask providers.", "/ai-automation-services"),
     scripts: [
-      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools", path: "/tools" }, { name: "AI Automation Services", path: "/ai-automation-services" }])),
+      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "AI Automation Services", path: "/ai-automation-services" }])),
       jsonLdScript(faqSchema(faqs)),
       jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "AI automation services compared by job", itemListElement: ["Readiness assessment and workflow audit", "Sales and marketing automation", "Operations and back office automation", "Custom AI agents", "Customer experience automation", "Governance and maintenance"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
@@ -82,7 +82,7 @@ function AiAutomationServices() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">AI Automation Services</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">AI Automation Services</span></nav>}
         eyebrow="AI Services Guide · 2027"
         title="AI Automation Services"
         subcopy="What AI automation services include, what a pilot and retainer really cost, which platforms providers build on, and how to vet ownership, security and maintenance before you sign."

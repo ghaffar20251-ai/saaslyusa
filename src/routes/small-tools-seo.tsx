@@ -420,6 +420,7 @@ function SmallToolsSeo() {
         </div>
         <DisclosureNote />
       </section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Small SEO Tools: When the Free Shelf Is Enough</h2><p>Small SEO tools are enough for contained checks with verifiable answers: word count, case conversion, image compression, meta tags, sitemap and robots files. They are not a replacement for keyword, backlink or rank tracking suites, where index size and saved projects decide quality.</p></div></div></section>
       <MascotChat pageTitle="Small Tools SEO" summary="SmallSEOTools free limits, published prices, plagiarism accuracy, safety, best utilities and free alternatives compared." faqs={faqs} />
     </main>
   );

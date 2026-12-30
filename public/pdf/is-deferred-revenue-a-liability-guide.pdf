@@ -1,31 +1,186 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 1000 >>
-stream
-BT /F1 20 Tf 56 760 Td (Is Deferred Revenue a Liability? Yes, Explained) Tj 0 -34 Td /F1 12 Tf (SaaSlyUSA free guide, 2027) Tj 0 -20 Td () Tj 0 -20 Td (Yes. Deferred revenue is a liability until you deliver the goods or) Tj 0 -20 Td (services the customer paid for in advance. ASC 606 and IFRS 15 call) Tj 0 -20 Td (it a contract liability; unearned revenue is the same balance.) Tj 0 -20 Td () Tj 0 -20 Td (Entries: debit Cash, credit Deferred Revenue on prepayment.) Tj 0 -20 Td (Each period delivered: debit Deferred Revenue, credit Revenue.) Tj 0 -20 Td (Example: $12,000 over 12 months = $1,000 a month. After 3 months) Tj 0 -20 Td ($3,000 is earned and $9,000 remains deferred, all current.) Tj 0 -20 Td () Tj 0 -20 Td (Current vs noncurrent: next 12 months current, rest noncurrent.) Tj 0 -20 Td (Example: $36,000 over 36 months = $12,000 current, $24,000) Tj 0 -20 Td (noncurrent on day one.) Tj 0 -20 Td () Tj 0 -20 Td (General information only, not accounting or tax advice.) Tj 0 -20 Td ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3301 >>
+stream
+BT /F2 20 Tf 48 770 Td (Is Deferred Revenue a Liability) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (Yes, deferred revenue is a liability on the balance sheet until you deliver the goods or) Tj ET
+BT /F1 10.5 Tf 48 688 Td (services the customer paid for in advance. The standards call it a contract liability, and) Tj ET
+BT /F1 10.5 Tf 48 673 Td (many businesses label it unearned revenue. As you deliver, the liability shrinks and the) Tj ET
+BT /F1 10.5 Tf 48 658 Td (same amount becomes recognised revenue on the income statement.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 606 Td (Is Deferred Revenue a Liability?. Why Is Deferred Revenue a Liability?. Is Deferred Revenue) Tj ET
+BT /F1 10.5 Tf 48 591 Td (an Asset or Liability?. Deferred Revenue Journal Entry. Is Deferred Revenue a Current) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Liability?. Accrued Liability vs Deferred Revenue. Is Deferred Revenue a Good or Bad Thing?.) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Deferred Revenue Split Helper. Related Revenue Guides. Is Deferred Revenue a Liability Yes,) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Until You Deliver.) Tj ET
+BT /F1 10.5 Tf 48 531 Td () Tj ET
+BT /F2 14 Tf 48 516 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 494 Td (Label you may see | Where it is used | Same balance?) Tj ET
+BT /F1 10.5 Tf 48 479 Td () Tj ET
+BT /F1 10.5 Tf 48 464 Td (Deferred revenue | Most balance sheets, software reports, board decks | Yes) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (Unearned revenue | Textbooks, older statements, some public companies | Yes) Tj ET
+BT /F1 10.5 Tf 48 419 Td () Tj ET
+BT /F1 10.5 Tf 48 404 Td (Contract liability | ASC 606 and IFRS 15 wording, footnote disclosures | Yes) Tj ET
+BT /F1 10.5 Tf 48 389 Td () Tj ET
+BT /F1 10.5 Tf 48 374 Td (When | Debit | Credit | Amount) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Customer pays upfront | Cash | Deferred Revenue | $12,000) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (Each month delivered | Deferred Revenue | Revenue | $1,000) Tj ET
+BT /F1 10.5 Tf 48 299 Td () Tj ET
+BT /F1 10.5 Tf 48 284 Td (After 12 months | Deferred balance is $0, revenue recognised in full | $12,000) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (Cancel after 4 months, refund rest | Deferred Revenue | Cash | $8,000) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (Date | Total deferred | Current, next 12 months | Noncurrent) Tj ET
+BT /F1 10.5 Tf 48 209 Td () Tj ET
+BT /F1 10.5 Tf 48 194 Td (Day one | $36,000 | $12,000 | $24,000) Tj ET
+BT /F1 10.5 Tf 48 179 Td () Tj ET
+BT /F1 10.5 Tf 48 164 Td (After 12 months | $24,000 | $12,000 | $12,000) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (After 24 months | $12,000 | $12,000 | $0) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (After 36 months | $0 | $0 | $0) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (Term | What happened first | Balance sheet side) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4098 >>
+stream
+BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F1 10.5 Tf 48 755 Td (Deferred revenue | Customer paid, delivery later | Liability) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F1 10.5 Tf 48 725 Td (Accrued revenue, contract asset | Delivered, billing or payment later | Asset) Tj ET
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (Accrued liability | Expense incurred, payment later | Liability) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (Accounts receivable | Delivered and billed, cash later | Asset) Tj ET
+BT /F1 10.5 Tf 48 650 Td () Tj ET
+BT /F2 14 Tf 48 635 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 613 Td ($12,000 over 12 months is $1,000 a month. After 3 months, $3,000 is earned and $9,000 stays) Tj ET
+BT /F1 10.5 Tf 48 598 Td (deferred, all of it current because the rest is delivered within 12 months. Try $36,000 over) Tj ET
+BT /F1 10.5 Tf 48 583 Td (36 months with 0 delivered: $12,000 current and $24,000 noncurrent.) Tj ET
+BT /F1 10.5 Tf 48 568 Td () Tj ET
+BT /F2 14 Tf 48 553 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 531 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 516 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 501 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 486 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 471 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 456 Td () Tj ET
+BT /F2 14 Tf 48 441 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 419 Td (What is the entry for deferred revenue? When the customer pays in advance, debit Cash and) Tj ET
+BT /F1 10.5 Tf 48 404 Td (credit Deferred Revenue for the full amount. As you deliver each period, debit Deferred) Tj ET
+BT /F1 10.5 Tf 48 389 Td (Revenue and credit Revenue for the part earned. Example: $12,000 for 12 months is $1,000 a) Tj ET
+BT /F1 10.5 Tf 48 374 Td (month, so each month debit Deferred Revenue $1,000 and credit Revenue $1,000.) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Is deferred revenue expenditure an asset or liability? It is a liability, not an asset and) Tj ET
+BT /F1 10.5 Tf 48 329 Td (not expenditure. The cash you received is the asset. Deferred revenue is what you still owe) Tj ET
+BT /F1 10.5 Tf 48 314 Td (the customer: the product, the service, or a refund if you do not deliver.) Tj ET
+BT /F1 10.5 Tf 48 299 Td () Tj ET
+BT /F1 10.5 Tf 48 284 Td (What is the difference between accrued liability and deferred revenue? An accrued liability) Tj ET
+BT /F1 10.5 Tf 48 269 Td (is an expense you have already incurred but not yet paid, such as wages owed. Deferred) Tj ET
+BT /F1 10.5 Tf 48 254 Td (revenue is cash, or an amount due, received before you deliver. One is cost first and cash) Tj ET
+BT /F1 10.5 Tf 48 239 Td (later, the other is cash first and delivery later.) Tj ET
+BT /F1 10.5 Tf 48 224 Td () Tj ET
+BT /F1 10.5 Tf 48 209 Td (How is deferred revenue treated in accounting? Under accrual accounting it sits on the) Tj ET
+BT /F1 10.5 Tf 48 194 Td (balance sheet as a liability, formally a contract liability under ASC 606 in the United) Tj ET
+BT /F1 10.5 Tf 48 179 Td (States and IFRS 15 internationally. It moves to the income statement as revenue only as the) Tj ET
+BT /F1 10.5 Tf 48 164 Td (promised goods or services are delivered.) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (Is deferred revenue liability or asset? Liability. It has a normal credit balance and) Tj ET
+BT /F1 10.5 Tf 48 119 Td (represents an obligation to deliver, not something the business owns. The related cash or) Tj ET
+BT /F1 10.5 Tf 48 104 Td (receivable is the asset on the other side of the entry.) Tj ET
+BT /F1 10.5 Tf 48 89 Td () Tj ET
+BT /F1 10.5 Tf 48 74 Td (When should you record deferred revenue? When the customer pays, or when payment becomes due) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 3800 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (under an unconditional right, whichever is earlier, if that happens before you transfer the) Tj ET
+BT /F1 10.5 Tf 48 755 Td (goods or services. That timing rule is ASC 606-10-45-2 and IFRS 15 paragraph 106.) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+BT /F1 10.5 Tf 48 725 Td (What type of account is deferred revenue? A balance sheet liability account, usually current) Tj ET
+BT /F1 10.5 Tf 48 710 Td (liabilities, with a normal credit balance. It is also called unearned revenue or, in the) Tj ET
+BT /F1 10.5 Tf 48 695 Td (standards, a contract liability. All three names describe the same balance.) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (What are deferred revenues classified as? Current liability for the part expected to be) Tj ET
+BT /F1 10.5 Tf 48 650 Td (earned within 12 months, and noncurrent or long term liability for the part beyond 12) Tj ET
+BT /F1 10.5 Tf 48 635 Td (months. A multi year prepayment is split between the two and reclassified as time passes.) Tj ET
+BT /F1 10.5 Tf 48 620 Td () Tj ET
+BT /F1 10.5 Tf 48 605 Td (Is deferred revenue a good or bad thing? Usually a healthy sign, because customers paid in) Tj ET
+BT /F1 10.5 Tf 48 590 Td (advance and future revenue is already sold. It turns bad only if delivery costs more than) Tj ET
+BT /F1 10.5 Tf 48 575 Td (expected, refunds pile up, or the cash was spent and the work still has to be done.) Tj ET
+BT /F1 10.5 Tf 48 560 Td () Tj ET
+BT /F1 10.5 Tf 48 545 Td (What exactly is deferred revenue? Money received, or due, from a customer for goods or) Tj ET
+BT /F1 10.5 Tf 48 530 Td (services not yet delivered. Because the business still owes delivery, accounting treats it) Tj ET
+BT /F1 10.5 Tf 48 515 Td (as a liability until it is earned, then recognises it as revenue.) Tj ET
+BT /F1 10.5 Tf 48 500 Td () Tj ET
+BT /F1 10.5 Tf 48 485 Td (What is the opposite of deferred revenue? Accrued revenue, also called a contract asset in) Tj ET
+BT /F1 10.5 Tf 48 470 Td (the standards: you delivered first and bill or collect later. Deferred revenue is paid) Tj ET
+BT /F1 10.5 Tf 48 455 Td (before delivery, accrued revenue is delivered before payment.) Tj ET
+BT /F1 10.5 Tf 48 440 Td () Tj ET
+BT /F1 10.5 Tf 48 425 Td (Is deferred revenue DR or CR? It normally carries a credit balance, CR. A credit increases) Tj ET
+BT /F1 10.5 Tf 48 410 Td (deferred revenue when the customer pays in advance. A debit, DR, reduces it as you earn the) Tj ET
+BT /F1 10.5 Tf 48 395 Td (revenue or refund the customer.) Tj ET
+BT /F1 10.5 Tf 48 380 Td () Tj ET
+BT /F1 10.5 Tf 48 365 Td (What is a journal entry for deferred revenue? Two entries. On payment: debit Cash, credit) Tj ET
+BT /F1 10.5 Tf 48 350 Td (Deferred Revenue. On delivery each period: debit Deferred Revenue, credit Revenue. If the) Tj ET
+BT /F1 10.5 Tf 48 335 Td (customer cancels and you refund the unearned part: debit Deferred Revenue, credit Cash.) Tj ET
+BT /F1 10.5 Tf 48 320 Td () Tj ET
+BT /F1 10.5 Tf 48 305 Td (Does deferred revenue get amortized? People use that word loosely. Strictly, deferred) Tj ET
+BT /F1 10.5 Tf 48 290 Td (revenue is recognised as revenue over the delivery period, not amortised like an intangible) Tj ET
+BT /F1 10.5 Tf 48 275 Td (asset. A 12 month plan paid upfront is recognised in 12 equal monthly slices if access is) Tj ET
+BT /F1 10.5 Tf 48 260 Td (even.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (Where to show deferred revenue in balance sheet? Under liabilities. The part to be earned) Tj ET
+BT /F1 10.5 Tf 48 215 Td (within 12 months goes in current liabilities, often labelled deferred revenue, unearned) Tj ET
+BT /F1 10.5 Tf 48 200 Td (revenue or contract liabilities. Any part beyond 12 months goes in noncurrent liabilities.) Tj ET
+BT /F1 10.5 Tf 48 185 Td () Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 9 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
+endobj
 xref
-0 6
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000001293 00000 n 
-trailer << /Size 6 /Root 1 0 R >>
+0000000079 00000 n 
+0000000154 00000 n 
+0000003507 00000 n 
+0000003639 00000 n 
+0000007789 00000 n 
+0000007921 00000 n 
+0000011773 00000 n 
+0000011905 00000 n 
+0000011974 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R >>
 startxref
-1363
+12024
 %%EOF

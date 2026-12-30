@@ -1610,9 +1610,11 @@ details p {
 .hub-inline-question { padding: 17px 19px; border-bottom: 1px solid var(--border); }
 .hub-inline-question summary { font-size: 13px; }
 .hub-inline-question p { margin-top: 10px; font-size: 12px; line-height: 1.8; }
-.hub-table-wrap { padding: 6px; }
-.hub-table { min-width: 860px; }
-.hub-table-caption { text-align: left; padding: 14px 16px; font-size: 11px; color: var(--muted-foreground); }
+.hub-table-wrap,.table-wrap { padding: 6px; overflow-x: auto; overflow-y: hidden; max-width: 100%; -webkit-overflow-scrolling: touch; }
+.hub-table { min-width: 720px; width: 100%; }
+.hub-table:not(:has(th:nth-child(5))) { min-width: 0; }
+@media (max-width: 640px){ .hub-table { min-width: 640px; } .hub-table:not(:has(th:nth-child(5))) { min-width: 0; } }
+.hub-table-caption { text-align: left; padding: 14px 16px; font-size: 13px; font-weight: 650; color: var(--foreground); }
 .hub-table thead th { position: static; background: color-mix(in oklch, var(--card) 92%, var(--violet)); }
 .hub-table tbody th { background: transparent; font-weight: 650; }
 .hub-table td { color: var(--muted-foreground); line-height: 1.7; vertical-align: top; }
@@ -2222,7 +2224,7 @@ details p {
 .home-vivid .hv-contract-row:nth-of-type(5)>svg:first-child{background:linear-gradient(145deg,#1f9d8a,#5eead4)}
 .home-vivid .hv-contract-row:nth-of-type(6)>svg:first-child{background:linear-gradient(145deg,#3d8fd6,#8ad0ff)}
 /* Tables premium */
-.home-vivid .hub-table-wrap{overflow:hidden;border-color:oklch(1 0 0/.16)}
+.home-vivid .hub-table-wrap{overflow-x:auto;overflow-y:hidden;border-color:oklch(1 0 0/.16)}
 .home-vivid .hub-table thead th{background:linear-gradient(120deg,#4b2da3,#2f5fd0 60%,#1f9d8a);color:#fff}
 .home-vivid .hub-table tbody tr:nth-child(even){background:oklch(0.64 0.1 285/.1)}
 .home-vivid .hub-table tbody tr:hover{background:oklch(0.64 0.12 285/.18)}
@@ -2251,7 +2253,7 @@ details p {
 .page-vivid .hub-problem-strip>div:nth-child(3) svg{background:linear-gradient(145deg,#1f9d8a,#5eead4)}
 .page-vivid .hub-problem-strip>div:nth-child(4) svg{background:linear-gradient(145deg,#c04a8a,#ff9ed8)}
 .page-vivid .hub-section-image{border-color:oklch(1 0 0/.18);box-shadow:0 24px 50px oklch(0.06 0.03 285/.45)}
-.page-vivid .hub-table-wrap{overflow:hidden;border-color:oklch(1 0 0/.16)}
+.page-vivid .hub-table-wrap{overflow-x:auto;overflow-y:hidden;border-color:oklch(1 0 0/.16)}
 .page-vivid .hub-table thead th{background:linear-gradient(120deg,#4b2da3,#2f5fd0 60%,#1f9d8a);color:#fff}
 .page-vivid .hub-table tbody tr:nth-child(even){background:oklch(0.64 0.1 285/.1)}
 .page-vivid .hub-table tbody tr:hover{background:oklch(0.64 0.12 285/.18)}
@@ -2391,3 +2393,7 @@ details p {
 .page-vivid .hv-light .hub-type-card p,.page-vivid .hv-light .hub-check-card p,.page-vivid .hv-light .hub-related-card p,.page-vivid .hv-light .hub-check-card li{color:#4c4668}
 .page-vivid .hv-light .hub-type-card .hub-ask{color:#4c4668}
 .page-vivid .hv-light .category-icon{background:#ece6ff;border-color:oklch(0.8 0.05 290/.5)}
+
+/* Audit fix: tables scroll, related guides */
+.page-vivid .hub-table-wrap,.home-vivid .hub-table-wrap{overflow-x:auto!important;overflow-y:hidden!important}
+.related-guides{margin:48px auto}.related-guides-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.related-guide-card{display:block;padding:20px;border-radius:18px}.related-guide-card h3{margin:0 0 8px}.source-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.source-links a{text-decoration:underline}

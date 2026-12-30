@@ -188,7 +188,7 @@ function Page() {
             <tr><td>WebFX</td><td>SEO from $2,900, social from $3,150, content $1,800 to $6,000</td><td>SEO on six month commitment; buying every channel separately passes bundle prices fast</td><td>Vendor pricing reads, Nov 2026</td></tr>
             <tr><td>Ahrefs survey</td><td>SEO average about $2,917/mo, most common $501 to $1,000</td><td>439 providers, older survey; average pulled up by large retainers</td><td>Ahrefs survey via cost guides, Dec 2026 reads</td></tr>
             <tr><td>Feedbird guide ranges</td><td>Full service bundle $3,000 to $25,000+/mo, ads management 10 to 20% of spend</td><td>Guide ranges for mid market and enterprise; far above entry bundles, scope explains the gap</td><td>Feedbird pricing guide, read Dec 2026</td></tr>
-            <tr><td>GoDaddy and Fiverr</td><td>Managed SEO quote based; marketplace gigs from a few dollars</td><td>No flat managed price printed; gigs suit defined tasks, not whole strategy</td><td>SERP providers read, Dec 2026</td></tr>
+            <tr><td>GoDaddy and Fiverr</td><td>Managed SEO quote based; marketplace gigs from a few dollars</td><td>No flat managed price printed; gigs suit defined tasks, not whole strategy</td><td>Provider pages checked, Dec 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "How much do marketing and SEO services cost?", answer: "Entry SEO from $600, local averages near $1,000, bundles $2,999 to $7,999 a month in late 2026 reads, ad spend extra." },

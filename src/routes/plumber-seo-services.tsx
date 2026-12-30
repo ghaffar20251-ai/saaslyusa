@@ -194,7 +194,7 @@ function PlumberSeoServices() {
             <caption className="hub-table-caption">Plumber SEO services by published price, term and watch outs</caption>
             <thead><tr><th>Provider</th><th>Published figure</th><th>What it can buy</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Footbridge Media</td><td>$249 a month, $0 setup, no contract</td><td>Website, local SEO, profile and review tools in one bill</td><td>Bundle depth; confirm exit ownership of site and profile</td><td>Vendor pricing reads, December 2026</td></tr>
+              <tr><td>Footbridge Media</td><td>$249 a month, $0 setup, no contract</td><td>Website, local SEO, profile and review tools in one bill</td><td>Bundle depth; confirm exit ownership of site and profile</td><td>Pricing guides Skill Mammoth, SapphireKit and Velavix, read December 2026; confirm on vendor site</td></tr>
               <tr><td>MarketKeep</td><td>From $450 a month, month to month</td><td>Profile, map pack work, new pages and posts at entry tier</td><td>Entry scope varies by market; confirm counts</td><td>Vendor pricing reads, December 2026</td></tr>
               <tr><td>CI Web Group</td><td>From $600 a month per market</td><td>Home services local program per market</td><td>Per market pricing multiplies across towns</td><td>Vendor pricing read, 9 Dec 2026</td></tr>
               <tr><td>Plumbing and HVAC SEO</td><td>$2,495 a month plus $5,000 setup, 12 month term</td><td>Core program, one trade, one location, surrounding cities</td><td>First year $34,940; site release terms on exit</td><td>Vendor pricing reads, December 2026</td></tr>

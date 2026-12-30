@@ -45,7 +45,7 @@ export const Route = createFileRoute("/tool-discovery-for-ai-agents")({
     scripts: [
       jsonLdScript(breadcrumbSchema([
         { name: "Home", path: "/" },
-        { name: "AI Tools", path: "/tools" },
+        { name: "AI Tools and Services", path: "/ai-automation-services" },
         { name: "Tool Discovery for AI Agents", path: "/tool-discovery-for-ai-agents" },
       ])),
       jsonLdScript(faqSchema(faqs)),
@@ -129,7 +129,7 @@ function ToolDiscoveryForAiAgents() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Tool Discovery for AI Agents</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">Tool Discovery for AI Agents</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="Tool Discovery for AI Agents"
         subcopy="How AI agents find, filter and load the right tools at runtime, with MCP listing, tool search, registries, permissions and context cost compared honestly."

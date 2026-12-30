@@ -14,7 +14,7 @@ const faqs = [
   { question: "What are the best AI video creation tools in 2027?", answer: "Split by lane. Google Veo in Flow and Runway lead scene generation, Synthesia and HeyGen lead avatar presenter video, invideo AI makes fast prompt to social clips, and Descript and OpusClip edit footage you already have. Most creators need one generator plus one editor." },
   { question: "Are there free AI video creation tools?", answer: "Yes, capped. Google Flow gives 50 credits a day, Runway gives 125 credits once, Synthesia Basic and HeyGen Free make watermarked avatar videos, and Descript and OpusClip have free editor tiers. Free tiers judge quality, they do not run a channel." },
   { question: "Which AI video tool is best for YouTube?", answer: "For explainers, an avatar suite such as Synthesia or HeyGen plus Descript editing is the steady stack. For cinematic b-roll, Veo in Flow or Runway. For Shorts from long recordings, OpusClip. Disclose realistic AI content in YouTube Studio at upload." },
-  { question: "How much do AI video creation tools cost?", answer: "Entry paid plans in December 2026 reads run from Google AI Plus at $4.99 and invideo AI Basic at $9 to Runway Standard at $15, Descript Hobbyist at $24 monthly, and HeyGen Creator at $29. Credits per finished second decide the real cost." },
+  { question: "How much do AI video creation tools cost?", answer: "Entry paid plans in December 2026 reads run from Google AI Plus at $4.99 and invideo AI entry plans at $9 Basic or $20 Starter depending on ladder shown to Runway Standard at $15, Descript Hobbyist at $24 monthly, and HeyGen Creator at $29. Credits per finished second decide the real cost." },
   { question: "Why do AI video credits run out so fast?", answer: "You pay per attempt, not per usable clip. Retakes, continuity fixes and a wrong default model burn credits, and Standard and Pro Runway credits do not roll over. Budget shots times attempts times credits per clip before subscribing." },
   { question: "What is the difference between a generator, an avatar tool and an AI editor?", answer: "A generator creates new scenes from prompts or images. An avatar tool turns a script into a presenter video. An AI editor cuts, captions and cleans footage you recorded. Buying one lane for another lane job is the common waste." },
   { question: "Is Higgsfield worth it as a multi-model hub?", answer: "A hub lets you test several engines under one balance, which suits model shopping. Credit maths across models gets confusing, and per clip costs differ by model and resolution, so compare cost per finished second, not the headline plan price." },
@@ -30,9 +30,9 @@ const faqs = [
 
 export const Route = createFileRoute("/ai-video-creation-tools")({
   head: () => ({
-    ...pageHead("AI Video Creation Tools 2027 Compared by Job", "AI video creation tools in 2027 by lane: Veo and Runway generators, Synthesia and HeyGen avatars, Descript and OpusClip editors, free tiers and credit costs.", "/ai-video-creation-tools"),
+    ...pageHead("AI Video Creation Tools 2027 Compared by Job", "AI video creation tools in 2027 by lane: Veo, Runway, Synthesia, HeyGen, Descript and OpusClip, with free tiers and credit costs.", "/ai-video-creation-tools"),
     scripts: [
-      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools", path: "/tools" }, { name: "AI Video Creation Tools 2027", path: "/ai-video-creation-tools" }])),
+      jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "AI Tools and Services", path: "/ai-automation-services" }, { name: "AI Video Creation Tools 2027", path: "/ai-video-creation-tools" }])),
       jsonLdScript(faqSchema(faqs)),
       jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "AI video creation tools by lane", itemListElement: ["Google Veo in Flow for scene generation with daily free credits", "Runway for film style generation and generative editing", "Synthesia for training and corporate avatar video", "HeyGen for marketing avatar video and dubbing", "invideo AI for fast prompt to social clips", "Descript for text based editing of recorded footage", "OpusClip for turning long recordings into shorts"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
@@ -89,7 +89,7 @@ function Page() {
   return (
     <main className="page-vivid">
       <SampleHero
-        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/tools">AI Tools</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">AI Video Creation Tools 2027</span></nav>}
+        breadcrumb={<nav className="hub-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><ArrowRight size={12} aria-hidden="true" /><Link to="/ai-automation-services">AI Tools and Services</Link><ArrowRight size={12} aria-hidden="true" /><span aria-current="page">AI Video Creation Tools 2027</span></nav>}
         eyebrow="AI Tools Guide · 2027"
         title="AI Video Creation Tools 2027"
         subcopy="Scene generators, avatar suites and AI editors compared by lane, with free tier reality, credit costs per finished minute and prices from named sources."
@@ -105,7 +105,7 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>Best <span>AI Video Creation Tools</span> by Lane</h2>
-          <p className="hub-direct-answer">AI video creation tools in 2027 split into three lanes. Google Veo in Flow and Runway generate scenes, Synthesia and HeyGen turn scripts into avatar presenter video, invideo AI assembles fast social clips, and Descript and OpusClip edit footage you already recorded. Buy the lane your format needs.</p>
+          <p className="hub-direct-answer">AI video creation tools in 2027 split into three lanes. Google Veo in Flow and Runway generate scenes, Synthesia and HeyGen turn scripts into avatar presenter video, invideo AI assembles fast social clips, and Descript and OpusClip edit footage you already recorded. Buy the lane your format needs. Confirm the exact scope, current price, contract term and ownership in writing before you hire or buy.</p>
         </div></div>
         <ImageBand src="/pages/ai-video-creation-tools.webp" alt="Glowing film strip frames with abstract scenes and a play button over a twilight background" title="One generator plus one editor" text="Generated clips still need cutting, captions, sound and disclosure. The steady stack is one creation lane plus one editor, not five subscriptions." chips={["Pay per attempt", "Credits expire", "Models retire"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#best">Tools by Lane</a><a href="#free">Free Tools</a><a href="#cost">Cost</a><a href="#helper">Credit Helper</a><a href="#workflow">Workflow</a><a href="#choose">How to Choose</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
@@ -195,7 +195,7 @@ function Page() {
             <tr><td>Runway</td><td>Standard $15/mo, Pro $35, Max $95</td><td>625, 2,250 and 9,500 credits; Gen-4.5 12 credits a second; Standard and Pro credits do not roll over; annual $12, $28, $76</td><td>Revoyant and BenchDigest reads of runway.com/pricing, 2 to 20 Dec 2026</td></tr>
             <tr><td>Synthesia</td><td>Starter $19/mo in some reads, $29 in others</td><td>1,250 credits; Pro $89 with 6,000; New Year offer pricing explains part of the disagreement, verify live card</td><td>Vendor page reads, 23 to 25 Dec 2026</td></tr>
             <tr><td>HeyGen</td><td>Creator $29/mo, Pro from $49</td><td>600 and 1,000 credits; annual Creator $24; Business $149 plus seats; minute cost varies by avatar engine</td><td>Vendor page reads, 23 to 25 Dec 2026</td></tr>
-            <tr><td>invideo AI</td><td>Basic $9/mo, Pro $30</td><td>190 and 1,000 credits in one Dec read; promotions frequent, confirm renewal price</td><td>Official pricing read, Dec 2026</td></tr>
+            <tr><td>invideo AI</td><td>Two entry ladders shown: Basic $9 per seat for 190 credits, and Starter $20 for 400 credits</td><td>Pricing page and billing help disagree; check which ladder your account is offered</td><td>invideo pricing and billing help, checked 30 Dec 2026</td></tr>
             <tr><td>Descript</td><td>Hobbyist $24/mo, Creator $35</td><td>600 and 1,800 media minutes plus 400 and 800 AI credits; annual $16 and $24; per person</td><td>Vendor page reads, 23 to 25 Dec 2026</td></tr>
             <tr><td>OpusClip</td><td>Starter $15/mo, Pro $29</td><td>150 and 300 credits; 1 credit is 1 source minute; Pro annual $14.50/mo; free clips expire in 3 days</td><td>Vendor page reads, 23 to 25 Dec 2026</td></tr>
           </tbody></table></div>

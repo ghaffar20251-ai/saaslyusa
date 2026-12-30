@@ -37,15 +37,15 @@ const categories = [
     icon: Bot,
     tone: "lavender",
     name: "AI Tools & Services",
-    action: "Category scope only, no guide published yet",
-    text: "Category scope: AI tools and automation services for business teams. No guide in this category is published yet, so start with the built guides below.",
+    href: "/ai-automation-services", action: "Explore AI automation services and tools",
+    text: "AI automation, chatbots, integration, invoice, HR, video and photo tools, compared by job, published price and main limit.",
   },
   {
     icon: Code2,
     tone: "blue",
     name: "Software Development Services",
-    action: "Category scope only, no guide published yet",
-    text: "Category scope: custom software, SaaS product and CRM implementation services. No guide in this category is published yet, so start with the built guides below.",
+    href: "/healthcare-software-development-services", action: "Explore healthcare software development",
+    text: "Custom software development services, starting with healthcare software: scope, compliance checks, cost drivers and provider questions.",
   },
   {
     icon: TrendingUp,
@@ -85,7 +85,7 @@ const faqs = [
   { question: "Do I need an LLC for a SaaS?", answer: "You can start selling software as a sole proprietor in many US states, but an LLC can separate business and personal liability and makes banking, contracts and taxes cleaner. Rules vary by state and situation, so check with a local accountant or attorney before you take paying customers." },
   { question: "What skills are needed for SaaS?", answer: "For buyers, the skills are choosing well: naming the job, comparing scope and total cost, checking data export and security, and managing renewals. For builders, product, engineering, support, sales and retention matter most, because subscription revenue only continues while customers stay." },
   { question: "What is replacing SaaS?", answer: "Nothing has replaced SaaS outright. AI agents and AI features inside existing products are changing how software is used and priced, and some work is shifting from seats to usage. The subscription cloud model itself remains the default way business software is delivered." },
-  { question: "Does SaaSly USA sell software or services?", answer: "No. SaaSly USA publishes independent guides to SaaS, SEO services, SEO tools and SaaS revenue metrics. Some outbound links are affiliate links and are disclosed on the page. We do not accept guest posts, sponsored articles or paid links." },
+  { question: "Does SaaSly USA sell software or services?", answer: "No. SaaSly USA publishes independent guides to SaaS, SEO services, SEO tools and SaaS revenue metrics. Any affiliate links will be disclosed on the page. We do not accept guest posts, sponsored articles or paid links." },
 ];
 
 export const Route = createFileRoute("/")({
@@ -384,10 +384,7 @@ function Index() {
               SaaS <span>Categories</span>
             </h2>
             <p>
-              Hiring help, choosing software or learning a metric: cards
-              with a guide link open a built guide. AI tools and software
-              development cards show category scope only, because no guide
-              in those categories is published yet.
+Hiring help, choosing software or learning a metric: every card opens a built guide in that category.
             </p>
           </div>
         </div>

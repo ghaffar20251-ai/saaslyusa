@@ -17,14 +17,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Independent buying guide. Prices are named vendor and program figures
 // checked November to December 2026, never from a search summary.
 const faqs = [
-  { question: "What does automotive SEO services include?", answer: "For a dealership: Google Business Profile and reviews, make and model pages, vehicle detail page health, sold vehicle handling, service and parts pages, local links, and reporting tied to calls, test drives and service bookings. For a repair shop it is profile, service pages and reviews." },
-  { question: "How much does automotive SEO services cost?", answer: "Published figures checked November to December 2026 run from $749 a month on Dealer.com GM program tiers to $4,999 for top agency tiers, per rooftop. Most single store dealerships should expect about $1,400 to $3,500 a month for counted monthly work." },
-  { question: "How long does automotive SEO services take?", answer: "Profile, review and inventory page fixes can move calls first. Early ranking traction commonly takes three to six months, and six to twelve months is a fair payback planning range per rooftop. Anyone promising map pack results in days is guessing." },
-  { question: "Is automotive SEO services worth it?", answer: "Yes when the retainer is judged on extra sales and service bookings, not vehicle page views. At $1,500 profit per sale, a $1,499 plan needs about one extra sale a month and a $2,499 plan needs about two." },
+  { question: "What do automotive SEO services include?", answer: "For a dealership: Google Business Profile and reviews, make and model pages, vehicle detail page health, sold vehicle handling, service and parts pages, local links, and reporting tied to calls, test drives and service bookings. For a repair shop it is profile, service pages and reviews." },
+  { question: "How much do automotive SEO services cost?", answer: "Published figures checked November to December 2026 run from $749 a month on Dealer.com GM program tiers to $4,999 for top agency tiers, per rooftop. Most single store dealerships should expect about $1,400 to $3,500 a month for counted monthly work." },
+  { question: "How long do automotive SEO services take?", answer: "Profile, review and inventory page fixes can move calls first. Early ranking traction commonly takes three to six months, and six to twelve months is a fair payback planning range per rooftop. Anyone promising map pack results in days is guessing." },
+  { question: "Are automotive SEO services worth it?", answer: "Yes when the retainer is judged on extra sales and service bookings, not vehicle page views. At $1,500 profit per sale, a $1,499 plan needs about one extra sale a month and a $2,499 plan needs about two." },
   { question: "What is the best automotive SEO services company?", answer: "Best depends on rooftop count, brand and website platform. Published price options checked December 2026 include Dealer.com program tiers from $749, Dealer Authority from $1,400 month to month, and A3 Brands from $2,499 with model and city pages. SaaSly USA has not bought these services." },
   { question: "How do I choose automotive SEO services?", answer: "Ask for counted monthly work, model pages they built, how sold vehicles are handled, what your platform allows them to change, where links come from, contract length, and reporting tied to leads. Walk away from guaranteed rankings and thin template retainers." },
-  { question: "What is affordable automotive SEO services?", answer: "Affordable means a published tier with counted scope: Dealer.com GM program SEO from $749 a month, or an independent plan near $1,400 month to month. Under that, fix profile, reviews and sold pages yourself before buying blog posts." },
-  { question: "What is professional automotive SEO services?", answer: "Professional work covers technical inventory health, model and service pages, profile and review workflows, local links, AI answer visibility and lead attribution, with a named team and a short exit. It is priced per rooftop, not one fee for a whole group." },
+  { question: "What are affordable automotive SEO services?", answer: "Affordable means a published tier with counted scope: Dealer.com GM program SEO from $749 a month, or an independent plan near $1,400 month to month. Under that, fix profile, reviews and sold pages yourself before buying blog posts." },
+  { question: "What are professional automotive SEO services?", answer: "Professional work covers technical inventory health, model and service pages, profile and review workflows, local links, AI answer visibility and lead attribution, with a named team and a short exit. It is priced per rooftop, not one fee for a whole group." },
   { question: "Does automotive SEO work for small businesses?", answer: "Yes. Independent lots and repair shops win on profile, reviews, service pages and a clean inventory or booking path. A small business should start with local basics before paying dealership tier retainers built for franchise stores." },
   { question: "Why does my car dealership need local SEO?", answer: "Buyers search by model and town, then pick from the map pack and the first model pages. Without local profile strength, reviews and model pages, marketplaces and rival rooftops take the call, the test drive and the service booking." },
   { question: "Can I do automotive SEO on my own?", answer: "Yes for the basics: correct profile categories for sales, service and parts, review asks, model page checks, sold vehicle redirects and Search Console reviews. Hire help when platform limits, rooftops or brands outgrow your time." },
@@ -219,9 +219,9 @@ function AutomotiveSeoServices() {
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does automotive SEO services cost?", answer: "Published tiers run $749 program SEO to $4,999 top agency plans per rooftop, checked November to December 2026." },
-          { question: "Is automotive SEO services worth it?", answer: "At $1,500 profit per sale, $1,499 needs about one extra sale a month and $2,499 needs about two." },
-          { question: "How long does automotive SEO services take?", answer: "Early traction in three to six months is fair, payback in six to twelve per rooftop. Days means gaming." },
+          { question: "How much do automotive SEO services cost?", answer: "Published tiers run $749 program SEO to $4,999 top agency plans per rooftop, checked November to December 2026." },
+          { question: "Are automotive SEO services worth it?", answer: "At $1,500 profit per sale, $1,499 needs about one extra sale a month and $2,499 needs about two." },
+          { question: "How long do automotive SEO services take?", answer: "Early traction in three to six months is fair, payback in six to twelve per rooftop. Days means gaming." },
         ]} />
       </section>
 
@@ -271,7 +271,7 @@ function AutomotiveSeoServices() {
           reporting first, then compare price.
         </p>
         <InlineQuestions items={[
-          { question: "What is affordable automotive SEO services?", answer: "A published tier with counted scope, from $749 program SEO or about $1,400 month to month. Thin templates are not affordable." },
+          { question: "What are affordable automotive SEO services?", answer: "A published tier with counted scope, from $749 program SEO or about $1,400 month to month. Thin templates are not affordable." },
           { question: "Why are my vehicle detail pages not ranking?", answer: "Short lived near duplicates of marketplace listings. Model pages carry lasting value; sold pages must hand signals back." },
         ]} />
       </section>
@@ -392,7 +392,7 @@ function AutomotiveSeoServices() {
         <div className="tool-related-grid">
           <Link to="/category/seo-services" className="glass hub-related-card"><Scale size={24} /><h3>SEO Services Hub</h3><p>Service types compared, sourced costs, red flags and questions to ask before you hire.</p><span className="text-link">Read the hub <ArrowRight size={15} /></span></Link>
           <Link to="/local-seo-services-near-me" className="glass hub-related-card"><MapPin size={24} /><h3>Local SEO Services Near Me</h3><p>Map pack work compared by published cost, review gaps and booked job maths.</p><span className="text-link">Read the local guide <ArrowRight size={15} /></span></Link>
-          <Link to="/home-services-seo" className="glass hub-related-card"><Wrench size={24} /><h3>Home Services SEO</h3><p>Trade SEO compared by company, monthly cost and booked jobs for service businesses.</p><span className="text-link">Compare trade plans <ArrowRight size={15} /></span></Link>
+          <Link to="/local-seo-for-home-services" className="glass hub-related-card"><Wrench size={24} /><h3>Home Services SEO</h3><p>Trade SEO compared by company, monthly cost and booked jobs for service businesses.</p><span className="text-link">Compare trade plans <ArrowRight size={15} /></span></Link>
           <Link to="/affordable-seo-services" className="glass hub-related-card"><Wallet size={24} /><h3>Affordable SEO Services</h3><p>Budget tiers compared by counted scope, published cost and contract terms.</p><span className="text-link">Compare budget tiers <ArrowRight size={15} /></span></Link>
         </div>
       </section>

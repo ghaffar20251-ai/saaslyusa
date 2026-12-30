@@ -29,7 +29,7 @@ import {
   SplitPanel,
   VividCarousel,
 } from "@/components/saasly/page-visuals";
-import { MascotChat, PageTools } from "@/components/saasly/value-stack";
+import { AllGuides, MascotChat, PageTools } from "@/components/saasly/value-stack";
 import { DisclosureNote } from "@/components/saasly/site";
 import {
   breadcrumbSchema,
@@ -1102,6 +1102,7 @@ function SeoServicesHub() {
         </div>
         <DisclosureNote />
       </section>
+      <AllGuides />
       <MascotChat pageTitle="SEO Services" summary="SEO services help a business earn visibility in Google and AI search. This guide explains types, sourced cost figures, what is included, and what to check before you hire." faqs={faqs} />
     </main>
   );

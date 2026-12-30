@@ -1,145 +1,213 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Length 3524 >>
+stream
+BT /F2 20 Tf 48 770 Td (Marginal Revenue Formula) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (The marginal revenue formula is Marginal Revenue = Change in Total Revenue / Change in) Tj ET
+BT /F1 10.5 Tf 48 688 Td (Quantity Sold, written MR = ?TR / ?Q. It measures how much total revenue changes when you) Tj ET
+BT /F1 10.5 Tf 48 673 Td (sell more units. If total revenue rises from $100 at 5 units to $108 at 6 units, marginal) Tj ET
+BT /F1 10.5 Tf 48 658 Td (revenue is \($108 - $100\) / \(6 - 5\) = $8 per unit.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 606 Td (What Is Marginal Revenue?. Formula for Marginal Revenue. Marginal Revenue Formula Example.) Tj ET
+BT /F1 10.5 Tf 48 591 Td (Marginal Revenue, Elasticity and Calculus. Marginal Cost vs Marginal Revenue. Accrued vs) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Deferred Revenue. Common Mistakes With the Marginal Revenue Formula. Related Marginal) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Revenue Guides. Marginal Revenue Calculator and Marginal Cost.) Tj ET
+BT /F1 10.5 Tf 48 546 Td () Tj ET
+BT /F2 14 Tf 48 531 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 509 Td (Quantity sold | Price per unit | Total revenue | Marginal revenue of this unit | What to) Tj ET
+BT /F1 10.5 Tf 48 494 Td (notice) Tj ET
+BT /F1 10.5 Tf 48 479 Td () Tj ET
+BT /F1 10.5 Tf 48 464 Td (Demand at that point | Example point | Elasticity e | MR = P\(1 + 1/e\) | What it means) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (Elastic, |e| above 1 | Q = 5, P = $20 | -2 | $20 × \(1 - 1/2\) = $10 | Positive. Cutting price) Tj ET
+BT /F1 10.5 Tf 48 419 Td (to sell more raises total revenue.) Tj ET
+BT /F1 10.5 Tf 48 404 Td () Tj ET
+BT /F1 10.5 Tf 48 389 Td (Unit elastic, |e| equals 1 | Q = 7.5, P = $15 | -1 | $15 × \(1 - 1\) = $0 | Zero. Total) Tj ET
+BT /F1 10.5 Tf 48 374 Td (revenue is at its maximum, $112.50 in the smooth model.) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (Inelastic, |e| below 1 | Q = 9, P = $12 | -2/3 | $12 × \(1 - 3/2\) = -$6 | Negative. Cutting) Tj ET
+BT /F1 10.5 Tf 48 329 Td (price to sell more lowers total revenue.) Tj ET
+BT /F1 10.5 Tf 48 314 Td () Tj ET
+BT /F1 10.5 Tf 48 299 Td (Question | Marginal revenue | Marginal cost) Tj ET
+BT /F1 10.5 Tf 48 284 Td () Tj ET
+BT /F1 10.5 Tf 48 269 Td (Plain meaning | Money earned from selling one more unit | Money paid to produce one more) Tj ET
+BT /F1 10.5 Tf 48 254 Td (unit) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (Formula | Change in total revenue / change in quantity | Change in total cost / change in) Tj ET
+BT /F1 10.5 Tf 48 209 Td (quantity) Tj ET
+BT /F1 10.5 Tf 48 194 Td () Tj ET
+BT /F1 10.5 Tf 48 179 Td (Comes from | The demand curve the firm faces | The firm costs and input productivity) Tj ET
+BT /F1 10.5 Tf 48 164 Td () Tj ET
+BT /F1 10.5 Tf 48 149 Td (Can it be negative? | Yes, when a price cut lowers total revenue | Not in the standard) Tj ET
+BT /F1 10.5 Tf 48 134 Td (model, extra output costs something) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (Decision use | Produce while it is at least marginal cost | Stop where it rises to meet) Tj ET
+BT /F1 10.5 Tf 48 89 Td (marginal revenue) Tj ET
+BT /F1 10.5 Tf 48 74 Td () Tj ET
+endstream
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+<< /Length 4194 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (Feature | Accrued revenue | Deferred revenue) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (What happened first | The work was delivered, payment comes later | Cash arrived, delivery) Tj ET
+BT /F1 10.5 Tf 48 725 Td (comes later) Tj ET
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (Revenue recognised | Before cash is received, when earned | After cash is received, as) Tj ET
+BT /F1 10.5 Tf 48 680 Td (service is delivered) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
+BT /F1 10.5 Tf 48 650 Td (Balance sheet | Current asset, a receivable | Current liability, unearned revenue) Tj ET
+BT /F1 10.5 Tf 48 635 Td () Tj ET
+BT /F1 10.5 Tf 48 620 Td (Typical source | Unbilled work, usage fees billed in arrears | Annual subscriptions paid up) Tj ET
+BT /F1 10.5 Tf 48 605 Td (front, retainers) Tj ET
+BT /F1 10.5 Tf 48 590 Td () Tj ET
+BT /F2 14 Tf 48 575 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 553 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 538 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 523 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 508 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 493 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 478 Td () Tj ET
+BT /F2 14 Tf 48 463 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 441 Td (What is the formula for marginal revenue? Marginal Revenue = Change in Total Revenue /) Tj ET
+BT /F1 10.5 Tf 48 426 Td (Change in Quantity Sold, written MR = ?TR / ?Q. Take total revenue at the new quantity,) Tj ET
+BT /F1 10.5 Tf 48 411 Td (subtract total revenue at the old quantity, then divide by how many extra units were sold.) Tj ET
+BT /F1 10.5 Tf 48 396 Td (For one extra unit, marginal revenue is simply the change in total revenue.) Tj ET
+BT /F1 10.5 Tf 48 381 Td () Tj ET
+BT /F1 10.5 Tf 48 366 Td (How does marginal revenue differ from total revenue? Total revenue is all the money from) Tj ET
+BT /F1 10.5 Tf 48 351 Td (every unit sold, price times quantity. Marginal revenue is only the change in that total) Tj ET
+BT /F1 10.5 Tf 48 336 Td (when quantity changes. Total revenue can still be rising while marginal revenue falls, and) Tj ET
+BT /F1 10.5 Tf 48 321 Td (total revenue is at its maximum where marginal revenue reaches zero.) Tj ET
+BT /F1 10.5 Tf 48 306 Td () Tj ET
+BT /F1 10.5 Tf 48 291 Td (When does marginal revenue equal zero? Marginal revenue equals zero at the quantity where) Tj ET
+BT /F1 10.5 Tf 48 276 Td (total revenue is at its maximum. Selling one more unit beyond that point adds nothing to) Tj ET
+BT /F1 10.5 Tf 48 261 Td (total revenue, and selling further makes marginal revenue negative because total revenue) Tj ET
+BT /F1 10.5 Tf 48 246 Td (starts to fall.) Tj ET
+BT /F1 10.5 Tf 48 231 Td () Tj ET
+BT /F1 10.5 Tf 48 216 Td (Why does marginal revenue decrease as output increases? When a seller must lower the price) Tj ET
+BT /F1 10.5 Tf 48 201 Td (to sell more, and the lower price applies to every unit, each extra sale gains the new price) Tj ET
+BT /F1 10.5 Tf 48 186 Td (but loses a little revenue on all earlier units. That price effect grows as quantity grows,) Tj ET
+BT /F1 10.5 Tf 48 171 Td (so marginal revenue falls. This is a demand side effect, not diminishing marginal returns,) Tj ET
+BT /F1 10.5 Tf 48 156 Td (which is about production and pushes marginal cost up.) Tj ET
+BT /F1 10.5 Tf 48 141 Td () Tj ET
+BT /F1 10.5 Tf 48 126 Td (Is marginal revenue always less than price? No. If you can sell more units at the same) Tj ET
+BT /F1 10.5 Tf 48 111 Td (price, as a price taker in perfect competition does, marginal revenue equals price. Marginal) Tj ET
+BT /F1 10.5 Tf 48 96 Td (revenue falls below price only when selling more requires lowering the price on units you) Tj ET
+BT /F1 10.5 Tf 48 81 Td (were already selling, as with a single price monopoly.) Tj ET
+BT /F1 10.5 Tf 48 66 Td () Tj ET
+endstream
 endobj
 6 0 obj
-<< /Length 3354 >>
-stream
-BT /F2 20 Tf 56 760 Td (Marginal Revenue Formula) Tj ET
-BT /F1 11 Tf 56 732 Td (Free guide from SaaSly USA) Tj ET
-BT /F1 10 Tf 56 715 Td (https://saaslyusa.vercel.app/marginal-revenue-formula) Tj ET
-BT /F2 14 Tf 56 687 Td (Checklist) Tj ET
-BT /F1 11 Tf 56 667 Td (- Marginal revenue = change in total revenue / change in quantity) Tj ET
-BT /F1 11 Tf 56 650 Td (- Compare marginal revenue with marginal cost before expanding) Tj ET
-BT /F1 11 Tf 56 633 Td (- Watch for negative marginal revenue when price cuts go too far) Tj ET
-BT /F1 11 Tf 56 616 Td (- Separate total, average and marginal revenue) Tj ET
-BT /F1 11 Tf 56 599 Td (- Recheck with your own price and quantity numbers) Tj ET
-BT /F2 14 Tf 56 570 Td (Questions and answers from the page) Tj ET
-BT /F2 12 Tf 56 542 Td (What is the formula for marginal revenue?) Tj ET
-BT /F1 11 Tf 56 523 Td (Marginal Revenue = Change in Total Revenue / Change in Quantity Sold, written MR =) Tj ET
-BT /F1 11 Tf 56 508 Td (\(change in TR\) / \(change in Q\). Take total revenue at the new quantity, subtract total) Tj ET
-BT /F1 11 Tf 56 493 Td (revenue at the old quantity, then divide by how many extra units were sold. For one) Tj ET
-BT /F1 11 Tf 56 478 Td (extra unit, marginal revenue is simply the change in total revenue.) Tj ET
-BT /F2 12 Tf 56 453 Td (How does marginal revenue differ from total revenue?) Tj ET
-BT /F1 11 Tf 56 434 Td (Total revenue is all the money from every unit sold, price times quantity. Marginal) Tj ET
-BT /F1 11 Tf 56 419 Td (revenue is only the change in that total when quantity changes. Total revenue can still) Tj ET
-BT /F1 11 Tf 56 404 Td (be rising while marginal revenue falls, and total revenue is at its maximum where) Tj ET
-BT /F1 11 Tf 56 389 Td (marginal revenue reaches zero.) Tj ET
-BT /F2 12 Tf 56 364 Td (When does marginal revenue equal zero?) Tj ET
-BT /F1 11 Tf 56 345 Td (Marginal revenue equals zero at the quantity where total revenue is at its maximum.) Tj ET
-BT /F1 11 Tf 56 330 Td (Selling one more unit beyond that point adds nothing to total revenue, and selling) Tj ET
-BT /F1 11 Tf 56 315 Td (further makes marginal revenue negative because total revenue starts to fall.) Tj ET
-BT /F2 12 Tf 56 290 Td (Why does marginal revenue decrease as output increases?) Tj ET
-BT /F1 11 Tf 56 271 Td (When a seller must lower the price to sell more, and the lower price applies to every) Tj ET
-BT /F1 11 Tf 56 256 Td (unit, each extra sale gains the new price but loses a little revenue on all earlier) Tj ET
-BT /F1 11 Tf 56 241 Td (units. That price effect grows as quantity grows, so marginal revenue falls. This is a) Tj ET
-BT /F1 11 Tf 56 226 Td (demand side effect, not diminishing marginal returns, which is about production and) Tj ET
-BT /F1 11 Tf 56 211 Td (pushes marginal cost up.) Tj ET
-BT /F2 12 Tf 56 186 Td (Is marginal revenue always less than price?) Tj ET
-BT /F1 11 Tf 56 167 Td (No. If you can sell more units at the same price, as a price taker in perfect) Tj ET
-BT /F1 11 Tf 56 152 Td (competition does, marginal revenue equals price. Marginal revenue falls below price only) Tj ET
-BT /F1 11 Tf 56 137 Td (when selling more requires lowering the price on units you were already selling, as with) Tj ET
-BT /F1 11 Tf 56 122 Td (a single price monopoly.) Tj ET
-BT /F2 12 Tf 56 97 Td (Why is marginal revenue less than price for a monopolist?) Tj ET
-endstream
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+<< /Length 4919 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (Why is marginal revenue less than price for a monopolist? A single price monopolist must) Tj ET
+BT /F1 10.5 Tf 48 755 Td (lower the price on every unit to sell one more. The extra unit brings in the new price, but) Tj ET
+BT /F1 10.5 Tf 48 740 Td (every earlier unit now sells for less. Marginal revenue is the new sale minus that loss, so) Tj ET
+BT /F1 10.5 Tf 48 725 Td (it comes out below the price charged.) Tj ET
+BT /F1 10.5 Tf 48 710 Td () Tj ET
+BT /F1 10.5 Tf 48 695 Td (When is marginal revenue negative? Marginal revenue is negative when cutting the price to) Tj ET
+BT /F1 10.5 Tf 48 680 Td (sell more lowers total revenue. The revenue lost on earlier units is bigger than the price) Tj ET
+BT /F1 10.5 Tf 48 665 Td (of the extra unit. A profit maximising firm with positive marginal cost never chooses that) Tj ET
+BT /F1 10.5 Tf 48 650 Td (output, because the unit adds cost while subtracting revenue.) Tj ET
+BT /F1 10.5 Tf 48 635 Td () Tj ET
+BT /F1 10.5 Tf 48 620 Td (Can marginal revenue be higher than price? Not under a single price with downward sloping) Tj ET
+BT /F1 10.5 Tf 48 605 Td (demand, where marginal revenue is at most equal to price, and not in perfect competition,) Tj ET
+BT /F1 10.5 Tf 48 590 Td (where it equals price. If each buyer pays a different price, as in perfect price) Tj ET
+BT /F1 10.5 Tf 48 575 Td (discrimination, the extra unit can add its full price because earlier prices do not fall.) Tj ET
+BT /F1 10.5 Tf 48 560 Td () Tj ET
+BT /F1 10.5 Tf 48 545 Td (What is the difference between marginal revenue and average revenue? Average revenue is) Tj ET
+BT /F1 10.5 Tf 48 530 Td (total revenue divided by units sold, revenue per unit across all sales. When every unit) Tj ET
+BT /F1 10.5 Tf 48 515 Td (sells at one price, average revenue equals that price. Marginal revenue is the change from) Tj ET
+BT /F1 10.5 Tf 48 500 Td (the last units sold, which can be well below average revenue when price had to fall to sell) Tj ET
+BT /F1 10.5 Tf 48 485 Td (them.) Tj ET
+BT /F1 10.5 Tf 48 470 Td () Tj ET
+BT /F1 10.5 Tf 48 455 Td (What is the difference between marginal revenue and profit? Marginal revenue counts income) Tj ET
+BT /F1 10.5 Tf 48 440 Td (only and ignores what the extra unit costs. Marginal profit is marginal revenue minus) Tj ET
+BT /F1 10.5 Tf 48 425 Td (marginal cost. A unit that adds $100 of revenue and $80 of cost adds $20 of profit. The same) Tj ET
+BT /F1 10.5 Tf 48 410 Td (unit at a $110 cost loses $10, even though marginal revenue is unchanged.) Tj ET
+BT /F1 10.5 Tf 48 395 Td () Tj ET
+BT /F1 10.5 Tf 48 380 Td (How do I calculate marginal revenue from a table? First multiply price by quantity in each) Tj ET
+BT /F1 10.5 Tf 48 365 Td (row to get total revenue. Then subtract the earlier row total revenue from the later row,) Tj ET
+BT /F1 10.5 Tf 48 350 Td (and divide by the change in quantity between the rows. If the table jumps by more than one) Tj ET
+BT /F1 10.5 Tf 48 335 Td (unit, the result is the average marginal revenue across that block.) Tj ET
+BT /F1 10.5 Tf 48 320 Td () Tj ET
+BT /F1 10.5 Tf 48 305 Td (How do I use marginal revenue to make hiring decisions? Estimate the extra revenue the new) Tj ET
+BT /F1 10.5 Tf 48 290 Td (hire makes possible, such as extra clients served or extra units produced and sold, then) Tj ET
+BT /F1 10.5 Tf 48 275 Td (compare it with the full marginal cost of the hire, including wages, payroll taxes and) Tj ET
+BT /F1 10.5 Tf 48 260 Td (benefits. The hire adds profit only while the extra revenue is at least the extra cost.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (How to find TR, MR, and AR? Total revenue is price times quantity, TR = P × Q. Average) Tj ET
+BT /F1 10.5 Tf 48 215 Td (revenue is total revenue divided by quantity, AR = TR / Q, which equals the price when every) Tj ET
+BT /F1 10.5 Tf 48 200 Td (unit sells at one price. Marginal revenue is the change in total revenue divided by the) Tj ET
+BT /F1 10.5 Tf 48 185 Td (change in quantity, MR = ?TR / ?Q. Example: at 6 units priced at $18, TR is $108, AR is $108) Tj ET
+BT /F1 10.5 Tf 48 170 Td (/ 6 = $18, and if total revenue was $100 at 5 units, MR for the sixth unit is \($108 - $100\)) Tj ET
+BT /F1 10.5 Tf 48 155 Td (/ \(6 - 5\) = $8.) Tj ET
+BT /F1 10.5 Tf 48 140 Td () Tj ET
+BT /F1 10.5 Tf 48 125 Td (What is the MRP formula? Marginal revenue product is the extra revenue from one more unit of) Tj ET
+BT /F1 10.5 Tf 48 110 Td (an input, such as one more worker. The formula is MRP = Change in Total Revenue / Change in) Tj ET
+BT /F1 10.5 Tf 48 95 Td (Input, which also equals marginal revenue times marginal product, MRP = MR × MP, where) Tj ET
+BT /F1 10.5 Tf 48 80 Td (marginal product is the extra output the input produces. If a worker adds 10 units of output) Tj ET
+BT /F1 10.5 Tf 48 65 Td (and marginal revenue is $8 per unit, MRP is $80. Hire while MRP is at least the full cost of) Tj ET
+endstream
 endobj
 8 0 obj
-<< /Length 3455 >>
-stream
-BT /F1 11 Tf 56 760 Td (A single price monopolist must lower the price on every unit to sell one more. The extra) Tj ET
-BT /F1 11 Tf 56 745 Td (unit brings in the new price, but every earlier unit now sells for less. Marginal) Tj ET
-BT /F1 11 Tf 56 730 Td (revenue is the new sale minus that loss, so it comes out below the price charged.) Tj ET
-BT /F2 12 Tf 56 705 Td (When is marginal revenue negative?) Tj ET
-BT /F1 11 Tf 56 686 Td (Marginal revenue is negative when cutting the price to sell more lowers total revenue.) Tj ET
-BT /F1 11 Tf 56 671 Td (The revenue lost on earlier units is bigger than the price of the extra unit. A profit) Tj ET
-BT /F1 11 Tf 56 656 Td (maximising firm with positive marginal cost never chooses that output, because the unit) Tj ET
-BT /F1 11 Tf 56 641 Td (adds cost while subtracting revenue.) Tj ET
-BT /F2 12 Tf 56 616 Td (Can marginal revenue be higher than price?) Tj ET
-BT /F1 11 Tf 56 597 Td (Not under a single price with downward sloping demand, where marginal revenue is at most) Tj ET
-BT /F1 11 Tf 56 582 Td (equal to price, and not in perfect competition, where it equals price. If each buyer) Tj ET
-BT /F1 11 Tf 56 567 Td (pays a different price, as in perfect price discrimination, the extra unit can add its) Tj ET
-BT /F1 11 Tf 56 552 Td (full price because earlier prices do not fall.) Tj ET
-BT /F2 12 Tf 56 527 Td (What is the difference between marginal revenue and average) Tj ET
-BT /F2 12 Tf 56 511 Td (revenue?) Tj ET
-BT /F1 11 Tf 56 492 Td (Average revenue is total revenue divided by units sold, revenue per unit across all) Tj ET
-BT /F1 11 Tf 56 477 Td (sales. When every unit sells at one price, average revenue equals that price. Marginal) Tj ET
-BT /F1 11 Tf 56 462 Td (revenue is the change from the last units sold, which can be well below average revenue) Tj ET
-BT /F1 11 Tf 56 447 Td (when price had to fall to sell them.) Tj ET
-BT /F2 12 Tf 56 422 Td (What is the difference between marginal revenue and profit?) Tj ET
-BT /F1 11 Tf 56 403 Td (Marginal revenue counts income only and ignores what the extra unit costs. Marginal) Tj ET
-BT /F1 11 Tf 56 388 Td (profit is marginal revenue minus marginal cost. A unit that adds $100 of revenue and $80) Tj ET
-BT /F1 11 Tf 56 373 Td (of cost adds $20 of profit. The same unit at a $110 cost loses $10, even though marginal) Tj ET
-BT /F1 11 Tf 56 358 Td (revenue is unchanged.) Tj ET
-BT /F2 12 Tf 56 333 Td (How do I calculate marginal revenue from a table?) Tj ET
-BT /F1 11 Tf 56 314 Td (First multiply price by quantity in each row to get total revenue. Then subtract the) Tj ET
-BT /F1 11 Tf 56 299 Td (earlier row total revenue from the later row, and divide by the change in quantity) Tj ET
-BT /F1 11 Tf 56 284 Td (between the rows. If the table jumps by more than one unit, the result is the average) Tj ET
-BT /F1 11 Tf 56 269 Td (marginal revenue across that block.) Tj ET
-BT /F2 12 Tf 56 244 Td (How do I use marginal revenue to make hiring decisions?) Tj ET
-BT /F1 11 Tf 56 225 Td (Estimate the extra revenue the new hire makes possible, such as extra clients served or) Tj ET
-BT /F1 11 Tf 56 210 Td (extra units produced and sold, then compare it with the full marginal cost of the hire,) Tj ET
-BT /F1 11 Tf 56 195 Td (including wages, payroll taxes and benefits. The hire adds profit only while the extra) Tj ET
-BT /F1 11 Tf 56 180 Td (revenue is at least the extra cost.) Tj ET
-BT /F2 12 Tf 56 155 Td (How to find TR, MR, and AR?) Tj ET
-endstream
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
-endobj
-10 0 obj
-<< /Length 1929 >>
+<< /Length 676 >>
 stream
-BT /F1 11 Tf 56 760 Td (Total revenue is price times quantity, TR = P x Q. Average revenue is total revenue) Tj ET
-BT /F1 11 Tf 56 745 Td (divided by quantity, AR = TR / Q, which equals the price when every unit sells at one) Tj ET
-BT /F1 11 Tf 56 730 Td (price. Marginal revenue is the change in total revenue divided by the change in) Tj ET
-BT /F1 11 Tf 56 715 Td (quantity, MR = \(change in TR\) / \(change in Q\). Example: at 6 units priced at $18, TR is) Tj ET
-BT /F1 11 Tf 56 700 Td ($108, AR is $108 / 6 = $18, and if total revenue was $100 at 5 units, MR for the sixth) Tj ET
-BT /F1 11 Tf 56 685 Td (unit is \($108 - $100\) / \(6 - 5\) = $8.) Tj ET
-BT /F2 12 Tf 56 660 Td (What is the MRP formula?) Tj ET
-BT /F1 11 Tf 56 641 Td (Marginal revenue product is the extra revenue from one more unit of an input, such as) Tj ET
-BT /F1 11 Tf 56 626 Td (one more worker. The formula is MRP = Change in Total Revenue / Change in Input, which) Tj ET
-BT /F1 11 Tf 56 611 Td (also equals marginal revenue times marginal product, MRP = MR x MP, where marginal) Tj ET
-BT /F1 11 Tf 56 596 Td (product is the extra output the input produces. If a worker adds 10 units of output and) Tj ET
-BT /F1 11 Tf 56 581 Td (marginal revenue is $8 per unit, MRP is $80. Hire while MRP is at least the full cost of) Tj ET
-BT /F1 11 Tf 56 566 Td (the worker.) Tj ET
-BT /F2 12 Tf 56 541 Td (What is the difference between accrued revenue and deferred) Tj ET
-BT /F2 12 Tf 56 525 Td (revenue?) Tj ET
-BT /F1 11 Tf 56 506 Td (Accrued revenue is earned before payment arrives, so it is recorded as an asset because) Tj ET
-BT /F1 11 Tf 56 491 Td (the customer owes you. Deferred revenue is paid before the service is delivered, so it) Tj ET
-BT /F1 11 Tf 56 476 Td (is recorded as a liability because you owe the customer the service. One is work done) Tj ET
-BT /F1 11 Tf 56 461 Td (and not yet paid for, the other is cash received and not yet earned.) Tj ET
+BT /F1 10.5 Tf 48 770 Td (the worker.) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (What is the difference between accrued revenue and deferred revenue? Accrued revenue is) Tj ET
+BT /F1 10.5 Tf 48 725 Td (earned before payment arrives, so it is recorded as an asset because the customer owes you.) Tj ET
+BT /F1 10.5 Tf 48 710 Td (Deferred revenue is paid before the service is delivered, so it is recorded as a liability) Tj ET
+BT /F1 10.5 Tf 48 695 Td (because you owe the customer the service. One is work done and not yet paid for, the other) Tj ET
+BT /F1 10.5 Tf 48 680 Td (is cash received and not yet earned.) Tj ET
+BT /F1 10.5 Tf 48 665 Td () Tj ET
 endstream
 endobj
+10 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+11 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 11 0 R >>
+endobj
 xref
-0 11
+0 13
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000127 00000 n 
-0000000224 00000 n 
-0000000326 00000 n 
-0000000462 00000 n 
-0000003867 00000 n 
-0000004003 00000 n 
-0000007509 00000 n 
-0000007646 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003730 00000 n 
+0000003863 00000 n 
+0000008109 00000 n 
+0000008242 00000 n 
+0000013213 00000 n 
+0000013346 00000 n 
+0000014073 00000 n 
+0000014207 00000 n 
+0000014284 00000 n 
 trailer
-<< /Size 11 /Root 1 0 R >>
+<< /Size 13 /Root 12 0 R >>
 startxref
-9627
+14335
 %%EOF

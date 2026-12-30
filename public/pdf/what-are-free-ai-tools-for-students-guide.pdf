@@ -1,9 +1,207 @@
 %PDF-1.4
-1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
-2 0 obj << /Type /Pages /Kids [4 0 R] /Count 1 >> endobj
-3 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
-4 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
-5 0 obj << /Length 936 >> stream
-BT /F1 13 Tf 50 790 Td 20 TL (Free AI Tools for Students - SaaSly USA Guide) Tj T* () Tj T* (By job:) Tj T* (- Gemini Notebook: own notes, 100 notebooks, 50 sources each free) Tj T* (- Perplexity: cited research, 3 Pro Searches a day free) Tj T* (- ChatGPT / Claude: explain concepts, free with usage limits) Tj T* (- Quizlet: flashcards free, Learn and Test rationed) Tj T* (- Otter Basic: 300 minutes a month, 30 minutes per conversation) Tj T* (- Copilot Student: free for verified students) Tj T* (- Canva Free: slides; Canva Education is K-12 via teacher invite) Tj T* () Tj T* (Not free: Khanmigo learners $4/mo, Perplexity Education Pro $10/mo.) Tj T* () Tj T* (Checklist: syllabus rule first, open every cited source,) Tj T* (never share passwords or IDs, know caps before exam week,) Tj T* (cancel student free years before renewal.) Tj T* () Tj T* (Limits checked on vendor pages 30 Dec 2026. Confirm current limits.) Tj T* ET
-endstream endobj
-trailer << /Root 1 0 R >> %%EOF
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3715 >>
+stream
+BT /F2 20 Tf 48 770 Td (What Are Free AI Tools for Students) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (Free AI tools for students cover research, note taking, exam prep, writing, coding and) Tj ET
+BT /F1 10.5 Tf 48 688 Td (slides without a subscription. Gemini Notebook studies your own files, Perplexity answers) Tj ET
+BT /F1 10.5 Tf 48 673 Td (with cited sources, ChatGPT and Claude explain concepts, Quizlet drills flashcards, Otter) Tj ET
+BT /F1 10.5 Tf 48 658 Td (transcribes lectures and Copilot Student helps with code. Free means caps, so match each) Tj ET
+BT /F1 10.5 Tf 48 643 Td (tool to one job.) Tj ET
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F2 14 Tf 48 613 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 591 Td (What Are Free AI Tools for Students?. Best Free AI Tools for Students by Job. Free AI Tools) Tj ET
+BT /F1 10.5 Tf 48 576 Td (for Students Limits Compared. Free AI Tools for Students That Are Not Free. Free AI Study) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Tools Stack by Bottleneck. Free AI Tools for Students and Academic Integrity. Free Stack) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Limit Helper. Related AI Tool Guides. What Are Free AI Tools for Students Limits, Jobs and) Tj ET
+BT /F1 10.5 Tf 48 531 Td (Honest Use.) Tj ET
+BT /F1 10.5 Tf 48 516 Td () Tj ET
+BT /F2 14 Tf 48 501 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 479 Td (Total sources | Gemini Notebook free | Lecture minutes a month | Otter Basic free |) Tj ET
+BT /F1 10.5 Tf 48 464 Td (Recordings per lecture) Tj ET
+BT /F1 10.5 Tf 48 449 Td () Tj ET
+BT /F1 10.5 Tf 48 434 Td (Tool | Free gives you | Cap that bites | Paid entry | Source and date) Tj ET
+BT /F1 10.5 Tf 48 419 Td () Tj ET
+BT /F1 10.5 Tf 48 404 Td (Gemini Notebook | 100 notebooks, 50 sources each | Compute usage refreshes over time | AI) Tj ET
+BT /F1 10.5 Tf 48 389 Td (Plus $4.99 a month | Google help, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 374 Td () Tj ET
+BT /F1 10.5 Tf 48 359 Td (Perplexity | Unlimited basic cited search | 3 Pro Searches a day, 1 Research a month |) Tj ET
+BT /F1 10.5 Tf 48 344 Td (Education Pro $10 a month | Perplexity pricing, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (ChatGPT | Generous everyday text chat | Uploads, images, deep research limited | Plus $20 a) Tj ET
+BT /F1 10.5 Tf 48 299 Td (month | OpenAI plans, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 284 Td () Tj ET
+BT /F1 10.5 Tf 48 269 Td (Claude | Long reading and writing help | Five hour and weekly usage limits | Pro $20 or $200) Tj ET
+BT /F1 10.5 Tf 48 254 Td (a year | Anthropic pricing, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (Quizlet | Sets, Match, sampled Learn and Test | Learn rounds and tests rationed | Plus $7.99) Tj ET
+BT /F1 10.5 Tf 48 209 Td (or $35.99 a year | Quizlet help, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 194 Td () Tj ET
+BT /F1 10.5 Tf 48 179 Td (Otter Basic | 300 transcription minutes a month | 30 minutes per conversation | Pro $16.99) Tj ET
+BT /F1 10.5 Tf 48 164 Td (or $8.33 annual | Otter pricing, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (Copilot Student | Unlimited completions, verified students | Auto model selection only | Pro) Tj ET
+BT /F1 10.5 Tf 48 119 Td ($10 a month | GitHub docs, Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 104 Td () Tj ET
+BT /F1 10.5 Tf 48 89 Td (Khanmigo | Free for teachers only | Learners pay, no free learner tier | $4 a month or $44 a) Tj ET
+BT /F1 10.5 Tf 48 74 Td (year | Khan Academy, Dec 2026) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4324 >>
+stream
+BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F2 14 Tf 48 755 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 733 Td (6 subjects at 40 sources is 240 sources, inside 50 per notebook. Lectures at 200 minutes a) Tj ET
+BT /F1 10.5 Tf 48 718 Td (week is 800 minutes over 4 weeks, over the 300 free Otter minutes, and a 50 minute lecture) Tj ET
+BT /F1 10.5 Tf 48 703 Td (needs 2 recordings at the 30 minute cap. Record only the lectures you will actually review.) Tj ET
+BT /F1 10.5 Tf 48 688 Td () Tj ET
+BT /F1 10.5 Tf 48 673 Td (Six subjects at 40 sources each is 240 sources, inside the free 50 per notebook. Quizzes) Tj ET
+BT /F1 10.5 Tf 48 658 Td (from your own slides beat rereading, and Perplexity Pro Searches saved for the hardest) Tj ET
+BT /F1 10.5 Tf 48 643 Td (topics stretch the 3 a day cap.) Tj ET
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F1 10.5 Tf 48 613 Td (Four 50 minute lectures a week is 800 minutes over 4 weeks, far over 300 free Otter minutes.) Tj ET
+BT /F1 10.5 Tf 48 598 Td (Record the two hardest lectures, split each at 30 minutes, and take your own notes in the) Tj ET
+BT /F1 10.5 Tf 48 583 Td (rest.) Tj ET
+BT /F1 10.5 Tf 48 568 Td () Tj ET
+BT /F2 14 Tf 48 553 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 531 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 516 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 501 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 486 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 471 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 456 Td () Tj ET
+BT /F2 14 Tf 48 441 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 419 Td (What are free AI tools for students? They are AI tools with a genuinely usable free tier for) Tj ET
+BT /F1 10.5 Tf 48 404 Td (study jobs: Gemini Notebook for your own notes and readings, Perplexity for research with) Tj ET
+BT /F1 10.5 Tf 48 389 Td (cited sources, ChatGPT or Claude for explaining concepts, Quizlet for flashcards, Otter for) Tj ET
+BT /F1 10.5 Tf 48 374 Td (lecture transcription, GitHub Copilot Student for coding, and Canva Free for slides. Free) Tj ET
+BT /F1 10.5 Tf 48 359 Td (usually means caps, not unlimited.) Tj ET
+BT /F1 10.5 Tf 48 344 Td () Tj ET
+BT /F1 10.5 Tf 48 329 Td (What AI tool is totally free? Gemini Notebook, formerly NotebookLM, is closest: free with a) Tj ET
+BT /F1 10.5 Tf 48 314 Td (Google account, 100 notebooks and 50 sources per notebook, checked December 2026. Khan) Tj ET
+BT /F1 10.5 Tf 48 299 Td (Academy lessons are fully free too. Most other tools ration the best features by day, month) Tj ET
+BT /F1 10.5 Tf 48 284 Td (or credits.) Tj ET
+BT /F1 10.5 Tf 48 269 Td () Tj ET
+BT /F1 10.5 Tf 48 254 Td (What are the top 5 AI tools for students? For most students: Gemini Notebook for studying) Tj ET
+BT /F1 10.5 Tf 48 239 Td (your own material, Perplexity for cited research, ChatGPT for step by step explanations,) Tj ET
+BT /F1 10.5 Tf 48 224 Td (Quizlet for flashcards and practice tests, and Otter for lectures. Coding students swap in) Tj ET
+BT /F1 10.5 Tf 48 209 Td (GitHub Copilot Student, which is free for verified students.) Tj ET
+BT /F1 10.5 Tf 48 194 Td () Tj ET
+BT /F1 10.5 Tf 48 179 Td (What are some free AI study tools for students? Gemini Notebook turns notes into summaries,) Tj ET
+BT /F1 10.5 Tf 48 164 Td (quizzes and flashcards. Quizlet makes flashcard sets and limited practice tests free. Khan) Tj ET
+BT /F1 10.5 Tf 48 149 Td (Academy gives free lessons and practice, though its Khanmigo AI tutor costs $4 a month for) Tj ET
+BT /F1 10.5 Tf 48 134 Td (learners. ChatGPT and Claude explain concepts on free tiers with usage limits.) Tj ET
+BT /F1 10.5 Tf 48 119 Td () Tj ET
+BT /F1 10.5 Tf 48 104 Td (Is there a free AI better than ChatGPT? Better depends on the job. Gemini Notebook beats it) Tj ET
+BT /F1 10.5 Tf 48 89 Td (for answers grounded in your own course files. Perplexity beats it for quick cited web) Tj ET
+BT /F1 10.5 Tf 48 74 Td (research. Claude is strong for long readings and essay feedback. ChatGPT free is the broad) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 4686 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (all rounder with generous text chat.) Tj ET
+BT /F1 10.5 Tf 48 755 Td () Tj ET
+BT /F1 10.5 Tf 48 740 Td (What AI has no limits for free? None is truly unlimited. ChatGPT free lists unlimited) Tj ET
+BT /F1 10.5 Tf 48 725 Td (everyday text chat within abuse rules, but uploads, images and deep research are limited.) Tj ET
+BT /F1 10.5 Tf 48 710 Td (Perplexity basic search is practically unlimited, with 3 Pro Searches a day. Every free tier) Tj ET
+BT /F1 10.5 Tf 48 695 Td (rations something, so plan around the cap that hits your job.) Tj ET
+BT /F1 10.5 Tf 48 680 Td () Tj ET
+BT /F1 10.5 Tf 48 665 Td (Can I get free AI as a student? Yes. Verified students get GitHub Copilot Student free. US) Tj ET
+BT /F1 10.5 Tf 48 650 Td (college students aged 18 or older could claim Google AI Pro free for 12 months if redeemed) Tj ET
+BT /F1 10.5 Tf 48 635 Td (by 31 December 2026, then $19.99 a month. Perplexity Education Pro is discounted, not free,) Tj ET
+BT /F1 10.5 Tf 48 620 Td (at $10 a month. Always check the current offer page.) Tj ET
+BT /F1 10.5 Tf 48 605 Td () Tj ET
+BT /F1 10.5 Tf 48 590 Td (Which AI app is best for beginners? Start with one tool for your biggest bottleneck.) Tj ET
+BT /F1 10.5 Tf 48 575 Td (Drowning in readings: Gemini Notebook. Stuck on concepts: ChatGPT. Research with sources:) Tj ET
+BT /F1 10.5 Tf 48 560 Td (Perplexity. Memorizing: Quizlet. Two or three tools used daily beat ten apps you never open.) Tj ET
+BT /F1 10.5 Tf 48 545 Td () Tj ET
+BT /F1 10.5 Tf 48 530 Td (What are the best free AI tools in 2027? The strongest free stack in 2027 is Gemini Notebook) Tj ET
+BT /F1 10.5 Tf 48 515 Td (for your own material, Perplexity for cited research, ChatGPT or Claude for explanations and) Tj ET
+BT /F1 10.5 Tf 48 500 Td (drafts, Quizlet for recall practice, Otter within its 300 free minutes a month, and Copilot) Tj ET
+BT /F1 10.5 Tf 48 485 Td (Student for code. Check limits before exam week, they change.) Tj ET
+BT /F1 10.5 Tf 48 470 Td () Tj ET
+BT /F1 10.5 Tf 48 455 Td (Is there a free AI tool for school? Yes. Canva Education is free for K-12 students through a) Tj ET
+BT /F1 10.5 Tf 48 440 Td (teacher invite, but not for college students. Khan Academy is free for school subjects.) Tj ET
+BT /F1 10.5 Tf 48 425 Td (Quizlet flashcard sets are free, and teacher class sets unlock unlimited Learn and Test on) Tj ET
+BT /F1 10.5 Tf 48 410 Td (those sets.) Tj ET
+BT /F1 10.5 Tf 48 395 Td () Tj ET
+BT /F1 10.5 Tf 48 380 Td (What AI tools can I learn for free? Learn prompting and study workflows inside the free) Tj ET
+BT /F1 10.5 Tf 48 365 Td (tiers themselves: Gemini Notebook source chat, Perplexity cited search, ChatGPT study) Tj ET
+BT /F1 10.5 Tf 48 350 Td (explanations and Copilot in your editor. Your school library and Khan Academy also run free) Tj ET
+BT /F1 10.5 Tf 48 335 Td (courses. Paying for a course before using free tiers is rarely needed.) Tj ET
+BT /F1 10.5 Tf 48 320 Td () Tj ET
+BT /F1 10.5 Tf 48 305 Td (Which tools are free for students? Free for verified students specifically: GitHub Copilot) Tj ET
+BT /F1 10.5 Tf 48 290 Td (Student. Free for everyone including students: Gemini Notebook, Perplexity basic, ChatGPT) Tj ET
+BT /F1 10.5 Tf 48 275 Td (free, Claude free, Quizlet basics, Otter Basic and Canva Free. Discounted, not free:) Tj ET
+BT /F1 10.5 Tf 48 260 Td (Perplexity Education Pro and Khanmigo at $4 a month for learners.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (What are five things I should never tell ChatGPT? Never share passwords or one time codes,) Tj ET
+BT /F1 10.5 Tf 48 215 Td (bank or card details, government ID numbers, other people's private data, or unpublished) Tj ET
+BT /F1 10.5 Tf 48 200 Td (exam questions and confidential research. Also keep your full home address and medical) Tj ET
+BT /F1 10.5 Tf 48 185 Td (records out of any free chatbot, because you cannot verify deletion yourself.) Tj ET
+BT /F1 10.5 Tf 48 170 Td () Tj ET
+BT /F1 10.5 Tf 48 155 Td (What is the most trusted free AI? Trust comes from grounding, not brand. Gemini Notebook) Tj ET
+BT /F1 10.5 Tf 48 140 Td (answers from files you upload with citations to them. Perplexity links sources you can open.) Tj ET
+BT /F1 10.5 Tf 48 125 Td (Khan Academy content is curriculum based. Any chatbot can invent citations, so open the) Tj ET
+BT /F1 10.5 Tf 48 110 Td (source before you cite it in graded work.) Tj ET
+BT /F1 10.5 Tf 48 95 Td () Tj ET
+BT /F1 10.5 Tf 48 80 Td (Is Khanmigo free for students? No. Khanmigo is free for teachers, but learners and parents) Tj ET
+BT /F1 10.5 Tf 48 65 Td (pay $4 a month or $44 a year in the US, checked December 2026. Khan Academy lessons, videos) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 194 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (and practice stay free. Some students get Khanmigo through a school district contract) Tj ET
+BT /F1 10.5 Tf 48 755 Td (instead.) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+11 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 11 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003921 00000 n 
+0000004054 00000 n 
+0000008430 00000 n 
+0000008563 00000 n 
+0000013301 00000 n 
+0000013434 00000 n 
+0000013679 00000 n 
+0000013813 00000 n 
+0000013890 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
+startxref
+13941
+%%EOF

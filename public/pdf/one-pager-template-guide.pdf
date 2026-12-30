@@ -1,31 +1,207 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
-endobj
-2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
-endobj
-3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 861 >>
-stream
-BT /F1 13 Tf 50 780 Td (One Pager Template Guide - SaaSly USA) Tj 0 -22 Td () Tj 0 -22 Td (Outline: Headline / Overview / Problem / Solution / Benefits 3-5 / Proof / Call to action + contact) Tj 0 -22 Td (Word budget: 300-450 words. Example budget 40+55+55+70+60+55+15 = 350 words.) Tj 0 -22 Td (Size: US Letter 8.5 x 11 in, or A4 210 x 297 mm. Edit in Word, Docs, Slides or Canva; send PDF.) Tj 0 -22 Td (Free routes: HubSpot 9-section template free Docs/Word/PDF; Canva, Visme, Figma free plans - test export for watermarks.) Tj 0 -22 Td (Checklist: one reader, one ask; problem before features; proof high on page; one typeface, three sizes;) Tj 0 -22 Td (white space kept; phone + print proof; footer dated; refresh traction and pricing before sending.) Tj 0 -22 Td () Tj 0 -22 Td (Full guide: https://saaslyusa.vercel.app/one-pager-template) Tj 0 -22 Td ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3502 >>
+stream
+BT /F2 20 Tf 48 770 Td (One Pager Template) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
+BT /F1 10.5 Tf 48 703 Td (A one pager template is a ready made single page layout that summarises a business, product,) Tj ET
+BT /F1 10.5 Tf 48 688 Td (project or topic for a busy reader. The spine is a headline, short overview, problem,) Tj ET
+BT /F1 10.5 Tf 48 673 Td (solution, three to five benefits, proof, and one call to action with contact details. Free) Tj ET
+BT /F1 10.5 Tf 48 658 Td (versions exist in Word, Google Docs, PDF, PowerPoint and Canva. Keep it near 300 to 450) Tj ET
+BT /F1 10.5 Tf 48 643 Td (words and send it as a PDF.) Tj ET
+BT /F1 10.5 Tf 48 628 Td () Tj ET
+BT /F2 14 Tf 48 613 Td (What this guide covers) Tj ET
+BT /F1 10.5 Tf 48 591 Td (What Is a One Pager Template?. Free One Pager Template Builder. Business One Pager Template) Tj ET
+BT /F1 10.5 Tf 48 576 Td (Sections. One Pager Template for Small Business, Startup and Project. One Pager Template) Tj ET
+BT /F1 10.5 Tf 48 561 Td (Examples. One Pager Template Word, PDF, PowerPoint and Google Docs. Best One Pager Template) Tj ET
+BT /F1 10.5 Tf 48 546 Td (Tools, Free and Paid. One Pager Template Design Rules. One Pager Template for Students. One) Tj ET
+BT /F1 10.5 Tf 48 531 Td (Pager Mistakes to Avoid.) Tj ET
+BT /F1 10.5 Tf 48 516 Td () Tj ET
+BT /F2 14 Tf 48 501 Td (Comparison tables from the guide) Tj ET
+BT /F1 10.5 Tf 48 479 Td (Words | Target | Reading time | Verdict) Tj ET
+BT /F1 10.5 Tf 48 464 Td () Tj ET
+BT /F1 10.5 Tf 48 449 Td (300 to 450 | About seconds) Tj ET
+BT /F1 10.5 Tf 48 434 Td () Tj ET
+BT /F1 10.5 Tf 48 419 Td (Format | Best for | Watch out) Tj ET
+BT /F1 10.5 Tf 48 404 Td () Tj ET
+BT /F1 10.5 Tf 48 389 Td (Word or Google Docs | Business and investor pages, team editing | Layout drifts between) Tj ET
+BT /F1 10.5 Tf 48 374 Td (machines; send PDF) Tj ET
+BT /F1 10.5 Tf 48 359 Td () Tj ET
+BT /F1 10.5 Tf 48 344 Td (PowerPoint or Slides | Visual sales sheets, one slide leave behind | Text boxes overflow) Tj ET
+BT /F1 10.5 Tf 48 329 Td (quietly; proof at 100 percent) Tj ET
+BT /F1 10.5 Tf 48 314 Td () Tj ET
+BT /F1 10.5 Tf 48 299 Td (Canva | Designed pages without a designer | Pro elements watermark on free exports) Tj ET
+BT /F1 10.5 Tf 48 284 Td () Tj ET
+BT /F1 10.5 Tf 48 269 Td (Figma | Teams already designing in Figma | Design system tool, not template first) Tj ET
+BT /F1 10.5 Tf 48 254 Td () Tj ET
+BT /F1 10.5 Tf 48 239 Td (PDF | Sending, printing, attaching to email | Not editable; keep the source file dated) Tj ET
+BT /F1 10.5 Tf 48 224 Td () Tj ET
+BT /F1 10.5 Tf 48 209 Td (Tool | Free route | Cheapest paid step | Source and date) Tj ET
+BT /F1 10.5 Tf 48 194 Td () Tj ET
+BT /F1 10.5 Tf 48 179 Td (HubSpot template | Free, Google Docs, Word, PDF | None needed | HubSpot template page, 30) Tj ET
+BT /F1 10.5 Tf 48 164 Td (Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (Canva | Free plan, many one page layouts | Pro $15/mo or $120/yr; other reads $18/mo or) Tj ET
+BT /F1 10.5 Tf 48 119 Td ($144/yr | kikomono 4 Dec 2026; mostly.so 1 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 104 Td () Tj ET
+BT /F1 10.5 Tf 48 89 Td (Visme | Basic free, branding and export limits reported | Starter $12.25/mo billed yearly,) Tj ET
+BT /F1 10.5 Tf 48 74 Td ($147/yr | December 2026 pricing reads) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4297 >>
+stream
+BT /F1 10.5 Tf 48 770 Td () Tj ET
+BT /F1 10.5 Tf 48 755 Td (Figma | Starter free, community templates | Professional Full seat $16/mo | December 2026) Tj ET
+BT /F1 10.5 Tf 48 740 Td (pricing reads) Tj ET
+BT /F1 10.5 Tf 48 725 Td () Tj ET
+BT /F2 14 Tf 48 710 Td (Worked examples) Tj ET
+BT /F1 10.5 Tf 48 688 Td (the example sections count 11 + 21 + 21 + 19 + 19 + 6 = 97 words before edits, and the) Tj ET
+BT /F1 10.5 Tf 48 673 Td (builder recounts live as you type. Paste the outline into Word, Google Docs, Canva or) Tj ET
+BT /F1 10.5 Tf 48 658 Td (Slides, then export PDF.) Tj ET
+BT /F1 10.5 Tf 48 643 Td () Tj ET
+BT /F2 14 Tf 48 628 Td (Checklist before you hire or buy) Tj ET
+BT /F1 10.5 Tf 48 606 Td (1. Confirm the exact monthly or one-time price, setup fee, term and cancellation notice in) Tj ET
+BT /F1 10.5 Tf 48 591 Td (writing. 2. Ask what work is counted each month and who does it. 3. Confirm you own your) Tj ET
+BT /F1 10.5 Tf 48 576 Td (domain, website, profiles, data and content if you cancel. 4. Ask how results are reported) Tj ET
+BT /F1 10.5 Tf 48 561 Td (against calls, bookings, revenue or finished work, not rankings alone. 5. Walk away from) Tj ET
+BT /F1 10.5 Tf 48 546 Td (guaranteed rankings, bought reviews and prices with no scope.) Tj ET
+BT /F1 10.5 Tf 48 531 Td () Tj ET
+BT /F2 14 Tf 48 516 Td (Frequently asked questions) Tj ET
+BT /F1 10.5 Tf 48 494 Td (What is a one pager template? A one pager template is a ready made single page layout that) Tj ET
+BT /F1 10.5 Tf 48 479 Td (summarises a business, product, project or topic so a busy reader gets the point without a) Tj ET
+BT /F1 10.5 Tf 48 464 Td (presenter. The usual spine is a headline, a short overview, the problem, the solution, three) Tj ET
+BT /F1 10.5 Tf 48 449 Td (to five benefits, proof, and one call to action with contact details. You replace the) Tj ET
+BT /F1 10.5 Tf 48 434 Td (placeholder text, keep the structure, and export it as a PDF.) Tj ET
+BT /F1 10.5 Tf 48 419 Td () Tj ET
+BT /F1 10.5 Tf 48 404 Td (Is a one pager template free? Yes, genuinely free options exist. HubSpot offers its nine) Tj ET
+BT /F1 10.5 Tf 48 389 Td (section business one pager in Google Docs, Word and PDF at no cost, and Canva, Visme and) Tj ET
+BT /F1 10.5 Tf 48 374 Td (Figma all have free plans with one page templates. The catch is limits: some free plans) Tj ET
+BT /F1 10.5 Tf 48 359 Td (watermark exports, block downloads or lock the best designs behind a paid plan, so test the) Tj ET
+BT /F1 10.5 Tf 48 344 Td (export before you build your page.) Tj ET
+BT /F1 10.5 Tf 48 329 Td () Tj ET
+BT /F1 10.5 Tf 48 314 Td (What should a business one pager include? HubSpot nine section version covers company) Tj ET
+BT /F1 10.5 Tf 48 299 Td (overview, product or service, target market, value proposition, business model, key team) Tj ET
+BT /F1 10.5 Tf 48 284 Td (members, achievements, financial summary and contact information. Visme business version is) Tj ET
+BT /F1 10.5 Tf 48 269 Td (shorter: headline, mission, problem, solution, value proposition, social proof, call to) Tj ET
+BT /F1 10.5 Tf 48 254 Td (action and contact. Pick the shorter spine for sales, the nine sections for investors.) Tj ET
+BT /F1 10.5 Tf 48 239 Td () Tj ET
+BT /F1 10.5 Tf 48 224 Td (How many words fit on a one pager? For a business or startup one pager, about 300 to 450) Tj ET
+BT /F1 10.5 Tf 48 209 Td (words plus one small chart or proof strip is the practical target. That keeps body text near) Tj ET
+BT /F1 10.5 Tf 48 194 Td (10 to 11 point with generous margins. Near 900 words forces tiny type that readers abandon) Tj ET
+BT /F1 10.5 Tf 48 179 Td (on a phone. Use the builder above: it counts your words and flags when the page is over) Tj ET
+BT /F1 10.5 Tf 48 164 Td (budget.) Tj ET
+BT /F1 10.5 Tf 48 149 Td () Tj ET
+BT /F1 10.5 Tf 48 134 Td (What size is a one pager template? In the United States use US Letter, 8.5 by 11 inches,) Tj ET
+BT /F1 10.5 Tf 48 119 Td (which is 93.5 square inches. In most other regions use A4, 210 by 297 millimetres. If you) Tj ET
+BT /F1 10.5 Tf 48 104 Td (sell in both, make one version per size rather than stretching one file, because margins and) Tj ET
+BT /F1 10.5 Tf 48 89 Td (line breaks shift. Keep at least 0.75 inch margins if the page will be printed.) Tj ET
+BT /F1 10.5 Tf 48 74 Td () Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 4911 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (One pager template Word, PDF or PowerPoint: which format? Edit in Word, Google Docs or) Tj ET
+BT /F1 10.5 Tf 48 755 Td (Slides, then send a PDF so layout, fonts and page breaks cannot move. Word suits text heavy) Tj ET
+BT /F1 10.5 Tf 48 740 Td (business pages, PowerPoint or Google Slides suit visual sales sheets, and Canva or Figma) Tj ET
+BT /F1 10.5 Tf 48 725 Td (suit designed pages. The file you send should almost always be the PDF, never the editable) Tj ET
+BT /F1 10.5 Tf 48 710 Td (original.) Tj ET
+BT /F1 10.5 Tf 48 695 Td () Tj ET
+BT /F1 10.5 Tf 48 680 Td (How do I make a one pager in Canva? Search Canva one page templates, pick a free layout that) Tj ET
+BT /F1 10.5 Tf 48 665 Td (matches your job, replace the headline, problem, solution, benefits and proof with your own) Tj ET
+BT /F1 10.5 Tf 48 650 Td (words, set your brand colours and one or two fonts, then download as PDF. Watch for Pro) Tj ET
+BT /F1 10.5 Tf 48 635 Td (marked elements: they need a paid plan or they export with a watermark.) Tj ET
+BT /F1 10.5 Tf 48 620 Td () Tj ET
+BT /F1 10.5 Tf 48 605 Td (What is a one pager template for students? A student one pager summarises a book, topic or) Tj ET
+BT /F1 10.5 Tf 48 590 Td (project on one page: title, key ideas or quotations, analysis, visuals and a conclusion,) Tj ET
+BT /F1 10.5 Tf 48 575 Td (often with a decorative border. It is a school assignment format, not a business pitch, so) Tj ET
+BT /F1 10.5 Tf 48 560 Td (the sections differ. Search results mix both intents, which is why this page separates them.) Tj ET
+BT /F1 10.5 Tf 48 545 Td () Tj ET
+BT /F1 10.5 Tf 48 530 Td (What is a one pager template for a project? A project one pager gives stakeholders the) Tj ET
+BT /F1 10.5 Tf 48 515 Td (snapshot: project title and goal, scope, timeline and milestones, team roles, budget summary) Tj ET
+BT /F1 10.5 Tf 48 500 Td (and success metrics. Visme lists exactly those elements for project pages. It replaces) Tj ET
+BT /F1 10.5 Tf 48 485 Td (status meetings when it is dated, owned by one person and refreshed when milestones move.) Tj ET
+BT /F1 10.5 Tf 48 470 Td () Tj ET
+BT /F1 10.5 Tf 48 455 Td (How is a one pager different from a pitch deck or business plan? Length and job. A one pager) Tj ET
+BT /F1 10.5 Tf 48 440 Td (is one page and about two minutes of reading, used for forwards, cold outreach and leave) Tj ET
+BT /F1 10.5 Tf 48 425 Td (behinds. A pitch deck is a presented story of ten or more slides. A business plan is the) Tj ET
+BT /F1 10.5 Tf 48 410 Td (full operating document. The one pager earns the meeting; the other two support it.) Tj ET
+BT /F1 10.5 Tf 48 395 Td () Tj ET
+BT /F1 10.5 Tf 48 380 Td (Why does my one pager look crowded? Too many words, too many font sizes and margins squeezed) Tj ET
+BT /F1 10.5 Tf 48 365 Td (to fit. The fix is editorial, not cosmetic: cut to one ask, three to five benefits, one) Tj ET
+BT /F1 10.5 Tf 48 350 Td (proof strip, one typeface in about three sizes, and white space between sections. If content) Tj ET
+BT /F1 10.5 Tf 48 335 Td (only fits at 8 point, the content is too long, not the page too small.) Tj ET
+BT /F1 10.5 Tf 48 320 Td () Tj ET
+BT /F1 10.5 Tf 48 305 Td (What makes a good one pager headline? A headline that states the outcome for a named reader,) Tj ET
+BT /F1 10.5 Tf 48 290 Td (not a clever theme or your company name alone. Name who it helps and what changes for them) Tj ET
+BT /F1 10.5 Tf 48 275 Td (in one line, then let the overview sentence explain how. Readers decide in seconds whether) Tj ET
+BT /F1 10.5 Tf 48 260 Td (the page is for them, and the headline makes that decision.) Tj ET
+BT /F1 10.5 Tf 48 245 Td () Tj ET
+BT /F1 10.5 Tf 48 230 Td (Should a one pager include pricing? For a sales one pager, yes if you share pricing) Tj ET
+BT /F1 10.5 Tf 48 215 Td (publicly: a small packages strip saves a round of emails. For an investor one pager, show) Tj ET
+BT /F1 10.5 Tf 48 200 Td (business model and traction instead of price lists. For a company overview, pricing usually) Tj ET
+BT /F1 10.5 Tf 48 185 Td (stays out. Whatever you print, date the page so old prices do not circulate.) Tj ET
+BT /F1 10.5 Tf 48 170 Td () Tj ET
+BT /F1 10.5 Tf 48 155 Td (Can I use a one pager template for a startup pitch? Yes, it is a standard early stage) Tj ET
+BT /F1 10.5 Tf 48 140 Td (document: one line pitch, problem, solution, market, business model, traction, team and the) Tj ET
+BT /F1 10.5 Tf 48 125 Td (ask, in 300 to 450 words. Put traction high on the page, state the exact amount you are) Tj ET
+BT /F1 10.5 Tf 48 110 Td (raising and what it buys, and refresh the numbers before every send.) Tj ET
+BT /F1 10.5 Tf 48 95 Td () Tj ET
+BT /F1 10.5 Tf 48 80 Td (Is this one pager template builder free? Yes. The builder on this page is free, needs no) Tj ET
+BT /F1 10.5 Tf 48 65 Td (signup and runs in your browser. Fill the six sections, watch the word count and fit) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 247 >>
+stream
+BT /F1 10.5 Tf 48 770 Td (verdict, then copy the outline into Word, Google Docs, Canva or Slides and export a PDF. The) Tj ET
+BT /F1 10.5 Tf 48 755 Td (free PDF guide carries the same outline and checklist.) Tj ET
+BT /F1 10.5 Tf 48 740 Td () Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+11 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 11 0 R >>
+endobj
 xref
-0 6
+0 13
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000001153 00000 n 
-trailer << /Size 6 /Root 1 0 R >>
+0000000079 00000 n 
+0000000154 00000 n 
+0000003708 00000 n 
+0000003841 00000 n 
+0000008190 00000 n 
+0000008323 00000 n 
+0000013286 00000 n 
+0000013419 00000 n 
+0000013717 00000 n 
+0000013851 00000 n 
+0000013928 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
 startxref
-1223
+13979
 %%EOF
