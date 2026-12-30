@@ -37,6 +37,7 @@ import { Route as IsUnearnedRevenueALiabilityRouteImport } from './routes/is-une
 import { Route as LocalSeoForHomeServicesRouteImport } from './routes/local-seo-for-home-services'
 import { Route as LocalSeoServicesNearMeRouteImport } from './routes/local-seo-services-near-me'
 import { Route as MarginalRevenueFormulaRouteImport } from './routes/marginal-revenue-formula'
+import { Route as MedicalSeoServicesRouteImport } from './routes/medical-seo-services'
 import { Route as NationalSeoServicesRouteImport } from './routes/national-seo-services'
 import { Route as OnePagerTemplateRouteImport } from './routes/one-pager-template'
 import { Route as PlumberSeoServicesRouteImport } from './routes/plumber-seo-services'
@@ -220,6 +221,11 @@ const LocalSeoServicesNearMeRoute = LocalSeoServicesNearMeRouteImport.update({
 const MarginalRevenueFormulaRoute = MarginalRevenueFormulaRouteImport.update({
   id: '/marginal-revenue-formula',
   path: '/marginal-revenue-formula',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MedicalSeoServicesRoute = MedicalSeoServicesRouteImport.update({
+  id: '/medical-seo-services',
+  path: '/medical-seo-services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NationalSeoServicesRoute = NationalSeoServicesRouteImport.update({
@@ -427,6 +433,7 @@ export interface FileRoutesByFullPath {
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
+  '/medical-seo-services': typeof MedicalSeoServicesRoute
   '/national-seo-services': typeof NationalSeoServicesRoute
   '/one-pager-template': typeof OnePagerTemplateRoute
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
@@ -491,6 +498,7 @@ export interface FileRoutesByTo {
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
+  '/medical-seo-services': typeof MedicalSeoServicesRoute
   '/national-seo-services': typeof NationalSeoServicesRoute
   '/one-pager-template': typeof OnePagerTemplateRoute
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
@@ -556,6 +564,7 @@ export interface FileRoutesById {
   '/local-seo-for-home-services': typeof LocalSeoForHomeServicesRoute
   '/local-seo-services-near-me': typeof LocalSeoServicesNearMeRoute
   '/marginal-revenue-formula': typeof MarginalRevenueFormulaRoute
+  '/medical-seo-services': typeof MedicalSeoServicesRoute
   '/national-seo-services': typeof NationalSeoServicesRoute
   '/one-pager-template': typeof OnePagerTemplateRoute
   '/plumber-seo-services': typeof PlumberSeoServicesRoute
@@ -622,6 +631,7 @@ export interface FileRouteTypes {
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
+    | '/medical-seo-services'
     | '/national-seo-services'
     | '/one-pager-template'
     | '/plumber-seo-services'
@@ -686,6 +696,7 @@ export interface FileRouteTypes {
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
+    | '/medical-seo-services'
     | '/national-seo-services'
     | '/one-pager-template'
     | '/plumber-seo-services'
@@ -750,6 +761,7 @@ export interface FileRouteTypes {
     | '/local-seo-for-home-services'
     | '/local-seo-services-near-me'
     | '/marginal-revenue-formula'
+    | '/medical-seo-services'
     | '/national-seo-services'
     | '/one-pager-template'
     | '/plumber-seo-services'
@@ -815,6 +827,7 @@ export interface RootRouteChildren {
   LocalSeoForHomeServicesRoute: typeof LocalSeoForHomeServicesRoute
   LocalSeoServicesNearMeRoute: typeof LocalSeoServicesNearMeRoute
   MarginalRevenueFormulaRoute: typeof MarginalRevenueFormulaRoute
+  MedicalSeoServicesRoute: typeof MedicalSeoServicesRoute
   NationalSeoServicesRoute: typeof NationalSeoServicesRoute
   OnePagerTemplateRoute: typeof OnePagerTemplateRoute
   PlumberSeoServicesRoute: typeof PlumberSeoServicesRoute
@@ -1047,6 +1060,13 @@ declare module '@tanstack/react-router' {
       path: '/marginal-revenue-formula'
       fullPath: '/marginal-revenue-formula'
       preLoaderRoute: typeof MarginalRevenueFormulaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-seo-services': {
+      id: '/medical-seo-services'
+      path: '/medical-seo-services'
+      fullPath: '/medical-seo-services'
+      preLoaderRoute: typeof MedicalSeoServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/national-seo-services': {
@@ -1322,6 +1342,7 @@ const rootRouteChildren: RootRouteChildren = {
   LocalSeoForHomeServicesRoute: LocalSeoForHomeServicesRoute,
   LocalSeoServicesNearMeRoute: LocalSeoServicesNearMeRoute,
   MarginalRevenueFormulaRoute: MarginalRevenueFormulaRoute,
+  MedicalSeoServicesRoute: MedicalSeoServicesRoute,
   NationalSeoServicesRoute: NationalSeoServicesRoute,
   OnePagerTemplateRoute: OnePagerTemplateRoute,
   PlumberSeoServicesRoute: PlumberSeoServicesRoute,
