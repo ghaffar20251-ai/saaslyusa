@@ -200,7 +200,7 @@ function MedicalSeo() {
             <thead><tr><th>Company</th><th>Published price</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>Intrepy Healthcare Marketing</td><td>Solo from $750/mo; multi $3,000 to $5,000+/mo</td><td>Healthcare only, price printed</td><td>Directory minimum reads $10,000 a project</td><td>Vendor page reads, Dec 2026</td></tr>
-              <tr><td>Coalition Technologies</td><td>Averages $1,000 local; $4,200 regulated</td><td>Scale, web plus SEO</td><td>Averages are not quotes</td><td>Vendor pricing reads, Dec 2026</td></tr>
+              <tr><td>Coalition Technologies</td><td>Averages $1,000 local; $4,200 regulated</td><td>Scale, web plus SEO</td><td>Averages are not quotes</td><td>Vendor pricing, checked, Dec 2026</td></tr>
               <tr><td>WebFX</td><td>Local $300 to $2,000/mo; retainers $1,500 to $5,000</td><td>Published healthcare ranges</td><td>Guide range, scope decides</td><td>WebFX guide, Dec 2026</td></tr>
               <tr><td>Target Patients MD</td><td>Not printed</td><td>Healthcare only, cost per patient reporting</td><td>No price to test until scoping</td><td>Vendor service page, Dec 2026</td></tr>
               <tr><td>Ahrefs survey benchmark</td><td>Agency average about $3,209/mo</td><td>439 provider survey context</td><td>All industries, self reported</td><td>Ahrefs survey, read Dec 2026</td></tr>
@@ -235,7 +235,7 @@ function MedicalSeo() {
             { label: "Ahrefs agency average", value: 3209, display: "$3,209" },
             { label: "Coalition regulated average", value: 4200, display: "$4,200" },
           ]}
-          caption="Vendor and survey figures, not quotes. Sources disagree because scope, specialty, locations and medical review differ."
+          caption="Vendor and survey figures, not quotes. Published sources differ because scope, specialty, locations and medical review differ."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">

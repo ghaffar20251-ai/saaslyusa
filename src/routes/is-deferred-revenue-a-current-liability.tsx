@@ -15,7 +15,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: is deferred revenue a current liability. Rules checked
 // against ASC 606-10-45-2, IFRS 15 paragraph 106 and ASC 210-10-45 on
-// 30 Dec 2026. Every worked number is an example only, recomputed by hand.
+// Dec 30, 2026. Every worked number is an example only, recomputed by hand.
 const faqs = [
   { question: "Where does deferred revenue go on a balance sheet?", answer: "Under liabilities. The part you expect to earn within the next 12 months, or one operating cycle if that is longer, goes in current liabilities. Any part to be earned after that goes in noncurrent liabilities, often on its own deferred revenue line." },
   { question: "How do I record deferred revenue?", answer: "When the customer pays in advance, debit Cash and credit Deferred Revenue. If payment is due before delivery under an unconditional right, debit Accounts Receivable and credit Deferred Revenue instead. As you deliver, debit Deferred Revenue and credit Revenue for the part earned." },
@@ -266,7 +266,7 @@ function IsDeferredRevenueACurrentLiability() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Balance sheet classification at a glance, checked 30 December 2026</caption>
+            <caption className="hub-table-caption">Balance sheet classification at a glance, checked December 30, 2026</caption>
             <thead><tr><th>Balance</th><th>Classification</th><th>Why</th></tr></thead>
             <tbody>
               <tr><td>Deferred revenue, next 12 months</td><td>Current liability</td><td>Delivery and recognition inside one year</td></tr>
@@ -296,11 +296,11 @@ function IsDeferredRevenueACurrentLiability() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Example only: $2,400 paid 1 October for 24 months, $100 a month, at 31 December</caption>
+            <caption className="hub-table-caption">Example only: $2,400 paid October 1 for 24 months, $100 a month, at December 31</caption>
             <thead><tr><th>Item</th><th>Amount</th><th>Working</th></tr></thead>
             <tbody>
               <tr><td>Cash received</td><td>$2,400</td><td>24 months at $100</td></tr>
-              <tr><td>Earned by 31 December</td><td>$300</td><td>3 months delivered</td></tr>
+              <tr><td>Earned by December 31</td><td>$300</td><td>3 months delivered</td></tr>
               <tr><td>Deferred revenue remaining</td><td>$2,100</td><td>$2,400 minus $300</td></tr>
               <tr><td>Current portion</td><td>$1,200</td><td>Next 12 months at $100</td></tr>
               <tr><td>Noncurrent portion</td><td>$900</td><td>Last 9 months at $100</td></tr>

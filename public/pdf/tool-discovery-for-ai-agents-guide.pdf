@@ -6,10 +6,10 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Length 3765 >>
+<< /Length 3767 >>
 stream
 BT /F2 20 Tf 48 770 Td (Tool Discovery for AI Agents) Tj ET
-BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
+BT /F1 10.5 Tf 48 740 Td (SaaSly USA free guide. Last updated December 30, 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.) Tj ET
 BT /F2 14 Tf 48 725 Td (The short answer) Tj ET
 BT /F1 10.5 Tf 48 703 Td (Tool discovery for AI agents is the mechanism that lets an agent find, filter and load) Tj ET
 BT /F1 10.5 Tf 48 688 Td (relevant APIs, functions or MCP actions on demand instead of carrying every tool schema in) Tj ET
@@ -51,7 +51,7 @@ BT /F1 10.5 Tf 48 149 Td () Tj ET
 BT /F1 10.5 Tf 48 134 Td (Anthropic Tool Search Tool | Deferred tools stay out of context until searched; 85 percent) Tj ET
 BT /F1 10.5 Tf 48 119 Td (token reduction in the published example; Opus 4 accuracy 49% to 74% and Opus 4.5 79.5% to) Tj ET
 BT /F1 10.5 Tf 48 104 Td (88.1% on internal MCP evaluations | Vendor internal evaluations; extra search round trip) Tj ET
-BT /F1 10.5 Tf 48 89 Td (adds latency | Anthropic advanced tool use , checked 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 89 Td (adds latency | Anthropic advanced tool use , checked Dec 30, 2026) Tj ET
 BT /F1 10.5 Tf 48 74 Td () Tj ET
 endstream
 endobj
@@ -59,15 +59,15 @@ endobj
 << /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
-<< /Length 4378 >>
+<< /Length 4380 >>
 stream
 BT /F1 10.5 Tf 48 770 Td (Model Context Protocol | tools/list for listing, tools/call for execution, list changed) Tj ET
 BT /F1 10.5 Tf 48 755 Td (notifications, user consent in the interaction model | Protocol defines listing and calling,) Tj ET
-BT /F1 10.5 Tf 48 740 Td (not ranking or enterprise authorization | MCP specification, tools , checked 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 740 Td (not ranking or enterprise authorization | MCP specification, tools , checked Dec 30, 2026) Tj ET
 BT /F1 10.5 Tf 48 725 Td () Tj ET
 BT /F1 10.5 Tf 48 710 Td (StackOne tool discovery | Semantic tool search across enterprise apps with approved access) Tj ET
 BT /F1 10.5 Tf 48 695 Td (and deferred loading | Vendor reported benchmarks; test accuracy on your own tools |) Tj ET
-BT /F1 10.5 Tf 48 680 Td (StackOne platform page, checked 30 Dec 2026) Tj ET
+BT /F1 10.5 Tf 48 680 Td (StackOne platform page, checked Dec 30, 2026) Tj ET
 BT /F1 10.5 Tf 48 665 Td () Tj ET
 BT /F2 14 Tf 48 650 Td (Worked examples) Tj ET
 BT /F1 10.5 Tf 48 628 Td (58 tools at 950 tokens load 55,100 tokens upfront. Discovery loads 500 plus 5 times 950,) Tj ET
@@ -169,9 +169,9 @@ endobj
 << /Type /Page /Parent 14 /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 9 0 obj
-<< /Length 1730 >>
+<< /Length 1731 >>
 stream
-BT /F1 10.5 Tf 48 770 Td (85 percent token reduction in its Tool Search example, checked 30 December 2026. Estimate) Tj ET
+BT /F1 10.5 Tf 48 770 Td (85 percent token reduction in its Tool Search example, checked December 30, 2026. Estimate) Tj ET
 BT /F1 10.5 Tf 48 755 Td (your own catalog with the context estimator on this page before scaling.) Tj ET
 BT /F1 10.5 Tf 48 740 Td () Tj ET
 BT /F1 10.5 Tf 48 725 Td (How do I create an AI agent? Pick one narrow workflow, connect the few tools it needs, write) Tj ET
@@ -218,20 +218,20 @@ xref
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000003971 00000 n 
-0000004104 00000 n 
-0000008534 00000 n 
-0000008667 00000 n 
-0000013444 00000 n 
-0000013577 00000 n 
-0000015359 00000 n 
-0000015525 00000 n 
-0000015708 00000 n 
-0000015871 00000 n 
-0000016036 00000 n 
-0000016113 00000 n 
+0000003973 00000 n 
+0000004106 00000 n 
+0000008538 00000 n 
+0000008671 00000 n 
+0000013448 00000 n 
+0000013581 00000 n 
+0000015364 00000 n 
+0000015530 00000 n 
+0000015713 00000 n 
+0000015876 00000 n 
+0000016041 00000 n 
+0000016118 00000 n 
 trailer
 << /Size 16 /Root 15 0 R >>
 startxref
-16164
+16169
 %%EOF

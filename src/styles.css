@@ -1749,7 +1749,7 @@ details p {
   .mr-chart { padding: 14px; }
 }
 
-/* Locked sample hero standard, 26 Dec 2026 consistency batch.
+/* Locked sample hero standard, Dec 26, 2026 consistency batch.
    One hero for Home, Hub, Tool, Service and Info samples. */
 .sample-hero { height: 625px; }
 .sample-hero .hero-content { padding-top: 56px; }
@@ -1772,7 +1772,7 @@ details p {
   .sample-hero .scene-caption { display: none; }
 }
 
-/* Value stack: page tools + SaaSly mascot (26 Dec 2026 batch) */
+/* Value stack: page tools + SaaSly mascot (Dec 26, 2026 batch) */
 .page-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding-top: 22px; }
 .page-tool { display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px; border-radius: 999px; border: 1px solid var(--border); background: var(--glass-fill); color: var(--foreground); font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; min-height: 44px; }
 .page-tool:hover { border-color: var(--accent); }
@@ -1806,7 +1806,7 @@ details p {
 }
 .page-tools { position: relative; z-index: 3; padding-bottom: 6px; margin-bottom: 34px; }
 
-/* Home body visuals (26 Dec redesign) */
+/* Home body visuals (Dec 26 redesign) */
 .hv-panel{background:linear-gradient(160deg,oklch(0.27 0.07 285/.85),oklch(0.2 0.055 285/.9));border:1px solid var(--border);border-radius:22px;padding:24px;margin:26px 0}
 .hv-caption{font-size:12px;color:var(--muted-foreground);margin:14px 0 0}
 .hv-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 10px;border-radius:999px;background:oklch(0.75 0.07 290/.14);color:var(--accent)}
@@ -2009,7 +2009,7 @@ details p {
 .hv-lifecycle-track{grid-template-columns:1fr}.hv-decision-row{grid-template-columns:1fr}
 }
 
-/* Light elegant bands alternating with dark twilight (Sayyed 26 Dec) */
+/* Light elegant bands alternating with dark twilight (Sayyed Dec 26) */
 .hv-light{border-radius:34px;padding:48px 44px;margin-block:18px;border:1px solid oklch(0.85 0.04 290/.5);box-shadow:0 24px 60px oklch(0.08 0.03 285/.35)}
 .hv-light-lavender{background:radial-gradient(560px 300px at 92% -6%,oklch(0.88 0.07 320/.65),transparent 70%),linear-gradient(150deg,#f3efff,#e9e4ff 55%,#f7f2ff)}
 .hv-light-cream{background:radial-gradient(560px 300px at 92% -6%,oklch(0.9 0.07 70/.6),transparent 70%),linear-gradient(150deg,#fff8ec,#fdf1dc 55%,#fffaf2)}
@@ -2032,7 +2032,7 @@ details p {
 .hv-light .hv-panel strong{color:#fff}
 .hv-light .hv-checklist li{color:oklch(0.85 0.03 290)}
 
-/* Home vivid cards: no dull plain dark boxes (Sayyed 26 Dec) */
+/* Home vivid cards: no dull plain dark boxes (Sayyed Dec 26) */
 .home-vivid .hv-flow-step,.home-vivid .hv-lifecycle-step,.home-vivid .hv-mistake-card,.home-vivid .hv-band-card,.home-vivid .hv-product-card,.home-vivid .hv-dash-card,.home-vivid .hv-info-card,.home-vivid .service-card,.home-vivid .hub-related-card,.home-vivid .hv-example-card,.home-vivid .hv-cat-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
 .home-vivid .hv-flow-step:hover,.home-vivid .hv-lifecycle-step:hover,.home-vivid .hv-mistake-card:hover,.home-vivid .hv-band-card:hover,.home-vivid .hv-product-card:hover,.home-vivid .hv-dash-card:hover,.home-vivid .hv-info-card:hover,.home-vivid .service-card:hover,.home-vivid .hub-related-card:hover,.home-vivid .hv-example-card:hover,.home-vivid .hv-cat-card:hover{transform:translateY(-6px);box-shadow:0 22px 44px oklch(0.06 0.03 285/.5)}
 @media(prefers-reduced-motion:reduce){.home-vivid .hv-flow-step,.home-vivid .hv-lifecycle-step,.home-vivid .hv-mistake-card,.home-vivid .hv-band-card,.home-vivid .hv-product-card,.home-vivid .service-card,.home-vivid .hub-related-card{transition:none}.home-vivid .hv-flow-step:hover,.home-vivid .hv-mistake-card:hover,.home-vivid .hv-band-card:hover{transform:none}}
@@ -2398,7 +2398,7 @@ details p {
 .page-vivid .hub-table-wrap,.home-vivid .hub-table-wrap{overflow-x:auto!important;overflow-y:hidden!important}
 .related-guides{margin:48px auto}.related-guides-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.related-guide-card{display:block;padding:20px;border-radius:18px}.related-guide-card h3{margin:0 0 8px}.source-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.source-links a{text-decoration:underline}
 
-/* Re-audit R1/R2/R3 (30 Dec 2026): captions, helper fields, home panel width */
+/* Re-audit R1/R2/R3 (Dec 30, 2026): captions, helper fields, home panel width */
 /* R1: dark caption on light (hv-light) table panels; dark sections keep near-white */
 .hv-light .hub-table-caption{color:#241a4d}
 /* R2: helper/calculator labels and fields */
@@ -2417,7 +2417,7 @@ details p {
 @media(max-width:900px){.hv-alt,.hv-alt-flip{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.hv-dash{padding:20px}.hv-dash-card{padding:12px}.hv-dash-card strong{font-size:22px}}
 
-/* Re-audit 2 (30 Dec 2026): helper note contrast, field heights, table gaps */
+/* Re-audit 2 (Dec 30, 2026): helper note contrast, field heights, table gaps */
 /* Item 1: worked-check note on the light panel gradient */
 .hv-light .copy-widget .tool-note{color:#241a4d}
 /* Low: seo-ppc select and home category filter reach the 44px target */

@@ -14,7 +14,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: is unearned revenue a liability. Rules checked against
-// ASC 606-10-45-2 and IFRS 15 paragraph 106 on 30 Dec 2026. Every worked
+// ASC 606-10-45-2 and IFRS 15 paragraph 106 on Dec 30, 2026. Every worked
 // number is an example only, recomputed by hand.
 const faqs = [
   { question: "What type of account is unearned revenue?", answer: "A balance sheet liability account with a normal credit balance. It is not a revenue account, even though revenue is in the name. The earned part moves to a revenue account only as you deliver." },
@@ -301,7 +301,7 @@ function IsUnearnedRevenueALiability() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Three names, one balance, checked 30 December 2026</caption>
+            <caption className="hub-table-caption">Three names, one balance, checked December 30, 2026</caption>
             <thead><tr><th>Label</th><th>Where you see it</th><th>Treatment</th></tr></thead>
             <tbody>
               <tr><td>Unearned revenue</td><td>Textbooks, services, older statements</td><td>Liability until delivered</td></tr>

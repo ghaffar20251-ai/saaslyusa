@@ -121,7 +121,7 @@ function YoutubeSeo() {
         <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Plans by published price, scope and term</caption>
           <thead><tr><th>Provider</th><th>Published price</th><th>Counted scope</th><th>Term</th><th>Source and date</th></tr></thead>
           <tbody>
-            <tr><td>SEOSmooth</td><td>$529 / $649 / $949/mo</td><td>10 / 15 / 25 videos, keywords tracked</td><td>3 months, then monthly</td><td>Agency page read 19 Nov 2026</td></tr>
+            <tr><td>SEOSmooth</td><td>$529 / $649 / $949/mo</td><td>10 / 15 / 25 videos, keywords tracked</td><td>3 months, then monthly</td><td>Agency page read Nov 19, 2026</td></tr>
             <tr><td>Tasty Edits</td><td>$1,490 or $2,370/mo quarterly</td><td>Channel management, editing separate</td><td>Quarterly or yearly billing</td><td>Own pricing page, Dec 2026</td></tr>
             <tr><td>HawkSEM</td><td>From $1,500/mo</td><td>YouTube SEO scope by quote</td><td>Month to month reported</td><td>Breaking B2B comparison, Nov 2026</td></tr>
             <tr><td>SellOnTube</td><td>From $2,500/mo</td><td>Buyer-intent channel work</td><td>Confirm before signing</td><td>Breaking B2B comparison, Nov 2026</td></tr>
@@ -139,7 +139,7 @@ function YoutubeSeo() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED COSTS</span>
           <h2>How Much Do <span>YouTube SEO Services</span> Cost?</h2>
-          <p>Price follows videos covered and who does production. Metadata-only retainers are the cheap end, channel management adds operations and strategy, and full-funnel agencies add scripting, filming, editing and ads. Sources disagree where guides round or lag price lists, so the disagreement is shown.</p>
+          <p>Price follows videos covered and who does production. Metadata-only retainers are the cheap end, channel management adds operations and strategy, and full-funnel agencies add scripting, filming, editing and ads. Published sources differ where guides round or lag price lists, so the disagreement is shown.</p>
         </div></div>
         <BarChart title="Published YouTube SEO prices checked December 2026" note="Dollars per month, named sources" rows={[
           { label: "SEOSmooth Starter, 10 videos", value: 529, display: "$529" },
@@ -153,9 +153,9 @@ function YoutubeSeo() {
         <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
           <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
           <tbody>
-            <tr><td>SEOSmooth page read 19 Nov 2026</td><td>$529-$949/mo by video count</td><td>Metadata retainer, 3-month initial term</td></tr>
+            <tr><td>SEOSmooth page read Nov 19, 2026</td><td>$529-$949/mo by video count</td><td>Metadata retainer, 3-month initial term</td></tr>
             <tr><td>Tasty Edits pricing, Dec 2026</td><td>$1,490 quarterly, $1,266 yearly billing</td><td>Management only; editing from $278 a video in packages</td></tr>
-            <tr><td>NAUMOV guide, 27 Dec 2026</td><td>Tasty support from about $1,300/mo</td><td>Guide rounding lags the own price list; use $1,266-$1,490</td></tr>
+            <tr><td>NAUMOV guide, Dec 27, 2026</td><td>Tasty support from about $1,300/mo</td><td>Guide rounding lags the own price list; use $1,266-$1,490</td></tr>
             <tr><td>Breaking B2B, Nov 2026</td><td>HawkSEM $1,500, SellOnTube $2,500, Vireo $4,000</td><td>Agency entry prices from own websites</td></tr>
             <tr><td>WebFX page, Dec 2026</td><td>From $2,900/mo, 6-month commitment</td><td>$17,400 minimum before exit</td></tr>
             <tr><td>SellOnTube guide via NAUMOV</td><td>Freelancer $500-$1,500, agency $2,000-$5,000+/mo</td><td>Planning ranges, not quotes</td></tr>

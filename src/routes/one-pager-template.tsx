@@ -9,8 +9,8 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: one pager template. HubSpot and Visme pages opened,
-// prices from named December 2026 sources with disagreement shown,
-// checked 30 Dec 2026. No figure taken from a search summary.
+// prices from named December 2026 sources with price differences shown,
+// checked Dec 30, 2026. No figure taken from a search summary.
 const faqs = [
   { question: "What is a one pager template?", answer: "A one pager template is a ready made single page layout that summarizes a business, product, project or topic so a busy reader gets the point without a presenter. The usual spine is a headline, a short overview, the problem, the solution, three to five benefits, proof, and one call to action with contact details. You replace the placeholder text, keep the structure, and export it as a PDF." },
   { question: "Is a one pager template free?", answer: "Yes, genuinely free options exist. HubSpot offers its nine section business one pager in Google Docs, Word and PDF at no cost, and Canva, Visme and Figma all have free plans with one page templates. The catch is limits: some free plans watermark exports, block downloads or lock the best designs behind a paid plan, so test the export before you build your page." },
@@ -121,7 +121,7 @@ function OnePagerTemplate() {
         secondary={{ label: "Compare Free Tools", href: "#tools" }}
         trust={["Free, no signup", "Copy paste outline", "Word budget checked"]}
         caption="One page, one reader, one next step. Everything else is a follow up document."
-        chip={{ label: "Templates checked", detail: "HubSpot and Visme, 30 Dec 2026" }}
+        chip={{ label: "Templates checked", detail: "HubSpot and Visme, Dec 30, 2026" }}
       />
       <PageTools title="One Pager Template" summary="Use this free one pager template outline and builder for business, sales, startup, project and student pages, with formats and word budget." pdfHref="/pdf/one-pager-template-guide.pdf" pdfLabel="Free PDF: One Pager Guide" />
 
@@ -230,7 +230,7 @@ function OnePagerTemplate() {
         </div></div>
         <VividCarousel
           title="One pager types by job"
-          caption="Section lists follow HubSpot and Visme templates checked 30 Dec 2026."
+          caption="Section lists follow HubSpot and Visme templates checked Dec 30, 2026."
           items={[
             { name: "Business one pager", tag: "9 sections", text: "Overview, product, target market, value proposition, business model, team, achievements, financials, contact. HubSpot free template." },
             { name: "Sales one pager", tag: "Leave behind", text: "Outcome headline, buyer problem, solution, three benefits, proof strip, pricing if public, one next step with contact." },
@@ -290,7 +290,7 @@ function OnePagerTemplate() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Format chooser, based on HubSpot, Visme, Canva, Figma and Template.net offerings checked 30 Dec 2026</caption>
+            <caption className="hub-table-caption">Format chooser, based on HubSpot, Visme, Canva, Figma and Template.net offerings checked Dec 30, 2026</caption>
             <thead><tr><th>Format</th><th>Best for</th><th>Watch out</th></tr></thead>
             <tbody>
               <tr><td>Word or Google Docs</td><td>Business and investor pages, team editing</td><td>Layout drifts between machines; send PDF</td></tr>
@@ -305,26 +305,26 @@ function OnePagerTemplate() {
 
       <section className="container section" id="tools">
         <div className="hub-section-head"><div>
-          <span className="section-eyebrow">SOURCED, WITH DISAGREEMENT SHOWN</span>
+          <span className="section-eyebrow">SOURCED, WITH PRICE DIFFERENCES SHOWN</span>
           <h2>Best One Pager Template <span>Tools, Free and Paid</span></h2>
           <p>
             Every major tool has a free route, so paid plans buy
             brand kits, premium templates and clean exports, not
-            the page itself. Prices below are named December
-            2026 reads of vendor pricing and they disagree on
-            Canva, so both figures are printed. Check the vendor
+            the page itself. Prices below are December 2026 vendor prices, and
+            published prices differ on Canva, so both figures are
+            printed. Check the vendor
             page on the day you subscribe.
           </p>
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Free and paid one pager routes, named sources checked 30 Dec 2026. Prices change; vendor page wins.</caption>
+            <caption className="hub-table-caption">Free and paid one pager routes, named sources checked Dec 30, 2026. Prices change; vendor page wins.</caption>
             <thead><tr><th>Tool</th><th>Free route</th><th>Cheapest paid step</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>HubSpot template</td><td>Free, Google Docs, Word, PDF</td><td>None needed</td><td>HubSpot template page, 30 Dec 2026</td></tr>
-              <tr><td>Canva</td><td>Free plan, many one page layouts</td><td>Pro $15/mo or $120/yr; other reads $18/mo or $144/yr</td><td>kikomono 4 Dec 2026; mostly.so 1 Dec 2026</td></tr>
-              <tr><td>Visme</td><td>Basic free, branding and export limits reported</td><td>Starter $12.25/mo billed yearly, $147/yr</td><td>December 2026 pricing reads</td></tr>
-              <tr><td>Figma</td><td>Starter free, community templates</td><td>Professional Full seat $16/mo</td><td>December 2026 pricing reads</td></tr>
+              <tr><td>HubSpot template</td><td>Free, Google Docs, Word, PDF</td><td>None needed</td><td>HubSpot template page, Dec 30, 2026</td></tr>
+              <tr><td>Canva</td><td>Free plan, many one page layouts</td><td>Pro $15/mo or $120/yr; other published prices $18/mo or $144/yr</td><td>kikomono Dec 4, 2026; mostly.so Dec 1, 2026</td></tr>
+              <tr><td>Visme</td><td>Basic free, branding and export limits reported</td><td>Starter $12.25/mo billed yearly, $147/yr</td><td>December 2026 published prices</td></tr>
+              <tr><td>Figma</td><td>Starter free, community templates</td><td>Professional Full seat $16/mo</td><td>December 2026 published prices</td></tr>
             </tbody>
           </table>
         </div>

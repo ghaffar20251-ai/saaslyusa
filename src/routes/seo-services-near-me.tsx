@@ -19,9 +19,9 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // guide. Every price is a named vendor or survey figure with source and
 // check date, never a quote.
 const faqs = [
-  { question: "How much does SEO usually cost?", answer: "Published local figures checked 30 December 2026: BrightLocal managed local SEO is $499 a month per location for Essentials, which needs your own web team, and $1,299 per location fully managed. WebFX puts local retainers at $500 to $3,000 a month, with small businesses often around $1,000, and its own plans start at $575 a month per location. Your quote depends on locations, competition and who builds the pages." },
+  { question: "How much does SEO usually cost?", answer: "Published local figures checked December 30, 2026: BrightLocal managed local SEO is $499 a month per location for Essentials, which needs your own web team, and $1,299 per location fully managed. WebFX puts local retainers at $500 to $3,000 a month, with small businesses often around $1,000, and its own plans start at $575 a month per location. Your quote depends on locations, competition and who builds the pages." },
   { question: "Is SEO dead or evolving in 2027?", answer: "Evolving. Nearby buyers still search, call and ask AI assistants, and every surface needs the same foundations: a complete Google Business Profile, real reviews, clear service pages, accurate listings and proof. A nearby provider who only sells keywords and links is behind. Judge them on profile, pages, reviews and calls, not on promises about beating the algorithm." },
-  { question: "How much should I expect to pay for SEO?", answer: "For one location, expect a few hundred dollars a month for narrow help and $500 to $3,000 for managed local work, based on the WebFX local pricing guide checked 30 December 2026. In the Ahrefs survey of 439 providers, the most common monthly fee was $501 to $1,000 and the average was $2,917. Per location pricing multiplies, so model every location before signing." },
+  { question: "How much should I expect to pay for SEO?", answer: "For one location, expect a few hundred dollars a month for narrow help and $500 to $3,000 for managed local work, based on the WebFX local pricing guide checked December 30, 2026. In the Ahrefs survey of 439 providers, the most common monthly fee was $501 to $1,000 and the average was $2,917. Per location pricing multiplies, so model every location before signing." },
   { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can help research, draft service pages and summarize reviews, but it cannot own your Google Business Profile, earn real reviews, fix listings, publish pages or measure calls. A nearby provider may use AI inside the work. Ask what is automated, who checks facts and local details, and what you approve before anything goes live." },
   { question: "Is it worth paying for SEO services?", answer: "It can be, if nearby customers search for what you sell, one new customer has real value, and you can wait months. Owners who quit in month two or buy vague packages usually call it a waste. Pay only for named monthly work, reported against calls, bookings and direction requests, with a short exit if the work does not appear." },
   { question: "Can I do SEO on my own?", answer: "Yes, especially for one location. Claim and complete your Google Business Profile, choose accurate categories, add services, hours and photos, ask happy customers for reviews, publish one clear page per service with areas served, and check Search Console monthly. Hire help when competition, technical problems or your own time outgrow that routine." },
@@ -29,7 +29,7 @@ const faqs = [
   { question: "Is AI replacing SEO?", answer: "AI is replacing thin SEO: generic articles, spun pages and bought links. It has not replaced local relevance, distance and prominence, the three factors Google names for local ranking. Your profile, reviews, pages and reputation still decide whether nearby buyers find and choose you, in search results and in AI answers." },
   { question: "Is SEO in high demand?", answer: "Local demand is steady because nearby search turns into calls, visits and bookings. That demand also attracts weak sellers, cold outreach and guaranteed ranking pitches. High demand is a reason to vet carefully, compare written monthly work, and keep ownership of your profile, website and data from day one." },
   { question: "Is SEO hard to do?", answer: "The local basics are learnable: profile, categories, reviews, listings, service pages and Search Console. The hard parts are judgment against established competitors, technical fixes, earning real local links and knowing which pages deserve effort. Learn enough basics to judge a provider, even if you hire the work out." },
-  { question: "How much do freelancers charge for SEO?", answer: "In the Ahrefs survey of 439 providers, freelancers averaged $1,348 a month, and WebFX lists hourly consulting at $75 to $200 or more, checked 30 December 2026. A good freelance SEO near you can cost less than an agency and know your market, but check references, recent local examples and who covers the work if they disappear." },
+  { question: "How much do freelancers charge for SEO?", answer: "In the Ahrefs survey of 439 providers, freelancers averaged $1,348 a month, and WebFX lists hourly consulting at $75 to $200 or more, checked December 30, 2026. A good freelance SEO near you can cost less than an agency and know your market, but check references, recent local examples and who covers the work if they disappear." },
   { question: "Why is SEO so expensive?", answer: "Because real local work is skilled human time: profile and listing fixes, service pages, review systems, technical repairs, local outreach and reporting. Per location pricing reflects repeated work for each profile and area. A very cheap everything promise usually means automation, thin content or bought links, which can cost more later." },
   { question: "Which AI tool is best for SEO?", answer: "Start with free Google tools: Business Profile, Search Console and Analytics show how nearby buyers find you and what they do next. AI assistants help with drafts and research, but no tool replaces reviews, accurate listings and useful service pages. Buy a paid tool only when a monthly decision depends on its data." },
   { question: "How do I learn SEO as a beginner?", answer: "Start with Google guidance on local ranking: relevance, distance and prominence. Complete your profile, earn and answer reviews, publish service pages with prices and areas, fix titles and internal links, and review Search Console monthly. Three months of basics teaches you enough to judge any nearby provider." },
@@ -94,7 +94,7 @@ function BudgetHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">SEO Services Near Me Location Cost Helper</h3>
-      <p>Enter your number of locations. The helper multiplies only figures published per location; monthly averages stay flat, because nearby SEO is usually priced per profile and area. Figures checked 30 December 2026; confirm scope, contract and current price with each provider.</p>
+      <p>Enter your number of locations. The helper multiplies only figures published per location; monthly averages stay flat, because nearby SEO is usually priced per profile and area. Figures checked December 30, 2026; confirm scope, contract and current price with each provider.</p>
       <label>
         Number of locations
         <input type="number" min={1} max={50} value={locations}
@@ -129,7 +129,7 @@ function SeoServicesNearMe() {
         secondary={{ label: "Check Location Costs", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO services", "No affiliate links on this page"]}
         caption="Near you matters less than proof, ownership and monthly work."
-        chip={{ label: "Prices checked", detail: "Named vendors, 30 December 2026" }}
+        chip={{ label: "Prices checked", detail: "Named vendors, December 30, 2026" }}
       />
       <PageTools title="SEO Services Near Me" summary="SEO services near you compared by provider type, published per location cost, exact monthly work and red flags, with sourced survey costs and a location cost helper." pdfHref="/pdf/seo-services-near-me-guide.pdf" pdfLabel="Free PDF: Near Me SEO Guide" />
 
@@ -141,7 +141,7 @@ function SeoServicesNearMe() {
             SEO services near me means choosing who to hire nearby: a
             local agency, a freelancer, a marketplace seller or a national
             firm with local plans. Published managed local plans checked
-            30 December 2026 start at $499 a month per location at
+            December 30, 2026 start at $499 a month per location at
             BrightLocal, with WebFX local plans from $575. SaaSly USA does
             not sell these services.
           </p>
@@ -183,12 +183,12 @@ function SeoServicesNearMe() {
         </div></div>
         <VividCarousel
           title="Nearby provider types on this page"
-          caption="Published figures checked 30 December 2026. Confirm current price, scope, contract and cancellation with each provider before you pay."
+          caption="Published figures checked December 30, 2026. Confirm current price, scope, contract and cancellation with each provider before you pay."
           items={[
             { name: "BrightLocal Essentials", tag: "$499 per location", text: "Managed local strategy, profile, listings and reporting. Your own web team builds the pages, so budget that time honestly." },
             { name: "BrightLocal Fully Managed", tag: "$1,299 per location", text: "Pages written and built for you, website fixes, profile, listings and reporting. A 12-month commitment is asked, so read exit terms." },
             { name: "WebFX Local Plans", tag: "From $575 a month per location", text: "Large agency with many locations and published local guidance. Ask for proof in your market, not only national brand weight." },
-            { name: "Local Agency Near You", tag: "Quote based", text: "Knows neighbourhoods, competitors and local link sources, and you can meet in person. Smaller teams may lack technical depth." },
+            { name: "Local Agency Near You", tag: "Quote based", text: "Knows neighborhoods, competitors and local link sources, and you can meet in person. Smaller teams may lack technical depth." },
             { name: "Marketplace Estimates", tag: "Free to request", text: "Marketplaces collect nearby pros and reviews fast. Reviews live on the platform, and the cheapest quote still needs vetting." },
           ]}
         />
@@ -197,15 +197,15 @@ function SeoServicesNearMe() {
             <caption className="hub-table-caption">SEO services near me by provider type, published cost and watch outs</caption>
             <thead><tr><th>Provider type</th><th>Published figure</th><th>What it covers</th><th>Watch out for</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>BrightLocal Local SEO Essentials</td><td>$499 a month per location</td><td>Strategy, Google Business Profile, listings, reporting, content plan and page templates</td><td>Your web team must build pages; 12-month commitment asked</td><td><a href="https://www.brightlocal.com/local-seo-services/" rel="nofollow noopener" target="_blank">BrightLocal local SEO services</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>BrightLocal Fully Managed</td><td>$1,299 a month per location</td><td>Everything in Essentials plus pages written and built, website fixes and schema</td><td>Per location cost multiplies; confirm page count in writing</td><td><a href="https://help.brightlocal.com/hc/en-us/articles/22571961685138-How-much-does-BrightLocal-s-Local-SEO-Services-cost" rel="nofollow noopener" target="_blank">BrightLocal cost help page</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>WebFX local SEO plans</td><td>From $575 a month</td><td>Citation management, profile work and reporting on views, visits, calls and directions</td><td>Agency packages and commitments vary; ask for local proof</td><td>WebFX local SEO pricing guide, checked 30 Dec 2026</td></tr>
-              <tr><td>Freelance SEO near you</td><td>Average $1,348 a month in survey</td><td>Senior time, local knowledge, flexible scope, lower overhead than an agency</td><td>Capacity and cover if they disappear; check references</td><td>Ahrefs survey of 439 providers, published 17 Dec 2023</td></tr>
+              <tr><td>BrightLocal Local SEO Essentials</td><td>$499 a month per location</td><td>Strategy, Google Business Profile, listings, reporting, content plan and page templates</td><td>Your web team must build pages; 12-month commitment asked</td><td><a href="https://www.brightlocal.com/local-seo-services/" rel="nofollow noopener" target="_blank">BrightLocal local SEO services</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>BrightLocal Fully Managed</td><td>$1,299 a month per location</td><td>Everything in Essentials plus pages written and built, website fixes and schema</td><td>Per location cost multiplies; confirm page count in writing</td><td><a href="https://help.brightlocal.com/hc/en-us/articles/22571961685138-How-much-does-BrightLocal-s-Local-SEO-Services-cost" rel="nofollow noopener" target="_blank">BrightLocal cost help page</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>WebFX local SEO plans</td><td>From $575 a month</td><td>Citation management, profile work and reporting on views, visits, calls and directions</td><td>Agency packages and commitments vary; ask for local proof</td><td>WebFX local SEO pricing guide, checked Dec 30, 2026</td></tr>
+              <tr><td>Freelance SEO near you</td><td>Average $1,348 a month in survey</td><td>Senior time, local knowledge, flexible scope, lower overhead than an agency</td><td>Capacity and cover if they disappear; check references</td><td>Ahrefs survey of 439 providers, published Dec 17, 2023</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does SEO usually cost?", answer: "Managed local plans checked 30 December 2026 start at $499 a month per location at BrightLocal and $575 at WebFX. WebFX puts local retainers at $500 to $3,000 a month." },
+          { question: "How much does SEO usually cost?", answer: "Managed local plans checked December 30, 2026 start at $499 a month per location at BrightLocal and $575 at WebFX. WebFX puts local retainers at $500 to $3,000 a month." },
           { question: "Is it worth paying for SEO services?", answer: "Yes if nearby customers search for what you sell and one customer has real value. Pay for named monthly work reported against calls and bookings, with a short exit." },
           { question: "Can I do SEO on my own?", answer: "Yes for one location. Complete your profile, earn reviews, publish service pages with areas served, fix listings, and check Search Console monthly." },
         ]} />
@@ -218,21 +218,21 @@ function SeoServicesNearMe() {
           <p>
             Nearby SEO is usually priced per location, because each profile,
             listing set and area page repeats the work. The chart uses
-            published figures checked 30 December 2026, plus the freelancer
+            published figures checked December 30, 2026, plus the freelancer
             survey average, so you can model one location before quotes
             arrive.
           </p>
         </div></div>
         <BarChart
           title="Published local SEO figures compared"
-          note="Monthly, checked 30 December 2026"
+          note="Monthly, checked December 30, 2026"
           rows={[
             { label: "BrightLocal Essentials, per location", value: 499, display: "$499" },
             { label: "WebFX local plans from", value: 575, display: "$575" },
             { label: "BrightLocal Fully Managed, per location", value: 1299, display: "$1,299" },
             { label: "Freelancer average, Ahrefs survey", value: 1348, display: "$1,348" },
           ]}
-          caption="Vendor figures checked 30 December 2026. Ahrefs average from its survey of 439 SEO providers, published 17 December 2023, updated August 2024."
+          caption="Vendor figures checked December 30, 2026. Ahrefs average from its survey of 439 SEO providers, published December 17, 2023, updated August 2024."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -246,7 +246,7 @@ function SeoServicesNearMe() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because they measure different things: one
+          Published sources differ because they measure different things: one
           managed service price list, an agency pricing guide, and a global
           provider survey. Use them as market signals, not quotes. Your
           quote should name monthly deliverables per location, who does the
@@ -254,7 +254,7 @@ function SeoServicesNearMe() {
           you keep if you leave.
         </p>
         <InlineQuestions items={[
-          { question: "How much should I expect to pay for SEO?", answer: "One location: $500 to $3,000 a month for managed local work per WebFX, checked 30 December 2026. Per location pricing multiplies across profiles." },
+          { question: "How much should I expect to pay for SEO?", answer: "One location: $500 to $3,000 a month for managed local work per WebFX, checked December 30, 2026. Per location pricing multiplies across profiles." },
           { question: "Why is SEO so expensive?", answer: "Skilled human time repeated per location: profile, listings, pages, reviews, fixes and reporting. Very cheap everything promises usually mean automation or bought links." },
         ]} />
       </section>

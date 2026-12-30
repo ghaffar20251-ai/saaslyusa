@@ -190,11 +190,11 @@ function WhiteHatSeoServices() {
             <caption className="hub-table-caption">White hat SEO services by published price, term and watch outs</caption>
             <thead><tr><th>Provider</th><th>Published figure</th><th>What it can buy</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>360 Digital Online</td><td>$399 local, $899 growth, $1,999 advanced</td><td>Technical, content and links in one plan</td><td>Final price after audit call</td><td>Vendor page read 30 Dec 2026</td></tr>
-              <tr><td>Thrive</td><td>SEO from $500 a month</td><td>Local and small business entry plan</td><td>Entry scope is narrow; count deliverables</td><td>Embarque comparison, checked 27 Nov 2026</td></tr>
-              <tr><td>SEO Engine Boost</td><td>$1,390 / $2,490 / $4,490 a month</td><td>About 14, 25 or 45 hours of monthly work</td><td>Hours based; confirm what fills them</td><td>Vendor pricing updated 24 Dec 2026</td></tr>
+              <tr><td>360 Digital Online</td><td>$399 local, $899 growth, $1,999 advanced</td><td>Technical, content and links in one plan</td><td>Final price after audit call</td><td>Vendor page read Dec 30, 2026</td></tr>
+              <tr><td>Thrive</td><td>SEO from $500 a month</td><td>Local and small business entry plan</td><td>Entry scope is narrow; count deliverables</td><td>Embarque comparison, checked Nov 27, 2026</td></tr>
+              <tr><td>SEO Engine Boost</td><td>$1,390 / $2,490 / $4,490 a month</td><td>About 14, 25 or 45 hours of monthly work</td><td>Hours based; confirm what fills them</td><td>Vendor pricing updated Dec 24, 2026</td></tr>
               <tr><td>Best SEO Company</td><td>Starter $1,500, Growth $3,500</td><td>Technical, profile, pages, content, digital PR</td><td>90-day start term before month-to-month</td><td>Vendor page updated Nov 2026</td></tr>
-              <tr><td>WebFX</td><td>Packages $2,900 to $9,200 a month</td><td>Large team, fixed package scope</td><td>Six-month commitment listed</td><td>Embarque comparison, checked 27 Nov 2026</td></tr>
+              <tr><td>WebFX</td><td>Packages $2,900 to $9,200 a month</td><td>Large team, fixed package scope</td><td>Six-month commitment listed</td><td>Embarque comparison, checked Nov 27, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -241,7 +241,7 @@ function WhiteHatSeoServices() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because entry plans buy different work. Treat
+          Published sources differ because entry plans buy different work. Treat
           every figure here as a dated asking price, then get deliverables,
           term, ownership and cancellation in writing before you sign.
         </p>

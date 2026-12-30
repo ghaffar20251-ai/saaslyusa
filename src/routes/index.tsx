@@ -23,7 +23,7 @@ import { BenefitsSplit, BuildRoadmap, CardVisual, ChooseChecklist, ChooseDecisio
 import { DisclosureNote, SearchBar } from "@/components/saasly/site";
 import { faqSchema, jsonLdScript, pageHead, siteUrl } from "@/lib/catalog";
 
-// Home primary keyword: saas (Sayyed decision 26 Dec 2026).
+// Home primary keyword: saas (Sayyed decision Dec 26, 2026).
 // Evidence: serp/serp-saas-home-capture.md. Internal counts never in copy.
 const categories = [
   {
@@ -530,7 +530,7 @@ Hiring help, choosing software or learning a metric: every card opens a built gu
           <div>
             <span className="section-eyebrow">BEFORE YOU HIRE</span>
             <h2>SEO Services Cost <span>and Hiring Checks</span></h2>
-            <p>Owners describe the same pattern: months of fees, glossy dashboards and almost nothing changed on the website. Before you sign, check the quote against sourced figures, kept separate by source: <a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX</a> lists SEO retainers at $1,000 to $5,000 per month and small business SEO at $1,500 to $3,500 per month, checked 29 December 2026. Separately, the <a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs global survey of 439 SEO providers</a> found an average of $2,917 per month and a most common retainer of $501 to $1,000, checked 29 December 2026. Ask how AI answers from ChatGPT and Google AI Overviews factor into the plan. Our <a href="/category/seo-services#cost" className="text-link">SEO services cost and AI search guide</a> has the full sourced figures and checks.</p>
+            <p>Owners describe the same pattern: months of fees, glossy dashboards and almost nothing changed on the website. Before you sign, check the quote against sourced figures, kept separate by source: <a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX</a> lists SEO retainers at $1,000 to $5,000 per month and small business SEO at $1,500 to $3,500 per month, checked December 29, 2026. Separately, the <a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs global survey of 439 SEO providers</a> found an average of $2,917 per month and a most common retainer of $501 to $1,000, checked December 29, 2026. Ask how AI answers from ChatGPT and Google AI Overviews factor into the plan. Our <a href="/category/seo-services#cost" className="text-link">SEO services cost and AI search guide</a> has the full sourced figures and checks.</p>
           </div>
           <ContractPanel />
         </div>

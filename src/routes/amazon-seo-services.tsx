@@ -198,7 +198,7 @@ function AmazonSeo() {
             <caption className="hub-table-caption">Companies by published price and watch outs</caption>
             <thead><tr><th>Company</th><th>Published price</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>WebFX</td><td>$1,350 to $4,775/mo plus $1,875 to $6,025 initial</td><td>Full tier table by ASIN count</td><td>General agency, ask for Amazon cases</td><td><a href="https://www.webfx.com/amazon/services/amazon-seo-listing-optimization-service/" className="text-link">WebFX Amazon SEO service page</a>, checked 30 Dec 2026</td></tr>
+              <tr><td>WebFX</td><td>$1,350 to $4,775/mo plus $1,875 to $6,025 initial</td><td>Full tier table by ASIN count</td><td>General agency, ask for Amazon cases</td><td><a href="https://www.webfx.com/amazon/services/amazon-seo-listing-optimization-service/" className="text-link">WebFX Amazon SEO service page</a>, checked Dec 30, 2026</td></tr>
               <tr><td>Olifant Digital</td><td>Full service from $2,000/mo; consulting $250/hr</td><td>Amazon only, month to month</td><td>SEO bundled, no cheap SEO only plan</td><td>Vendor pricing, Nov 2026</td></tr>
               <tr><td>Thrive Agency</td><td>Projects from $1,000; hourly $100 to $149</td><td>Amazon plus web program</td><td>$500/mo figure is general SEO, not Amazon</td><td>Directory reads, Dec 2026</td></tr>
               <tr><td>eStore Factory</td><td>$99 per product</td><td>Clear per product copy price</td><td>Research and testing depth unclear</td><td>Guide reads, Sep to Dec 2026</td></tr>
@@ -242,7 +242,7 @@ function AmazonSeo() {
             <caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td><a href="https://www.webfx.com/amazon/services/amazon-seo-listing-optimization-service/" className="text-link">WebFX Amazon SEO pricing</a>, checked 30 Dec 2026</td><td>Bronze $1,875 initial then $1,350/mo; Gold $6,025 then $4,775/mo</td><td>One guide reads Silver at $2,925 and Gold initial at $8,025</td></tr>
+              <tr><td><a href="https://www.webfx.com/amazon/services/amazon-seo-listing-optimization-service/" className="text-link">WebFX Amazon SEO pricing</a>, checked Dec 30, 2026</td><td>Bronze $1,875 initial then $1,350/mo; Gold $6,025 then $4,775/mo</td><td>One guide lists Silver at $2,925 and Gold initial at $8,025</td></tr>
               <tr><td>Olifant Digital pricing, Nov 2026</td><td>From $2,000/mo; consulting $250/hr</td><td>Month to month, no percent of ad spend</td></tr>
               <tr><td>Per product guides, Dec 2026</td><td>Copy $99 to $500; full package $1,000 to $3,000</td><td>Images and A+ Content move the price</td></tr>
               <tr><td>SupplyKick via 595 Agency, Dec 2026</td><td>Freelancers $2,000 to $8,000/mo; agencies $3,000 to $15,000+</td><td>Hourly consultants $75 to $200, audits $500 to $5,000</td></tr>
@@ -295,7 +295,7 @@ function AmazonSeo() {
           <span className="section-eyebrow">AMAZON RULES</span>
           <h2>Listing Limits Every <span>Amazon SEO</span> Provider Must Know</h2>
           <p>
-            Since 27 July 2026 titles outside media categories are
+            Since July 27, 2026 titles outside media categories are
             capped at 75 characters including spaces, with a
             separate 125 character Item Highlights field. Older
             guides still quoting 200 character titles are stale.

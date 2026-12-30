@@ -69,7 +69,7 @@ def extract_sources(s, slug=""):
 def make_pdf(path, title, blocks):
     lines = []  # (kind, text, url or None)
     lines.append(("title", title, None))
-    lines.append(("body", "SaaSly USA free guide. Last updated 30 December 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.", None))
+    lines.append(("body", "SaaSly USA free guide. Last updated December 30, 2026. Confirm current pricing, scope and terms with the vendor or provider before you buy or hire.", None))
     for block in blocks:
         kind, text = block[0], block[1]
         if not text:

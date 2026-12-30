@@ -10,7 +10,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: ai automation services. Independent guide, SaaSly USA
 // does not sell these services. Prices from named sources checked
-// 30 Dec 2026, never from a search summary.
+// Dec 30, 2026, never from a search summary.
 const faqs = [
   { question: "How much do AI automations cost?", answer: "A single workflow build has a median starting price of $1,000 in the Aumiqx September 2026 survey of 48 agencies, while xDigit estimates $1,500 to $5,000 for one small business workflow in December 2026. Add platform and model running costs plus maintenance. Scoped quotes sit above starting prices, so ask what is excluded." },
   { question: "What is AI and automation services?", answer: "AI automation services design, build and maintain workflows that combine fixed rules with AI models or agents. Rules handle predictable steps such as routing and updates. AI handles reading, classifying, drafting and deciding inside limits, with human approval where money, legal risk or customer trust is involved." },
@@ -90,7 +90,7 @@ function AiAutomationServices() {
         secondary={{ label: "Estimate Payback", href: "#helper" }}
         trust={["Independent guide", "Sources named and dated", "No affiliate links on this page"]}
         caption="Automate the repetitive. Keep humans on the consequential."
-        chip={{ label: "Sources checked", detail: "Agency survey and vendor pages, 30 December 2026" }}
+        chip={{ label: "Sources checked", detail: "Agency survey and vendor pages, December 30, 2026" }}
       />
       <PageTools title="AI Automation Services" summary="AI automation services compared with pilot and retainer costs, platforms, a payback helper and provider questions." pdfHref="/pdf/ai-automation-services-guide.pdf" pdfLabel="Free PDF: AI Automation Guide" />
 
@@ -145,7 +145,7 @@ function AiAutomationServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">PRICED HONESTLY</span>
           <h2>Affordable <span>AI Automation Services</span> Cost</h2>
-          <p>Sources disagree because starting prices and scoped quotes measure different things. Both are shown below with dates. Affordable means a narrow pilot with itemized scope and a maintenance line, not the cheapest promise with ownership and support left vague.</p>
+          <p>Published sources differ because starting prices and scoped quotes measure different things. Both are shown below with dates. Affordable means a narrow pilot with itemized scope and a maintenance line, not the cheapest promise with ownership and support left vague.</p>
         </div></div>
         <BarChart title="AI automation starting prices compared" note="US dollars, median starting prices" rows={[
           { label: "Single workflow build", value: 1000, display: "$1,000" },
@@ -156,12 +156,12 @@ function AiAutomationServices() {
         <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with limits shown</caption>
           <thead><tr><th>Engagement</th><th>Figure</th><th>Limit</th><th>Source and date</th></tr></thead>
           <tbody>
-            <tr><td>Single workflow, median starting price</td><td>$1,000</td><td>Survey of 48 agencies, self published</td><td><a href="https://saashints.com/ai-automation-agency/" rel="nofollow noopener" target="_blank">Aumiqx survey via SaaSHints</a>, Sep 2026, checked 30 Dec 2026</td></tr>
-            <tr><td>One workflow, scoped small business build</td><td>$1,500 to $5,000</td><td>Agency estimate, scope dependent</td><td><a href="https://xdigit.agency/en/blog/ai-automation-agency-cost/" rel="nofollow noopener" target="_blank">xDigit pricing guide</a>, 20 Dec 2026</td></tr>
-            <tr><td>Pilot across several systems</td><td>$5,000 to $15,000</td><td>Integrations and training drive cost</td><td>xDigit pricing guide, 20 Dec 2026</td></tr>
+            <tr><td>Single workflow, median starting price</td><td>$1,000</td><td>Survey of 48 agencies, self published</td><td><a href="https://saashints.com/ai-automation-agency/" rel="nofollow noopener" target="_blank">Aumiqx survey via SaaSHints</a>, Sep 2026, checked Dec 30, 2026</td></tr>
+            <tr><td>One workflow, scoped small business build</td><td>$1,500 to $5,000</td><td>Agency estimate, scope dependent</td><td><a href="https://xdigit.agency/en/blog/ai-automation-agency-cost/" rel="nofollow noopener" target="_blank">xDigit pricing guide</a>, Dec 20, 2026</td></tr>
+            <tr><td>Pilot across several systems</td><td>$5,000 to $15,000</td><td>Integrations and training drive cost</td><td>xDigit pricing guide, Dec 20, 2026</td></tr>
             <tr><td>Maintenance only retainer, median</td><td>$286 per month</td><td>Survey median, excludes new builds</td><td>Aumiqx survey via SaaSHints, Sep 2026</td></tr>
             <tr><td>Retainer including new builds, median</td><td>$1,423 per month</td><td>Survey median across 14 countries</td><td>Aumiqx survey via SaaSHints, Sep 2026</td></tr>
-            <tr><td>Small business retainer estimate</td><td>$300 to $1,500 per month</td><td>Monitoring, fixes and small changes</td><td>xDigit pricing guide, 20 Dec 2026</td></tr>
+            <tr><td>Small business retainer estimate</td><td>$300 to $1,500 per month</td><td>Monitoring, fixes and small changes</td><td>xDigit pricing guide, Dec 20, 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "How much do AI automations cost?", answer: "Median starting price $1,000 for one workflow in the Aumiqx survey; scoped builds $1,500 to $5,000 in xDigit estimates, plus run and maintenance costs." },

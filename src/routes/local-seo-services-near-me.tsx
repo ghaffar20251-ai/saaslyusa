@@ -19,14 +19,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // choosing guide focused on map pack work. Every price is a named vendor
 // figure with source and check date, never a quote.
 const faqs = [
-  { question: "How much do local SEO services cost?", answer: "Budget per profile, not per keyword. On 30 December 2026 the published ladder ran from BrightLocal Essentials at $499 a month for each location (your team still builds pages) to its Fully Managed tier at $1,299. WebFX starts local plans at $575 per location inside a wider $500 to $3,000 retainer range, while Houston agency Vertical Web lists $1,000 for a small service area. Location count, rival strength and page-building duty move your quote." },
-  { question: "How much should I expect to pay for SEO?", answer: "A single storefront usually sits inside the $500 to $3,000 monthly band in the WebFX local pricing guide checked 30 December 2026, with smaller firms often near $1,000. Because each extra profile repeats the work, multiply the figure by your location count and look at the full first year before you commit." },
+  { question: "How much do local SEO services cost?", answer: "Budget per profile, not per keyword. On December 30, 2026 the published ladder ran from BrightLocal Essentials at $499 a month for each location (your team still builds pages) to its Fully Managed tier at $1,299. WebFX starts local plans at $575 per location inside a wider $500 to $3,000 retainer range, while Houston agency Vertical Web lists $1,000 for a small service area. Location count, rival strength and page-building duty move your quote." },
+  { question: "How much should I expect to pay for SEO?", answer: "A single storefront usually sits inside the $500 to $3,000 monthly band in the WebFX local pricing guide checked December 30, 2026, with smaller firms often near $1,000. Because each extra profile repeats the work, multiply the figure by your location count and look at the full first year before you commit." },
   { question: "Is SEO still a thing in 2027?", answer: "Very much so, and nowhere more visibly than Maps. People still search nearby, scan the map pack, read reviews and ask AI assistants who to call. Each of those surfaces reads the same signals: a complete Business Profile, genuine reviews, consistent listings and service pages that say where you work. Keyword-only packages miss that picture." },
   { question: "Can ChatGPT do my SEO?", answer: "Treat ChatGPT as a drafting assistant, not the operator. It can outline service pages, summarize review themes and scan rivals, yet it cannot control your Business Profile, earn reviews, repair citations, publish anything or count calls. If a provider uses AI, ask which steps are automated, who verifies local facts and what needs your sign-off." },
   { question: "Is doing local SEO worth it?", answer: "The math works when people nearby search for your trade, a won customer is worth real money and you can give it months. Google ranks local results on relevance, distance and prominence; distance is fixed, but a sharp profile, steady reviews and local proof build prominence over time. Quitting in month two is how owners end up calling it wasted spend." },
   { question: "Can I do local SEO myself?", answer: "One location is very doable in-house. Claim the Business Profile and fill every field: correct categories, services, hours, photos and areas covered. Ask satisfied customers for reviews, answer each one, keep name, address and phone identical everywhere, and give every service its own page. Bring in help when rivals or your diary outgrow that routine." },
   { question: "Is it worth paying an SEO company?", answer: "Only when the contract names counted work for each location, reporting covers calls, bookings and direction requests, and the profile, site and data stay yours. Pay for work delivered, never for promises: Google states plainly that better local ranking cannot be bought and nobody can guarantee the top spot." },
-  { question: "How much do freelancers charge for SEO?", answer: "Hourly consulting sits at $75 to $200 or more in the WebFX local pricing guide checked 30 December 2026. A strong local freelancer can undercut agency overhead and know your streets, so verify references, recent nearby results, capacity across your locations and cover if they vanish." },
+  { question: "How much do freelancers charge for SEO?", answer: "Hourly consulting sits at $75 to $200 or more in the WebFX local pricing guide checked December 30, 2026. A strong local freelancer can undercut agency overhead and know your streets, so verify references, recent nearby results, capacity across your locations and cover if they vanish." },
   { question: "Is SEO really worth it?", answer: "If nearby customers pay your bills, generally yes, as long as the work is tangible: profile upkeep, reviews, citations, service pages and straight reporting. Vague monthly activity, purchased links and ranking guarantees are where value dies. Renew on inquiries and delivered items, not screenshots." },
   { question: "What is replacing SEO?", answer: "Nothing has replaced being easy to find and easy to trust. Maps, AI answers and marketplaces shifted where buyers look, which raises the value of accurate profiles, reviews, service pages and original local proof. Anyone pitching a secret successor to local SEO is selling a story; ask which assets you will own." },
   { question: "Is AI replacing SEO?", answer: "AI is wiping out thin tactics: generic articles, spun city pages, bought links. It has not touched relevance, distance and prominence, the three local factors Google names. Your profile, review record, pages and reputation still decide whether nearby buyers pick you, in Maps and in AI answers alike." },
@@ -94,7 +94,7 @@ function BudgetHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Local SEO Services Near Me Location Cost Helper</h3>
-      <p>Type how many locations you run. Each published figure is scaled per profile or service area, since that is how local work is normally priced. Figures were checked 30 December 2026; confirm scope, term and today's price with the provider.</p>
+      <p>Type how many locations you run. Each published figure is scaled per profile or service area, since that is how local work is normally priced. Figures were checked December 30, 2026; confirm scope, term and today's price with the provider.</p>
       <label>
         Number of locations
         <input type="number" min={1} max={50} value={locations}
@@ -129,7 +129,7 @@ function LocalSeoServicesNearMe() {
         secondary={{ label: "Check Location Costs", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell local SEO services", "No affiliate links on this page"]}
         caption="The map pack rewards proof, not promises."
-        chip={{ label: "Prices checked", detail: "Named vendors, 30 December 2026" }}
+        chip={{ label: "Prices checked", detail: "Named vendors, December 30, 2026" }}
       />
       <PageTools title="Local SEO Services Near Me" summary="Local SEO services near you compared by map pack work, published per location cost, reviews, citations and red flags, with sourced costs and a location cost helper." pdfHref="/pdf/local-seo-services-near-me-guide.pdf" pdfLabel="Free PDF: Local SEO Near Me Guide" />
 
@@ -141,7 +141,7 @@ function LocalSeoServicesNearMe() {
             Local SEO services near me means the map pack work itself:
             profile, categories, reviews, citations and service pages that
             help nearby buyers find you in Google Search, Maps and AI
-            answers. Published managed plans checked 30 December 2026
+            answers. Published managed plans checked December 30, 2026
             start at $499 a month per location at BrightLocal. SaaSly USA
             does not sell these services.
           </p>
@@ -178,12 +178,12 @@ function LocalSeoServicesNearMe() {
         </div></div>
         <VividCarousel
           title="Local provider types on this page"
-          caption="Prices below were read on 30 December 2026. Reconfirm today's figure, scope, term and cancellation route before paying anyone."
+          caption="Prices below were read on December 30, 2026. Reconfirm today's figure, scope, term and cancellation route before paying anyone."
           items={[
             { name: "BrightLocal Essentials", tag: "$499 per location", text: "Strategy, profile, listings and reporting handled for you, while page building stays with your own web team. Cost that time in." },
             { name: "BrightLocal Fully Managed", tag: "$1,299 per location", text: "Writing, page builds, site fixes, profile and listings all included, with reporting. A 12-month commitment is requested, so study the exit clause." },
             { name: "WebFX Local Plans", tag: "From $575 per location", text: "Big agency, published local guidance, reporting split by location. Demand evidence from your own market rather than national brand size." },
-            { name: "Local Agency Near You", tag: "From $1,000 published example", text: "Street-level knowledge of neighbourhoods, rivals and local link sources. Houston agency Vertical Web lists $1,000 monthly for a small area, rolling month to month." },
+            { name: "Local Agency Near You", tag: "From $1,000 published example", text: "Street-level knowledge of neighborhoods, rivals and local link sources. Houston agency Vertical Web lists $1,000 monthly for a small area, rolling month to month." },
             { name: "Marketplace Estimates", tag: "Free to request", text: "Fast quotes from nearby pros, with reviews hosted on the platform itself. The lowest bid still needs proper vetting." },
           ]}
         />
@@ -192,15 +192,15 @@ function LocalSeoServicesNearMe() {
             <caption className="hub-table-caption">Provider types for local work, their published prices and the catches</caption>
             <thead><tr><th>Provider type</th><th>Published figure</th><th>What it covers</th><th>Watch out for</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>BrightLocal Local SEO Essentials</td><td>$499 a month per location</td><td>Strategy, Business Profile, listings, reporting, content plan, page templates</td><td>Page builds fall to your team; 12-month term requested</td><td><a href="https://www.brightlocal.com/local-seo-services/" rel="nofollow noopener" target="_blank">BrightLocal local SEO services</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>BrightLocal Fully Managed</td><td>$1,299 a month per location</td><td>Essentials scope plus written and built pages, site fixes, schema</td><td>Costs scale per location; pin the page count down in writing</td><td><a href="https://help.brightlocal.com/hc/en-us/articles/22571961685138-How-much-does-BrightLocal-s-Local-SEO-Services-cost" rel="nofollow noopener" target="_blank">BrightLocal cost help page</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>WebFX local SEO plans</td><td>From $575 a month per location</td><td>Citations, profile upkeep, reporting across views, visits, calls, directions</td><td>Packages and terms vary; insist on local evidence</td><td>WebFX local SEO pricing guide, checked 30 Dec 2026</td></tr>
-              <tr><td>Vertical Web, Houston local agency</td><td>$1,000 a month small local area; $1,500 larger area plus $500 per extra location; $2,500 citywide</td><td>Map pack, profile, citations, reviews; priced by area size, rolling monthly, no setup fee</td><td>Single-city example; your trade and market may differ</td><td><a href="https://www.verticalweb.com/seo-pricing-plans" rel="nofollow noopener" target="_blank">Vertical Web SEO pricing plans</a>, checked 30 Dec 2026</td></tr>
+              <tr><td>BrightLocal Local SEO Essentials</td><td>$499 a month per location</td><td>Strategy, Business Profile, listings, reporting, content plan, page templates</td><td>Page builds fall to your team; 12-month term requested</td><td><a href="https://www.brightlocal.com/local-seo-services/" rel="nofollow noopener" target="_blank">BrightLocal local SEO services</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>BrightLocal Fully Managed</td><td>$1,299 a month per location</td><td>Essentials scope plus written and built pages, site fixes, schema</td><td>Costs scale per location; pin the page count down in writing</td><td><a href="https://help.brightlocal.com/hc/en-us/articles/22571961685138-How-much-does-BrightLocal-s-Local-SEO-Services-cost" rel="nofollow noopener" target="_blank">BrightLocal cost help page</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>WebFX local SEO plans</td><td>From $575 a month per location</td><td>Citations, profile upkeep, reporting across views, visits, calls, directions</td><td>Packages and terms vary; insist on local evidence</td><td>WebFX local SEO pricing guide, checked Dec 30, 2026</td></tr>
+              <tr><td>Vertical Web, Houston local agency</td><td>$1,000 a month small local area; $1,500 larger area plus $500 per extra location; $2,500 citywide</td><td>Map pack, profile, citations, reviews; priced by area size, rolling monthly, no setup fee</td><td>Single-city example; your trade and market may differ</td><td><a href="https://www.verticalweb.com/seo-pricing-plans" rel="nofollow noopener" target="_blank">Vertical Web SEO pricing plans</a>, checked Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much do local SEO services cost?", answer: "On 30 December 2026 managed local work started at $499 per location with BrightLocal and $575 with WebFX, while a Houston agency listed $1,000 for a small area." },
+          { question: "How much do local SEO services cost?", answer: "On December 30, 2026 managed local work started at $499 per location with BrightLocal and $575 with WebFX, while a Houston agency listed $1,000 for a small area." },
           { question: "Is doing local SEO worth it?", answer: "Yes, when nearby buyers search for your trade. Relevance, distance and prominence set the order, and profile, reviews and pages move two of them." },
           { question: "Can I do local SEO myself?", answer: "Yes, for a single site: finish the profile, earn reviews, publish service pages naming areas served, clean citations and watch profile calls monthly." },
         ]} />
@@ -211,19 +211,19 @@ function LocalSeoServicesNearMe() {
           <span className="section-eyebrow">SOURCED COSTS</span>
           <h2>How Much Do <span>Local SEO Services Near Me</span> Cost?</h2>
           <p>
-            Pricing normally follows the profile: every extra location repeats citations, pages and reporting. The chart plots published figures read on 30 December 2026, letting you model a single site before quotes land.
+            Pricing normally follows the profile: every extra location repeats citations, pages and reporting. The chart plots published figures read on December 30, 2026, letting you model a single site before quotes land.
           </p>
         </div></div>
         <BarChart
           title="Published local SEO figures compared"
-          note="Monthly, checked 30 December 2026"
+          note="Monthly, checked December 30, 2026"
           rows={[
             { label: "BrightLocal Essentials, per location", value: 499, display: "$499" },
             { label: "WebFX local plans from, per location", value: 575, display: "$575" },
             { label: "Vertical Web small local area", value: 1000, display: "$1,000" },
             { label: "BrightLocal Fully Managed, per location", value: 1299, display: "$1,299" },
           ]}
-          caption="Vendor figures checked 30 December 2026 from BrightLocal, WebFX and Vertical Web pricing pages."
+          caption="Vendor figures checked December 30, 2026 from BrightLocal, WebFX and Vertical Web pricing pages."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -240,7 +240,7 @@ function LocalSeoServicesNearMe() {
           The spread exists because each source measures something else: a managed service price list, an agency pricing guide and one city rate card. Treat all three as market signals rather than quotes. Any real quote should spell out monthly deliverables per location, who does them, term length, setup fees, notice period and what stays yours on exit.
         </p>
         <InlineQuestions items={[
-          { question: "How much should I expect to pay for SEO?", answer: "A single location runs $500 to $3,000 monthly for managed local work in the WebFX guide checked 30 December 2026, scaling with each added profile." },
+          { question: "How much should I expect to pay for SEO?", answer: "A single location runs $500 to $3,000 monthly for managed local work in the WebFX guide checked December 30, 2026, scaling with each added profile." },
           { question: "Is it worth paying an SEO company?", answer: "Only against named monthly work, reported through calls and bookings, with profile and data owned by you and a short written exit." },
         ]} />
       </section>
@@ -321,7 +321,7 @@ function LocalSeoServicesNearMe() {
           </article>
           <article className="glass hub-check-card">
             <h3>Worked Example: Larger Area, Two Locations</h3>
-            <p>Vertical Web's card, read 30 December 2026, puts a larger area at $1,500 with $500 for one added location: $2,000 monthly, $24,000 yearly. Area size and location count drive local pricing far more than keyword lists.</p>
+            <p>Vertical Web's card, read December 30, 2026, puts a larger area at $1,500 with $500 for one added location: $2,000 monthly, $24,000 yearly. Area size and location count drive local pricing far more than keyword lists.</p>
           </article>
         </div>
       </section>

@@ -237,7 +237,7 @@ function AiToolsHr() {
           <p>
             Assistant seats price per user. Platforms price per
             employee covered, so total headcount drives the bill
-            even when only HR logs in. Sources disagree on
+            even when only HR logs in. Published sources differ on
             enterprise figures because vendors quote per deal, so
             treat estimates as budget bands, not prices.
           </p>

@@ -34,7 +34,7 @@ export const Route = createFileRoute("/seo-services-small-business")({
     scripts: [
       jsonLdScript(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "SEO Services", path: "/category/seo-services" }, { name: "SEO Services Small Business", path: "/seo-services-small-business" }])),
       jsonLdScript(faqSchema(faqs)),
-      jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "SEO service tiers for small business by published cost", itemListElement: ["Ultra-cheap campaigns $99 a month, scope uncounted", "Budget local starter from $299 a month", "Month-to-month agency entry from $500 a month", "Neighbourhood local average $1,000 a month", "Metro local average $2,000 a month", "Named agency plans from $2,900 a month, six-month commitment", "Ecommerce average $3,800 a month"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
+      jsonLdScript({ "@context": "https://schema.org", "@type": "ItemList", name: "SEO service tiers for small business by published cost", itemListElement: ["Ultra-cheap campaigns $99 a month, scope uncounted", "Budget local starter from $299 a month", "Month-to-month agency entry from $500 a month", "Neighborhood local average $1,000 a month", "Metro local average $2,000 a month", "Named agency plans from $2,900 a month, six-month commitment", "Ecommerce average $3,800 a month"].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) }),
     ],
   }),
   component: SeoServicesSmallBusiness,
@@ -90,7 +90,7 @@ function SeoServicesSmallBusiness() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>SEO Service Packages for Small Business</span>?</h2>
-          <p className="hub-direct-answer">Seo services small business packages buy counted local and website work: Business Profile care, listings, service page fixes, technical cleanup, content, internal links, review process, ethical links and reporting against calls and forms. Published prices run $99 to $2,900 monthly, with most retainers at $501 to $1,000, neighbourhood local averages near $1,000, metro near $2,000 and ecommerce near $3,800.</p>
+          <p className="hub-direct-answer">Seo services small business packages buy counted local and website work: Business Profile care, listings, service page fixes, technical cleanup, content, internal links, review process, ethical links and reporting against calls and forms. Published prices run $99 to $2,900 monthly, with most retainers at $501 to $1,000, neighborhood local averages near $1,000, metro near $2,000 and ecommerce near $3,800.</p>
         </div></div>
         <ImageBand src="/pages/seo-services-small-business.webp" alt="Small business owner reviewing local search results and customer calls" title="Tier follows your business model" text="One location, a metro market and an online store are three different purchases. Match the tier before you compare prices." chips={["Most common $501-$1,000", "Local average about $1,000", "Agency plans from $2,900"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#tiers">Budget Tiers</a><a href="#cost">Cost</a><a href="#included">What Is Included</a><a href="#risk">Risk Checks</a><a href="#choose">How to Choose</a><a href="#budget">Commitment Helper</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
@@ -112,7 +112,7 @@ function SeoServicesSmallBusiness() {
           { name: "Ultra-cheap campaign", tag: "$99/mo", text: "Unlimited keywords claimed, scope uncounted." },
           { name: "Budget local starter", tag: "From $299/mo", text: "Listings and basic fixes for one location." },
           { name: "Month-to-month agency", tag: "From $500/mo", text: "Local work with an easy exit." },
-          { name: "Neighbourhood local", tag: "About $1,000/mo avg", text: "Profile, pages, reviews, local links." },
+          { name: "Neighborhood local", tag: "About $1,000/mo avg", text: "Profile, pages, reviews, local links." },
           { name: "Metro local", tag: "About $2,000/mo avg", text: "Competitive city, more content and proof." },
           { name: "Named agency plan", tag: "From $2,900/mo", text: "Full team, six-month commitment." },
           { name: "Ecommerce program", tag: "About $3,800/mo avg", text: "Catalog content and authority at scale." },
@@ -124,10 +124,10 @@ function SeoServicesSmallBusiness() {
             <tr><td>Ultra-cheap campaign</td><td>$99/mo, 30 days notice</td><td>Unlimited keywords claimed, no counts</td><td>Only with written scope</td><td>SEO Rank My Business reads, Dec 2026</td></tr>
             <tr><td>Budget local starter</td><td>Listings $49, starter from $299/mo</td><td>Listings, audit, basic fixes</td><td>One location, tight budget</td><td>Boostability reads, Dec 2026</td></tr>
             <tr><td>Month-to-month agency</td><td>From $500/mo, local $500-$1,500</td><td>Local SEO, content, basic links</td><td>Easy exit matters</td><td>Thrive reads, Dec 2026</td></tr>
-            <tr><td>Neighbourhood local</td><td>Average $1,000/mo</td><td>Profile, pages, reviews, reporting</td><td>Single service area</td><td>Coalition published averages</td></tr>
+            <tr><td>Neighborhood local</td><td>Average $1,000/mo</td><td>Profile, pages, reviews, reporting</td><td>Single service area</td><td>Coalition published averages</td></tr>
             <tr><td>Metro local</td><td>Average $2,000/mo</td><td>More pages, links and proof</td><td>Competitive city market</td><td>Coalition published averages</td></tr>
             <tr><td>Named agency plan</td><td>$2,900-$9,200/mo, 6 months</td><td>Team, content, AI search tracking</td><td>Established small business</td><td>WebFX plans, Dec 2026</td></tr>
-            <tr><td>Growth package</td><td>Launch $3,000, Growth $5,500/mo</td><td>2 to 4 content pieces, links extra</td><td>Content-led growth</td><td>Percepture, updated 29 Nov 2026</td></tr>
+            <tr><td>Growth package</td><td>Launch $3,000, Growth $5,500/mo</td><td>2 to 4 content pieces, links extra</td><td>Content-led growth</td><td>Percepture, updated Nov 29, 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "What are the best SEO service options for small business?", answer: "Best depends on tier: $299 starters, $500 month-to-month, $1,000 local averages, $2,900 agency plans." },
@@ -140,13 +140,13 @@ function SeoServicesSmallBusiness() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED PRICES</span>
           <h2>How Much Do <span>SEO Services for Small Business</span> Cost?</h2>
-          <p>Sources disagree because tiers differ. A $99 campaign, a $299 starter and a $2,900 agency plan are not the same product at different prices. The disagreement is shown, not averaged away. Professional seo services small business pricing starts where deliverables are counted.</p>
+          <p>Published sources differ because tiers differ. A $99 campaign, a $299 starter and a $2,900 agency plan are not the same product at different prices. The disagreement is shown, not averaged away. Professional seo services small business pricing starts where deliverables are counted.</p>
         </div></div>
         <BarChart title="Published small business SEO prices checked December 2026" note="Dollars per month, named vendor prices and published averages" rows={[
           { label: "Ultra-cheap campaign", value: 99, display: "$99" },
           { label: "Budget local starter", value: 299, display: "$299" },
           { label: "Month-to-month agency entry", value: 500, display: "$500" },
-          { label: "Neighbourhood local average", value: 1000, display: "$1,000" },
+          { label: "Neighborhood local average", value: 1000, display: "$1,000" },
           { label: "Metro local average", value: 2000, display: "$2,000" },
           { label: "Named agency plan entry", value: 2900, display: "$2,900" },
           { label: "Ecommerce average", value: 3800, display: "$3,800" },

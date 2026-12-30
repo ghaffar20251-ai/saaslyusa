@@ -39,7 +39,7 @@ import {
 } from "@/lib/catalog";
 
 // Category hub. Navigational and list intent: this page maps the types of
-// SEO services and how to choose between them. Decision 29 Dec 2026: this
+// SEO services and how to choose between them. Decision Dec 29, 2026: this
 // hub IS the row 96 "seo services" page. No duplicate future page for that
 // term will be built. SaaSly USA does not sell SEO services.
 const serviceTypes = [
@@ -70,7 +70,7 @@ const faqs = [
   {
     question: "How much should I pay for SEO services?",
     answer:
-      "Two sources, kept separate. WebFX lists SEO retainers at $1,000 to $5,000 per month, small business SEO at $1,500 to $3,500 per month, hourly SEO at $75 to $200 and project SEO at $500 to $5,000, checked 29 December 2026 at webfx.com/seo/pricing. Separately, the Ahrefs global survey of 439 SEO providers, published 17 December 2023 and checked 29 December 2026 at ahrefs.com/blog/seo-pricing, found an average of $2,917 per month, a most common retainer of $501 to $1,000, 63 percent of businesses paying $500 to $5,000 per month, an average hourly rate of $111, with $75 to $100 at 24 percent of respondents and $100 to $150 at 25 percent, and a most popular project fee band of $2,501 to $5,000 while 50.6 percent charge $2,000 or less per project. Compare written proposals on scope and deliverables, not price alone.",
+      "Two sources, kept separate. WebFX lists SEO retainers at $1,000 to $5,000 per month, small business SEO at $1,500 to $3,500 per month, hourly SEO at $75 to $200 and project SEO at $500 to $5,000, checked December 29, 2026 at webfx.com/seo/pricing. Separately, the Ahrefs global survey of 439 SEO providers, published December 17, 2023 and checked December 29, 2026 at ahrefs.com/blog/seo-pricing, found an average of $2,917 per month, a most common retainer of $501 to $1,000, 63 percent of businesses paying $500 to $5,000 per month, an average hourly rate of $111, with $75 to $100 at 24 percent of respondents and $100 to $150 at 25 percent, and a most popular project fee band of $2,501 to $5,000 while 50.6 percent charge $2,000 or less per project. Compare written proposals on scope and deliverables, not price alone.",
   },
   {
     question: "How long do SEO services take to work?",
@@ -582,13 +582,13 @@ function SeoServicesHub() {
               </a>{" "}
               lists retainers at $1,000 to $5,000 per month, small business
               SEO at $1,500 to $3,500 per month, hourly SEO at $75 to $200
-              and project SEO at $500 to $5,000, checked 29 December 2026.
+              and project SEO at $500 to $5,000, checked December 29, 2026.
               Separately, the{" "}
               <a href="https://ahrefs.com/blog/seo-pricing" className="text-link">
                 Ahrefs survey of 439 SEO providers
               </a>{" "}
-              is a global survey, published 17 December 2023, page updated
-              August 2024, checked 29 December 2026. It found an average
+              is a global survey, published December 17, 2023, page updated
+              August 2024, checked December 29, 2026. It found an average
               of $2,917 per month, a most common retainer of $501 to $1,000,
               and 63 percent of businesses paying $500 to $5,000 per month.
               Treat every figure as a yardstick for comparing quotes, not as
@@ -600,17 +600,17 @@ function SeoServicesHub() {
           <div>
             <Wallet size={22} />
             <strong>$1,000 to $5,000 per month</strong>
-            <span>WebFX SEO retainer range, checked 29 December 2026.</span>
+            <span>WebFX SEO retainer range, checked December 29, 2026.</span>
           </div>
           <div>
             <Wallet size={22} />
             <strong>$1,500 to $3,500 per month</strong>
-            <span>WebFX small business SEO range, checked 29 December 2026.</span>
+            <span>WebFX small business SEO range, checked December 29, 2026.</span>
           </div>
           <div>
             <Wallet size={22} />
             <strong>$75 to $200 per hour</strong>
-            <span>WebFX hourly SEO range, checked 29 December 2026.</span>
+            <span>WebFX hourly SEO range, checked December 29, 2026.</span>
           </div>
           <div>
             <Wallet size={22} />
@@ -620,7 +620,7 @@ function SeoServicesHub() {
         </div>
         <BarChart
           title="Monthly SEO fees by source, per month"
-          note="Monthly fees only. WebFX checked 29 Dec 2026. Ahrefs global survey checked 29 Dec 2026"
+          note="Monthly fees only. WebFX checked Dec 29, 2026. Ahrefs global survey checked Dec 29, 2026"
           rows={[
             { label: "WebFX retainer, top of range per month", value: 5000, display: "$1,000 to $5,000 / month" },
             { label: "WebFX small business, top of range per month", value: 3500, display: "$1,500 to $3,500 / month" },
@@ -631,7 +631,7 @@ function SeoServicesHub() {
         />
         <BarChart
           title="One-off SEO project fees by source, per project"
-          note="Project fees only, not monthly. WebFX checked 29 Dec 2026. Ahrefs global survey checked 29 Dec 2026"
+          note="Project fees only, not monthly. WebFX checked Dec 29, 2026. Ahrefs global survey checked Dec 29, 2026"
           rows={[
             { label: "WebFX project SEO, top of range per project", value: 5000, display: "$500 to $5,000 / project" },
             { label: "Ahrefs most popular project band, top of band per project", value: 5000, display: "$2,501 to $5,000 / project" },
@@ -652,14 +652,14 @@ function SeoServicesHub() {
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Monthly retainer</th><td>$1,000 to $5,000 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Itemized monthly deliverables and notice period</td></tr>
-              <tr><th scope="row">Small business SEO</th><td>$1,500 to $3,500 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Exactly which tasks happen each month</td></tr>
-              <tr><th scope="row">Hourly SEO</th><td>$75 to $200 per hour</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Estimate or cap agreed in writing first</td></tr>
-              <tr><th scope="row">Project SEO</th><td>$500 to $5,000 per project</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026</td><td>Fixed scope, milestones and redirect plan</td></tr>
-              <tr><th scope="row">Average monthly spend, global survey</th><td>$2,917 per month average. Most common retainer $501 to $1,000. Most businesses, 63 percent, pay $500 to $5,000 per month</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026</td><td>Global survey, not a United States price list</td></tr>
-              <tr><th scope="row">Hourly rate, global survey</th><td>$111 per hour average. $75 to $100 per hour at 24 percent of respondents, $100 to $150 at 25 percent, two near equal top bands</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026</td><td>Compare the rate with named deliverables</td></tr>
-              <tr><th scope="row">Project fee, global survey</th><td>Most popular project fee band $2,501 to $5,000, at 21.2 percent of respondents. 50.6 percent charge $2,000 or less per project</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026</td><td>Fixed scope and milestones in writing</td></tr>
-              <tr><th scope="row">United States and Canada, global survey</th><td>79.1 percent pay at least $1,001 per month. 66.7 percent pay $75 to $200 per hour</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026</td><td>Survey share, not a quote for your market</td></tr>
+              <tr><th scope="row">Monthly retainer</th><td>$1,000 to $5,000 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026</td><td>Itemized monthly deliverables and notice period</td></tr>
+              <tr><th scope="row">Small business SEO</th><td>$1,500 to $3,500 per month</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026</td><td>Exactly which tasks happen each month</td></tr>
+              <tr><th scope="row">Hourly SEO</th><td>$75 to $200 per hour</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026</td><td>Estimate or cap agreed in writing first</td></tr>
+              <tr><th scope="row">Project SEO</th><td>$500 to $5,000 per project</td><td><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026</td><td>Fixed scope, milestones and redirect plan</td></tr>
+              <tr><th scope="row">Average monthly spend, global survey</th><td>$2,917 per month average. Most common retainer $501 to $1,000. Most businesses, 63 percent, pay $500 to $5,000 per month</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026</td><td>Global survey, not a United States price list</td></tr>
+              <tr><th scope="row">Hourly rate, global survey</th><td>$111 per hour average. $75 to $100 per hour at 24 percent of respondents, $100 to $150 at 25 percent, two near equal top bands</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026</td><td>Compare the rate with named deliverables</td></tr>
+              <tr><th scope="row">Project fee, global survey</th><td>Most popular project fee band $2,501 to $5,000, at 21.2 percent of respondents. 50.6 percent charge $2,000 or less per project</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026</td><td>Fixed scope and milestones in writing</td></tr>
+              <tr><th scope="row">United States and Canada, global survey</th><td>79.1 percent pay at least $1,001 per month. 66.7 percent pay $75 to $200 per hour</td><td><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026</td><td>Survey share, not a quote for your market</td></tr>
             </tbody>
           </table>
         </div>

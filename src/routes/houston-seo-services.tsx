@@ -12,7 +12,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // SEO. Independent comparison guide. Prices are named published figures
 // read in December 2026, never a quote and never from a search summary.
 const faqs = [
-  { question: "How much does Houston SEO cost?", answer: "Published December 2026 figures start at $395 a month at Greener SEO for narrow local work, with Spade Design tiers at $800, $1,500 and $2,500, ASTOUNDZ Foundation at $1,495 for one location, FOG Digital Marketing at $1,500, $3,000 and $5,000, and OuterBox Enterprise at $7,000 a month. Guides put single-location Houston businesses at $800 to $2,000 a month and competitive categories at $2,000 to $5,000, below that $7,000 top published tier." },
+  { question: "How much does Houston SEO cost?", answer: "Published December 2026 figures start at $395 a month at Greener SEO for narrow local work, with Spade Design tiers at $800, $1,500 and $2,500, ASTOUNDZ Foundation at $1,495 for one location, FOG Digital Marketing at $1,500, $3,000 and $5,000, and OuterBox Enterprise starting at $7,000+ a month. Guides put single-location Houston businesses at $800 to $2,000 a month and competitive categories at $2,000 to $5,000." },
   { question: "How much should SEO services cost in Houston?", answer: "Match the fee to locations, competition and work counted each month. A one-location foundation plan near $1,495 can be fair when profile, citations, technical fixes and reporting are named. A $395 entry range only helps if the written scope covers your bottleneck. Compare first year totals and exact deliverables, not headlines." },
   { question: "Which SEO agency in Houston is considered the best?", answer: "There is no single best for every business. ASTOUNDZ suits a one-location firm wanting published pricing and no long-term contract. TopSpot, acquired by OuterBox in June 2024, suits B2B and industrial firms wanting a Houston team and quote-based scope; it is not independent of OuterBox. Greener SEO suits a lower entry local test. SaaSly USA has not bought these services; verify examples yourself." },
   { question: "Is SEO still a thing in 2027?", answer: "Yes. Houston buyers still search Google, Maps and AI answers before calling. The work now covers profile, reviews, service pages, technical health and being named in AI answers. Any provider guaranteeing a number one ranking is a red flag; Google says no one can guarantee that." },
@@ -24,7 +24,7 @@ const faqs = [
   { question: "Should a small Houston business hire SEO help?", answer: "Start free with profile, reviews and service pages. Hire help when map pack competitors outrank you, suburbs need more pages than you can write, or citations and reporting take owner time. Month to month terms keep the test honest." },
   { question: "What results should Houston SEO report?", answer: "Calls, booked work, profile actions, direction requests, service page inquiries and work delivered each month. Rankings and traffic are supporting signals. If a report never connects work to customers, renewal is a guess." },
   { question: "Can AI replace Houston SEO services?", answer: "AI can draft pages and summarize reviews. It cannot own your profile, earn real reviews, take job photos, fix citations or answer calls. Ask any provider what is automated and who checks Houston facts before publishing." },
-  { question: "Why do Houston SEO prices differ so much?", answer: "Scope differs: a $395 entry range, an $800 website care tier, a $1,495 one-location foundation, a $5,000 market leader tier and a $7,000 OuterBox Enterprise tier are different products. Locations, suburbs, content counts, links and contract length move the price." },
+  { question: "Why do Houston SEO prices differ so much?", answer: "Scope differs: a $395 entry range, an $800 website care tier, a $1,495 one-location foundation, a $5,000 market leader tier and an OuterBox Enterprise tier starting at $7,000+ are different products. Locations, suburbs, content counts, links and contract length move the price." },
   { question: "What should I own if I cancel Houston SEO?", answer: "Your domain, website, Google Business Profile, Analytics, Search Console, call tracking numbers, pages, citations and reports. Confirm in writing before signing, especially where hosting or the website is bundled." },
   { question: "How many extra customers must Houston SEO win?", answer: "Divide the monthly fee by profit per customer. At $500 profit, $395 needs about one extra customer a month, $800 needs two, and $1,495 needs three. Add setup and strategy fees across the first year before judging." },
 ];
@@ -52,7 +52,7 @@ export const Route = createFileRoute("/houston-seo-services")({
           "ASTOUNDZ Foundation $1,495 a month, one location",
           "FOG Digital Marketing from $1,500 a month",
           "ASTOUNDZ Growth $2,495 a month, up to two locations",
-          "OuterBox Enterprise $7,000 a month",
+          "OuterBox Enterprise starts at $7,000+ a month",
         ].map((name, i) => ({ "@type": "ListItem", position: i + 1, name })),
       }),
     ],
@@ -78,7 +78,7 @@ const plans = [
   { name: "ASTOUNDZ Foundation, one location", price: 1495 },
   { name: "FOG Digital Marketing foundation", price: 1500 },
   { name: "ASTOUNDZ Growth, up to two locations", price: 2495 },
-  { name: "OuterBox Enterprise", price: 7000 },
+  { name: "OuterBox Enterprise (starting price)", price: 7000 },
 ];
 
 function CustomersHelper() {
@@ -91,7 +91,7 @@ function CustomersHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Houston SEO Services Customers Helper</h3>
-      <p>Enter profit per new customer. The helper shows each published plan, its twelve month total before any setup or strategy fee, and extra customers a month needed to cover the monthly fee. Published December 2026 prices, topping out at OuterBox Enterprise at $7,000 a month; confirm scope and current price with each provider.</p>
+      <p>Enter profit per new customer. The helper shows each published plan, its twelve month total before any setup or strategy fee, and extra customers a month needed to cover the monthly fee. Published December 2026 prices, with OuterBox Enterprise starting at $7,000+ a month; the helper uses that $7,000 starting figure, so its twelve month total is a floor. Confirm scope and current price with each provider.</p>
       <label>Profit per new customer in dollars
         <input type="number" min={1} max={100000} value={profit}
           onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
@@ -137,8 +137,8 @@ function HoustonSeoServices() {
             Houston SEO services help a Houston business appear in Google
             Search, Maps and AI answers when nearby customers search, through
             profile work, reviews, service pages and local proof. Published
-            December 2026 prices run from $395 to $7,000 a month, the top
-            tier being OuterBox Enterprise. SaaSly USA does not sell these
+            December 2026 prices start at $395 a month, and OuterBox
+            Enterprise starts at $7,000+ a month. SaaSly USA does not sell these
             services; this guide helps you choose well.
           </p>
         </div></div>
@@ -157,7 +157,7 @@ function HoustonSeoServices() {
           <a href="#faq">FAQ</a>
         </nav>
         <div className="hub-problem-strip glass">
-          <div><Wallet size={22} /><strong>Quotes from $395 to $7,000</strong><span>Compare twelve month totals and exact work.</span></div>
+          <div><Wallet size={22} /><strong>Quotes from $395; OuterBox Enterprise $7,000+</strong><span>That figure is a starting price. Compare twelve month totals and exact work.</span></div>
           <div><TriangleAlert size={22} /><strong>Guaranteed ranking offers</strong><span>Google warns no one can guarantee number one.</span></div>
           <div><MapPin size={22} /><strong>Duplicate suburb pages</strong><span>Same text with city names swapped can harm you.</span></div>
           <div><PhoneCall size={22} /><strong>Reports with no calls</strong><span>Judge renewal on booked work delivered.</span></div>
@@ -177,7 +177,7 @@ function HoustonSeoServices() {
         </div></div>
         <VividCarousel
           title="Published Houston SEO plans on this page"
-          caption="Published December 2026 figures, from $395 to the $7,000 OuterBox Enterprise tier. Confirm current price, scope, setup, contract and cancellation with each provider."
+          caption="Published December 2026 figures from $395 a month, with OuterBox Enterprise starting at $7,000+ a month. Confirm current price, scope, setup, contract and cancellation with each provider."
           items={[
             { name: "Greener SEO", tag: "Local from $395 a month", text: "Houston local range $395 to $3,000 and up for map pack work, profile setup from $295 one time. The wide range means scope decides your quote." },
             { name: "Spade Design", tag: "$800, $1,500, $2,500 tiers", text: "Hosting and profile at foundation, content, citations and map pack work higher up. Confirm what each tier counts monthly." },
@@ -193,16 +193,16 @@ function HoustonSeoServices() {
             <thead><tr><th>Provider</th><th>Published figure</th><th>What it can buy</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>Greener SEO</td><td>Local $395 to $3,000+ a month</td><td>Profile, citations, reviews, content, local links</td><td>Wide range; entry scope must be written</td><td>Vendor pricing page, December 2026</td></tr>
-              <tr><td>Spade Design</td><td>$800 / $1,500 / $2,500 a month</td><td>Hosting, profile, content and map pack tiers</td><td>Confirm exit ownership of site and hosting</td><td>Houston cost guide checked 3 Dec 2026</td></tr>
+              <tr><td>Spade Design</td><td>$800 / $1,500 / $2,500 a month</td><td>Hosting, profile, content and map pack tiers</td><td>Confirm exit ownership of site and hosting</td><td>Houston cost guide checked Dec 3, 2026</td></tr>
               <tr><td>ASTOUNDZ</td><td>Foundation $1,495, Growth $2,495</td><td>One then two locations, technical, profile, citations, reporting</td><td>Confirm any strategy fee before budgeting</td><td>Vendor Houston page, December 2026</td></tr>
-              <tr><td>FOG Digital Marketing</td><td>$1,500 / $3,000 / $5,000 a month</td><td>Foundation to market leader local programs</td><td>Top tier needs call volume to justify</td><td>Houston cost guide checked 3 Dec 2026</td></tr>
-              <tr><td>OuterBox</td><td>Essentials $2,000, Pro $3,000, Enterprise $7,000 a month; audit from $5,000</td><td>Houston office, integrated SEO, paid media and reporting for commercial and industrial firms</td><td>Published terms differ: some pages say six months, others month to month. Get your term in writing before you sign</td><td>OuterBox pricing, Dec 2026</td></tr>
+              <tr><td>FOG Digital Marketing</td><td>$1,500 / $3,000 / $5,000 a month</td><td>Foundation to market leader local programs</td><td>Top tier needs call volume to justify</td><td>Houston cost guide checked Dec 3, 2026</td></tr>
+              <tr><td>OuterBox</td><td>Essentials $2,000, Pro $3,000, Enterprise starts at $7,000+ a month; audit from $5,000</td><td>Houston office, integrated SEO, paid media and reporting for commercial and industrial firms</td><td>No long-term contract stated on its SEO packages page; get your term and cancellation notice in writing before you sign</td><td><a href="https://www.outerboxdesign.com/digital-marketing-services/search-marketing/search-engine-optimization/seo-packages" rel="nofollow noopener" target="_blank">OuterBox SEO packages</a>, Dec 2026</td></tr>
               <tr><td>TopSpot</td><td>Custom quote, no starting price</td><td>B2B and industrial SEO with work journal</td><td>Total cost unknown until proposal</td><td>Vendor Houston page, December 2026; OuterBox acquisition announced June 2024</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much does Houston SEO cost?", answer: "Published December 2026 figures run $395 to $7,000 a month, the top tier being OuterBox Enterprise, with single-location guides at $800 to $2,000. Compare twelve month totals." },
+          { question: "How much does Houston SEO cost?", answer: "Published December 2026 figures start at $395 a month, with OuterBox Enterprise starting at $7,000+ a month and single-location guides at $800 to $2,000. Compare twelve month totals." },
           { question: "Which SEO agency in Houston is considered the best?", answer: "ASTOUNDZ for published one-location pricing, TopSpot, now part of OuterBox, for B2B quote-based work, Greener SEO for a lower entry local test. Verify examples yourself." },
           { question: "Are Houston SEO services worth it?", answer: "At $500 profit per customer, a $1,495 plan needs about three extra customers a month. Judge on calls and booked work, not rankings alone." },
         ]} />
@@ -214,7 +214,7 @@ function HoustonSeoServices() {
           <h2>Houston SEO Services <span>Cost</span> Compared</h2>
           <p>
             Published prices are the honest starting point. The chart uses
-            vendor and guide figures from December 2026, topping out at $7,000. A quote far
+            vendor and guide figures from December 2026, with OuterBox Enterprise starting at $7,000+ a month. A quote far
             above these tiers must name the extra locations, suburbs,
             pages, links and reporting it buys, in writing.
           </p>
@@ -228,24 +228,24 @@ function HoustonSeoServices() {
             { label: "ASTOUNDZ Foundation one location", value: 1495, display: "$1,495" },
             { label: "FOG Digital Marketing foundation", value: 1500, display: "$1,500" },
             { label: "ASTOUNDZ Growth two locations", value: 2495, display: "$2,495" },
-            { label: "OuterBox Enterprise", value: 7000, display: "$7,000" },
+            { label: "OuterBox Enterprise, starting", value: 7000, display: "$7,000+" },
           ]}
-          caption="December 2026 figures. Greener SEO local work can run to $3,000 and up, and OuterBox Enterprise tops the published range at $7,000; confirm current price and scope with each provider."
+          caption="December 2026 figures. Greener SEO local work can run to $3,000 and up, and OuterBox Enterprise starts at $7,000+ a month and scales with complexity; confirm current price and scope with each provider."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
             <caption className="hub-table-caption">What published guides say, with disagreement shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>Houston cost guide, prices checked 3 Dec 2026</td><td>Single location $800 to $2,000, competitive $2,000 to $5,000</td><td>Law, dental, HVAC, roofing and med spa need more</td></tr>
-              <tr><td>Vendor rate cards, December 2026</td><td>$395 entry range to $7,000 top tier (OuterBox Enterprise)</td><td>Different scope at each level; compare exact work</td></tr>
+              <tr><td>Houston cost guide, prices checked Dec 3, 2026</td><td>Single location $800 to $2,000, competitive $2,000 to $5,000</td><td>Law, dental, HVAC, roofing and med spa need more</td></tr>
+              <tr><td>Vendor rate cards, December 2026</td><td>$395 entry range; OuterBox Enterprise starts at $7,000+ a month</td><td>Different scope at each level; compare exact work</td></tr>
               <tr><td>Coalition Technologies guide, December 2026</td><td>Metropolitan local average $2,000 a month</td><td>An average, not a package price for your firm</td></tr>
               <tr><td>SEOchat Houston census, end Dec 2026</td><td>126 Houston companies listed, 37 show a price, middle price $1,300 a month</td><td>Most Houston firms quote privately; printed floors in the census ran from Greener SEO at $395 to EWR at $4,000</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because scope differs and Houston is not one
+          Published sources differ because scope differs and Houston is not one
           market. A calm category in Spring and a roofing firm fighting
           across Greater Houston are different jobs. Treat every figure
           here as a dated asking price, then confirm current price,

@@ -25,7 +25,7 @@ const faqs = [
   { question: "Is there a free AI tool for UI to code conversion?", answer: "Yes, with small allowances. Anima free includes 5 Figma imports a month, Builder.io free includes 60 agent credits, Figma Starter allows 20 MCP read calls a month, and v0 and Lovable give limited free credits. Locofy has no free plan, only a 7 day trial." },
   { question: "What is the best Figma to code plugin?", answer: "Anima is the common first test for speed, Locofy for structured multi-framework output, and Builder.io Visual Copilot when output must reuse your components. Run the same three screens through each and measure cleanup minutes, because that decides the real winner." },
   { question: "Can AI convert a screenshot to code?", answer: "Yes. v0, Lovable and screenshot converters turn images into React, Tailwind or HTML quickly. Fidelity is lower than Figma based routes because spacing, tokens, hover states and breakpoints must be guessed. Use it for prototypes and landing pages, not design-system production work." },
-  { question: "How much do UI to code AI tools cost?", answer: "Entry paid plans read in December 2026 ran from a $12 Figma Dev seat for MCP access to $40 a month for Locofy Hobby, with Anima at $20 a seat, Builder.io and Subframe at $20 to $24, and Lovable Pro at $25. Credits and seats decide the real bill." },
+  { question: "How much do UI to code AI tools cost?", answer: "Entry paid December 2026 prices ran from a $12 Figma Dev seat for MCP access to $40 a month for Locofy Hobby, with Anima at $20 a seat, Builder.io and Subframe at $20 to $24, and Lovable Pro at $25. Credits and seats decide the real bill." },
 ];
 
 export const Route = createFileRoute("/ai-tools-for-high-fidelity-ui-to-code-conversion")({
@@ -195,7 +195,7 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">PRICED HONESTLY</span>
           <h2>UI to Code AI Tools <span>Cost</span> Compared</h2>
-          <p>Entry prices below come from named vendor pricing reads in December 2026. Seats, credits and billing periods differ, and two sources disagreed, shown in the table.</p>
+          <p>Entry prices below come from named vendor December 2026 prices. Seats, credits and billing periods differ, and published prices differ in two cases, shown in the table.</p>
         </div></div>
         <BarChart title="Entry monthly prices compared" note="US dollars per month, entry paid plan, annual billing where noted" rows={[
           { label: "Figma Professional Dev seat", value: 12, display: "$12" },
@@ -205,21 +205,21 @@ function Page() {
           { label: "Builder.io Pro per user", value: 24, display: "$24" },
           { label: "Lovable Pro workspace", value: 25, display: "$25" },
           { label: "Locofy Hobby", value: 40, display: "$40" },
-        ]} caption="Vendor pricing reads, December 2026. v0 Plus is left off the chart because December reads disagreed, see table." />
-        <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with limits and disagreement shown</caption>
+        ]} caption="Vendor December 2026 prices. v0 Plus is left off the chart because published prices differ, see table." />
+        <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with limits and price differences shown</caption>
           <thead><tr><th>Tool</th><th>Entry price</th><th>Allowance and limit</th><th>Source and date</th></tr></thead>
           <tbody>
-            <tr><td>Figma MCP</td><td>No separate fee; Dev seat $12, Full $16 billed annually</td><td>Starter 20 read calls a month; Dev 200 a day; Full Professional 5,000 a day after a December raise, older reads say 200</td><td>Figma docs and pricing read 18 Dec 2026</td></tr>
-            <tr><td>Builder.io Visual Copilot</td><td>Pro $24 per user billed annually, $30 monthly</td><td>Free 60 agent credits a month; Pro 500 credits; Team $40 billed annually</td><td>Vendor pricing reads 11 to 29 Dec 2026</td></tr>
-            <tr><td>Anima</td><td>Growth $20 per seat billed annually, $25 monthly</td><td>Free 3 builds and 5 Figma imports a month; Pro $40 per seat billed annually</td><td>Vendor pricing reads Dec 2026</td></tr>
-            <tr><td>Locofy</td><td>Hobby $40 a month, Pro $80</td><td>2,000 or 4,000 conversion tokens; 10 or 25 frames per project; trial auto-converts</td><td>Vendor pricing reads Dec 2026</td></tr>
-            <tr><td>Subframe</td><td>Pro $20 per editor, one read $20 to $29</td><td>Free 1 project; viewers free; unlimited projects on Pro</td><td>Vendor pricing reads Dec 2026</td></tr>
-            <tr><td>v0 by Vercel</td><td>Plus disagreed: $30 or $90 per user</td><td>Free $5 one time credits, 7 messages a day; Plus includes $30 monthly credits; confirm live price</td><td>Vendor pricing reads 11 to 28 Dec 2026</td></tr>
-            <tr><td>Lovable</td><td>Pro $25 a month, about $21 billed annually</td><td>Free 5 credits a day capped near 30 a month; Pro 100 monthly credits, pooled workspace</td><td>Vendor pricing reads Dec 2026</td></tr>
+            <tr><td>Figma MCP</td><td>No separate fee; Dev seat $12, Full $16 billed annually</td><td>Starter 20 read calls a month; Dev 200 a day; Full Professional 5,000 a day after a December raise, older published figures say 200</td><td>Figma docs and pricing checked Dec 18, 2026</td></tr>
+            <tr><td>Builder.io Visual Copilot</td><td>Pro $24 per user billed annually, $30 monthly</td><td>Free 60 agent credits a month; Pro 500 credits; Team $40 billed annually</td><td>Vendor pricing checked Dec 11 to 29, 2026</td></tr>
+            <tr><td>Anima</td><td>Growth $20 per seat billed annually, $25 monthly</td><td>Free 3 builds and 5 Figma imports a month; Pro $40 per seat billed annually</td><td>Vendor December 2026 prices</td></tr>
+            <tr><td>Locofy</td><td>Hobby $40 a month, Pro $80</td><td>2,000 or 4,000 conversion tokens; 10 or 25 frames per project; trial auto-converts</td><td>Vendor December 2026 prices</td></tr>
+            <tr><td>Subframe</td><td>Pro $20 per editor; published prices differ, $20 to $29</td><td>Free 1 project; viewers free; unlimited projects on Pro</td><td>Vendor December 2026 prices</td></tr>
+            <tr><td>v0 by Vercel</td><td>Published prices differ: Plus $30 or $90 per user</td><td>Free $5 one time credits, 7 messages a day; Plus includes $30 monthly credits; confirm live price</td><td>Vendor pricing checked Dec 11 to 28, 2026</td></tr>
+            <tr><td>Lovable</td><td>Pro $25 a month, about $21 billed annually</td><td>Free 5 credits a day capped near 30 a month; Pro 100 monthly credits, pooled workspace</td><td>Vendor December 2026 prices</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "Is there a free AI tool for UI to code conversion?", answer: "Anima, Builder.io, Figma Starter MCP, v0 and Lovable all have small free allowances. Locofy is trial only." },
-          { question: "How much do UI to code AI tools cost?", answer: "Entry plans ran $12 to $40 a month in December 2026 reads. Seats and credits decide the real bill." },
+          { question: "How much do UI to code AI tools cost?", answer: "Entry plans ran $12 to $40 a month at December 2026 prices. Seats and credits decide the real bill." },
         ]} />
       </section>
 

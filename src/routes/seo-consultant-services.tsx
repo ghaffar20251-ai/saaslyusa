@@ -201,12 +201,12 @@ function SeoConsultantServices() {
             <caption className="hub-table-caption">SEO consultant options by published figure, model and watch outs</caption>
             <thead><tr><th>Company or route</th><th>Monthly figure</th><th>Model</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>SEO Services Consultants</td><td>Basic $300 to $600, Pro $800 to $1,200, Advanced $1,500+</td><td>Tiered consultancy</td><td>One own page reads Basic to $700; confirm senior hours</td><td>Vendor plan pages read 30 Dec 2026</td></tr>
+              <tr><td>SEO Services Consultants</td><td>Basic $300 to $600, Pro $800 to $1,200, Advanced $1,500+</td><td>Tiered consultancy</td><td>One own page lists Basic to $700; confirm senior hours</td><td>Vendor plan pages checked Dec 30, 2026</td></tr>
               <tr><td>Coalition Technologies</td><td>Averages $1,000 local, $2,000 metro, $2,900 B2B, $3,800 ecommerce</td><td>Full-service agency</td><td>Averages are not package prices or quotes</td><td>Vendor pricing page, Dec 2026 checks</td></tr>
-              <tr><td>Bruce Clay</td><td>Retainer from $3,000; training $149</td><td>Senior consulting</td><td>Site audit starts $20,000; six-month program $49,000</td><td>Vendor prices page read 30 Dec 2026</td></tr>
+              <tr><td>Bruce Clay</td><td>Retainer from $3,000; training $149</td><td>Senior consulting</td><td>Site audit starts $20,000; six-month program $49,000</td><td>Vendor prices page read Dec 30, 2026</td></tr>
               <tr><td>Independent consultants</td><td>Average $3,250; $171.18 an hour</td><td>Advice and direction</td><td>Survey average assumes top of bracket</td><td>Ahrefs survey, 439 providers</td></tr>
-              <tr><td>Fractional advisors</td><td>From $5,000; fractional from $10,000</td><td>Part-time leadership</td><td>Enterprise fit, not small business upkeep</td><td>Published offers read 23 Dec 2026</td></tr>
-              <tr><td>Eric Schwartzman, Toptal</td><td>Not printed</td><td>Consultant, marketplace</td><td>No price to test until a call or match</td><td>Company service pages, checked 30 Dec 2026; no price printed</td></tr>
+              <tr><td>Fractional advisors</td><td>From $5,000; fractional from $10,000</td><td>Part-time leadership</td><td>Enterprise fit, not small business upkeep</td><td>Published offers read Dec 23, 2026</td></tr>
+              <tr><td>Eric Schwartzman, Toptal</td><td>Not printed</td><td>Consultant, marketplace</td><td>No price to test until a call or match</td><td>Company service pages, checked Dec 30, 2026; no price printed</td></tr>
             </tbody>
           </table>
         </div>
@@ -258,7 +258,7 @@ function SeoConsultantServices() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because samples and scope differ. A $300 tier,
+          Published sources differ because samples and scope differ. A $300 tier,
           a $1,000 local average and a $3,250 senior retainer are not the
           same product. Compare named person, counted deliverables, who
           ships code and content, contract length and lead reporting

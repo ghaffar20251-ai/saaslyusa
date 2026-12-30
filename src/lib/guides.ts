@@ -332,6 +332,14 @@ export const guideSources: Record<string,{name:string;url:string}[]> = {
       "url": "https://www.webfx.com/seo/pricing/"
     },
     {
+      "name": "Local Legends",
+      "url": "https://www.locallegends.marketing/pricing/seo-cost"
+    },
+    {
+      "name": "Blue Corona",
+      "url": "https://www.bluecorona.com/digital-marketing/seo/contractors/"
+    },
+    {
       "name": "Ahrefs survey",
       "url": "https://ahrefs.com/blog/seo-pricing"
     }
@@ -562,6 +570,10 @@ export const guideSources: Record<string,{name:string;url:string}[]> = {
     {
       "name": "TopSpot",
       "url": "https://www.topspot.com/houston-seo-agency/"
+    },
+    {
+      "name": "OuterBox SEO packages",
+      "url": "https://www.outerboxdesign.com/digital-marketing-services/search-marketing/search-engine-optimization/seo-packages"
     },
     {
       "name": "OuterBox TopSpot acquisition",

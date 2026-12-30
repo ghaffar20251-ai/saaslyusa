@@ -103,7 +103,7 @@ export function PageTools({
           <Volume2 size={15} /> Listen
         </button>
       )}
-      <span className="page-tools-note">Last updated 30 December 2026</span>
+      <span className="page-tools-note">Last updated December 30, 2026</span>
       {note ? (
         <span className="page-tools-note" role="status">
           {note}
@@ -178,10 +178,16 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
     ...faqs.map((f) => ({ kind: "faq" as const, title: f.question, text: f.answer, answer: f.answer })),
     ...entries,
   ];
+  // A worth-it question asks for a judgement, which a table row cannot give:
+  // only FAQs and headed sections may answer it, never a row that merely
+  // contains "worth" or a synonym such as "value".
+  const worthIt = /\bworth(?:while)?\b/.test(query);
+  const priceIntent = words.some((w) => ["cost", "price", "pricing", "fee", "charge", "rate"].includes(w));
   let best: PageEntry | null = null;
   let bestScore = 0;
   let bestCoverage = 0;
   for (const entry of all) {
+    if (worthIt && entry.kind === "table") continue;
     const titleTokens = tokens(entry.title);
     const textTokens = tokens(entry.text);
     let score = entry.kind === "faq" ? 1.5 : 0;
@@ -197,10 +203,13 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
     // Re-audit 2: a question with two or more meaningful words needs two
     // matched words, and at least one match other than cost or price, so
     // "bitcoin price" and "capital of France" refuse instead of landing on
-    // the page's own prices or its working capital section.
+    // the page's own prices or its working capital section. "best" likewise
+    // cannot be that qualifying match: it is a generic qualifier found in
+    // headings everywhere, so "best phone price" refuses instead of landing
+    // on a "Best ... Compared" section that happens to mention a price.
     if (words.length >= 2) {
       if (matchedWords.length < 2) continue;
-      if (!matchedWords.some((w) => w !== "cost" && w !== "price")) continue;
+      if (!matchedWords.some((w) => w !== "cost" && w !== "price" && w !== "best")) continue;
     }
     // A table row whose name starts with a query word outranks a row that
     // only contains it, so "watches fee" lands on the watches row, not on
@@ -209,6 +218,17 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
       const first = entry.name.toLowerCase().replace(/[^a-z0-9 ]/g, " ").trim().split(/\s+/)[0] ?? "";
       if (first && words.includes(stem(first))) score += 4;
     }
+    // A price question about a named row prefers that row's version carrying
+    // a $ figure over a same-named row without one, so "Synthesia price" on
+    // the AI video creation page lands on its cost-table row ("Starter
+    // $19/mo ..."), not its lane-table row, which otherwise ties on score
+    // and wins by coming first. Scoped to named rows so a generic cost
+    // question still lands on the cost FAQ, not on a provider row.
+    if (
+      priceIntent && entry.kind === "table" && entry.name &&
+      `${entry.text} ${entry.answer}`.includes("$") &&
+      words.some((w) => tokens(entry.name ?? "").has(w))
+    ) score += 6;
     const coverage = matchedWords.length / words.length;
     if (score > bestScore) { best = entry; bestScore = score; bestCoverage = coverage; }
   }

@@ -10,11 +10,11 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: white label local seo services. SaaSly USA does not sell
 // white label fulfillment. Independent comparison guide for agencies.
-// Prices are named published figures read in December 2026, never a quote.
+// Prices are named published figures checked in December 2026, never a quote.
 const faqs = [
   { question: "What are white label local SEO services?", answer: "White label local SEO services are local search work done by a specialist provider and resold by your agency under your own brand. The provider runs Google Business Profile work, citations, reviews and reporting behind the scenes. You own the client relationship, set the retail price and present every report as yours." },
-  { question: "How much do white label local SEO services cost?", answer: "Published figures read in December 2026 start at $178 a month per client at AgencyPlatform with a $50 membership, $299 at Map Ranking and DashClicks, $399 per location at Local Owl and $499 for SEOReseller local. Confirm scope, setup fees and current price before you build a proposal on any figure." },
-  { question: "What should agencies charge for white label local SEO?", answer: "Published resale guidance read in December 2026 ranges from 1.7 to 3 times wholesale in one guide and 2 to 4 times in another. At $299 wholesale and $799 retail you keep $500 per client before your own account management time. Price for the work and support you add, not only the markup." },
+  { question: "How much do white label local SEO services cost?", answer: "Published December 2026 prices start at $178 a month per client at AgencyPlatform with a $50 membership, $299 at Map Ranking and DashClicks, $399 per location at Local Owl and $499 for SEOReseller local. Confirm scope, setup fees and current price before you build a proposal on any figure." },
+  { question: "What should agencies charge for white label local SEO?", answer: "Published resale guidance from December 2026 ranges from 1.7 to 3 times wholesale in one guide and 2 to 4 times in another. At $299 wholesale and $799 retail you keep $500 per client before your own account management time. Price for the work and support you add, not only the markup." },
   { question: "What do white label local SEO services include?", answer: "A complete service covers Google Business Profile optimization, citation building and cleanup, review requests and replies, local content or location pages, map rank tracking and a monthly report under your brand. Entry tiers are narrower, so ask for exact monthly counts in writing." },
   { question: "Which white label local SEO provider is best for agencies?", answer: "There is no single best. Map Ranking suits agencies wanting done-for-you Maps work with branded reports from $299. SEOReseller suits simple per-client packages at $499 local. Local Owl suits per-location work from $399 with no client minimum. SaaSly USA has not bought these services; test one client first." },
   { question: "Are white label local SEO services worth it?", answer: "They can be when you can sell local SEO but cannot hire fulfillment yet. At $299 wholesale, $799 retail and ten clients, gross margin is $5,000 a month before your time. It is not worth it if reports are templated, work needs rewriting or the provider ever contacts your client." },
@@ -23,7 +23,7 @@ const faqs = [
   { question: "Who owns the Google Business Profile in white label local SEO?", answer: "Your client must keep ownership or co-ownership at all times. Google third-party policy says agencies should be invited as manager, not owner, and must return exclusive control within seven business days of notice. Never hand a fulfillment partner primary ownership." },
   { question: "What is the difference between white label software and fulfillment?", answer: "Software gives you tracking, grids and branded reports while your team does the work. Fulfillment means the provider team does profile, citation, review and content work for you. Software is cheaper per client; fulfillment buys back your delivery time." },
   { question: "How long do white label local SEO services take to show results?", answer: "Profile, category and citation fixes can show early signals in weeks. Reviews, location pages and map visibility usually need three to six months to judge, longer in competitive trades and metros. Any provider guaranteeing rankings is a red flag." },
-  { question: "What are premium white label SEO services?", answer: "Premium tiers add website alignment, schema, citations, content, link work and AI search optimization on top of profile and Maps work. Map Ranking tiers read in December 2026 run $699, $899 and $1,099 per account above its $299 entry plan." },
+  { question: "What are premium white label SEO services?", answer: "Premium tiers add website alignment, schema, citations, content, link work and AI search optimization on top of profile and Maps work. Map Ranking December 2026 tiers run $699, $899 and $1,099 per account above its $299 entry plan." },
   { question: "Can I resell local SEO without hiring a team?", answer: "Yes, that is the model. You sell, manage the client and present reports; the partner fulfills. Keep pricing, contracts, strategy and quality checks in your agency, and test one real client before moving your whole book." },
   { question: "What should a white label local SEO report show?", answer: "Calls, direction requests and profile actions first, then map visibility across the service area, review movement and exact work done that month. A single ranking position from one point cannot describe a service area." },
   { question: "What happens if I cancel a white label local SEO provider?", answer: "Month to month plans let you cancel an account without a long contract; some providers ask thirty days notice. Confirm you keep reports, citations, pages, profile access and client data, and that the provider removes its access promptly." },
@@ -125,7 +125,7 @@ function WhiteLabelLocalSeoServices() {
         secondary={{ label: "Margin Helper", href: "#margin" }}
         trust={["Independent guide", "SaaSly USA does not sell fulfillment", "No affiliate links on this page"]}
         caption="Your brand on every report. Their team behind the work. Your client, your margin."
-        chip={{ label: "Prices read", detail: "Named providers, December 2026" }}
+        chip={{ label: "Prices checked", detail: "Named providers, December 2026" }}
       />
       <PageTools title="White Label Local SEO Services" summary="White label local SEO services compared by published per client cost, margin, reports, contract terms and exact work included for agencies." pdfHref="/pdf/white-label-local-seo-services-guide.pdf" pdfLabel="Free PDF: White Label Local SEO Guide" />
 
@@ -136,7 +136,7 @@ function WhiteLabelLocalSeoServices() {
           <p className="hub-direct-answer">
             White label local SEO services are local search work done by a
             specialist provider and resold by your agency under your own
-            brand. Published prices read in December 2026 start at $299 a
+            brand. Published December 2026 prices start at $299 a
             month per client for done-for-you plans. SaaSly USA does not
             sell fulfillment; this guide helps agencies choose well.
           </p>
@@ -176,14 +176,14 @@ function WhiteLabelLocalSeoServices() {
         </div></div>
         <VividCarousel
           title="Published white label local SEO plans on this page"
-          caption="Published figures read in December 2026. Confirm current price, scope, setup, contract and cancellation with each provider."
+          caption="Published December 2026 prices. Confirm current price, scope, setup, contract and cancellation with each provider."
           items={[
             { name: "Map Ranking", tag: "From $299 per account", text: "Done-for-you Maps work: profile audit and optimization, geogrid tracking, review management, monthly content and white label reports on your domain. Month to month, no setup stated." },
             { name: "SEOReseller", tag: "Local $499 per client", text: "Simple per-client packages: profile only $299, local $499, national $699. No client contracts stated, thirty days notice to leave." },
             { name: "Local Owl", tag: "From $399 per location", text: "Profile, listings, reviews and location pages under your brand, branded reports and client logins, no client minimum, volume pricing at ten locations." },
             { name: "DashClicks", tag: "$299 to $499 plus setup", text: "Per-client tiers at $299, $399 and $499 with a $199 setup fee each in a November 2026 comparison. Confirm what each tier counts monthly." },
             { name: "AgencyPlatform", tag: "Local from $178 plus membership", text: "Lowest published entry at Gold member rates, with membership billed separately. One client costs more than the headline once membership is added." },
-            { name: "Boostability", tag: "Local figures disagree", text: "One December 2026 audit read a $299 local starter; another read $480 entry local. Different plans and dates, so confirm the exact plan in writing." },
+            { name: "Boostability", tag: "Published prices differ", text: "One December 2026 listing showed a $299 local starter; another showed $480 entry local. Different plans and dates, so confirm the exact plan in writing." },
           ]}
         />
         <div className="hub-table-wrap">
@@ -191,11 +191,11 @@ function WhiteLabelLocalSeoServices() {
             <caption className="hub-table-caption">White label local SEO services by published price, term and watch outs</caption>
             <thead><tr><th>Provider</th><th>Published figure</th><th>What it can buy</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>AgencyPlatform</td><td>Local $178 a month, Gold rate</td><td>Per-client local plan at member pricing</td><td>$50 membership billed separately</td><td>Pricing guide checked 28 Dec 2026</td></tr>
+              <tr><td>AgencyPlatform</td><td>Local $178 a month, Gold rate</td><td>Per-client local plan at member pricing</td><td>$50 membership billed separately</td><td>Pricing guide checked Dec 28, 2026</td></tr>
               <tr><td>Map Ranking</td><td>$299 / $699 / $899 / $1,099 per account</td><td>Profile, geogrid, reviews, content, branded reports</td><td>Higher tiers needed for website and citation depth</td><td>Vendor pricing page, December 2026</td></tr>
-              <tr><td>DashClicks</td><td>$299 / $399 / $499 plus $199 setup</td><td>Tiered per-client fulfillment packages</td><td>Setup fee on every client account</td><td>Comparison checked 21 Nov 2026</td></tr>
+              <tr><td>DashClicks</td><td>$299 / $399 / $499 plus $199 setup</td><td>Tiered per-client fulfillment packages</td><td>Setup fee on every client account</td><td>Comparison checked Nov 21, 2026</td></tr>
               <tr><td>Local Owl</td><td>From $399 per location</td><td>Profile, listings, reviews, location pages, portal</td><td>Exact price agreed on a call</td><td>Vendor agency page, December 2026</td></tr>
-              <tr><td>SEOReseller</td><td>Profile $299, local $499, national $699</td><td>Packaged per-client local and national plans</td><td>Deliverables must be listed in writing</td><td>Guides checked 18 to 21 Nov and Dec 2026</td></tr>
+              <tr><td>SEOReseller</td><td>Profile $299, local $499, national $699</td><td>Packaged per-client local and national plans</td><td>Deliverables must be listed in writing</td><td>Guides checked Nov 18 to 21 and Dec 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -213,13 +213,12 @@ function WhiteLabelLocalSeoServices() {
           <p>
             Wholesale price sets your margin, so compare like with like:
             per client or per location, setup fees, memberships and exact
-            monthly deliverables. The chart uses published figures read
-            in December 2026.
+            monthly deliverables. The chart uses published December 2026 prices.
           </p>
         </div></div>
         <BarChart
           title="Published white label local SEO monthly prices"
-          note="Monthly per client or location, read December 2026, setup excluded"
+          note="Monthly per client or location, checked December 2026, setup excluded"
           rows={[
             { label: "AgencyPlatform local, Gold rate", value: 178, display: "$178" },
             { label: "Map Ranking entry account", value: 299, display: "$299" },
@@ -227,28 +226,28 @@ function WhiteLabelLocalSeoServices() {
             { label: "Local Owl per location from", value: 399, display: "$399" },
             { label: "SEOReseller local per client", value: 499, display: "$499" },
           ]}
-          caption="Figures read in December 2026. AgencyPlatform membership and DashClicks setup are extra; confirm current price and scope with each provider."
+          caption="December 2026 published prices. AgencyPlatform membership and DashClicks setup are extra; confirm current price and scope with each provider."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Where published sources disagree, shown plainly</caption>
+            <caption className="hub-table-caption">Where published prices differ, shown plainly</caption>
             <thead><tr><th>Provider</th><th>Figure A</th><th>Figure B</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>Boostability local</td><td>$299 starter, Sep 2026 audit</td><td>$480 entry, checked 20 Nov 2026</td><td>Different plans or dates; get the plan named</td></tr>
+              <tr><td>Boostability local</td><td>$299 starter, Sep 2026 audit</td><td>$480 entry, checked Nov 20, 2026</td><td>Different plans or dates; get the plan named</td></tr>
               <tr><td>51Blocks</td><td>From $325, reseller page</td><td>$429 all-inclusive, homepage</td><td>Ask which figure your clients are billed at</td></tr>
               <tr><td>Resale markup guidance</td><td>1.7 to 3 times wholesale</td><td>2 to 4 times wholesale</td><td>Guidance only; your support level sets price</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because entry tiers buy different work. A
+          Published prices differ because entry tiers buy different work. A
           narrow plan may cover profile maintenance and a handful of
           citations, while a premium tier adds content, links and AI
           search work. Treat every figure here as a dated asking price,
           then confirm deliverables, term and cancellation in writing.
         </p>
         <InlineQuestions items={[
-          { question: "What should agencies charge for white label local SEO?", answer: "Guidance read in December 2026 spans 1.7 to 4 times wholesale. At $299 wholesale and $799 retail you keep $500 per client before your time." },
+          { question: "What should agencies charge for white label local SEO?", answer: "December 2026 guidance spans 1.7 to 4 times wholesale. At $299 wholesale and $799 retail you keep $500 per client before your time." },
           { question: "What are premium white label SEO services?", answer: "Premium tiers add website, schema, citation, content, link and AI search work above profile and Maps basics, from $699 per account in one ladder." },
         ]} />
       </section>

@@ -15,10 +15,10 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: affordable seo services. SaaSly USA does not sell SEO.
 // Independent counted-scope guide. Prices are named vendor figures checked
-// 23 to 30 December 2026, never from a search summary.
+// December 23 to 30, 2026, never from a search summary.
 const faqs = [
   { question: "How much should SEO services cost?", answer: "Affordable published plans checked in December 2026 start at $99 a month for Ranked AI and $299 a month for counted starter tiers, with fuller affordable plans at $599 to $999. In the Ahrefs survey of 439 providers, the most common monthly fee was $501 to $1,000, agencies averaged $3,209 and freelancers $1,348. That survey is global, so use it as context, not a US quote." },
-  { question: "What do affordable SEO services include?", answer: "A real affordable plan names counted monthly work: audit and fixes, pages optimized, keywords tracked, content pieces, links earned and reporting. The $299 starter tier from The Affordable SEO Services covers an audit, 5 to 8 keywords and on-page work on up to 5 pages, checked 30 December 2026. Vague ongoing optimization with no counts is not a plan." },
+  { question: "What do affordable SEO services include?", answer: "A real affordable plan names counted monthly work: audit and fixes, pages optimized, keywords tracked, content pieces, links earned and reporting. The $299 starter tier from The Affordable SEO Services covers an audit, 5 to 8 keywords and on-page work on up to 5 pages, checked December 30, 2026. Vague ongoing optimization with no counts is not a plan." },
   { question: "Is it worth paying for SEO services?", answer: "Yes if customers search for what you sell, one customer is worth real money, and you can wait months for compounding results. It is a poor fit if you need customers next week, or if the plan promises guaranteed rankings. Judge renewal on delivered work and inquiries, not ranking screenshots." },
   { question: "Can I do SEO on my own for free?", answer: "Yes. Google Search Console is free, and a small local business can fix its Google Business Profile, earn reviews, improve page titles and copy, and check Search Console monthly. Under about $300 a month, that do-it-yourself routine plus a one-off audit often beats a thin retainer." },
   { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can help with keyword ideas, outlines and first drafts. It cannot own your accounts, check facts about your business, publish fixes, earn links or take responsibility for strategy. Ask any provider what is automated, who reviews it, and what a human checks before it goes live." },
@@ -102,7 +102,7 @@ function BudgetHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Affordable SEO Services Budget Helper</h3>
-      <p>Enter your monthly budget and what one new customer is worth. The helper shows each published tier, its first year total, and how many extra customers a month would cover it. Prices checked 23 to 30 December 2026; confirm scope and current price with each provider.</p>
+      <p>Enter your monthly budget and what one new customer is worth. The helper shows each published tier, its first year total, and how many extra customers a month would cover it. Prices checked December 23 to 30, 2026; confirm scope and current price with each provider.</p>
       <label>Monthly budget in dollars
         <input type="number" min={0} max={10000} value={budget}
           onChange={(e) => setBudget(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} />
@@ -193,7 +193,7 @@ function AffordableSeoServices() {
         </div></div>
         <VividCarousel
           title="Affordable tiers on this page"
-          caption="Published figures checked 23 to 30 December 2026. Confirm current price, scope, contract and cancellation with each provider before you pay."
+          caption="Published figures checked December 23 to 30, 2026. Confirm current price, scope, contract and cancellation with each provider before you pay."
           items={[
             { name: "Ranked AI", tag: "$99 a month", text: "Lowest published entry: 25 focus keywords, one article a week, on-page work and about four backlinks a month. Ask to see recent articles and links first." },
             { name: "SEOValley", tag: "From $250 a month", text: "Local plan for one location or a few services: 25 keywords, Business Profile, conversion tracking. Prices come by quote, so get yours in writing." },
@@ -210,14 +210,14 @@ function AffordableSeoServices() {
             <caption className="hub-table-caption">Affordable SEO services by published tier, counted work and watch outs</caption>
             <thead><tr><th>Published tier</th><th>Monthly figure</th><th>Counted work</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Ranked AI</td><td>$99 per website</td><td>25 keywords, 1 article a week, on-page work, about 4 backlinks</td><td>$99 must cover articles, links and optimization; inspect samples</td><td><a href="https://morningscore.io/best-affordable-seo-services-for-small-businesses/" rel="nofollow noopener" target="_blank">Morningscore comparison</a>, prices checked 23 Dec 2026</td></tr>
-              <tr><td>SEOValley</td><td>From $250</td><td>25 keywords, Business Profile, conversion tracking, AI visibility</td><td>Quote based pricing; confirm contact and working hours</td><td>Morningscore comparison, checked 23 Dec 2026</td></tr>
-              <tr><td>The Affordable SEO Services Starter</td><td>$299, month to month</td><td>Audit, 5 to 8 keywords, on-page work on up to 5 pages</td><td>No new content listed; 30 days notice to cancel</td><td><a href="https://theaffordableseoservices.com/on-page-seo-services/" rel="nofollow noopener" target="_blank">Vendor on-page page</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>W3era</td><td>From $499</td><td>Up to 10 pages, audit, on-page work, link building</td><td>100 submission links need explaining before you sign</td><td>Morningscore comparison, checked 23 Dec 2026</td></tr>
-              <tr><td>The Affordable SEO Services Standard</td><td>$599, month to month</td><td>Up to 10 pages, 2 content pieces, local SEO, 2 to 4 backlinks, strategy call</td><td>Confirm link quality and who writes the content</td><td>Vendor pricing, checked 30 Dec 2026</td></tr>
-              <tr><td>Momentum by Morningscore</td><td>$699 flat, cancel anytime</td><td>Technical fixes, up to 10 articles, content improvements, AI tracking</td><td>No link building; it is the comparison site own service</td><td>Morningscore comparison, checked 23 Dec 2026</td></tr>
-              <tr><td>The Affordable SEO Services Premium</td><td>$999, month to month</td><td>20 to 30 keywords, up to 20 pages, 8 to 10 backlinks</td><td>At this level expect named pages and link examples</td><td>Vendor pricing, checked 30 Dec 2026</td></tr>
-              <tr><td>The HOTH managed</td><td>From $1,000</td><td>Dedicated manager across content, links and technical work</td><td>Exact monthly output not published; get it in writing</td><td>Morningscore comparison, checked 23 Dec 2026</td></tr>
+              <tr><td>Ranked AI</td><td>$99 per website</td><td>25 keywords, 1 article a week, on-page work, about 4 backlinks</td><td>$99 must cover articles, links and optimization; inspect samples</td><td><a href="https://morningscore.io/best-affordable-seo-services-for-small-businesses/" rel="nofollow noopener" target="_blank">Morningscore comparison</a>, prices checked Dec 23, 2026</td></tr>
+              <tr><td>SEOValley</td><td>From $250</td><td>25 keywords, Business Profile, conversion tracking, AI visibility</td><td>Quote based pricing; confirm contact and working hours</td><td>Morningscore comparison, checked Dec 23, 2026</td></tr>
+              <tr><td>The Affordable SEO Services Starter</td><td>$299, month to month</td><td>Audit, 5 to 8 keywords, on-page work on up to 5 pages</td><td>No new content listed; 30 days notice to cancel</td><td><a href="https://theaffordableseoservices.com/on-page-seo-services/" rel="nofollow noopener" target="_blank">Vendor on-page page</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>W3era</td><td>From $499</td><td>Up to 10 pages, audit, on-page work, link building</td><td>100 submission links need explaining before you sign</td><td>Morningscore comparison, checked Dec 23, 2026</td></tr>
+              <tr><td>The Affordable SEO Services Standard</td><td>$599, month to month</td><td>Up to 10 pages, 2 content pieces, local SEO, 2 to 4 backlinks, strategy call</td><td>Confirm link quality and who writes the content</td><td>Vendor pricing, checked Dec 30, 2026</td></tr>
+              <tr><td>Momentum by Morningscore</td><td>$699 flat, cancel anytime</td><td>Technical fixes, up to 10 articles, content improvements, AI tracking</td><td>No link building; it is the comparison site own service</td><td>Morningscore comparison, checked Dec 23, 2026</td></tr>
+              <tr><td>The Affordable SEO Services Premium</td><td>$999, month to month</td><td>20 to 30 keywords, up to 20 pages, 8 to 10 backlinks</td><td>At this level expect named pages and link examples</td><td>Vendor pricing, checked Dec 30, 2026</td></tr>
+              <tr><td>The HOTH managed</td><td>From $1,000</td><td>Dedicated manager across content, links and technical work</td><td>Exact monthly output not published; get it in writing</td><td>Morningscore comparison, checked Dec 23, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -235,7 +235,7 @@ function AffordableSeoServices() {
           <p>
             Affordable tiers are published, which is their strength: you can
             compare before a sales call. The chart uses vendor figures
-            checked 23 to 30 December 2026. A quote far above these tiers
+            checked December 23 to 30, 2026. A quote far above these tiers
             must name the extra work it buys.
           </p>
         </div></div>
@@ -252,21 +252,21 @@ function AffordableSeoServices() {
             { label: "Affordable SEO Premium", value: 999, display: "$999" },
             { label: "The HOTH managed from", value: 1000, display: "$1,000" },
           ]}
-          caption="Vendor figures checked 23 to 30 December 2026. First year totals are 12 times the monthly figure before setup fees."
+          caption="Vendor figures checked December 23 to 30, 2026. First year totals are 12 times the monthly figure before setup fees."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
             <caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>Morningscore comparison, prices checked 23 Dec 2026</td><td>Affordable services $99 to $1,000 a month</td><td>Seven published plans for small businesses, including its own $699 service</td></tr>
+              <tr><td>Morningscore comparison, prices checked Dec 23, 2026</td><td>Affordable services $99 to $1,000 a month</td><td>Seven published plans for small businesses, including its own $699 service</td></tr>
               <tr><td>Ahrefs survey of 439 SEO providers</td><td>Most common $501 to $1,000; agencies average $3,209; freelancers $1,348</td><td>Global survey, not a US quote; fuller scope than starter tiers</td></tr>
-              <tr><td>The Affordable SEO Services vendor page, 30 Dec 2026</td><td>$299, $599 and $999, month to month, 30 days notice</td><td>One vendor rate card with counted pages, keywords and links</td></tr>
+              <tr><td>The Affordable SEO Services vendor page, Dec 30, 2026</td><td>$299, $599 and $999, month to month, 30 days notice</td><td>One vendor rate card with counted pages, keywords and links</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because they measure different things. A $99
+          Published sources differ because they measure different things. A $99
           test plan and a $3,209 average agency retainer are not the same
           product. Compare exact monthly deliverables, contract length,
           setup fees, cancellation notice and what you keep if you leave,

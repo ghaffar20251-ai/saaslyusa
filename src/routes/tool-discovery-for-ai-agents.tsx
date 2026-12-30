@@ -15,7 +15,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: tool discovery for ai agents. Independent guide.
-// Figures come from named official or vendor pages checked 30 Dec 2026,
+// Figures come from named official or vendor pages checked Dec 30, 2026,
 // never from a search summary. Vendor benchmarks are labeled as such.
 const faqs = [
   { question: "How to discover AI agent tools?", answer: "Register every tool with a clear name, description, input schema, owner and permission scope, then let the agent search that registry at runtime and load only the few schemas that match the task. Keep a small core set always loaded, authorize before anything surfaces, validate inputs and outputs, and log the full chain from discovery to execution." },
@@ -31,7 +31,7 @@ const faqs = [
   { question: "Which database is best for AI agents?", answer: "For tool discovery you need a registry you can search: a relational database for metadata and permissions, plus keyword or vector search over names and descriptions. Hybrid search usually wins, because exact terms like invoice and refund matter as much as semantic similarity. Keep schemas versioned beside the index." },
   { question: "Is there a repository for AI agents?", answer: "There are MCP server registries, framework catalogs and vendor connector libraries, but no single trusted repository for every agent tool. Treat any third party registry as untrusted input: pin versions, review descriptions and schemas, scope permissions, and test in a sandbox before production use." },
   { question: "What are the four pillars of an AI agent?", answer: "One useful framing is perception, reasoning, action and learning. Tool discovery strengthens action: the agent finds the right capability at the moment of need instead of carrying every schema. Permissions and logging are the guardrails that keep that action safe." },
-  { question: "How much do AI agents cost?", answer: "Cost is model tokens plus tool calls, infrastructure and human review. Tool definitions loaded on every turn are a silent line item: Anthropic reports an 85 percent token reduction in its Tool Search example, checked 30 December 2026. Estimate your own catalog with the context estimator on this page before scaling." },
+  { question: "How much do AI agents cost?", answer: "Cost is model tokens plus tool calls, infrastructure and human review. Tool definitions loaded on every turn are a silent line item: Anthropic reports an 85 percent token reduction in its Tool Search example, checked December 30, 2026. Estimate your own catalog with the context estimator on this page before scaling." },
   { question: "How do I create an AI agent?", answer: "Pick one narrow workflow, connect the few tools it needs, write clear tool descriptions and schemas, add permission checks and logging, then test failure cases. Add tool discovery when the catalog outgrows a short static list, not before. A small agent that finishes tasks beats a broad one that misroutes calls." },
 ];
 
@@ -137,7 +137,7 @@ function ToolDiscoveryForAiAgents() {
         secondary={{ label: "Estimate Context Cost", href: "#estimator" }}
         trust={["Independent guide", "Official sources named", "No affiliate links on this page"]}
         caption="Find the tool first. Load only what the task needs."
-        chip={{ label: "Sources checked", detail: "Anthropic and MCP, 30 December 2026" }}
+        chip={{ label: "Sources checked", detail: "Anthropic and MCP, December 30, 2026" }}
       />
       <PageTools title="Tool Discovery for AI Agents" summary="Tool discovery for AI agents explained with MCP listing, tool search, registries, permissions, context cost and a free estimator." pdfHref="/pdf/tool-discovery-for-ai-agents-guide.pdf" pdfLabel="Free PDF: Tool Discovery Guide" />
 
@@ -239,16 +239,16 @@ function ToolDiscoveryForAiAgents() {
             { label: "Definitions loaded upfront in the example", value: 77000, display: "About 77,000" },
             { label: "With Tool Search and shortlist loaded", value: 8700, display: "About 8,700" },
           ]}
-          caption="Anthropic advanced tool use article, checked 30 December 2026. Anthropic reports an 85 percent token reduction and internal MCP evaluation accuracy gains. Your catalog will differ."
+          caption="Anthropic advanced tool use article, checked December 30, 2026. Anthropic reports an 85 percent token reduction and internal MCP evaluation accuracy gains. Your catalog will differ."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
             <caption className="hub-table-caption">What named sources say, with limits shown</caption>
             <thead><tr><th>Source</th><th>Claim or mechanism</th><th>Limit</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Anthropic Tool Search Tool</td><td>Deferred tools stay out of context until searched; 85 percent token reduction in the published example; Opus 4 accuracy 49% to 74% and Opus 4.5 79.5% to 88.1% on internal MCP evaluations</td><td>Vendor internal evaluations; extra search round trip adds latency</td><td><a href="https://www.anthropic.com/research/advanced-tool-use" rel="nofollow noopener" target="_blank">Anthropic advanced tool use</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>Model Context Protocol</td><td>tools/list for listing, tools/call for execution, list changed notifications, user consent in the interaction model</td><td>Protocol defines listing and calling, not ranking or enterprise authorization</td><td><a href="https://modelcontextprotocol.io/specification/2025-06-18/server/tools" rel="nofollow noopener" target="_blank">MCP specification, tools</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>StackOne tool discovery</td><td>Semantic tool search across enterprise apps with approved access and deferred loading</td><td>Vendor reported benchmarks; test accuracy on your own tools</td><td>StackOne platform page, checked 30 Dec 2026</td></tr>
+              <tr><td>Anthropic Tool Search Tool</td><td>Deferred tools stay out of context until searched; 85 percent token reduction in the published example; Opus 4 accuracy 49% to 74% and Opus 4.5 79.5% to 88.1% on internal MCP evaluations</td><td>Vendor internal evaluations; extra search round trip adds latency</td><td><a href="https://www.anthropic.com/research/advanced-tool-use" rel="nofollow noopener" target="_blank">Anthropic advanced tool use</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>Model Context Protocol</td><td>tools/list for listing, tools/call for execution, list changed notifications, user consent in the interaction model</td><td>Protocol defines listing and calling, not ranking or enterprise authorization</td><td><a href="https://modelcontextprotocol.io/specification/2025-06-18/server/tools" rel="nofollow noopener" target="_blank">MCP specification, tools</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>StackOne tool discovery</td><td>Semantic tool search across enterprise apps with approved access and deferred loading</td><td>Vendor reported benchmarks; test accuracy on your own tools</td><td>StackOne platform page, checked Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>

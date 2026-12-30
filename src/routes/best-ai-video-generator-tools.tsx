@@ -171,7 +171,7 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">PRICED HONESTLY</span>
           <h2>AI Video Generator Tools <span>Cost</span> Compared</h2>
-          <p>Entry prices below come from named vendor pricing pages read in December 2026. Credits are not comparable across tools, so compare cost per finished clip with the helper.</p>
+          <p>Entry prices below come from named vendor pricing pages checked in December 2026. Credits are not comparable across tools, so compare cost per finished clip with the helper.</p>
         </div></div>
         <BarChart title="Entry monthly prices compared" note="US dollars per month, entry paid plan, monthly billing" rows={[
           { label: "Google AI Plus for Flow", value: 4.99, display: "$4.99" },
@@ -182,17 +182,17 @@ function Page() {
           { label: "invideo Starter per seat", value: 20, display: "$20" },
           { label: "Descript Hobbyist", value: 24, display: "$24" },
           { label: "HeyGen Creator", value: 29, display: "$29" },
-        ]} caption="Vendor pricing pages read December 2026. Annual billing lowers several prices; Synthesia sources disagreed during a New Year offer, see table." />
+        ]} caption="Vendor pricing pages checked December 2026. Annual billing lowers several prices; Synthesia published sources differed during a New Year offer, see table." />
         <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with limits shown</caption>
           <thead><tr><th>Tool</th><th>Entry price</th><th>Allowance and limit</th><th>Source and date</th></tr></thead>
           <tbody>
-            <tr><td>Google Flow with Veo</td><td>Free daily credits; AI Plus $4.99, AI Pro $19.99</td><td>200 or 1,000 monthly credits; Veo Lite 10 credits a clip; Fast and Quality left Flow 5 Dec 2026</td><td>Google Flow help and plans, read 7 to 9 Dec 2026</td></tr>
-            <tr><td>Runway</td><td>Standard $15, Pro $35, Max $95 a month</td><td>625, 2,250 or 9,500 credits; entry credits expire; 60 credits per 5 second Gen take</td><td>Runway pricing page, read 5 and 20 Dec 2026</td></tr>
-            <tr><td>Adobe Firefly</td><td>Standard $9.99, Pro $19.99, Pro Plus $49.99</td><td>2,000, 4,000 or 10,000 credits; Adobe estimates up to 20, 40 or 100 five second videos</td><td>Adobe Firefly plans page, read 21 to 24 Dec 2026</td></tr>
-            <tr><td>Synthesia</td><td>Starter $19 a month in most reads</td><td>1,250 credits; one 25 Dec read showed $29 during a New Year offer, confirm live card</td><td>Synthesia pricing page, read 23 to 25 Dec 2026</td></tr>
-            <tr><td>HeyGen</td><td>Creator $29, Pro $49 a month</td><td>600 or 1,000 credits; free plan 3 watermarked videos a month</td><td>HeyGen pricing page, read 23 to 25 Dec 2026</td></tr>
-            <tr><td>Descript</td><td>Hobbyist $24, Creator $35 per person</td><td>10 or 30 media hours, 400 or 800 AI credits; free plan watermarked</td><td>Descript pricing page, read 23 to 28 Dec 2026</td></tr>
-            <tr><td>invideo AI</td><td>Two entry ladders shown: Basic $9 per seat for 190 credits, and Starter $20 for 400 credits</td><td>invideo pricing page and billing help show different ladders; check which your account is offered</td><td>invideo pricing and billing help, checked 30 Dec 2026</td></tr>
+            <tr><td>Google Flow with Veo</td><td>Free daily credits; AI Plus $4.99, AI Pro $19.99</td><td>200 or 1,000 monthly credits; Veo Lite 10 credits a clip; Fast and Quality left Flow Dec 5, 2026</td><td>Google Flow help and plans, read Dec 7 to 9, 2026</td></tr>
+            <tr><td>Runway</td><td>Standard $15, Pro $35, Max $95 a month</td><td>625, 2,250 or 9,500 credits; entry credits expire; 60 credits per 5 second Gen take</td><td>Runway pricing page, read Dec 5 and 20, 2026</td></tr>
+            <tr><td>Adobe Firefly</td><td>Standard $9.99, Pro $19.99, Pro Plus $49.99</td><td>2,000, 4,000 or 10,000 credits; Adobe estimates up to 20, 40 or 100 five second videos</td><td>Adobe Firefly plans page, read Dec 21 to 24, 2026</td></tr>
+            <tr><td>Synthesia</td><td>Starter $19 a month in most listings</td><td>1,250 credits; one December 25 listing showed $29 during a New Year offer, confirm live card</td><td>Synthesia pricing page, checked Dec 23 to 25, 2026</td></tr>
+            <tr><td>HeyGen</td><td>Creator $29, Pro $49 a month</td><td>600 or 1,000 credits; free plan 3 watermarked videos a month</td><td>HeyGen pricing page, checked Dec 23 to 25, 2026</td></tr>
+            <tr><td>Descript</td><td>Hobbyist $24, Creator $35 per person</td><td>10 or 30 media hours, 400 or 800 AI credits; free plan watermarked</td><td>Descript pricing page, read Dec 23 to 28, 2026</td></tr>
+            <tr><td>invideo AI</td><td>Two entry ladders shown: Basic $9 per seat for 190 credits, and Starter $20 for 400 credits</td><td>invideo pricing page and billing help show different ladders; check which your account is offered</td><td>invideo pricing and billing help, checked Dec 30, 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "Which AI model is currently the strongest for video?", answer: "It depends on realism, motion, lip sync, continuity or speed. Test the same three prompts on your shortlist." },

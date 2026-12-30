@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
 
-// Locked sample hero standard (26 Dec 2026 consistency batch).
+// Locked sample hero standard (Dec 26, 2026 consistency batch).
 // Every sample page uses this one component: same twilight scene, shade,
 // spacing, eyebrow, H1 scale, white primary CTA, ghost secondary CTA and
 // trust row. Only the words, breadcrumb and the small glass chip differ.

@@ -1300,7 +1300,7 @@ function MarginalRevenueFormula() {
               icon: X,
               tone: "pink",
               title: "Keep ARR out of the division",
-              text: "ARR annualises a subscription base. Putting ARR into a marginal revenue calculation mixes a yearly run rate with a per unit change and produces a number with no clear meaning.",
+              text: "ARR annualizes a subscription base. Putting ARR into a marginal revenue calculation mixes a yearly run rate with a per unit change and produces a number with no clear meaning.",
             },
           ].map((card) => (
             <article className="glass hub-type-card" key={card.title}>

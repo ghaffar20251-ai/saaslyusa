@@ -4,7 +4,7 @@ import { answerQuestion, collectPageEntries } from "@/components/saasly/value-st
 // Fixture mirrors the plumber page: its cost and worth-it FAQs, its Reviews
 // section heading and paragraph, and its Footbridge table row.
 const faqs = [
-  { question: "How much do plumber SEO services cost?", answer: "Published prices read in December 2026 run from $249 a month at Footbridge Media with a website included and no contract, to $2,495 a month plus $5,000 setup at Plumbing and HVAC SEO, and $3,750 a month at Hook Agency." },
+  { question: "How much do plumber SEO services cost?", answer: "Published prices checked in December 2026 run from $249 a month at Footbridge Media with a website included and no contract, to $2,495 a month plus $5,000 setup at Plumbing and HVAC SEO, and $3,750 a month at Hook Agency." },
   { question: "Are plumber SEO services worth it?", answer: "They can be when emergency and planned plumbing searches in your towns bring profitable jobs. A $450 monthly plan at $250 profit per job needs about two extra jobs a month to cover itself." },
   { question: "What do plumber SEO services include?", answer: "Real plumber SEO services include Google Business Profile work, reviews routine, one page per job, citations, technical fixes and call reporting." },
 ];
@@ -123,5 +123,85 @@ describe("SaaSly mascot matching (re-audit 2)", () => {
     expect(answer).toContain("Watches, parts and accessories");
     expect(answer).toContain("6.5% from $1,000 to $7,500, then 3% above");
     expect(answer).not.toContain("Jewelry");
+  });
+});
+
+// Re-audit 3 chatbot leaks: "best" as the qualifying match, a price question
+// landing on a same-named row with no $ figure, and worth-it questions
+// answered by table rows.
+describe("SaaSly mascot matching (re-audit 3)", () => {
+  it("refuses best phone price: best cannot be the qualifying matched word", () => {
+    // Mirrors the leak: a "Best ... Compared" section whose text mentions a
+    // price, so best + price matched while phone matched nothing.
+    const entries = [{
+      kind: "section" as const,
+      title: "Best Plumber SEO Services Compared",
+      text: "Best depends on your starting point. Plans run from $249 a month for a small shop to $3,750 a month for depth.",
+      answer: "Best depends on your starting point. Plans run from $249 a month for a small shop to $3,750 a month for depth.",
+    }];
+    expect(answerQuestion("best phone price", [], entries)).toBeNull();
+    expect(answerQuestion("best phone price", faqs, pageEntries())).toBeNull();
+  });
+  it("still answers a best question whose topic words match", () => {
+    expect(answerQuestion("best plumber seo services", faqs, pageEntries())).toContain("Best depends on your starting point");
+  });
+  it("answers Synthesia price from the row with a $ figure, not the lane row", () => {
+    // Mirrors ai-video-creation-tools: Synthesia appears in the lane table
+    // (no $ figure, "offer pricing") before the cost table ($19/$29).
+    document.body.innerHTML = `
+      <main>
+        <section class="container section hv-light" id="best">
+          <h2>Top AI Video Creation Tools Compared</h2>
+          <div class="hub-table-wrap"><table class="hub-table">
+            <caption class="hub-table-caption">Which lane for which format, and the main limit</caption>
+            <thead><tr><th>Tool</th><th>Best job</th><th>Main limit</th></tr></thead>
+            <tbody>
+              <tr><td>Synthesia</td><td>Training, onboarding, explainers</td><td>Avatar minutes metered, offer pricing</td></tr>
+              <tr><td>HeyGen</td><td>Marketing avatars, dubbing</td><td>Engine choice changes minute cost</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+        <section class="container section hv-light" id="cost">
+          <h2>AI Video Creation Tools Cost Compared</h2>
+          <div class="hub-table-wrap"><table class="hub-table">
+            <caption class="hub-table-caption">What named sources say, with price differences shown</caption>
+            <thead><tr><th>Tool</th><th>Entry price</th><th>Allowance and limit</th><th>Source and date</th></tr></thead>
+            <tbody>
+              <tr><td>Synthesia</td><td>Published prices differ: Starter $19/mo in some listings, $29 in others</td><td>1,250 credits; Pro $89 with 6,000; New Year offer pricing explains part of the difference, verify live card</td><td>Vendor December 2026 prices, checked Dec 23 to 25, 2026</td></tr>
+              <tr><td>HeyGen</td><td>Creator $29/mo, Pro from $49</td><td>600 and 1,000 credits; annual Creator $24; minute cost varies by avatar engine</td><td>Vendor December 2026 prices, checked Dec 23 to 25, 2026</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </main>`;
+    const entries = collectPageEntries(document);
+    for (const q of ["Synthesia price", "Synthesia cost", "how much is Synthesia"]) {
+      const answer = answerQuestion(q, [], entries);
+      expect(answer).toContain("Published prices differ: Starter $19/mo in some listings, $29 in others");
+      expect(answer).not.toContain("Avatar minutes metered");
+    }
+  });
+  it("keeps a generic cost question on the cost FAQ, not a $ table row", () => {
+    expect(answerQuestion("plumber seo cost", faqs, pageEntries())).toContain("$249 a month at Footbridge Media");
+  });
+  it("does not answer worth-it questions from table rows", () => {
+    document.body.innerHTML = `
+      <main>
+        <section class="container section hv-light" id="value">
+          <h2>Plumber SEO Services by Value</h2>
+          <div class="hub-table-wrap"><table class="hub-table">
+            <caption class="hub-table-caption">Plumber SEO value by provider</caption>
+            <thead><tr><th>Provider</th><th>Published price</th><th>What stands out</th></tr></thead>
+            <tbody>
+              <tr><td>Footbridge Media</td><td>$249 a month, $0 setup, no contract</td><td>Website, local SEO, profile and review tools in one bill</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </main>`;
+    const entries = collectPageEntries(document);
+    expect(answerQuestion("is it worth it", [], entries)).toBeNull();
+    const named = answerQuestion("is Footbridge worth it", faqs, entries);
+    expect(named ?? "").not.toContain("Website, local SEO, profile and review tools in one bill");
+    // The worth-it FAQ still answers the plain question.
+    expect(answerQuestion("is it worth it", faqs, entries)).toContain("two extra jobs a month");
   });
 });

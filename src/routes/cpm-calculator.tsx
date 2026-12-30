@@ -10,7 +10,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: cpm calculator. Definitions from Meta and Google
 // Ads help pages, benchmarks from named 2026 sources, checked
-// 30 Dec 2026. No figure taken from a search summary.
+// Dec 30, 2026. No figure taken from a search summary.
 const faqs = [
   { question: "How do you calculate CPM?", answer: "Divide total ad spend by total impressions, then multiply by 1,000. If you spent $500 and received 50,000 impressions, CPM is $500 divided by 50,000, times 1,000, which equals $10.00. Meta defines CPM the same way: the average cost for 1,000 impressions, with its own example of $50 for 10,000 impressions giving a $5 CPM." },
   { question: "What is the CPM formula for cost and impressions?", answer: "Turn the same formula around. Total cost equals CPM times impressions divided by 1,000, so a $10 CPM on 50,000 impressions costs $500. Impressions equal total cost divided by CPM, times 1,000, so a $300 budget at a $15 CPM buys 20,000 impressions. Enter any two values in the calculator above and it solves the third." },
@@ -93,7 +93,7 @@ function Solver() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">CPM, Cost and Impressions Calculator</h3>
-      <p>Pick what you want to solve, enter the other two values. Definitions follow Meta and Google Ads help pages, checked 30 December 2026.</p>
+      <p>Pick what you want to solve, enter the other two values. Definitions follow Meta and Google Ads help pages, checked December 30, 2026.</p>
       <label>Calculate
         <select value={mode} onChange={(e) => setMode(e.target.value)} aria-label="What to calculate">
           <option value="cpm">CPM from cost and impressions</option>
@@ -146,7 +146,7 @@ function CpmCalculator() {
         secondary={{ label: "Platform Benchmarks", href: "#benchmarks" }}
         trust={["Free, no signup", "Meta and Google definitions", "Benchmarks with sources"]}
         caption="CPM prices being seen. It says nothing about clicks or sales until you read it beside CTR and cost per result."
-        chip={{ label: "Definitions checked", detail: "Meta and Google Ads, 30 Dec 2026" }}
+        chip={{ label: "Definitions checked", detail: "Meta and Google Ads, Dec 30, 2026" }}
       />
       <PageTools title="CPM Calculator" summary="Use this free CPM calculator to solve CPM, total cost or impressions, with CTR, CPC, benchmarks by platform and worked examples." pdfHref="/pdf/cpm-calculator-guide.pdf" pdfLabel="Free PDF: CPM Guide" />
 
@@ -282,8 +282,8 @@ function CpmCalculator() {
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Published CPM benchmarks, named sources checked 30 Dec 2026. Methods differ; read as planning bands.</caption>
-            <thead><tr><th>Platform</th><th>UtilityCal, 30 Nov 2026</th><th>BenchMarketing, Dec 2025 to Nov 2026</th><th>CPMKit, 2026 averages</th></tr></thead>
+            <caption className="hub-table-caption">Published CPM benchmarks, named sources checked Dec 30, 2026. Methods differ; read as planning bands.</caption>
+            <thead><tr><th>Platform</th><th>UtilityCal, Nov 30, 2026</th><th>BenchMarketing, Dec 2025 to Nov 2026</th><th>CPMKit, 2026 averages</th></tr></thead>
             <tbody>
               <tr><td>Google Display</td><td>$2 to $6</td><td>Display $4.66 average</td><td>$2.50 average</td></tr>
               <tr><td>TikTok</td><td>$4 to $10</td><td>$9.67 average</td><td>$6.50 average</td></tr>

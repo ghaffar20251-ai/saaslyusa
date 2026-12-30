@@ -14,8 +14,8 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "What does local SEO for home services include?", answer: "A complete program covers your Google Business Profile with the right categories and service area, a steady flow of real reviews with replies, one strong page per core service and town you truly serve, consistent name, address and phone citations, trade schema, and reporting on calls and booked jobs." },
   { question: "How much should I pay for local SEO?", answer: "BizIQ, BrightLocal and WebFX tiers run $399 to $1,299 a month per location, from BizIQ at $399 plus setup through BrightLocal Essentials at $499 and WebFX from $575 to BrightLocal Fully Managed at $1,299. Home services agencies run $499 to $10,000+ a month. Doing it yourself with BrightLocal software runs $41 to $65 a month plus your time. Match price to exact monthly work." },
-  { question: "What is the average cost of local SEO?", answer: "There is no single average worth trusting, because floors buy different scope. BizIQ, BrightLocal and WebFX tiers run $399 to $1,299 a month per location, while home services agencies run $499 to $10,000+ a month. Compare deliverables, term and ownership, not the headline number." },
-  { question: "How much does local SEO for home services cost in 2027?", answer: "Budget from published late 2026 figures: DIY tools $41 to $65 a month; BizIQ, BrightLocal and WebFX tiers $399 to $1,299 a month per location; and home services agencies $499 to $10,000+ a month. Confirm current price, setup fees and contract term before you sign." },
+  { question: "What is the average cost of local SEO?", answer: "There is no single average worth trusting, because floors buy different scope. Managed tiers start at $399 a month per location, while home services agencies run $499 to $10,000+ a month. Compare deliverables, term and ownership, not the headline number." },
+  { question: "How much does local SEO for home services cost in 2027?", answer: "Budget from published late 2026 figures: DIY tools $41 to $65 a month; managed local tiers from $399 a month per location; and home services agencies $499 to $10,000+ a month. Confirm current price, setup fees and contract term before you sign." },
   { question: "Can I do local SEO myself?", answer: "Yes, the foundations are owner friendly: complete your Google Business Profile, hide your home address and set your service area, ask every customer for a review, reply to each one, and publish one solid page per core service. Hire help when content, citations and tracking outgrow your week." },
   { question: "Is doing local SEO worth it?", answer: "It is worth it when the math works: at $750 a month and $450 profit per booked job, you need about 1.7 extra jobs a month to break even. Homeowners search on phones for urgent trades, so map pack visibility turns into calls when reviews and pages back it up." },
   { question: "Is it worth paying for SEO services?", answer: "Pay when a provider names exact monthly work, shows trade examples, lets you own your profile and data, and reports calls and booked jobs. Walk away from guaranteed number one rankings; Google says nobody can guarantee that." },
@@ -156,7 +156,7 @@ function LocalSeoHomeServices() {
           <a href="#faq">FAQ</a>
         </nav>
         <div className="hub-problem-strip glass">
-          <div><Wallet size={22} /><strong>Agencies $499 to $10,000+</strong><span>BizIQ, BrightLocal and WebFX tiers run $399 to $1,299 per location.</span></div>
+          <div><Wallet size={22} /><strong>Agencies $499 to $10,000+</strong><span>Managed tiers from $399 per location; compare exact monthly work.</span></div>
           <div><TriangleAlert size={22} /><strong>Fake town locations</strong><span>Google can suspend the profile.</span></div>
           <div><ShieldCheck size={22} /><strong>Guaranteed number one</strong><span>Google says nobody can guarantee that.</span></div>
           <div><PhoneCall size={22} /><strong>Impressions, no calls</strong><span>Report booked jobs, not positions alone.</span></div>
@@ -176,7 +176,7 @@ function LocalSeoHomeServices() {
         </div></div>
         <VividCarousel
           title="Published local SEO options on this page"
-          caption="Published figures from November to December 2026. BizIQ, BrightLocal and WebFX tiers run $399 to $1,299; home services agencies in the table below run $499 to $10,000+. Confirm current price, scope, term and cancellation with each provider."
+          caption="Published figures from November to December 2026. Managed tiers start at $399 a month per location; home services agencies in the table below run $499 to $10,000+. Confirm current price, scope, term and cancellation with each provider."
           items={[
             { name: "BrightLocal software", tag: "$41 to $65 a month, owner run", text: "Rank tracking, citation monitoring, profile posts and review requests by plan on monthly billing. You do the work; the tool keeps it organized." },
             { name: "BizIQ", tag: "From $399 a month plus $999 setup", text: "Month-to-month local package with listings on Google and 100 plus directories, as listed in December 2026. Count the setup fee in year one." },
@@ -191,20 +191,20 @@ function LocalSeoHomeServices() {
             <caption className="hub-table-caption">Local SEO for home services by published price, scope and watch outs</caption>
             <thead><tr><th>Provider</th><th>Published figure</th><th>What it can buy</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>BrightLocal software</td><td>$41 to $65 a month</td><td>Tracking, citations, posts, review requests</td><td>You do all the work</td><td>Provider pricing, 1 Dec 2026</td></tr>
-              <tr><td>BizIQ</td><td>$399 a month plus $999 setup</td><td>Listings and local package, month-to-month</td><td>Setup lifts year one to $5,787</td><td>Provider pricing, 15 Dec 2026</td></tr>
-              <tr><td>BrightLocal Essentials</td><td>$499 per location a month</td><td>Profile, plan, schema, listings</td><td>Your team builds the pages</td><td>Guides checked 1 to 25 Dec 2026</td></tr>
+              <tr><td>BrightLocal software</td><td>$41 to $65 a month</td><td>Tracking, citations, posts, review requests</td><td>You do all the work</td><td>Provider pricing, Dec 1, 2026</td></tr>
+              <tr><td>BizIQ</td><td>$399 a month plus $999 setup</td><td>Listings and local package, month-to-month</td><td>Setup lifts year one to $5,787</td><td>Provider pricing, Dec 15, 2026</td></tr>
+              <tr><td>BrightLocal Essentials</td><td>$499 per location a month</td><td>Profile, plan, schema, listings</td><td>Your team builds the pages</td><td>Guides checked Dec 1 to 25, 2026</td></tr>
               <tr><td>WebFX</td><td>From $575 per location a month</td><td>Profile, citations, reporting</td><td>One guide said from $725; confirm</td><td>Guides checked Dec 2026</td></tr>
-              <tr><td>BrightLocal Fully Managed</td><td>$1,299 per location a month</td><td>Pages written and built for you</td><td>Page count differs by page; confirm</td><td>Guides checked 1 to 25 Dec 2026</td></tr>
-              <tr><td>Built-Right Digital</td><td>Local SEO $499 a month one city; Essentials $1,499; SEO Plus $3,499; full service $1,499 to $4,999</td><td>Home services agency, month to month, ad spend separate</td><td>The $499 floor buys local work in one city, not the full service program; fuller plans start at $1,499</td><td>Built-Right Digital pricing, Dec 2026</td></tr>
-              <tr><td>Local Legends</td><td>Own plans from $2,500 a month</td><td>Home services plans; the company puts typical home services SEO at $1,000 to $5,000+ a month</td><td>Confirm counted pages, profile work and term at the floor</td><td>Local Legends pricing, Nov 2026</td></tr>
-              <tr><td>Blue Corona</td><td>Audit $2,500 to $3,500; ongoing SEO $2,000 to $10,000+ a month</td><td>Home services agency program</td><td>Full packages start higher than the $2,000 ongoing floor, around $3,500; the brand now sits under RYNO, so confirm which team would run your account</td><td>Blue Corona pricing, Dec 2026</td></tr>
-              <tr><td>Hook Agency</td><td>Local SEO + AEO $3,750 a month; most clients $5,000 to $8,000 total</td><td>Contractor agency program; website $1,000 a month for 12 months if taken</td><td>12 month start, then month to month; canceling inside 12 months owes the balance; roofing clients can pay up to about $4,800, so confirm your trade figure</td><td>Hook Agency pricing, Dec 2026</td></tr>
+              <tr><td>BrightLocal Fully Managed</td><td>$1,299 per location a month</td><td>Pages written and built for you</td><td>Page count differs by page; confirm</td><td>Guides checked Dec 1 to 25, 2026</td></tr>
+              <tr><td>Built-Right Digital</td><td>Local SEO $499 a month one city; Essentials $1,499; SEO Plus $3,499; full service $1,499 to $4,999</td><td>Home services agency, month to month, ad spend separate</td><td>The $499 floor buys local work in one city, not the full service program; fuller plans start at $1,499</td><td><a href="https://builtrightdigital.com/seo-packages-for-contractors/" rel="nofollow noopener" target="_blank">Built-Right Digital SEO packages</a>, Dec 2026</td></tr>
+              <tr><td>Local Legends</td><td>Own plans from $2,500 a month</td><td>Home services plans; the company puts typical home services SEO at $1,000 to $5,000+ a month</td><td>Confirm counted pages, profile work and term at the floor</td><td><a href="https://www.locallegends.marketing/pricing/seo-cost" rel="nofollow noopener" target="_blank">Local Legends SEO pricing</a>, Nov 2026</td></tr>
+              <tr><td>Blue Corona</td><td>Audit $2,500 to $3,500; ongoing SEO $2,000 to $10,000+ a month</td><td>Home services agency program</td><td>Full packages start higher than the $2,000 ongoing floor, around $3,500; the brand now sits under RYNO, so confirm which team would run your account</td><td><a href="https://www.bluecorona.com/digital-marketing/seo/contractors/" rel="nofollow noopener" target="_blank">Blue Corona contractor SEO</a>, Dec 2026</td></tr>
+              <tr><td>Hook Agency</td><td>Local SEO + AEO $3,750 a month; most clients $5,000 to $8,000 total</td><td>Contractor agency program; website $1,000 a month for 12 months if taken</td><td>12 month start, then month to month; canceling inside 12 months owes the balance; roofing clients can pay up to about $4,800, so confirm your trade figure</td><td><a href="https://hookagency.com/pricing/" rel="nofollow noopener" target="_blank">Hook Agency pricing</a>, Dec 2026</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much should I pay for local SEO?", answer: "BizIQ, BrightLocal and WebFX tiers run $399 to $1,299 a month per location; home services agencies run $499 to $10,000+ a month; owner software runs $41 to $65. Match price to exact monthly work." },
+          { question: "How much should I pay for local SEO?", answer: "Managed tiers start at $399 a month per location; home services agencies run $499 to $10,000+ a month; owner software runs $41 to $65. Match price to exact monthly work." },
           { question: "What does local SEO for home services include?", answer: "Profile and categories, service area, reviews with replies, service and town pages, citations, trade schema and booked job reporting." },
           { question: "Can I do local SEO myself?", answer: "Yes, foundations are owner friendly. Hire when content, citations and tracking outgrow your week." },
         ]} />
@@ -216,9 +216,8 @@ function LocalSeoHomeServices() {
           <h2>Local SEO for Home Services <span>Cost</span> Compared</h2>
           <p>
             Price follows who writes the pages and how competitive your
-            metro is. BizIQ, BrightLocal and WebFX tiers run $399 to
-            $1,299 a month per location; home services agencies run $499
-            to $10,000+ a month. A floor is an asking price, not proof
+            metro is. Managed tiers start at $399 a month per location;
+            home services agencies run $499 to $10,000+ a month. A floor is an asking price, not proof
             of scope.
           </p>
         </div></div>
@@ -232,7 +231,7 @@ function LocalSeoHomeServices() {
             { label: "WebFX local from", value: 575, display: "$575" },
             { label: "BrightLocal Fully Managed", value: 1299, display: "$1,299" },
           ]}
-          caption="Entry figures only for the BizIQ, BrightLocal and WebFX tiers. Home services agencies run $499 to $10,000+ a month. The WebFX floor differs across December 2026 guides, $575 versus $725, so confirm current price, setup and scope."
+          caption="Entry figures only for the managed tiers. Home services agencies run $499 to $10,000+ a month. The WebFX floor differs across December 2026 guides, $575 versus $725, so confirm current price, setup and scope."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -248,12 +247,12 @@ function LocalSeoHomeServices() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because floors buy different work. Get
+          Published sources differ because floors buy different work. Get
           deliverables counted in pages, posts, citations and review
           work, plus term, ownership and cancellation, in writing.
         </p>
         <InlineQuestions items={[
-          { question: "What is the average cost of local SEO?", answer: "BizIQ, BrightLocal and WebFX tiers run $399 to $1,299 a month per location; home services agencies run $499 to $10,000+ a month. Compare scope, not averages." },
+          { question: "What is the average cost of local SEO?", answer: "Managed tiers start at $399 a month per location; home services agencies run $499 to $10,000+ a month. Compare scope, not averages." },
           { question: "Is doing local SEO worth it?", answer: "At $750 a month and $450 profit per job, about 1.7 extra jobs a month break even. Run your numbers in the helper below." },
         ]} />
       </section>

@@ -199,11 +199,11 @@ function AiChatbot() {
             <caption className="hub-table-caption">Companies by guide rate, minimum and watch outs</caption>
             <thead><tr><th>Company</th><th>Guide rate</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>BotsCrew</td><td>$50 to $99 an hour, $10,000 minimum</td><td>Chatbot specialist</td><td>Specialist rate needs counted scope</td><td>DevOpsFirm Clutch check, 25 Dec 2026</td></tr>
+              <tr><td>BotsCrew</td><td>$50 to $99 an hour, $10,000 minimum</td><td>Chatbot specialist</td><td>Specialist rate needs counted scope</td><td>DevOpsFirm Clutch check, Dec 25, 2026</td></tr>
               <tr><td>Itransition</td><td>$25 to $49, $25,000 minimum</td><td>Regulated, retrieval, voice, omnichannel</td><td>Minimum overrides cheap hourly math</td><td>Tidio comparison, Nov 2026</td></tr>
-              <tr><td>Cleveroad</td><td>$25 to $49, $10,000 minimum</td><td>Budget custom builds</td><td>Prove evaluation and handoff depth</td><td>DevOpsFirm Clutch check, 25 Dec 2026</td></tr>
-              <tr><td>ScienceSoft</td><td>$50 to $99, $5,000 minimum</td><td>Enterprise and regulated assistants</td><td>FAQ bot sample $20,000 to $70,000</td><td>DevOpsFirm, 25 Dec 2026</td></tr>
-              <tr><td>Toptal</td><td>$100 to $149 an hour</td><td>Senior vetted engineers</td><td>You manage product and quality</td><td>DevOpsFirm platform check, 24 Dec 2026</td></tr>
+              <tr><td>Cleveroad</td><td>$25 to $49, $10,000 minimum</td><td>Budget custom builds</td><td>Prove evaluation and handoff depth</td><td>DevOpsFirm Clutch check, Dec 25, 2026</td></tr>
+              <tr><td>ScienceSoft</td><td>$50 to $99, $5,000 minimum</td><td>Enterprise and regulated assistants</td><td>FAQ bot sample $20,000 to $70,000</td><td>DevOpsFirm, Dec 25, 2026</td></tr>
+              <tr><td>Toptal</td><td>$100 to $149 an hour</td><td>Senior vetted engineers</td><td>You manage product and quality</td><td>DevOpsFirm platform check, Dec 24, 2026</td></tr>
               <tr><td>EffectiveSoft, Appinventiv, IT Rex</td><td>Not printed</td><td>Custom assistants, agentic workflows</td><td>No price to test until a sales call</td><td>Company service pages, checked Dec 2026; no price printed</td></tr>
             </tbody>
           </table>
@@ -235,7 +235,7 @@ function AiChatbot() {
             { label: "AI on your content top, Tidio compilation", value: 120000, display: "$120,000" },
             { label: "Enterprise agent top, Tidio compilation", value: 250000, display: "$250,000" },
           ]}
-          caption="Vendor compilations and guides, not quotes. Sources disagree because scope, region and team seniority differ, which is why counted scope matters."
+          caption="Vendor compilations and guides, not quotes. Published sources differ because scope, region and team seniority differ, which is why counted scope matters."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -245,7 +245,7 @@ function AiChatbot() {
               <tr><td>Tidio benchmark, Sep to Nov 2026</td><td>Scripted $5,000 to $15,000; AI on your content $30,000 to $120,000; agent $80,000 to $250,000</td><td>Median of 11 firm estimates, compiled by a platform vendor</td></tr>
               <tr><td>Reverbico guide, Dec 2026</td><td>Rule FAQ $5,000 to $15,000; retrieval bot $15,000 to $50,000</td><td>Lower retrieval range, run cost $400 to $2,000 a month</td></tr>
               <tr><td>ProLaps small business guide, Dec 2026</td><td>Basic $300 to $2,000; integrated $2,000 to $10,000</td><td>Small studio pricing, far below agency medians</td></tr>
-              <tr><td>Convocore Clutch read, 4 Nov 2026</td><td>Most firms $50 to $99 an hour, company minimums vary by firm; check the named company row</td><td>Directory bands, final price quoted per project</td></tr>
+              <tr><td>Convocore Clutch read, Nov 4, 2026</td><td>Most firms $50 to $99 an hour, company minimums vary by firm; check the named company row</td><td>Directory bands, final price quoted per project</td></tr>
               <tr><td>Tidio benchmark upkeep, 2026</td><td>15 to 20 percent of build cost a year</td><td>Tuning, monitoring and content updates, before model fees</td></tr>
             </tbody>
           </table>

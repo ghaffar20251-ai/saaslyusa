@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "What is an AI invoice generator?", answer: "An AI invoice generator turns plain language, pasted notes or a voice prompt into a structured invoice draft with client details, line items, tax and due date filled in. You review every number, then export a PDF or send it through an account." },
   { question: "What is the best AI invoice generator?", answer: "Best depends on the job. Invoice-Generator.com and Template.net suit free no-signup PDFs, QuickBooks suits branding plus accounting records, Portant suits plain language input with browser-calculated totals, and Canva suits design-led invoices. Compare sending and tracking, not looks alone." },
-  { question: "Is there a free AI invoice generator with no signup?", answer: "Yes. Invoice-Generator.com, Template.net and Portant all let you create and download invoices free without an account, based on vendor pages read in December 2026. Sending online, payment links and tracking usually need a free or paid account." },
+  { question: "Is there a free AI invoice generator with no signup?", answer: "Yes. Invoice-Generator.com, Template.net and Portant all let you create and download invoices free without an account, based on vendor pages checked in December 2026. Sending online, payment links and tracking usually need a free or paid account." },
   { question: "How do I use an AI invoice generator?", answer: "Describe the client, work, quantity or hours, rate, currency and due date in one prompt, or paste the email thread where you agreed the job. Then check the invoice number, tax line, totals and payment details yourself before you export or send." },
   { question: "Can ChatGPT make an invoice for me?", answer: "ChatGPT and similar assistants can draft invoice text, and tools like the HubSpot AI Invoice Generator GPT or Invoice-Generator.com prefilled links turn that draft into a finished document. The numbering, sums and follow-up are still yours to check." },
   { question: "What should every US invoice include?", answer: "A unique invoice number, invoice date, your legal business name and address, the client name and address, each item with quantity and rate, subtotal, sales tax if it applies, total due, due date and payment terms, and how to pay. Add a purchase order number if the client gave one." },
@@ -199,12 +199,12 @@ function AiInvoiceGenerator() {
             <caption className="hub-table-caption">AI invoice generator tools by free option, export and watch outs</caption>
             <thead><tr><th>Tool</th><th>Free option</th><th>Exports</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Invoice-Generator.com</td><td>Unlimited invoices, no signup</td><td>PDF, UBL e-invoice via API</td><td>Browser history lost if cleared; sending needs account</td><td>Vendor pages read Dec 2026</td></tr>
-              <tr><td>Template.net</td><td>Unlimited, no login</td><td>PDF, Word, Excel, PNG, SVG, HTML</td><td>Prompt text goes to an AI provider</td><td>Vendor page read 30 Dec 2026</td></tr>
-              <tr><td>Portant</td><td>Unlimited, no signup</td><td>Word, PDF</td><td>Automation is the paid upsell</td><td>Vendor page read 30 Dec 2026</td></tr>
+              <tr><td>Invoice-Generator.com</td><td>Unlimited invoices, no signup</td><td>PDF, UBL e-invoice via API</td><td>Browser history lost if cleared; sending needs account</td><td>Vendor pages checked Dec 2026</td></tr>
+              <tr><td>Template.net</td><td>Unlimited, no login</td><td>PDF, Word, Excel, PNG, SVG, HTML</td><td>Prompt text goes to an AI provider</td><td>Vendor page read Dec 30, 2026</td></tr>
+              <tr><td>Portant</td><td>Unlimited, no signup</td><td>Word, PDF</td><td>Automation is the paid upsell</td><td>Vendor page read Dec 30, 2026</td></tr>
               <tr><td>QuickBooks generator</td><td>Free unlimited downloads</td><td>PDF, Word, Excel</td><td>No sending, payment link or tracking in generator</td><td>Vendor and pricing checks Dec 2026</td></tr>
-              <tr><td>Canva</td><td>Free templates</td><td>PDF</td><td>Does not calculate, number or track invoices</td><td>Pricing checked 21 to 24 Dec 2026</td></tr>
-              <tr><td>Venngage</td><td>Free, 5 designs</td><td>PNG on Premium, PDF on Business</td><td>Design tool, not a billing ledger</td><td>Pricing checked 19 to 20 Dec 2026</td></tr>
+              <tr><td>Canva</td><td>Free templates</td><td>PDF</td><td>Does not calculate, number or track invoices</td><td>Pricing checked Dec 21 to 24, 2026</td></tr>
+              <tr><td>Venngage</td><td>Free, 5 designs</td><td>PNG on Premium, PDF on Business</td><td>Design tool, not a billing ledger</td><td>Pricing checked Dec 19 to 20, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -330,7 +330,7 @@ function AiInvoiceGenerator() {
           <p>
             Most generators are free to download from. Paid step-ups buy
             design libraries or real billing records. Figures below are
-            published prices read in December 2026; confirm current
+            published prices checked in December 2026; confirm current
             pricing with each vendor.
           </p>
         </div></div>
@@ -359,7 +359,7 @@ function AiInvoiceGenerator() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree on small design-plan figures because billing
+          Published sources differ on small design-plan figures because billing
           period and region change the number. The decision that
           matters is document versus record system, not a dollar or two
           on a template plan.

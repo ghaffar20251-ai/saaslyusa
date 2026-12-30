@@ -9,7 +9,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: top ai agentic tools twitter discussions. Independent
-// guide. Prices from named sources checked 30 Dec 2026.
+// guide. Prices from named sources checked Dec 30, 2026.
 const faqs = [
   { question: "What are the top AI agentic tools people discuss for Twitter?", answer: "Discussion splits into two camps. Builders talk about n8n, Make, CrewAI and browser or digest agents for custom workflows. Creators talk about TweetHunter, Typefully, Ghosti, OpenTweet and NoimosAI for drafting, scheduling and growth on X itself. Enterprise teams use listening tools such as Brandwatch, Sprinklr and Talkwalker." },
   { question: "Is an AI agent allowed to post on X automatically?", answer: "Automated posting through the official X API is allowed when it is not spam. Scripting the X website is not allowed and X warns it may lead to permanent suspension. Automated replies are only allowed to people who asked for them, and AI reply bots need prior written approval from X." },
@@ -85,7 +85,7 @@ function Page() {
         secondary={{ label: "Estimate X API Cost", href: "#helper" }}
         trust={["Independent guide", "Sources named and dated", "No affiliate links on this page"]}
         caption="Approval gates beat full autopilot."
-        chip={{ label: "Sources checked", detail: "Vendor pricing and X automation rules, 30 December 2026" }}
+        chip={{ label: "Sources checked", detail: "Vendor pricing and X automation rules, December 30, 2026" }}
       />
       <PageTools title="Top AI Agentic Tools Twitter Discussions" summary="Top AI agentic tools from Twitter discussions compared by job with prices, X automation rules and an API cost helper." pdfHref="/pdf/top-ai-agentic-tools-twitter-discussions-guide.pdf" pdfLabel="Free PDF: Agentic Tools Guide" />
 
@@ -157,14 +157,14 @@ function Page() {
         <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with limits shown</caption>
           <thead><tr><th>Tool</th><th>Entry price</th><th>Limit</th><th>Source and date</th></tr></thead>
           <tbody>
-            <tr><td>Typefully</td><td>Free 10 posts a month; Creator $99 a year</td><td>Older pages show $12.50 a month; plans repriced</td><td>Vendor pricing via comparisons checked 8 to 23 Dec 2026</td></tr>
-            <tr><td>TweetHunter</td><td>Discover $29, Grow $49 a month</td><td>Vendor FAQ quotes higher; confirm renewal</td><td>Vendor plan cards checked 8 Dec 2026</td></tr>
-            <tr><td>OpenTweet</td><td>Pro $19.99 a month, 150 posts</td><td>Link posts limited by plan credits</td><td><a href="https://opentweet.io/llms-full.txt" rel="nofollow noopener" target="_blank">OpenTweet pricing reference</a>, checked 30 Dec 2026</td></tr>
-            <tr><td>Ghosti</td><td>$18.99 a month, own AI key</td><td>Drafts only, does not schedule or post</td><td>Vendor pricing via comparisons checked 14 Dec 2026</td></tr>
-            <tr><td>NoimosAI</td><td>Pro $99 per user a month</td><td>Credit metered; extra credits $3 per 1,000</td><td>Vendor pricing checked 21 Dec 2026</td></tr>
-            <tr><td>n8n Cloud</td><td>Starter 20 euros a month yearly, 2,500 executions</td><td>Community Edition free if you self host</td><td>Vendor pricing checked 30 Dec 2026</td></tr>
-            <tr><td>Make</td><td>Core $12 a month yearly, 10,000 credits</td><td>Credits burn per module action</td><td>Vendor pricing checked 27 to 30 Dec 2026</td></tr>
-            <tr><td>CrewAI</td><td>Framework free, MIT; AMP Basic free 50 runs</td><td>Enterprise custom, no list price</td><td>Vendor pricing checked 21 Dec 2026</td></tr>
+            <tr><td>Typefully</td><td>Free 10 posts a month; Creator $99 a year</td><td>Older pages show $12.50 a month; plans repriced</td><td>Vendor pricing via comparisons checked Dec 8 to 23, 2026</td></tr>
+            <tr><td>TweetHunter</td><td>Discover $29, Grow $49 a month</td><td>Vendor FAQ quotes higher; confirm renewal</td><td>Vendor plan cards checked Dec 8, 2026</td></tr>
+            <tr><td>OpenTweet</td><td>Pro $19.99 a month, 150 posts</td><td>Link posts limited by plan credits</td><td><a href="https://opentweet.io/llms-full.txt" rel="nofollow noopener" target="_blank">OpenTweet pricing reference</a>, checked Dec 30, 2026</td></tr>
+            <tr><td>Ghosti</td><td>$18.99 a month, own AI key</td><td>Drafts only, does not schedule or post</td><td>Vendor pricing via comparisons checked Dec 14, 2026</td></tr>
+            <tr><td>NoimosAI</td><td>Pro $99 per user a month</td><td>Credit metered; extra credits $3 per 1,000</td><td>Vendor pricing checked Dec 21, 2026</td></tr>
+            <tr><td>n8n Cloud</td><td>Starter 20 euros a month yearly, 2,500 executions</td><td>Community Edition free if you self host</td><td>Vendor pricing checked Dec 30, 2026</td></tr>
+            <tr><td>Make</td><td>Core $12 a month yearly, 10,000 credits</td><td>Credits burn per module action</td><td>Vendor pricing checked Dec 27 to 30, 2026</td></tr>
+            <tr><td>CrewAI</td><td>Framework free, MIT; AMP Basic free 50 runs</td><td>Enterprise custom, no list price</td><td>Vendor pricing checked Dec 21, 2026</td></tr>
             <tr><td>X API</td><td>$0.015 per post, $0.20 with a link</td><td>Pay per use; reads also billed</td><td>X developer pricing summaries checked Dec 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[

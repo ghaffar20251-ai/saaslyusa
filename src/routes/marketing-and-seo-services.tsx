@@ -12,7 +12,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // Prices from named sources checked December 2026, none from AI Overview.
 const faqs = [
   { question: "What are marketing and SEO services?", answer: "Marketing and SEO services combine search engine optimization with wider digital marketing such as paid ads, social media, email and content under one provider. The promise is one team and one report. The risk is thin work in every channel, so each channel needs counted monthly deliverables, not a bundle label." },
-  { question: "How much do marketing and SEO services cost?", answer: "Published reads in late 2026 run from LYFE Marketing SEO at $600 to $2,400 a month and Coalition Technologies local SEO averages of $1,000, to Spork Marketing multi channel bundles at $2,999 to $7,999 a month. Ad spend paid to Google or Meta sits on top of every fee." },
+  { question: "How much do marketing and SEO services cost?", answer: "Published late 2026 prices run from LYFE Marketing SEO at $600 to $2,400 a month and Coalition Technologies local SEO averages of $1,000, to Spork Marketing multi channel bundles at $2,999 to $7,999 a month. Ad spend paid to Google or Meta sits on top of every fee." },
   { question: "Is a full service bundle better than separate specialists?", answer: "A bundle wins on coordination and one accountable team, especially when web development, ads and SEO must ship together. Specialists win on depth in one channel. Many small businesses do best with one strong channel first, then add the next when the first pays for itself." },
   { question: "What should marketing and SEO services include?", answer: "Counted scope per channel: SEO pages, technical fixes and links; ad campaigns with budgets and conversion tracking; social posts counted by platform; email sends counted; and reporting by channel on leads and revenue. If a quote cannot count the work, it is not a plan." },
   { question: "Is ad spend included in the agency fee?", answer: "Almost never. The retainer pays the agency, and media money goes to Google, Meta or LinkedIn on top. A $2,999 bundle with $3,000 of ad spend is $5,999 a month out of the door. Get fee, setup and ad spend as three separate lines in writing." },
@@ -23,7 +23,7 @@ const faqs = [
   { question: "What are the best marketing and SEO services?", answer: "The best fit matches your bottleneck. Local firms need profile, reviews and local pages. Ecommerce needs product SEO, feeds and paid search. B2B needs content and LinkedIn. Coalition publishes campaign averages from $1,000 local to $3,800 ecommerce, which shows how scope moves price." },
   { question: "Should one agency own my ad accounts and analytics?", answer: "No. Ad accounts, analytics, domain, website, profiles and tracking numbers belong in your business name, with the agency granted access. If the agency owns the accounts, leaving means losing campaign history, audiences and data you paid to build." },
   { question: "Why do bundle reports look good while sales stay flat?", answer: "Blended reporting hides weak channels behind strong ones: impressions, reach and rankings rise while calls and orders do not. Demand per channel reporting on leads, cost per lead and revenue, with ad spend shown separately from fees every month." },
-  { question: "What contract length is normal for marketing and SEO services?", answer: "Month to month, three month starts and six or twelve month commitments all exist in published reads. Multiply the fee by the contract months before signing: six months at $2,900 is a $17,400 decision before ad spend. Shorter terms cost more per month but limit the risk." },
+  { question: "What contract length is normal for marketing and SEO services?", answer: "Month to month, three month starts and six or twelve month commitments all exist among published plans. Multiply the fee by the contract months before signing: six months at $2,900 is a $17,400 decision before ad spend. Shorter terms cost more per month but limit the risk." },
   { question: "Can ChatGPT or AI tools replace marketing and SEO services?", answer: "AI tools speed up drafts, research and reporting, but they do not own strategy, tracking, budgets or accountability, and unchecked output invents facts and prices. Use AI inside a measured plan, with a human reviewing anything customer facing." },
   { question: "How do I choose a marketing and SEO services company?", answer: "Ask for counted scope per channel, published or written pricing, contract term and exit terms, account ownership, per channel lead reporting, and references in your type of business. Walk away from guaranteed rankings, blended reports and fees that hide ad spend." },
 ];
@@ -93,7 +93,7 @@ function Page() {
         secondary={{ label: "Run the Budget Math", href: "#helper" }}
         trust={["Independent guide", "Sources named and dated", "No affiliate links on this page"]}
         caption="A bundle is only as good as its weakest channel."
-        chip={{ label: "Sources checked", detail: "Agency pricing reads, December 2026" }}
+        chip={{ label: "Sources checked", detail: "Agency December 2026 prices" }}
       />
       <PageTools title="Marketing and SEO Services" summary="Marketing and SEO services compared: bundle vs specialist, agency prices, fee vs ad spend math and ownership checks." pdfHref="/pdf/marketing-and-seo-services-guide.pdf" pdfLabel="Free PDF: Marketing and SEO Guide" />
 
@@ -119,7 +119,7 @@ function Page() {
           <h2>Marketing and SEO Services <span>Companies</span> by Route</h2>
           <p>SaaSly USA takes no affiliate fee on this page. Pick the route that matches your bottleneck, not the longest service list.</p>
         </div></div>
-        <VividCarousel title="Marketing and SEO services by buying route" caption="Routes from current agency pricing reads and owner discussions. Not ranked or endorsed." items={[
+        <VividCarousel title="Marketing and SEO services by buying route" caption="Routes from December 2026 agency prices and owner discussions. Not ranked or endorsed." items={[
           { name: "Full Service Bundle", tag: "One team, many channels", text: "SEO, ads, social, email and web work under one retainer. Best when channels must ship together and you want one accountable team." },
           { name: "SEO Specialist", tag: "Depth in search", text: "Technical fixes, pages and links from a search only team. Best when organic visibility is the clear bottleneck." },
           { name: "Paid Media Specialist", tag: "Leads this month", text: "Google and Meta ads managed against cost per lead. Best when you need pipeline now and can fund real ad spend." },
@@ -168,7 +168,7 @@ function Page() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">PRICED HONESTLY</span>
           <h2>Marketing and SEO Services <span>Cost</span> Compared</h2>
-          <p>Prices below come from named agency pricing reads in November and December 2026. Averages, entry plans and guide ranges are labeled as what they are, and ad spend always sits on top.</p>
+          <p>Prices below come from named agency prices from November and December 2026. Averages, entry plans and guide ranges are labeled as what they are, and ad spend always sits on top.</p>
         </div></div>
         <BarChart title="Published monthly prices by route" note="US dollars a month, route as labeled, ad spend extra" rows={[
           { label: "LYFE Marketing SEO entry", value: 600, display: "$600/mo" },
@@ -178,20 +178,20 @@ function Page() {
           { label: "Spork bundle entry", value: 2999, display: "$2,999/mo" },
           { label: "Coalition ecommerce average", value: 3800, display: "$3,800/mo" },
           { label: "Spork bundle premier", value: 7999, display: "$7,999/mo" },
-        ]} caption="Named pricing reads Nov-Dec 2026. Averages and survey figures are guides, not quotes. Ad spend extra." />
-        <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with disagreement shown</caption>
+        ]} caption="Named Nov-Dec 2026 prices. Averages and survey figures are guides, not quotes. Ad spend extra." />
+        <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What named sources say, with price differences shown</caption>
           <thead><tr><th>Provider or source</th><th>Published price</th><th>Terms and limit</th><th>Source and date</th></tr></thead>
           <tbody>
-            <tr><td>LYFE Marketing</td><td>SEO $600 to $2,400, social $750 to $1,550, email $500 to $1,400</td><td>Social plus $300 setup; channels priced separately, bundle total is the sum</td><td>Vendor pages via bytown guide, checked 6 Nov 2026</td></tr>
-            <tr><td>Coalition Technologies</td><td>SEO averages $1,000 local, $2,000 metro, $2,900 B2B, $3,800 ecommerce, $4,700 restricted</td><td>Averages by campaign type, not fixed packages or quotes; no contract term published</td><td>Vendor pricing page reads, 25 Nov to 26 Dec 2026</td></tr>
+            <tr><td>LYFE Marketing</td><td>SEO $600 to $2,400, social $750 to $1,550, email $500 to $1,400</td><td>Social plus $300 setup; channels priced separately, bundle total is the sum</td><td>Vendor pages via bytown guide, checked Nov 6, 2026</td></tr>
+            <tr><td>Coalition Technologies</td><td>SEO averages $1,000 local, $2,000 metro, $2,900 B2B, $3,800 ecommerce, $4,700 restricted</td><td>Averages by campaign type, not fixed packages or quotes; no contract term published</td><td>Vendor pricing page checked Nov 25 to Dec 26, 2026</td></tr>
             <tr><td>Spork Marketing</td><td>Multi channel bundle $2,999 to $7,999/mo</td><td>Sized by managed ad spend, $10,000 to $50,000; spend itself extra</td><td>Vendor pricing via cost guide, checked Oct to Nov 2026</td></tr>
-            <tr><td>WebFX</td><td>SEO from $2,900, social from $3,150, content $1,800 to $6,000</td><td>SEO on six month commitment; buying every channel separately passes bundle prices fast</td><td>Vendor pricing reads, Nov 2026</td></tr>
-            <tr><td>Ahrefs survey</td><td>SEO average about $2,917/mo, most common $501 to $1,000</td><td>439 providers, older survey; average pulled up by large retainers</td><td>Ahrefs survey via cost guides, Dec 2026 reads</td></tr>
-            <tr><td>Feedbird guide ranges</td><td>Full service bundle $3,000 to $25,000+/mo, ads management 10 to 20% of spend</td><td>Guide ranges for mid market and enterprise; far above entry bundles, scope explains the gap</td><td>Feedbird pricing guide, read Dec 2026</td></tr>
+            <tr><td>WebFX</td><td>SEO from $2,900, social from $3,150, content $1,800 to $6,000</td><td>SEO on six month commitment; buying every channel separately passes bundle prices fast</td><td>Vendor November 2026 prices</td></tr>
+            <tr><td>Ahrefs survey</td><td>SEO average about $2,917/mo, most common $501 to $1,000</td><td>439 providers, older survey; average pulled up by large retainers</td><td>Ahrefs survey via cost guides, December 2026</td></tr>
+            <tr><td>Feedbird guide ranges</td><td>Full service bundle $3,000 to $25,000+/mo, ads management 10 to 20% of spend</td><td>Guide ranges for mid market and enterprise; far above entry bundles, scope explains the gap</td><td>Feedbird pricing guide, checked Dec 2026</td></tr>
             <tr><td>GoDaddy and Fiverr</td><td>Managed SEO quote based; marketplace gigs from a few dollars</td><td>No flat managed price printed; gigs suit defined tasks, not whole strategy</td><td>Provider pages checked, Dec 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
-          { question: "How much do marketing and SEO services cost?", answer: "Entry SEO from $600, local averages near $1,000, bundles $2,999 to $7,999 a month in late 2026 reads, ad spend extra." },
+          { question: "How much do marketing and SEO services cost?", answer: "Entry SEO from $600, local averages near $1,000, bundles $2,999 to $7,999 a month at late 2026 prices, ad spend extra." },
           { question: "Is ad spend included in the agency fee?", answer: "Almost never. Fee pays the agency, media money goes to the platforms. Separate lines, always." },
         ]} />
       </section>

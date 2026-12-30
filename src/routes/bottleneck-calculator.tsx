@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "What is a bottleneck calculator?", answer: "A bottleneck calculator estimates whether your CPU or your GPU limits frame rate in games. It compares what each part can deliver at your resolution and settings, then reports the gap as a percentage. Treat that percentage as a balance estimate, not a measured frame rate loss." },
   { question: "How do I calculate a CPU bottleneck?", answer: "Take the frame rate your CPU can sustain and the frame rate your GPU can sustain at the same resolution. If the CPU figure is lower, unused GPU capability equals GPU ceiling minus CPU ceiling, divided by GPU ceiling, times 100. A 110 FPS CPU ceiling against a 180 FPS GPU ceiling is a 38.9 percent CPU limit." },
-  { question: "What is a good bottleneck percentage?", answer: "Sources disagree on the bands. IObit calls below 10 percent good and 10 to 20 percent acceptable. Other published models call under 10 percent balanced and 10 to 25 percent mild. Below about 10 percent, most players notice nothing; above 20 percent, check real usage before spending." },
+  { question: "What is a good bottleneck percentage?", answer: "Published sources differ on the bands. IObit calls below 10 percent good and 10 to 20 percent acceptable. Other published models call under 10 percent balanced and 10 to 25 percent mild. Below about 10 percent, most players notice nothing; above 20 percent, check real usage before spending." },
   { question: "Is a 20 percent bottleneck bad?", answer: "Not automatically. A 20 percent GPU limit at high resolution is normal gaming, because the graphics card should be the busy part. A 20 percent CPU limit at 1080p with high refresh targets matters more, because frame rate stops rising when you lower settings." },
   { question: "Are bottleneck calculators accurate?", answer: "Only as a rough balance check. Calculators compare stored average scores, while real limits move with the game engine, settings, frame caps, thermals, background apps and memory speed. Different sites regularly give different percentages for the same pair, so never buy a part from one decimal place." },
   { question: "Why do bottleneck calculators disagree?", answer: "Each site hides different part scores, resolution weights and band thresholds. One model may call 15 percent normal while another calls it a warning. The direction, CPU limit or GPU limit, is usually more trustworthy than the exact number." },
@@ -178,7 +178,7 @@ function BottleneckCalculator() {
         <CeilingCalculator />
         <InlineQuestions items={[
           { question: "How do I calculate a CPU bottleneck?", answer: "GPU ceiling minus CPU ceiling, divided by GPU ceiling, times 100, when the CPU figure is lower. 110 against 180 is 38.9 percent." },
-          { question: "What is a good bottleneck percentage?", answer: "Below about 10 percent is balanced in most published bands. Sources disagree above that, so check the band table below." },
+          { question: "What is a good bottleneck percentage?", answer: "Below about 10 percent is balanced in most published bands. Published sources differ above that, so check the band table below." },
         ]} />
       </section>
 
@@ -321,7 +321,7 @@ function BottleneckCalculator() {
         </div></div>
         <VividCarousel
           title="Bottleneck tools on this page"
-          caption="Vendor pages read December 2026. Accuracy claims are vendor claims, labeled as such."
+          caption="Vendor pages checked December 2026. Accuracy claims are vendor claims, labeled as such."
           items={[
             { name: "PC-Builds", tag: "CPU and GPU at 1080p, 1440p, 4K", text: "Estimates which component limits gaming performance. States the percentage is balance guidance, not guaranteed FPS loss, and says data covers 100 popular games." },
             { name: "IObit", tag: "Adds RAM, storage and use case", text: "Free browser check with resolution, memory, storage and workload inputs. Vendor claims 90 to 95 percent accuracy; treat that as marketing, not measurement." },
@@ -337,7 +337,7 @@ function BottleneckCalculator() {
             <thead><tr><th>Approach</th><th>Inputs</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>PC-Builds</td><td>CPU, GPU, resolution</td><td>Clear accuracy disclaimer</td><td>Scores and game weights hidden</td><td>Vendor page read Dec 2026</td></tr>
-              <tr><td>IObit</td><td>CPU, GPU, RAM, storage, use</td><td>Wider system inputs</td><td>90 to 95% accuracy is a vendor claim</td><td>Vendor page read 30 Dec 2026</td></tr>
+              <tr><td>IObit</td><td>CPU, GPU, RAM, storage, use</td><td>Wider system inputs</td><td>90 to 95% accuracy is a vendor claim</td><td>Vendor page read Dec 30, 2026</td></tr>
               <tr><td>Methodology models</td><td>Part indexes, game, resolution</td><td>Formula and bands published</td><td>Laptops and VRAM overflow often excluded</td><td>PCPartGuide, Sep 2026</td></tr>
               <tr><td>Ceiling calculator here</td><td>Your benchmark FPS ceilings</td><td>Every number traceable</td><td>Needs benchmark figures from reviews</td><td>Formula on this page</td></tr>
               <tr><td>Live usage overlay</td><td>Your PC, your game, your settings</td><td>Actual measurement</td><td>Only after you own the parts</td><td>MSI Afterburner method</td></tr>

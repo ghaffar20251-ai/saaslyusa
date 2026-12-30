@@ -94,7 +94,7 @@ function JobsHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Plumber SEO Services Jobs Helper</h3>
-      <p>Enter what one booked job earns you. Each published plan then shows its year-one total with stated setup included and the extra monthly jobs needed to cover the fee. Prices were read in December 2026; reconfirm scope, setup and today's figure.</p>
+      <p>Enter what one booked job earns you. Each published plan then shows its year-one total with stated setup included and the extra monthly jobs needed to cover the fee. Prices were checked in December 2026; reconfirm scope, setup and today's figure.</p>
       <label>Profit per booked job in dollars
         <input type="number" min={1} max={100000} value={profit}
           onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
@@ -140,7 +140,7 @@ function PlumberSeoServices() {
             Plumber SEO services help a plumbing company appear in Google
             Search and Maps when nearby homeowners need a plumber, through
             profile work, reviews, job pages and local proof. Published
-            prices read in December 2026 start at $249 a month. SaaSly USA
+            prices checked in December 2026 start at $249 a month. SaaSly USA
             does not sell these services; this guide helps you choose well.
           </p>
         </div></div>
@@ -176,7 +176,7 @@ function PlumberSeoServices() {
         </div></div>
         <VividCarousel
           title="Published plumber SEO plans on this page"
-          caption="Figures below were read in December 2026. Reconfirm today's price, scope, setup, term and cancellation route with each provider."
+          caption="Figures below were checked in December 2026. Reconfirm today's price, scope, setup, term and cancellation route with each provider."
           items={[
             { name: "Footbridge Media", tag: "$249 a month, no contract", text: "Site, local SEO, profile management and review tools inside one flat fee with $0 setup stated. Confirm what stays yours on exit." },
             { name: "MarketKeep", tag: "From $450 a month", text: "Rolling monthly local plan; entry tiers carry pages and posts with a short exit clause. Pin towns and counts down in writing." },
@@ -191,11 +191,11 @@ function PlumberSeoServices() {
             <caption className="hub-table-caption">Plumber plans by published price, term and the catches</caption>
             <thead><tr><th>Provider</th><th>Published figure</th><th>What it can buy</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Footbridge Media</td><td>$249 a month, $0 setup, no contract</td><td>Site, local SEO, profile and review tools on one bill</td><td>Bundle depth; confirm site and profile ownership on exit</td><td><a href="https://www.footbridgemedia.com/contractor-marketing/right-marketing-team-contractors" className="text-link">Footbridge Media own program page</a>, checked 30 Dec 2026; confirms $249 a month and $0 setup</td></tr>
-              <tr><td>MarketKeep</td><td>From $450 a month, month to month</td><td>Profile, map pack work, fresh pages and posts at entry level</td><td>Entry scope shifts by market; confirm the counts</td><td>Vendor pricing reads, December 2026</td></tr>
-              <tr><td>CI Web Group</td><td>From $600 a month per market</td><td>Local home services program charged per market</td><td>Per market charges multiply across towns</td><td>Vendor pricing read, 9 Dec 2026</td></tr>
-              <tr><td>Plumbing and HVAC SEO</td><td>$2,495 a month plus $5,000 setup, 12 month term</td><td>Core program: single trade, single location, surrounding cities</td><td>Year one $34,940; check site release terms on exit</td><td>Vendor pricing reads, December 2026</td></tr>
-              <tr><td>Hook Agency</td><td>$3,750 a month</td><td>Local SEO with AI search depth aimed at larger firms</td><td>October 2026 guide cited from $2,800; reconfirm today</td><td>Vendor pricing read, 9 Dec 2026</td></tr>
+              <tr><td>Footbridge Media</td><td>$249 a month, $0 setup, no contract</td><td>Site, local SEO, profile and review tools on one bill</td><td>Bundle depth; confirm site and profile ownership on exit</td><td><a href="https://www.footbridgemedia.com/contractor-marketing/right-marketing-team-contractors" className="text-link">Footbridge Media own program page</a>, checked Dec 30, 2026; confirms $249 a month and $0 setup</td></tr>
+              <tr><td>MarketKeep</td><td>From $450 a month, month to month</td><td>Profile, map pack work, fresh pages and posts at entry level</td><td>Entry scope shifts by market; confirm the counts</td><td>Vendor pricing, checked, December 2026</td></tr>
+              <tr><td>CI Web Group</td><td>From $600 a month per market</td><td>Local home services program charged per market</td><td>Per market charges multiply across towns</td><td>Vendor pricing read, Dec 9, 2026</td></tr>
+              <tr><td>Plumbing and HVAC SEO</td><td>$2,495 a month plus $5,000 setup, 12 month term</td><td>Core program: single trade, single location, surrounding cities</td><td>Year one $34,940; check site release terms on exit</td><td>Vendor pricing, checked, December 2026</td></tr>
+              <tr><td>Hook Agency</td><td>$3,750 a month</td><td>Local SEO with AI search depth aimed at larger firms</td><td>October 2026 guide cited from $2,800; reconfirm today</td><td>Vendor pricing read, Dec 9, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -211,7 +211,7 @@ function PlumberSeoServices() {
           <span className="section-eyebrow">SOURCED COSTS</span>
           <h2>Plumber SEO Services <span>Cost</span> Compared</h2>
           <p>
-            Published prices make the honest baseline. This chart plots vendor figures read in December 2026, and any quote far above these tiers must name the extra towns, pages, links and reporting it buys, in writing.
+            Published prices make the honest baseline. This chart plots vendor figures checked in December 2026, and any quote far above these tiers must name the extra towns, pages, links and reporting it buys, in writing.
           </p>
         </div></div>
         <BarChart
@@ -231,7 +231,7 @@ function PlumberSeoServices() {
             <caption className="hub-table-caption">Published guidance side by side, disagreements visible</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>PlumberEngine cost guide, 4 Oct 2026</td><td>Basic $300 to $800, mid tier $800 to $2,500, full $2,500 plus</td><td>Tier map from publishing agencies; Hook then cited from $2,800</td></tr>
+              <tr><td>PlumberEngine cost guide, Oct 4, 2026</td><td>Basic $300 to $800, mid tier $800 to $2,500, full $2,500 plus</td><td>Tier map from publishing agencies; Hook then cited from $2,800</td></tr>
               <tr><td>December 2026 price reviews</td><td>Most plumbing firms at $500 to $3,000 monthly</td><td>Seller asking prices, not an independent index</td></tr>
               <tr><td>Vendor rate cards, December 2026</td><td>From the $249 bundle to the $3,750 top published plan</td><td>Scope shifts at every level; compare counted work</td></tr>
             </tbody>

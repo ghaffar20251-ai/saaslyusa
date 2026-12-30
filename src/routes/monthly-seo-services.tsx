@@ -211,7 +211,7 @@ function MonthlySeo() {
               <tr><td>Enlightened Media</td><td>$595 / $995 / $1,750+/mo</td><td>Local to multi-city, Growth 4 content pieces</td><td>3-month start, then monthly</td><td>Provider page, Dec 2026</td></tr>
               <tr><td>Thrive Agency</td><td>From $500/mo</td><td>Full-service entry scope by quote</td><td>Month to month reported</td><td>Agency reads, Dec 2026</td></tr>
               <tr><td>Coalition Technologies</td><td>Averages $1,000-$3,800/mo</td><td>Custom scope, averages not packages</td><td>Month to month reported</td><td>Pricing page, Dec 2026</td></tr>
-              <tr><td>WebFX</td><td>$2,900-$9,200/mo</td><td>150-300 phrases, 2-8 content assets/mo</td><td>6-month commitment</td><td>WebFX pricing reads, Dec 2026</td></tr>
+              <tr><td>WebFX</td><td>$2,900-$9,200/mo</td><td>150-300 phrases, 2-8 content assets/mo</td><td>6-month commitment</td><td>WebFX pricing, Dec 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -231,7 +231,7 @@ function MonthlySeo() {
             contains. Lean plans buy on-page basics, link packages
             buy two links, counted retainers buy pages, profile
             work and reporting, and enterprise plans buy a team.
-            Sources disagree because they measure different months,
+            Published sources differ because they measure different months,
             so compare counted scope.
           </p>
         </div></div>
@@ -258,7 +258,7 @@ function MonthlySeo() {
               <tr><td>Loganix reviews, Dec 2026</td><td>$500 setup, then $500 or $1,000/mo</td><td>Two links a month is the whole deliverable</td></tr>
               <tr><td>Enlightened Media, Dec 2026</td><td>$595 / $995 / $1,750+ a month</td><td>Counted local to multi-city scope</td></tr>
               <tr><td>Coalition pricing page, Dec 2026</td><td>Averages $1,000 local to $3,800 ecommerce</td><td>Budget guidance, not a fixed package</td></tr>
-              <tr><td>WebFX pricing reads, Dec 2026</td><td>$2,900 to $9,200/mo, 6-month commitment</td><td>Team, AI tracking, $17,400 minimum entry</td></tr>
+              <tr><td>WebFX pricing, Dec 2026</td><td>$2,900 to $9,200/mo, 6-month commitment</td><td>Team, AI tracking, $17,400 minimum entry</td></tr>
               <tr><td>Ahrefs survey, 439 providers</td><td>Average about $2,917/mo, common $501-$1,000</td><td>Older survey, checked Dec 2026</td></tr>
             </tbody>
           </table>

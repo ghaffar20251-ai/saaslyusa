@@ -208,15 +208,15 @@ function AffordableSeoSmallBusiness() {
             <caption className="hub-table-caption">Small business tiers by published price, counted work and catches</caption>
             <thead><tr><th>Published tier</th><th>Monthly figure</th><th>Counted work</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Boostability Listings</td><td>From $49</td><td>Directory listings covering one location</td><td>Listings alone never rank service pages</td><td>Vendor pricing read 22 Nov to 28 Dec 2026</td></tr>
-              <tr><td>Distribb Pro</td><td>$97</td><td>30 automated articles, link exchange, profile posts</td><td>Exchange links and unchecked articles carry real risk</td><td>Vendor pricing via reviews, 1 to 26 Dec 2026</td></tr>
-              <tr><td>Ranked AI</td><td>$99 per website</td><td>25 keywords, weekly article, on-page work, about 4 backlinks</td><td>$99 must stretch across articles, links and optimization; inspect samples</td><td>Vendor pages read 28 Dec 2026</td></tr>
+              <tr><td>Boostability Listings</td><td>From $49</td><td>Directory listings covering one location</td><td>Listings alone never rank service pages</td><td>Vendor pricing read Nov 22 to Dec 28, 2026</td></tr>
+              <tr><td>Distribb Pro</td><td>$97</td><td>30 automated articles, link exchange, profile posts</td><td>Exchange links and unchecked articles carry real risk</td><td>Vendor pricing via reviews, Dec 1 to 26, 2026</td></tr>
+              <tr><td>Ranked AI</td><td>$99 per website</td><td>25 keywords, weekly article, on-page work, about 4 backlinks</td><td>$99 must stretch across articles, links and optimization; inspect samples</td><td>Vendor pages checked Dec 28, 2026</td></tr>
               <tr><td>Boostability Local Search Starter</td><td>$299 to $499</td><td>Listings, audit, on-page basics and reporting</td><td>Written pages, earned links and strategist excluded</td><td>Vendor pricing read Oct to Dec 2026</td></tr>
-              <tr><td>The Affordable SEO Services Starter</td><td>$299, month to month</td><td>Audit, 5 to 8 keywords, on-page work across up to 5 pages</td><td>New content unlisted; 30 days notice to cancel</td><td>Vendor pages read 23 to 30 Dec 2026</td></tr>
-              <tr><td>Whitespark profile plan</td><td>$499</td><td>Profile management covering posts and reviews</td><td>Profile only; website pages still need work</td><td>Vendor pages read 23 Dec 2026</td></tr>
-              <tr><td>Thrive small business</td><td>From $500, month to month</td><td>Agency local SEO inside a $500 to $1,500 local range</td><td>Monthly output set by quote; get it written down</td><td>Vendor site read 22 Nov 2026</td></tr>
-              <tr><td>The Affordable SEO Services Standard</td><td>$599, month to month</td><td>Up to 10 pages, 2 content pieces, local SEO, 2 to 4 backlinks monthly</td><td>Verify link quality and who writes content</td><td>Vendor pages read 23 to 30 Dec 2026</td></tr>
-              <tr><td>The HOTH managed</td><td>From $1,000</td><td>Dedicated manager spanning content, links and technical work</td><td>Step-up tier; exact output unpublished</td><td>Vendor site read 22 Nov 2026</td></tr>
+              <tr><td>The Affordable SEO Services Starter</td><td>$299, month to month</td><td>Audit, 5 to 8 keywords, on-page work across up to 5 pages</td><td>New content unlisted; 30 days notice to cancel</td><td>Vendor pages checked Dec 23 to 30, 2026</td></tr>
+              <tr><td>Whitespark profile plan</td><td>$499</td><td>Profile management covering posts and reviews</td><td>Profile only; website pages still need work</td><td>Vendor pages checked Dec 23, 2026</td></tr>
+              <tr><td>Thrive small business</td><td>From $500, month to month</td><td>Agency local SEO inside a $500 to $1,500 local range</td><td>Monthly output set by quote; get it written down</td><td>Vendor site read Nov 22, 2026</td></tr>
+              <tr><td>The Affordable SEO Services Standard</td><td>$599, month to month</td><td>Up to 10 pages, 2 content pieces, local SEO, 2 to 4 backlinks monthly</td><td>Verify link quality and who writes content</td><td>Vendor pages checked Dec 23 to 30, 2026</td></tr>
+              <tr><td>The HOTH managed</td><td>From $1,000</td><td>Dedicated manager spanning content, links and technical work</td><td>Step-up tier; exact output unpublished</td><td>Vendor site read Nov 22, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -255,10 +255,10 @@ function AffordableSeoSmallBusiness() {
             <caption className="hub-table-caption">Published sources side by side, disagreements visible</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>Vendor pages read 23 to 28 Dec 2026</td><td>Affordable plans from $49 to $1,000 monthly</td><td>Listings, automation, starter tiers, profile care, managed help</td></tr>
+              <tr><td>Vendor pages checked Dec 23 to 28, 2026</td><td>Affordable plans from $49 to $1,000 monthly</td><td>Listings, automation, starter tiers, profile care, managed help</td></tr>
               <tr><td>Ahrefs poll reported Nov 2026</td><td>Agency local average about $1,819, freelancers about $1,150, 42% charging $250 to $1,000</td><td>Provider poll rather than a quote; fuller scope than starter tiers</td></tr>
               <tr><td>Boostability own pages, Dec 2026</td><td>Professional from $600 on the price card yet $1,200 in its FAQ</td><td>One vendor contradicting itself; confirm before budgeting</td></tr>
-              <tr><td>Agency rate cards read 22 Nov 2026</td><td>WebFX from $2,900 and Searchbloom from $3,000</td><td>Full agency programs: a different product from affordable tiers</td></tr>
+              <tr><td>Agency rate cards read Nov 22, 2026</td><td>WebFX from $2,900 and Searchbloom from $3,000</td><td>Full agency programs: a different product from affordable tiers</td></tr>
             </tbody>
           </table>
         </div>
@@ -414,7 +414,7 @@ function AffordableSeoSmallBusiness() {
         </div>
         <DisclosureNote />
       </section>
-      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Affordable SEO for Small Businesses: What to Buy First</h2><p>Profile accuracy, reviews, service pages and reporting should come before link packages for a small firm. Percepture Launch starts at $3,000 monthly on its pricing page updated 29 November 2026, showing how far the word affordable stretches. At every price, compare counted monthly work, term and ownership.</p></div></div></section>
+      <section className="container section"><div className="hub-section-head"><div><span className="section-eyebrow">COMPLETE GUIDE</span><h2>Affordable SEO for Small Businesses: What to Buy First</h2><p>Profile accuracy, reviews, service pages and reporting should come before link packages for a small firm. Percepture Launch starts at $3,000 monthly on its pricing page updated November 29, 2026, showing how far the word affordable stretches. At every price, compare counted monthly work, term and ownership.</p></div></div></section>
       <MascotChat pageTitle="Affordable SEO Services for Small Business" summary="Affordable SEO services for small business compared by monthly price, exact work included, break-even customers and contract terms, with a budget helper." faqs={faqs} />
     </main>
   );

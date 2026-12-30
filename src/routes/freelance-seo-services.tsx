@@ -233,7 +233,7 @@ function FreelanceSeo() {
             Two honest numbers describe this market. Marketplace
             listings cluster low because the pool is global and
             junior heavy. Established independents with their own
-            clients charge agency adjacent rates. Sources disagree
+            clients charge agency adjacent rates. Published sources differ
             because they measure different freelancers, so compare
             like with like.
           </p>

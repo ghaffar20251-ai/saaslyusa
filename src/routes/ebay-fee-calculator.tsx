@@ -9,7 +9,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: ebay fee calculator. US rates from eBay official
-// seller fees pages, checked 30 Dec 2026. No fee taken from SERP.
+// seller fees pages, checked Dec 30, 2026. No fee taken from SERP.
 const faqs = [
   { question: "How much does eBay take from a $100 sale?", answer: "In most categories without a Store, eBay takes $14.00 from a $100 total sale: a 13.6 percent final value fee of $13.60 plus the $0.40 per order fee. You keep $86.00 before item cost, shipping cost and any Promoted Listings rate. If the buyer also paid shipping or sales tax, the percentage applies to that larger total." },
   { question: "What percentage does eBay take on a $500 sale?", answer: "Most categories pay 13.6 percent of the total amount of the sale plus $0.40 per order. On a $500 total that is $68.00 plus $0.40, so $68.40 in fees and $431.60 kept before your costs. The effective rate is 13.68 percent of the total, falling slightly as price rises because the fixed fee spreads thinner." },
@@ -22,10 +22,10 @@ const faqs = [
   { question: "What is the downside of selling on eBay?", answer: "The fee is charged on the total the buyer pays, including shipping you charge and sales tax, so the real bite on your item price is higher than the headline percentage. Add Promoted Listings pressure, returns, shipping cost rises and low price items where the fixed per order fee eats margin." },
   { question: "Why are sellers leaving eBay?", answer: "Seller communities most often cite the stacked cost: final value fee on shipping and tax, ad rates that feel required for visibility, postage rises and difficult buyers. Others stay because buyer demand for niche and used goods is still hard to replace. Both can be true in different categories." },
   { question: "How much are eBay fees on $1200?", answer: "Most categories without a Store: 13.6 percent of $1,200 is $163.20, plus $0.40 per order, so $163.60 in fees and $1,036.40 kept before your costs. A Basic Store or above usually pays a lower percentage in most categories, which is worth modeling at volume." },
-  { question: "Are eBay fees going up in 2027?", answer: "eBay changes fees from time to time and announces updates in Seller Center. The rates on this page were checked against eBay official seller fee pages on 30 December 2026. Before listing high value items, confirm the current category rate on eBay, because your transaction history is always the final word." },
+  { question: "Are eBay fees going up in 2027?", answer: "eBay changes fees from time to time and announces updates in Seller Center. The rates on this page were checked against eBay official seller fee pages on December 30, 2026. Before listing high value items, confirm the current category rate on eBay, because your transaction history is always the final word." },
   { question: "Why is eBay selling fee so high?", answer: "The percentage bundles marketplace access, buyer traffic, payment processing through managed payments and buyer protection. There is no separate PayPal fee on eBay sales anymore: eBay states you pay one final value fee and do not worry about third party payment processing fees. Whether the bundle is worth it depends on sell through in your category." },
   { question: "How much does eBay take from a $10,000 sale?", answer: "In most categories without a Store, the tier helps: 13.6 percent on the first $7,500 is $1,020.00, then 2.35 percent on the $2,500 above is $58.75, plus $0.40 per order. Total fees $1,079.15, keeping $8,920.85 before costs. The effective rate falls to about 10.8 percent." },
-  { question: "Is this eBay fee calculator free?", answer: "Yes. This eBay fee calculator is free, needs no signup and runs in your browser. It uses US category rates checked against eBay official seller fee pages on 30 December 2026, shows every fee line, and lets you add shipping, sales tax, promotion and costs to see real profit." },
+  { question: "Is this eBay fee calculator free?", answer: "Yes. This eBay fee calculator is free, needs no signup and runs in your browser. It uses US category rates checked against eBay official seller fee pages on December 30, 2026, shows every fee line, and lets you add shipping, sales tax, promotion and costs to see real profit." },
 ];
 
 export const Route = createFileRoute("/ebay-fee-calculator")({
@@ -115,7 +115,7 @@ function FeeCalculator() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">eBay Fee and Profit Calculator</h3>
-      <p>US rates without a Store, checked 30 December 2026. The percentage applies to the total amount of the sale: item price plus shipping charged plus sales tax.</p>
+      <p>US rates without a Store, checked December 30, 2026. The percentage applies to the total amount of the sale: item price plus shipping charged plus sales tax.</p>
       <label>Item price in dollars
         <input type="number" min={0} max={1000000} step="0.01" value={price} onChange={(e) => setPrice(num(e.target.value, 1000000))} />
       </label>
@@ -163,7 +163,7 @@ function EbayFeeCalculator() {
         secondary={{ label: "Category Rates", href: "#rates" }}
         trust={["Free, no signup", "Official US rates, dated", "Profit, not just fees"]}
         caption="eBay charges its percentage on item price plus shipping charged plus sales tax. That one detail changes every margin."
-        chip={{ label: "Rates checked", detail: "eBay official pages, 30 Dec 2026" }}
+        chip={{ label: "Rates checked", detail: "eBay official pages, Dec 30, 2026" }}
       />
       <PageTools title="eBay Fee Calculator" summary="Use this free eBay fee calculator for US final value fees by category, per order fee, promoted rate, payout and profit before you list." pdfHref="/pdf/ebay-fee-calculator-guide.pdf" pdfLabel="Free PDF: eBay Fee Guide" />
 
@@ -217,7 +217,7 @@ function EbayFeeCalculator() {
         </div></div>
         <FeeCalculator />
         <InlineQuestions items={[
-          { question: "Is this eBay fee calculator free?", answer: "Yes, free with no signup. It runs in your browser on US rates checked 30 December 2026." },
+          { question: "Is this eBay fee calculator free?", answer: "Yes, free with no signup. It runs in your browser on US rates checked December 30, 2026." },
           { question: "How much does eBay take from a $100 sale?", answer: "$14.00 in most categories: $13.60 final value fee plus $0.40 per order. You keep $86.00 before costs." },
           { question: "Does eBay charge a PayPal fee too?", answer: "No. Managed payments are inside the final value fee. eBay states one final value fee and no third party payment processing fees." },
         ]} />
@@ -262,13 +262,13 @@ function EbayFeeCalculator() {
             The same $450 item pays about $61.60 in most categories
             and about $30.55 as a guitar. Category selection is a
             pricing decision. Rates below are US, without a Store,
-            from the <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" className="text-link">eBay selling fees page</a> checked 30
-            December 2026.
+            from the <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" className="text-link">eBay selling fees page</a> checked December 30,
+            2026.
           </p>
         </div></div>
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">US final value fee rates without a Store, eBay official pages checked 30 Dec 2026</caption>
+            <caption className="hub-table-caption">US final value fee rates without a Store, eBay official pages checked Dec 30, 2026</caption>
             <thead><tr><th>Category</th><th>Final value fee</th><th>Above threshold</th><th>Per order fee</th></tr></thead>
             <tbody>
               <tr><td>Most categories</td><td>13.6% up to $7,500</td><td>2.35%</td><td>$0.30 / $0.40</td></tr>
@@ -317,7 +317,7 @@ function EbayFeeCalculator() {
         </div></div>
         <VividCarousel
           title="eBay takes, you keep"
-          caption="Computed from official US rates checked 30 December 2026. Before item cost, shipping cost and promotion."
+          caption="Computed from official US rates checked December 30, 2026. Before item cost, shipping cost and promotion."
           items={[
             { name: "$10 sale", tag: "Fees $1.66", text: "13.6 percent is $1.36 plus the $0.30 per order fee at $10 or less. You keep $8.34. Low price items feel the fixed fee most." },
             { name: "$100 sale", tag: "Fees $14.00", text: "$13.60 plus $0.40. You keep $86.00. The cleanest mental model: budget about 14 percent at this price." },

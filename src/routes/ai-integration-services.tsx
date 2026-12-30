@@ -20,7 +20,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "What is an AI integration service?", answer: "AI integration services connect AI models, agents and data pipelines into the software you already run, such as a CRM, ERP, ticketing system or data warehouse. The work covers data access, APIs, permissions, evaluation, human approval and monitoring, so AI acts inside real workflows instead of sitting in a demo." },
   { question: "What do AI integration services include?", answer: "Readiness and data audit, architecture, model and retrieval setup, API and middleware connections, identity and permission rules, guardrails and human approval, evaluation testing, launch, monitoring and tuning. Good scope names each system, each action the AI may take, and who owns code, prompts, logs and data." },
-  { question: "How much do AI integration services cost?", answer: "Published ranges disagree by systems count. One modern system reads $20,000 to $80,000 depending on source, several systems $40,000 to $250,000, plus care at 15 to 25 percent of build cost a year. A legacy system with no API can add far more than the AI itself." },
+  { question: "How much do AI integration services cost?", answer: "Published price ranges differ by systems count. One modern system runs $20,000 to $80,000 in published prices, depending on source, several systems $40,000 to $250,000, plus care at 15 to 25 percent of build cost a year. A legacy system with no API can add far more than the AI itself." },
   { question: "How long do AI integration services take?", answer: "Teamvoy publishes 8 to 12 weeks for a single system with defined requirements and 16 to 20 weeks for multi system work. A paid discovery sprint of about two weeks comes first in strong offers, because data access and permissions decide the real timeline." },
   { question: "Are AI integration services worth it?", answer: "Yes when one workflow repeats at volume, the systems of record are clear, and a person approves consequential actions. It is not worth it when data is stale, permissions are unresolved, or a built in AI feature in your current software already does the job." },
   { question: "How do I choose AI integration services?", answer: "Ask for named production integrations, a data boundary map, permission design per user, evaluation results on real cases, fallback and rollback plan, written rate card and minimum, ownership of code and logs, and monthly model, hosting and care cost in writing." },
@@ -89,7 +89,7 @@ function CostHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Systems and Care Cost Helper</h3>
-      <p>Enter how many systems the AI must connect and a build price. System math uses the KrishaWeb published range read in December 2026. Care uses its 15 to 25 percent of build cost a year. Model and hosting fees sit on top.</p>
+      <p>Enter how many systems the AI must connect and a build price. System math uses the KrishaWeb published December 2026 range. Care uses its 15 to 25 percent of build cost a year. Model and hosting fees sit on top.</p>
       <label>Systems to connect
         <input type="number" min={1} max={50} value={systems}
           onChange={(e) => setSystems(Math.min(50, Math.max(1, Number(e.target.value) || 1)))} />
@@ -109,7 +109,7 @@ function CostHelper() {
           </tbody>
         </table>
       </div>
-      <p className="tool-note">Worked check: 3 systems read $30,000 to $85,000 on the KrishaWeb range, while Teamvoy publishes $120,000 to $250,000 for multi system work, so scope and seniority move price more than the label. Care on a $40,000 build is $6,000 to $10,000 a year, a three year total of $58,000 to $70,000 before model fees.</p>
+      <p className="tool-note">Worked check: 3 systems run $30,000 to $85,000 on the KrishaWeb range, while Teamvoy publishes $120,000 to $250,000 for multi system work, so scope and seniority move price more than the label. Care on a $40,000 build is $6,000 to $10,000 a year, a three year total of $58,000 to $70,000 before model fees.</p>
     </div>
   );
 }
@@ -141,7 +141,7 @@ function AiIntegration() {
             The work covers data access, APIs, permissions, evaluation,
             human approval and monitoring, so AI acts on real records
             safely instead of performing in a demo.
-           One modern system reads $20,000 to $80,000, with yearly care at 15 to 25 percent of build cost.</p>
+           One modern system runs $20,000 to $80,000 in published prices, with yearly care at 15 to 25 percent of build cost.</p>
         </div></div>
         <ImageBand
           src="/pages/ai-integration-services.webp"
@@ -182,10 +182,10 @@ function AiIntegration() {
           items={[
             { name: "Teamvoy", tag: "$40,000 to $80,000 single system", text: "Published tiers, source code and 90 days support included, 8 to 12 weeks single system." },
             { name: "IBM", tag: "Quote on request", text: "Agentic apps and enterprise AI platform with governance, watsonx and cloud partners." },
-            { name: "KrishaWeb", tag: "$20,000 to $45,000 one system", text: "Each further system adds $5,000 to $20,000 in the December 2026 published read." },
+            { name: "KrishaWeb", tag: "$20,000 to $45,000 one system", text: "Each further system adds $5,000 to $20,000 in December 2026 published prices." },
             { name: "AI Superior", tag: "$40,000 to $100,000 medium", text: "Several systems with workflows, below Teamvoy multi system floor. Scope proof matters." },
             { name: "Azumo", tag: "$25 to $49 an hour", text: "Nearshore AI developers, $10,000 minimum listed. You own architecture and quality." },
-            { name: "Clockwise Software", tag: "$15,000 to $30,000 basic", text: "Published bands, but directory minimum reads $50,000 plus. Confirm the real minimum." },
+            { name: "Clockwise Software", tag: "$15,000 to $30,000 basic", text: "Published bands, but directory minimum is $50,000 plus. Confirm the real minimum." },
             { name: "Integration Platforms", tag: "Plumbing, not workflow", text: "AWS Glue, Azure Logic Apps, Composio, Merge and Pipedream connect tools and systems." },
             { name: "Tech Formation", tag: "ChatGPT, LLM and RAG", text: "End to end AI and RAG integration positioning. No public price to test until scoping." },
           ]}
@@ -196,18 +196,18 @@ function AiIntegration() {
             <thead><tr><th>Company</th><th>Published price</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
               <tr><td>Teamvoy</td><td>Single $40,000 to $80,000; multi $120,000 to $250,000</td><td>Transparent tiers, code and docs included</td><td>Multi floor is high, scope must justify it</td><td>Teamvoy service page, Dec 2026</td></tr>
-              <tr><td>KrishaWeb</td><td>One system $20,000 to $45,000; plus $5,000 to $20,000 each</td><td>Clear per system math</td><td>Legacy no API system changes everything</td><td>Published read, 23 Dec 2026</td></tr>
-              <tr><td>AI Superior</td><td>Several systems $40,000 to $100,000</td><td>Medium project range</td><td>Disagrees with Teamvoy floor, test scope</td><td>Published read, 23 Dec 2026</td></tr>
-              <tr><td>Azumo</td><td>$25 to $49 an hour, $10,000 minimum</td><td>Nearshore senior capacity</td><td>You manage product and evaluation</td><td>Directory read, Oct to Dec 2026</td></tr>
+              <tr><td>KrishaWeb</td><td>One system $20,000 to $45,000; plus $5,000 to $20,000 each</td><td>Clear per system math</td><td>Legacy no API system changes everything</td><td>Published prices, checked Dec 23, 2026</td></tr>
+              <tr><td>AI Superior</td><td>Several systems $40,000 to $100,000</td><td>Medium project range</td><td>Below Teamvoy floor, test scope</td><td>Published prices, checked Dec 23, 2026</td></tr>
+              <tr><td>Azumo</td><td>$25 to $49 an hour, $10,000 minimum</td><td>Nearshore senior capacity</td><td>You manage product and evaluation</td><td>Directory listing, Oct to Dec 2026</td></tr>
               <tr><td>IBM</td><td>Not printed</td><td>Governance, agentic apps, enterprise scale</td><td>No price to test until a sales cycle</td><td>IBM service page, Dec 2026</td></tr>
-              <tr><td>Clockwise Software</td><td>Discovery $10,000 to $15,000; basic $15,000 to $30,000</td><td>Price bands before first call</td><td>Directory minimum mismatch</td><td>Guide read, 28 Dec 2026</td></tr>
+              <tr><td>Clockwise Software</td><td>Discovery $10,000 to $15,000; basic $15,000 to $30,000</td><td>Price bands before first call</td><td>Directory minimum mismatch</td><td>Guide checked Dec 28, 2026</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
           { question: "How much do AI integration services cost?", answer: "One system $20,000 to $80,000 by source, several systems $40,000 to $250,000, plus care yearly." },
           { question: "Are AI integration services worth it?", answer: "Yes at repeat volume with clear systems of record. No when data and permissions are unresolved." },
-          { question: "How long do AI integration services take?", answer: "Published single system timelines read 8 to 12 weeks, multi system 16 to 20 weeks." },
+          { question: "How long do AI integration services take?", answer: "Published single system timelines run 8 to 12 weeks, multi system 16 to 20 weeks." },
         ]} />
       </section>
 
@@ -231,18 +231,18 @@ function AiIntegration() {
             { label: "Several systems top, AI Superior", value: 100000, display: "$100,000" },
             { label: "Multi system top, Teamvoy", value: 250000, display: "$250,000" },
           ]}
-          caption="Vendor published ranges, not quotes. Sources disagree because scope, region, seniority and legacy access differ, which is why counted systems matter."
+          caption="Vendor published ranges, not quotes. Published prices differ because scope, region, seniority and legacy access differ, which is why counted systems matter."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
+            <caption className="hub-table-caption">What published sources say, with price differences shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
               <tr><td>Teamvoy service page, Dec 2026</td><td>Single $40,000 to $80,000; multi $120,000 to $250,000</td><td>Includes source code, documentation, 90 days support</td></tr>
-              <tr><td>KrishaWeb via published read, 23 Dec 2026</td><td>One system $20,000 to $45,000; each further $5,000 to $20,000</td><td>Care 15 to 25 percent of build a year</td></tr>
-              <tr><td>AI Superior via published read, 23 Dec 2026</td><td>Several systems $40,000 to $100,000</td><td>Medium projects, below Teamvoy multi floor</td></tr>
+              <tr><td>KrishaWeb published prices, checked Dec 23, 2026</td><td>One system $20,000 to $45,000; each further $5,000 to $20,000</td><td>Care 15 to 25 percent of build a year</td></tr>
+              <tr><td>AI Superior published prices, checked Dec 23, 2026</td><td>Several systems $40,000 to $100,000</td><td>Medium projects, below Teamvoy multi floor</td></tr>
               <tr><td>Maybe.works guide, Dec 2026</td><td>Basic AI feature $10,000 to $30,000; assistant $50,000 to $120,000+</td><td>Feature inside an app, not full systems work</td></tr>
-              <tr><td>Legacy warning, Dec 2026 read</td><td>No API system adds $30,000 to $200,000</td><td>Plus 3 to 8 months, before AI quality work</td></tr>
+              <tr><td>Legacy warning, December 2026 prices</td><td>No API system adds $30,000 to $200,000</td><td>Plus 3 to 8 months, before AI quality work</td></tr>
             </tbody>
           </table>
         </div>

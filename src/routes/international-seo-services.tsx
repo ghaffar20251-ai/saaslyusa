@@ -197,7 +197,7 @@ function InternationalSeoServices() {
             <caption className="hub-table-caption">International SEO services by published price, model and watch outs</caption>
             <thead><tr><th>Provider</th><th>Published figure</th><th>Model</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Day Translations</td><td>Setup $3,783 one-time; content plus SEO from $1,500</td><td>Translation-led, 35-page setup</td><td>Monthly retainer figure not published on page read</td><td>Vendor page read 30 Dec 2026</td></tr>
+              <tr><td>Day Translations</td><td>Setup $3,783 one-time; content plus SEO from $1,500</td><td>Translation-led, 35-page setup</td><td>Monthly retainer figure not published on page read</td><td>Vendor page read Dec 30, 2026</td></tr>
               <tr><td>The SEO Works</td><td>From $2,500 a month</td><td>General SEO packages</td><td>Floor is not international-specific</td><td>SeoProfy comparison, Nov 2026</td></tr>
               <tr><td>TripleDart</td><td>About $3,500 to $5,000 a month</td><td>B2B SaaS multi-locale</td><td>Guides disagree on floor; confirm</td><td>Guides checked Nov to Dec 2026</td></tr>
               <tr><td>NinjaPromo</td><td>Starter $4,000 a month</td><td>40 subscription hours, 3-month minimum</td><td>Hours split across markets dilutes fast</td><td>Guides checked Dec 2026</td></tr>
@@ -248,7 +248,7 @@ function InternationalSeoServices() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because floors buy different market counts.
+          Published sources differ because floors buy different market counts.
           Get markets, languages, pages and links counted in writing,
           plus who implements hreflang, before you sign.
         </p>

@@ -18,8 +18,8 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 // services. Independent choosing guide. Every price is a named vendor or
 // survey figure with source and check date, never a quote.
 const faqs = [
-  { question: "What is the cheapest SEO?", answer: "The cheapest SEO is doing the basics yourself with free Google tools: a complete Google Business Profile, Search Console, reviews and one strong page for each service. The cheapest paid monthly plans we found published are listings management from $49 a month per location at Boostability and managed plans from $99 a month per website at Ranked AI and SEO Rank My Business, prices checked 30 December 2026. Cheap only helps if the plan names exact monthly work." },
-  { question: "How much should SEO services cost?", answer: "In the Ahrefs survey of 439 SEO providers, published 17 December 2023 and updated August 2024, the most common monthly fee was $501 to $1,000 and the average was $2,917 a month. WebFX, checked 30 December 2026, puts a typical retainer at $1,000 to $5,000 a month and small business SEO at $1,500 to $3,500. Plans under $300 exist, but they cover a narrow slice such as listings, tracking or basic fixes." },
+  { question: "What is the cheapest SEO?", answer: "The cheapest SEO is doing the basics yourself with free Google tools: a complete Google Business Profile, Search Console, reviews and one strong page for each service. The cheapest paid monthly plans we found published are listings management from $49 a month per location at Boostability and managed plans from $99 a month per website at Ranked AI and SEO Rank My Business, prices checked December 30, 2026. Cheap only helps if the plan names exact monthly work." },
+  { question: "How much should SEO services cost?", answer: "In the Ahrefs survey of 439 SEO providers, published December 17, 2023 and updated August 2024, the most common monthly fee was $501 to $1,000 and the average was $2,917 a month. WebFX, checked December 30, 2026, puts a typical retainer at $1,000 to $5,000 a month and small business SEO at $1,500 to $3,500. Plans under $300 exist, but they cover a narrow slice such as listings, tracking or basic fixes." },
   { question: "Can ChatGPT do my SEO?", answer: "ChatGPT can help with research, outlines, drafts and checks, but it cannot own your Google Business Profile, reviews, publishing, internal links, technical fixes or measurement, and its output still needs fact checking. Use it as an assistant inside a human process. If a cheap provider uses AI, ask what is automated, who reviews it, and what you approve before anything is published." },
   { question: "What is the cheapest SEO tool available?", answer: "Google Search Console and Google Business Profile are free and cover indexing, queries, profile, reviews and local visibility. That free pair is the right start for a very small budget. Paid tools add keyword data, audits and rank tracking, but a tool alone does not fix pages or win reviews, so buy one only when you know which decision it will change each month." },
   { question: "Can I do SEO on my own for free?", answer: "Yes, especially for a small local business. Google itself says a small local business can probably do much of the work itself, starting with its SEO starter guide. Claim and complete your Business Profile, ask happy customers for reviews, write one clear page per service with prices and areas served, fix titles and internal links, and check Search Console monthly. Pay for help when time, technical problems or competition outgrow that routine." },
@@ -29,7 +29,7 @@ const faqs = [
   { question: "Is SEO difficult to learn?", answer: "The basics are learnable: profile, reviews, service pages, titles, internal links and Search Console. The hard parts are judgment under competition, technical problems, link earning and knowing which pages deserve effort. That is why cheap done-for-you plans exist, and why you should still learn enough basics to judge whether the monthly work is real." },
   { question: "Why is SEO so expensive?", answer: "Because good SEO is skilled human time: research, writing, editing, technical fixes, profile and review work, outreach and reporting. In the Ahrefs survey of 439 providers the average hourly rate was $111, and WebFX lists $75 to $200 an hour. A $99 plan therefore buys very little senior time, which is fine for a narrow task and a warning sign for an everything promise." },
   { question: "Is there a free SEO tool?", answer: "Yes. Google Search Console, Google Business Profile and Google Analytics are free, and together they show queries, indexing, calls, directions and visits. Start there before paying for any tool or service. A cheap provider should set these up in accounts you own and report from them, not lock your data inside its own dashboard." },
-  { question: "How much does SEO cost in 2027?", answer: "Published figures checked 30 December 2026 run from $49 a month for listings only at Boostability and $99 a month managed plans at Ranked AI and SEO Rank My Business, through $299 starter plans, to the Ahrefs survey most common band of $501 to $1,000 a month. WebFX puts small business retainers at $1,500 to $3,500. The right figure depends on scope, competition and who does the work." },
+  { question: "How much does SEO cost in 2027?", answer: "Published figures checked December 30, 2026 run from $49 a month for listings only at Boostability and $99 a month managed plans at Ranked AI and SEO Rank My Business, through $299 starter plans, to the Ahrefs survey most common band of $501 to $1,000 a month. WebFX puts small business retainers at $1,500 to $3,500. The right figure depends on scope, competition and who does the work." },
   { question: "Can I learn SEO in 3 months?", answer: "You can learn and apply the basics in three months: profile and reviews, service pages, titles, internal links, Search Console and simple reporting. Ranking against established competitors usually takes longer. Use the three months to fix foundations and publish useful pages, then judge movement in impressions, calls and inquiries rather than expecting page one on a deadline." },
   { question: "What do cheapest SEO services include?", answer: "It depends on the model. Listings plans clean and manage directory and map listings. Starter managed plans add an audit, on-page fixes, profile setup, rank tracking and reports. Content-led cheap plans add articles and some outreach. What is usually missing at the lowest price is strategy, senior editing, technical development and meaningful link earning, so get the monthly deliverables in writing." },
   { question: "Are cheapest SEO services worth it?", answer: "A cheap plan is worth it when its narrow job matches your bottleneck: wrong listings, an unfinished profile, no tracking, or no steady publishing. It is not worth it when it promises everything, guarantees rankings, or reports activity with no calls or bookings. Google warns that no one can guarantee a number one ranking, so treat any such promise as a reason to walk away." },
@@ -94,7 +94,7 @@ function BudgetHelper() {
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Cheapest SEO Services Budget Helper</h3>
-      <p>Enter a total test budget. The helper shows how many whole months each published starting price would cover, and the first year cost at that price. Starting prices checked 30 December 2026; confirm scope and current price with each vendor.</p>
+      <p>Enter a total test budget. The helper shows how many whole months each published starting price would cover, and the first year cost at that price. Starting prices checked December 30, 2026; confirm scope and current price with each vendor.</p>
       <label>
         Total test budget in dollars
         <input type="number" min={0} value={budget}
@@ -129,7 +129,7 @@ function CheapestSeoServices() {
         secondary={{ label: "Check Your Budget", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell SEO services", "No affiliate links on this page"]}
         caption="Judge the monthly work list, not only the monthly price."
-        chip={{ label: "Prices checked", detail: "Named vendors, 30 December 2026" }}
+        chip={{ label: "Prices checked", detail: "Named vendors, December 30, 2026" }}
       />
       <PageTools title="Cheapest SEO Services" summary="The cheapest SEO services compared by published price, exact monthly work, contract terms and red flags, with sourced survey costs and a budget helper." pdfHref="/pdf/cheapest-seo-services-guide.pdf" pdfLabel="Free PDF: Cheapest SEO Guide" />
 
@@ -141,7 +141,7 @@ function CheapestSeoServices() {
             The cheapest SEO services are narrow monthly plans, not full agency
             programs: listings management from $49 a month per location at
             Boostability, and managed plans from $99 a month at Ranked AI and
-            SEO Rank My Business, prices checked 30 December 2026. They can
+            SEO Rank My Business, prices checked December 30, 2026. They can
             fix listings, profiles, basics and steady publishing. They cannot
             honestly promise rankings, and SaaSly USA does not sell them.
           </p>
@@ -177,12 +177,12 @@ function CheapestSeoServices() {
             not the boldest promise. SaaSly USA has not bought these plans,
             takes no affiliate fee on this page and does not recommend one
             for every business. Prices below are published starting prices
-            checked on each vendor page on 30 December 2026.
+            checked on each vendor page on December 30, 2026.
           </p>
         </div></div>
         <VividCarousel
           title="Cheapest published plans on this page"
-          caption="Starting prices checked 30 December 2026. Confirm current price, scope, contract and cancellation with each vendor before you pay."
+          caption="Starting prices checked December 30, 2026. Confirm current price, scope, contract and cancellation with each vendor before you pay."
           items={[
             { name: "Boostability Listings", tag: "From $49 a month", text: "Listings cleanup and management per location. Best when wrong map and directory details are the bottleneck. No website work at this tier." },
             { name: "Ranked AI Standard", tag: "From $99 a month", text: "Managed plan per website with focus keywords, weekly article, on-page work and outreach. Ask to see recent articles and links for a business like yours." },
@@ -196,15 +196,15 @@ function CheapestSeoServices() {
             <caption className="hub-table-caption">Cheapest SEO services by published starting price, scope and contract notes</caption>
             <thead><tr><th>Plan</th><th>Published starting price</th><th>What it covers</th><th>Watch out for</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Boostability SEO Listings</td><td>From $49 a month per location</td><td>Listing validation, cleanup, management, duplicate removal, call and direction tracking</td><td>No website pages, content or links at this tier</td><td><a href="https://www.boostability.com/pricing/" rel="nofollow noopener" target="_blank">Boostability pricing</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>Ranked AI Standard</td><td>From $99 a month per website</td><td>25 focus keywords, one blog article a week, on-page optimization, outreach, profile work</td><td>Very little senior time fits in $99; inspect article and link quality</td><td><a href="https://www.ranked.ai/docs/getting-started/seo-service-managed" rel="nofollow noopener" target="_blank">Ranked AI service docs</a>, updated 27 Dec 2026</td></tr>
-              <tr><td>SEO Rank My Business</td><td>From $99 a month per campaign</td><td>Local, regional, national or white label campaigns at one flat price</td><td>Money back guarantee is local only, maximum one month, 30 days written notice to cancel</td><td><a href="https://seorankmybusiness.com/seo-campaigns/" rel="nofollow noopener" target="_blank">SEO Rank My Business campaigns</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>Boostability Local Search Starter</td><td>From $299 a month</td><td>Website audit, on-page optimization, Google tools and profile setup, rank tracking, monthly reports</td><td>Ongoing content and backlinks need a higher tier; confirm professional tier price in writing</td><td><a href="https://www.boostability.com/pricing/" rel="nofollow noopener" target="_blank">Boostability pricing</a>, checked 30 Dec 2026</td></tr>
+              <tr><td>Boostability SEO Listings</td><td>From $49 a month per location</td><td>Listing validation, cleanup, management, duplicate removal, call and direction tracking</td><td>No website pages, content or links at this tier</td><td><a href="https://www.boostability.com/pricing/" rel="nofollow noopener" target="_blank">Boostability pricing</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>Ranked AI Standard</td><td>From $99 a month per website</td><td>25 focus keywords, one blog article a week, on-page optimization, outreach, profile work</td><td>Very little senior time fits in $99; inspect article and link quality</td><td><a href="https://www.ranked.ai/docs/getting-started/seo-service-managed" rel="nofollow noopener" target="_blank">Ranked AI service docs</a>, updated Dec 27, 2026</td></tr>
+              <tr><td>SEO Rank My Business</td><td>From $99 a month per campaign</td><td>Local, regional, national or white label campaigns at one flat price</td><td>Money back guarantee is local only, maximum one month, 30 days written notice to cancel</td><td><a href="https://seorankmybusiness.com/seo-campaigns/" rel="nofollow noopener" target="_blank">SEO Rank My Business campaigns</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>Boostability Local Search Starter</td><td>From $299 a month</td><td>Website audit, on-page optimization, Google tools and profile setup, rank tracking, monthly reports</td><td>Ongoing content and backlinks need a higher tier; confirm professional tier price in writing</td><td><a href="https://www.boostability.com/pricing/" rel="nofollow noopener" target="_blank">Boostability pricing</a>, checked Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "What is the cheapest SEO?", answer: "Doing the basics yourself with free Google tools. The cheapest paid plans published are listings from $49 a month per location and managed plans from $99 a month, checked 30 December 2026." },
+          { question: "What is the cheapest SEO?", answer: "Doing the basics yourself with free Google tools. The cheapest paid plans published are listings from $49 a month per location and managed plans from $99 a month, checked December 30, 2026." },
           { question: "Is there a free SEO tool?", answer: "Yes. Google Search Console, Business Profile and Analytics are free and should be set up in accounts you own before you pay any provider." },
           { question: "Can I do SEO on my own for free?", answer: "Yes, especially locally. Complete your profile, earn reviews, publish one strong page per service, fix titles and links, and check Search Console monthly." },
         ]} />
@@ -217,13 +217,13 @@ function CheapestSeoServices() {
           <p>
             Cheap plans sit far below the wider market, and that gap is the
             point: scope must shrink with price. The chart uses published
-            starting prices checked 30 December 2026, plus the low end of the
+            starting prices checked December 30, 2026, plus the low end of the
             most common survey band, so you can see what each step buys.
           </p>
         </div></div>
         <BarChart
           title="Published starting prices compared"
-          note="Monthly, checked 30 December 2026"
+          note="Monthly, checked December 30, 2026"
           rows={[
             { label: "Boostability Listings", value: 49, display: "$49" },
             { label: "Ranked AI Standard", value: 99, display: "$99" },
@@ -231,7 +231,7 @@ function CheapestSeoServices() {
             { label: "Boostability Starter", value: 299, display: "$299" },
             { label: "Ahrefs most common band, low end", value: 501, display: "$501" },
           ]}
-          caption="Vendor starting prices checked 30 December 2026. Ahrefs band from its survey of 439 SEO providers, published 17 December 2023, updated August 2024."
+          caption="Vendor starting prices checked December 30, 2026. Ahrefs band from its survey of 439 SEO providers, published December 17, 2023, updated August 2024."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
@@ -245,7 +245,7 @@ function CheapestSeoServices() {
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because they measure different things: a global
+          Published sources differ because they measure different things: a global
           provider survey, an agency pricing guide, and entry tickets. Use
           them as market signals, not quotes. Your quote should name monthly
           deliverables, who does the work, contract length, setup fees,

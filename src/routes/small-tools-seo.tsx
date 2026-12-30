@@ -10,13 +10,13 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: small tools seo. Branded intent for SmallSEOTools.com.
 // SaaSly USA is independent, not affiliated, no affiliate links on this page.
-// Prices read on the vendor site 30 Dec 2026, never a quote.
+// Prices read on the vendor site Dec 30, 2026, never a quote.
 const faqs = [
   { question: "What is Small Tools SEO?", answer: "Small Tools SEO usually means SmallSEOTools.com, a browser suite of single purpose utilities for plagiarism checks, paraphrasing, grammar, keyword density, backlink and domain checks, image compression and basic site audits. Most tools open free with fair usage caps and ads. Paid plans mainly raise word and URL allowances." },
-  { question: "Is SmallSEOTools free?", answer: "Most tools can be used without paying, inside fair usage limits. The plagiarism checker allows up to 1,000 words per free scan on the vendor page read 30 December 2026. Paid All in One plans were listed at $11.99 a week, $9.99 a month and $119.88 a year. Confirm current pricing before you buy." },
+  { question: "Is SmallSEOTools free?", answer: "Most tools can be used without paying, inside fair usage limits. The plagiarism checker allows up to 1,000 words per free scan on the vendor page read December 30, 2026. Paid All in One plans were listed at $11.99 a week, $9.99 a month and $119.88 a year. Confirm current pricing before you buy." },
   { question: "Is SmallSEOTools plagiarism checker accurate?", answer: "It is a useful first pass for exact copying from public web pages, not final proof. In competitor published tests in October 2026 it found 2 of 3 planted sources, and a Scribbr test cited there detected 44 percent of inserted plagiarism. Reworded, paywalled and academic sources can be missed." },
   { question: "Is SmallSEOTools safe to use?", answer: "For text you plan to publish anyway, the risk is low. The vendor states submitted content is used to generate the report and handled confidentially. Keep confidential, client, legal or unpublished research documents out of any free checker, because you cannot verify deletion yourself." },
-  { question: "What is the SmallSEOTools word limit?", answer: "The free plagiarism checker supports up to 1,000 words per scan, with fair usage, on the vendor page read 30 December 2026. Paid plans raise per search limits up to 30,000 words depending on plan, and word allowances expire with the plan instead of carrying forward." },
+  { question: "What is the SmallSEOTools word limit?", answer: "The free plagiarism checker supports up to 1,000 words per scan, with fair usage, on the vendor page read December 30, 2026. Paid plans raise per search limits up to 30,000 words depending on plan, and word allowances expire with the plan instead of carrying forward." },
   { question: "Does SmallSEOTools need sign up?", answer: "Free tools generally open without an account, which is the main appeal. Paid plans need an account so word and URL allowances can be tracked. Expect captchas and ads on free pages, and prompts to turn off an ad blocker." },
   { question: "What are the best small tools SEO utilities?", answer: "The strongest jobs are contained ones with verifiable answers: plagiarism first pass, keyword density, word count, case conversion, image compression, meta tag generation, sitemap and robots generators. Keyword volume, backlink totals and authority scores are estimates, so treat them as rough signals only." },
   { question: "Can small SEO tools replace Ahrefs or Semrush?", answer: "No. Small utility sites have no saved projects, no ongoing rank tracking and far smaller link and keyword indexes. Use them for one off checks. For competitor backlinks, keyword research at scale and scheduled audits, a real suite or its free tier is the right tool." },
@@ -118,7 +118,7 @@ function SmallToolsSeo() {
         secondary={{ label: "Word Budget Helper", href: "#budget" }}
         trust={["Independent guide", "Not affiliated with SmallSEOTools", "No affiliate links on this page"]}
         caption="One off checks in the browser, honest limits before you trust a score."
-        chip={{ label: "Prices read", detail: "Vendor site, 30 Dec 2026" }}
+        chip={{ label: "Prices read", detail: "Vendor site, Dec 30, 2026" }}
       />
       <PageTools title="Small Tools SEO" summary="SmallSEOTools free limits, published prices, plagiarism accuracy, safety, best utilities and free alternatives compared." pdfHref="/pdf/small-tools-seo-guide.pdf" pdfLabel="Free PDF: Small Tools SEO Guide" />
 
@@ -171,7 +171,7 @@ function SmallToolsSeo() {
         </div></div>
         <VividCarousel
           title="Small SEO utilities by job"
-          caption="Tool categories as listed on SmallSEOTools.com, read 30 December 2026. SaaSly USA is not affiliated and takes no fee."
+          caption="Tool categories as listed on SmallSEOTools.com, read December 30, 2026. SaaSly USA is not affiliated and takes no fee."
           items={[
             { name: "Plagiarism checker", tag: "Free to 1,000 words a scan", text: "Exact and partial match panels with source links and PDF or Word reports. A first pass for public web copying, not academic proof." },
             { name: "Paraphraser and rewriter", tag: "Paid allowances raise caps", text: "Sentence rewrites with tone modes. Always edit for meaning and facts, because fluent output can still be wrong or copied in structure." },
@@ -186,12 +186,12 @@ function SmallToolsSeo() {
             <caption className="hub-table-caption">Small tools SEO jobs, trust level and better source</caption>
             <thead><tr><th>Job</th><th>Trust the result?</th><th>Why</th><th>Better source</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Word count, density, case</td><td>Yes</td><td>Math on your own text</td><td>Any editor</td><td>Vendor tool list, 30 Dec 2026</td></tr>
+              <tr><td>Word count, density, case</td><td>Yes</td><td>Math on your own text</td><td>Any editor</td><td>Vendor tool list, Dec 30, 2026</td></tr>
               <tr><td>Plagiarism first pass</td><td>Partly</td><td>Public web index only</td><td>Turnitin or Copyscape for stakes</td><td>Vendor page and Oct 2026 tests</td></tr>
               <tr><td>Keyword volume</td><td>Rough only</td><td>Limited keyword data</td><td>Ahrefs, Semrush, Mangools</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Backlink totals</td><td>Rough only</td><td>Small crawl index</td><td>Ahrefs free for verified sites</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Your own rankings</td><td>No</td><td>Third party estimate</td><td>Google Search Console, free</td><td>Google, checked Dec 2026</td></tr>
-              <tr><td>Alexa rank checker</td><td>Skip it</td><td>Alexa retired in May 2022, so any Alexa rank shown now is stale</td><td>Search Console and Bing Webmaster Tools for your own traffic</td><td>DigitalVidya guide read 30 Dec 2026</td></tr>
+              <tr><td>Alexa rank checker</td><td>Skip it</td><td>Alexa retired in May 2022, so any Alexa rank shown now is stale</td><td>Search Console and Bing Webmaster Tools for your own traffic</td><td>DigitalVidya guide read Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -208,14 +208,14 @@ function SmallToolsSeo() {
           <h2>Small Tools SEO <span>Prices</span> Compared</h2>
           <p>
             Paid plans sell allowances, not SEO data: words for writing
-            tools, URLs for domain checks. The vendor page read on 30
-            December 2026 disagrees with itself in places, so both
+            tools, URLs for domain checks. The vendor page checked December 30, 2026,
+            shows different figures in places, so both
             figures are shown. Confirm before you buy.
           </p>
         </div></div>
         <BarChart
           title="Published SmallSEOTools plan prices"
-          note="Headline All in One prices, vendor site 30 Dec 2026. Weekly and monthly are different billing periods, do not add them."
+          note="Headline All in One prices, vendor site Dec 30, 2026. Weekly and monthly are different billing periods, do not add them."
           rows={[
             { label: "All in One monthly", value: 9.99, display: "$9.99/mo" },
             { label: "All in One weekly", value: 11.99, display: "$11.99/wk" },
@@ -229,12 +229,12 @@ function SmallToolsSeo() {
             <caption className="hub-table-caption">Published prices with disagreement shown</caption>
             <thead><tr><th>Plan</th><th>Published figure</th><th>What it buys</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Free</td><td>$0, fair usage</td><td>Most tools, plagiarism to 1,000 words a scan</td><td>Ads, captchas, caps</td><td>Vendor pages, 30 Dec 2026</td></tr>
-              <tr><td>All in One monthly</td><td>$9.99 a month</td><td>Bundle allowances across writing tools</td><td>Allowances expire, no carry forward</td><td>Vendor pricing, 30 Dec 2026</td></tr>
-              <tr><td>All in One weekly</td><td>$11.99 a week</td><td>Short burst of allowances</td><td>More than monthly for a quarter of the time</td><td>Vendor pricing, 30 Dec 2026</td></tr>
-              <tr><td>All in One yearly</td><td>$119.88 a year</td><td>Year of bundle allowances</td><td>Equals 12 monthly payments at headline</td><td>Vendor pricing, 30 Dec 2026</td></tr>
-              <tr><td>Plagiarism single tool</td><td>$14.80 a month section</td><td>Plagiarism words only</td><td>Disagrees with $9.99 bundle headline</td><td>Vendor pricing, 30 Dec 2026</td></tr>
-              <tr><td>Enterprise and LMS</td><td>Custom</td><td>API, LMS integrations, permissions</td><td>Sales only, no published price</td><td>Vendor pricing, 30 Dec 2026</td></tr>
+              <tr><td>Free</td><td>$0, fair usage</td><td>Most tools, plagiarism to 1,000 words a scan</td><td>Ads, captchas, caps</td><td>Vendor pages, Dec 30, 2026</td></tr>
+              <tr><td>All in One monthly</td><td>$9.99 a month</td><td>Bundle allowances across writing tools</td><td>Allowances expire, no carry forward</td><td>Vendor pricing, Dec 30, 2026</td></tr>
+              <tr><td>All in One weekly</td><td>$11.99 a week</td><td>Short burst of allowances</td><td>More than monthly for a quarter of the time</td><td>Vendor pricing, Dec 30, 2026</td></tr>
+              <tr><td>All in One yearly</td><td>$119.88 a year</td><td>Year of bundle allowances</td><td>Equals 12 monthly payments at headline</td><td>Vendor pricing, Dec 30, 2026</td></tr>
+              <tr><td>Plagiarism single tool</td><td>$14.80 a month section</td><td>Plagiarism words only</td><td>Disagrees with $9.99 bundle headline</td><td>Vendor pricing, Dec 30, 2026</td></tr>
+              <tr><td>Enterprise and LMS</td><td>Custom</td><td>API, LMS integrations, permissions</td><td>Sales only, no published price</td><td>Vendor pricing, Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -274,7 +274,7 @@ function SmallToolsSeo() {
             <tbody>
               <tr><td>Scribbr inserted plagiarism test</td><td>44 percent detected, 1.8 of 5</td><td>Cited by a competing checker</td><td>Phrasly review, Oct 2026 tests</td></tr>
               <tr><td>Three planted sources test</td><td>2 of 3 sources found</td><td>One test, four samples, competitor run</td><td>Phrasly Reddit tools test, Oct 2026</td></tr>
-              <tr><td>Vendor claim</td><td>Billions of sources, exact and partial match</td><td>Vendor claim, no published method</td><td>Vendor checker page, 30 Dec 2026</td></tr>
+              <tr><td>Vendor claim</td><td>Billions of sources, exact and partial match</td><td>Vendor claim, no published method</td><td>Vendor checker page, Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -337,7 +337,7 @@ function SmallToolsSeo() {
               <tr><td>Ahrefs free tools</td><td>Verified sites</td><td>Starter $29 a month</td><td>Backlinks and audit for your site</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Mangools</td><td>5 lookups a day</td><td>Basic $37.70 a month annual</td><td>Keyword research, simple interface</td><td>Guides checked Dec 2026</td></tr>
               <tr><td>Screaming Frog</td><td>500 URLs</td><td>License per user, check vendor</td><td>Technical crawl of your site</td><td>Guides checked Dec 2026</td></tr>
-              <tr><td>SmallSEOTools</td><td>Fair usage caps</td><td>All in One $9.99 a month</td><td>Plagiarism and text utilities</td><td>Vendor pricing, 30 Dec 2026</td></tr>
+              <tr><td>SmallSEOTools</td><td>Fair usage caps</td><td>All in One $9.99 a month</td><td>Plagiarism and text utilities</td><td>Vendor pricing, Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>

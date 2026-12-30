@@ -208,13 +208,13 @@ function AutomotiveSeoServices() {
             <caption className="hub-table-caption">Automotive SEO companies by published price, scope and watch outs</caption>
             <thead><tr><th>Company or route</th><th>Monthly figure</th><th>Counted scope</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Dealer.com GM program</td><td>$749, $1,099 or $1,899</td><td>OEM program SEO tiers</td><td>Program and platform bound; tier contents differ</td><td>Agency checks 30 Nov to 1 Dec 2026</td></tr>
+              <tr><td>Dealer.com GM program</td><td>$749, $1,099 or $1,899</td><td>OEM program SEO tiers</td><td>Program and platform bound; tier contents differ</td><td>Agency checks Nov 30 to Dec 1, 2026</td></tr>
               <tr><td>Dealer.com Porsche program</td><td>$659, $999 or $1,919</td><td>Standard, Advanced, Premium tiers</td><td>May 2025 rate card; contents not listed</td><td>Rate card collected Nov 2026</td></tr>
-              <tr><td>VulcanAX</td><td>$1,165, $1,615 or $2,425 per rooftop</td><td>Technical work, schema, counted content actions, reporting</td><td>Onboarding $1,000 to $2,000 once per group</td><td>Vendor pricing read 30 Dec 2026</td></tr>
-              <tr><td>Dealer Authority</td><td>$1,400, $2,000 or $2,500</td><td>Single rooftop SEO, month to month</td><td>Confirm model page and link counts in writing</td><td>Agency check 30 Nov 2026</td></tr>
+              <tr><td>VulcanAX</td><td>$1,165, $1,615 or $2,425 per rooftop</td><td>Technical work, schema, counted content actions, reporting</td><td>Onboarding $1,000 to $2,000 once per group</td><td>Vendor pricing read Dec 30, 2026</td></tr>
+              <tr><td>Dealer Authority</td><td>$1,400, $2,000 or $2,500</td><td>Single rooftop SEO, month to month</td><td>Confirm model page and link counts in writing</td><td>Agency check Nov 30, 2026</td></tr>
               <tr><td>DealerOn Honda program</td><td>$1,499, $2,000 or $3,000</td><td>Model pages, blogs, comparisons, citations, reputation</td><td>Program tiers; platform is DealerOn</td><td>Program page collected Nov 2026</td></tr>
-              <tr><td>A3 Brands</td><td>$2,499, $3,499 or $4,999</td><td>Model and city pages, AI visibility reporting</td><td>Six month start before month to month</td><td>Agency check 1 Dec 2026</td></tr>
-              <tr><td>C-4 Analytics, Wikimotive</td><td>Not printed</td><td>SEO with paid search and OEM programs</td><td>No price to test until a sales call</td><td>Service pages read 30 Dec 2026</td></tr>
+              <tr><td>A3 Brands</td><td>$2,499, $3,499 or $4,999</td><td>Model and city pages, AI visibility reporting</td><td>Six month start before month to month</td><td>Agency check Dec 1, 2026</td></tr>
+              <tr><td>C-4 Analytics, Wikimotive</td><td>Not printed</td><td>SEO with paid search and OEM programs</td><td>No price to test until a sales call</td><td>Service pages checked Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -255,16 +255,16 @@ function AutomotiveSeoServices() {
             <caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
-              <tr><td>Dealer.com GM program sheet, checked 1 Dec 2026</td><td>$749, $1,099, $1,899 a month</td><td>OEM program tiers inside the Cox stack</td></tr>
+              <tr><td>Dealer.com GM program sheet, checked Dec 1, 2026</td><td>$749, $1,099, $1,899 a month</td><td>OEM program tiers inside the Cox stack</td></tr>
               <tr><td>Dealer.com Porsche rate card, May 2025</td><td>$659, $999, $1,919 a month</td><td>Same vendor, different OEM program, older card</td></tr>
               <tr><td>DealerOn Honda program, collected Nov 2026</td><td>$1,499, $2,000, $3,000 a month</td><td>Counted model pages, blogs and reputation by tier</td></tr>
               <tr><td>Independent rate cards, Nov to Dec 2026</td><td>Dealer Authority $1,400 to $2,500; A3 Brands $2,499 to $4,999</td><td>Month to month vs six month start; scope differs</td></tr>
-              <tr><td>AgencySEO guide, 13 Dec 2026</td><td>Repair shop $800 to $2,000; single store $2,000 to $3,500; group $3,500 to $5,000 plus</td><td>Typical bands labeled as assumptions, not a quote</td></tr>
+              <tr><td>AgencySEO guide, Dec 13, 2026</td><td>Repair shop $800 to $2,000; single store $2,000 to $3,500; group $3,500 to $5,000 plus</td><td>Typical bands labeled as assumptions, not a quote</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
-          Sources disagree because scope and program differ. A $749 OEM
+          Published sources differ because scope and program differ. A $749 OEM
           program tier, a $1,400 month to month rooftop plan and a $2,499
           model page program are not the same product. Compare counted
           monthly work, platform access, contract length and lead

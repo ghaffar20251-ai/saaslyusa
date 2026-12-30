@@ -14,7 +14,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: is deferred revenue a liability. Rules checked against
-// ASC 606-10-45-2 and IFRS 15 paragraph 106 on 30 Dec 2026. Every worked
+// ASC 606-10-45-2 and IFRS 15 paragraph 106 on Dec 30, 2026. Every worked
 // number is an example only, recomputed by hand.
 const faqs = [
   { question: "What is the entry for deferred revenue?", answer: "When the customer pays in advance, debit Cash and credit Deferred Revenue for the full amount. As you deliver each period, debit Deferred Revenue and credit Revenue for the part earned. Example: $12,000 for 12 months is $1,000 a month, so each month debit Deferred Revenue $1,000 and credit Revenue $1,000." },
@@ -226,7 +226,7 @@ function IsDeferredRevenueALiability() {
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">Three names, one balance, checked 30 December 2026</caption>
+            <caption className="hub-table-caption">Three names, one balance, checked December 30, 2026</caption>
             <thead><tr><th>Label you may see</th><th>Where it is used</th><th>Same balance?</th></tr></thead>
             <tbody>
               <tr><td>Deferred revenue</td><td>Most balance sheets, software reports, board decks</td><td>Yes</td></tr>
@@ -369,7 +369,7 @@ function IsDeferredRevenueALiability() {
           </article>
           <article className="glass hub-check-card">
             <h3>When It Turns Bad</h3>
-            <p>The cash is spent, delivery costs more than the price charged, customers cancel for refunds, or old balances sit unrecognised because nobody tracked the schedule.</p>
+            <p>The cash is spent, delivery costs more than the price charged, customers cancel for refunds, or old balances sit unrecognized because nobody tracked the schedule.</p>
           </article>
         </div>
         <p className="copy-body">

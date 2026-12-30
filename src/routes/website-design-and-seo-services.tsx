@@ -205,12 +205,12 @@ function WebsiteDesignSeo() {
             <caption className="hub-table-caption">Routes by published price and watch outs</caption>
             <thead><tr><th>Route</th><th>Published price</th><th>Strength</th><th>Watch out</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>GoDaddy / Squarespace</td><td>$9.99 / $19 a month billed annually</td><td>Fastest cheap launch</td><td>You do structure and copy; design stays behind</td><td>Vendor pricing reads, Dec 2026</td></tr>
+              <tr><td>GoDaddy / Squarespace</td><td>$9.99 / $19 a month billed annually</td><td>Fastest cheap launch</td><td>You do structure and copy; design stays behind</td><td>Vendor pricing, checked, Dec 2026</td></tr>
               <tr><td>Sleek Web Designs</td><td>Builds $499-$1,399; SEO $300/mo; bundles $59-$1,199/mo</td><td>Every package priced in public</td><td>Check keyword and page counts per tier</td><td>Vendor pricing page, Dec 2026</td></tr>
               <tr><td>Vexel Growth</td><td>Builds $697-$2,997; SEO $797-$1,497/mo</td><td>Fixed tiers, month to month SEO</td><td>Hosting management priced separately; confirm renewal</td><td>Vendor pricing page, Dec 2026</td></tr>
               <tr><td>Dat Design Lab</td><td>Simple site $1,200-$2,500; redesign $1,500-$3,000</td><td>Fixed quote, local SEO setup from $600</td><td>Care plans $39-$199/mo on top</td><td>Vendor pricing, Nov 2026</td></tr>
-              <tr><td>Network Solutions</td><td>Design by quote; builder price by term; confirm renewal</td><td>Domain, hosting, email in one place</td><td>One revision round; renewal prices rise</td><td>Vendor pages read, Dec 2026</td></tr>
-              <tr><td>Coalition Technologies</td><td>No design list; local SEO avg $1,000/mo</td><td>Design plus campaign scale</td><td>Averages are not your quote</td><td>Vendor pricing reads, Dec 2026</td></tr>
+              <tr><td>Network Solutions</td><td>Design by quote; builder price by term; confirm renewal</td><td>Domain, hosting, email in one place</td><td>One revision round; renewal prices rise</td><td>Vendor pages checked, Dec 2026</td></tr>
+              <tr><td>Coalition Technologies</td><td>No design list; local SEO avg $1,000/mo</td><td>Design plus campaign scale</td><td>Averages are not your quote</td><td>Vendor pricing, checked, Dec 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -229,7 +229,7 @@ function WebsiteDesignSeo() {
             Website design and seo packages split into a one time
             build, a monthly fee, or a subscription that rents
             both. Compare first year and three year totals, then
-            ask what you own at the end. Sources disagree because
+            ask what you own at the end. Published sources differ because
             a five page template and a custom store are different
             products wearing one label.
           </p>

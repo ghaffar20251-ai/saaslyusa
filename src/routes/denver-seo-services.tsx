@@ -13,14 +13,14 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 const faqs = [
   { question: "What are some reputable SEO services in Denver?", answer: "Reputable means verifiable: recent reviews, a real Denver address, counted monthly deliverables and accounts in your name. Map results show Top Denver SEO Company, BSM and Epidemic Marketing at 5.0 stars, but stars alone do not prove scope or terms, so interview two or three." },
   { question: "How much should I pay for SEO services in Denver?", answer: "Denver companies that print prices start between $250 and $2,499 a month, and most print nothing at all. Established local programs commonly run $1,500 to $4,000, with practitioner floors near $2,000 to $3,000 when link building is included." },
-  { question: "What do Denver SEO services include?", answer: "Counted work: Business Profile and listings, neighbourhood service pages, technical fixes, content, internal links, review process, ethical links, AI search visibility work and reporting against calls and forms. Ask for monthly counts before you sign." },
+  { question: "What do Denver SEO services include?", answer: "Counted work: Business Profile and listings, neighborhood service pages, technical fixes, content, internal links, review process, ethical links, AI search visibility work and reporting against calls and forms. Ask for monthly counts before you sign." },
   { question: "How much do Denver SEO services cost?", answer: "Published Denver entry points include $500 budget plans, $1,500 Firestarter and Peaks entry tiers, $2,000 BSM, and $2,499 Epidemic Marketing. Contract length changes the real price: $1,500 for 12 months is $18,000." },
   { question: "How do I choose Denver SEO services providers?", answer: "Compare counted scope, total commitment, ownership and recent reviews, not star ratings alone. Check whether the agency is truly in Denver, who edits your site and profile, and how calls are tracked from month one." },
   { question: "How long do Denver SEO services take?", answer: "Google says changes take hours to several months to reflect. Denver guides often quote 90 to 120 days for early movement. Judge shipped work monthly and inquiries over three to six months." },
   { question: "Are Denver SEO services worth it?", answer: "Worth it when customer profit covers the commitment. At $2,000 a month and $500 profit per customer you need four customers a month. Below that, fix your profile, reviews and service pages first." },
   { question: "What are affordable Denver SEO services?", answer: "Affordable Denver plans print from $250 to $999 a month, but scope is thin and counts matter. A $500 plan with counted profile and page work beats a $250 plan with vague optimization promises." },
   { question: "What does professional Denver SEO work look like?", answer: "Written scope with counted pages, posts, tickets and links, accounts in your name, call tracking, and honest timelines. Professional shows in deliverables and ownership, not guarantee headlines." },
-  { question: "Local or national SEO: which does a Denver business need?", answer: "One Denver location needs local first: profile, reviews, neighbourhood pages and local links. Multi-location and national brands need broader content and authority work, which is why prices climb past $2,500." },
+  { question: "Local or national SEO: which does a Denver business need?", answer: "One Denver location needs local first: profile, reviews, neighborhood pages and local links. Multi-location and national brands need broader content and authority work, which is why prices climb past $2,500." },
   { question: "Why do most Denver SEO companies print no price?", answer: "A December 2026 census of 99 Denver companies found only 24 showing a price. Quote-only pricing is common, so ask every candidate for the same counted scope and compare written totals." },
   { question: "What contract length is fair in Denver?", answer: "Month-to-month or six months then monthly suits most local businesses. Twelve-month terms need a clear discount, because $1,500 a month for a year is an $18,000 decision." },
   { question: "Should the agency own my Google profile?", answer: "Never. Keep your Business Profile, domain, site, Search Console and analytics in your name. Give the agency manager access you can remove, and start read-only where possible." },
@@ -90,9 +90,9 @@ function DenverSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">THE SHORT ANSWER</span>
           <h2>What Are <span>Denver SEO Services</span>?</h2>
-          <p className="hub-direct-answer">Denver seo services buy counted local and website work for Colorado businesses: Business Profile care, listings, neighbourhood service pages, technical fixes, content, reviews, ethical links, AI search visibility and reporting against calls and forms. Companies that print prices start at $250 to $2,499 monthly, established local programs run $1,500 to $4,000, and most Denver agencies print no price at all.</p>
+          <p className="hub-direct-answer">Denver seo services buy counted local and website work for Colorado businesses: Business Profile care, listings, neighborhood service pages, technical fixes, content, reviews, ethical links, AI search visibility and reporting against calls and forms. Companies that print prices start at $250 to $2,499 monthly, established local programs run $1,500 to $4,000, and most Denver agencies print no price at all.</p>
         </div></div>
-        <ImageBand src="/pages/denver-seo-services.webp" alt="Denver skyline and map pins for local search results" title="Denver is a map-pack market" text="Local results lead this search, so profile strength, reviews and neighbourhood pages matter before national content." chips={["Printed from $250-$2,499", "Established $1,500-$4,000", "Only 24 of 99 print prices"]} />
+        <ImageBand src="/pages/denver-seo-services.webp" alt="Denver skyline and map pins for local search results" title="Denver is a map-pack market" text="Local results lead this search, so profile strength, reviews and neighborhood pages matter before national content." chips={["Printed from $250-$2,499", "Established $1,500-$4,000", "Only 24 of 99 print prices"]} />
         <nav className="hub-toc" aria-label="On this page"><a href="#companies">Companies</a><a href="#cost">Cost</a><a href="#included">What Is Included</a><a href="#risk">Risk Checks</a><a href="#choose">How to Choose</a><a href="#budget">Commitment Helper</a><a href="#related">Related Guides</a><a href="#faq">FAQ</a></nav>
         <div className="hub-problem-strip glass">
           <div><Wallet size={22} /><strong>Unprinted prices</strong><span>Most quote only after a call.</span></div>
@@ -113,7 +113,7 @@ function DenverSeoServices() {
           { name: "Eye To Ad Media", tag: "From $500/mo", text: "30 days notice, terms differ." },
           { name: "SiteWired local SEO", tag: "From $999/mo", text: "Month-to-month local entry." },
           { name: "Firestarter SEO", tag: "$1,500/mo", text: "12-month term, $18,000 total." },
-          { name: "Peaks Digital Marketing", tag: "Entry $1,500/mo", text: "Reads disagree, confirm live." },
+          { name: "Peaks Digital Marketing", tag: "Entry $1,500/mo", text: "Published prices differ, confirm live." },
           { name: "BSM", tag: "$2,000-$4,000/mo", text: "Six-month sprints, content counted." },
           { name: "Epidemic Marketing", tag: "From $2,499/mo", text: "Six months, then monthly." },
           { name: "Blennd", tag: "$2,500-$4,000/mo", text: "SEO alone, retainers higher." },
@@ -122,13 +122,13 @@ function DenverSeoServices() {
           <thead><tr><th>Company</th><th>Published cost</th><th>Terms</th><th>Best fit</th><th>Source and date</th></tr></thead>
           <tbody>
             <tr><td>Budget Denver plans</td><td>From $250/mo</td><td>Varies</td><td>Only with written scope</td><td>Denver price census, Dec 2026</td></tr>
-            <tr><td>Eye To Ad Media</td><td>$500-$7,500/mo</td><td>30 days notice</td><td>Small budget, easy exit</td><td>Vendor reads, 14 Dec 2026</td></tr>
+            <tr><td>Eye To Ad Media</td><td>$500-$7,500/mo</td><td>30 days notice</td><td>Small budget, easy exit</td><td>Vendor prices checked Dec 14, 2026</td></tr>
             <tr><td>SiteWired</td><td>From $999/mo</td><td>Month to month</td><td>Local SEO entry</td><td>SEOchat census, Dec 2026</td></tr>
-            <tr><td>Firestarter SEO</td><td>$1,500-$3,500/mo</td><td>12 months</td><td>Established local firm</td><td>Vendor reads, Dec 2026</td></tr>
-            <tr><td>Peaks Digital Marketing</td><td>Entry $1,500/mo read</td><td>Confirm live</td><td>Medical, legal, competitive</td><td>Trevera read, 26 Dec 2026</td></tr>
+            <tr><td>Firestarter SEO</td><td>$1,500-$3,500/mo</td><td>12 months</td><td>Established local firm</td><td>Vendor December 2026 prices</td></tr>
+            <tr><td>Peaks Digital Marketing</td><td>Entry $1,500/mo published</td><td>Confirm live</td><td>Medical, legal, competitive</td><td>Trevera listing, Dec 26, 2026</td></tr>
             <tr><td>BSM</td><td>$2,000-$4,000/mo</td><td>6-month sprints</td><td>Content and profile program</td><td>Vendor packages, Dec 2026</td></tr>
             <tr><td>Epidemic Marketing</td><td>From $2,499/mo</td><td>6 months, then monthly</td><td>Trades and competitive local</td><td>Vendor floor, Dec 2026</td></tr>
-            <tr><td>Top Denver SEO Company</td><td>No price printed</td><td>Quote only</td><td>Map-pack incumbent, ask scope</td><td>Census reads, Dec 2026</td></tr>
+            <tr><td>Top Denver SEO Company</td><td>No price printed</td><td>Quote only</td><td>Map-pack incumbent, ask scope</td><td>December 2026 census prices</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "What are some reputable SEO services in Denver?", answer: "Verify reviews, address, counted scope and ownership. Map stars alone prove little." },
@@ -141,7 +141,7 @@ function DenverSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED PRICES</span>
           <h2>How Much Do <span>Denver SEO Services</span> Cost?</h2>
-          <p>Sources disagree because scope and contract length differ, and some reads conflict on the same company. The disagreement is shown, not averaged away. Affordable denver seo services exist, but counted deliverables decide value.</p>
+          <p>Published prices differ because scope and contract length differ, and some listings conflict on the same company. The differences are shown, not averaged away. Affordable denver seo services exist, but counted deliverables decide value.</p>
         </div></div>
         <BarChart title="Published Denver SEO entry prices checked December 2026" note="Dollars per month, named vendor prices and Denver censuses" rows={[
           { label: "Budget Denver plans", value: 250, display: "$250" },
@@ -152,17 +152,17 @@ function DenverSeoServices() {
           { label: "Epidemic Marketing floor", value: 2499, display: "$2,499" },
           { label: "Blennd SEO entry", value: 2500, display: "$2,500" },
         ]} caption="Entry prices only. Contract length and counted scope move every total." />
-        <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What published sources say, with disagreement shown</caption>
+        <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What published sources say, with price differences shown</caption>
           <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
           <tbody>
-            <tr><td>Denver printed-price census, 14 Dec 2026</td><td>8 print $250-$7,500; first plans to $2,499</td><td>Five checked print no price at all</td></tr>
+            <tr><td>Denver printed-price census, Dec 14, 2026</td><td>8 print $250-$7,500; first plans to $2,499</td><td>Five checked print no price at all</td></tr>
             <tr><td>SEOchat census, end Dec 2026</td><td>99 companies, 24 show price, middle $1,300</td><td>Quote-only is the Denver norm</td></tr>
-            <tr><td>Eye To Ad reads</td><td>From $500 in one census, from $100 in another</td><td>Confirm the live plan before budgeting</td></tr>
-            <tr><td>Peaks Digital reads</td><td>$1,500 entry Dec read; unpriced tiers Oct read</td><td>Same company, conflicting reads, ask live</td></tr>
+            <tr><td>Eye To Ad published prices</td><td>From $500 in one census, from $100 in another</td><td>Confirm the live plan before budgeting</td></tr>
+            <tr><td>Peaks Digital published prices</td><td>$1,500 entry in December; unpriced tiers in October</td><td>Published prices differ for the same company, ask live</td></tr>
             <tr><td>BSM own guide vs packages</td><td>Most businesses $1,500-$5,000; plans $2,000-$4,000</td><td>Guide range wider than own tiers</td></tr>
             <tr><td>Practitioner floor, Reddit r/localseo cited</td><td>$2,000-$3,000/mo with link building</td><td>Below that, links are usually thin</td></tr>
           </tbody></table></div>
-        <p className="copy-body">Denver neighbourhood scope matters. Ranking in Cherry Creek, Aurora and Boulder at once is a metro program, not a single-location package. Ask which areas, pages and profile work the price actually covers, because metro-wide promises at budget prices usually mean uncounted work.</p>
+        <p className="copy-body">Denver neighborhood scope matters. Ranking in Cherry Creek, Aurora and Boulder at once is a metro program, not a single-location package. Ask which areas, pages and profile work the price actually covers, because metro-wide promises at budget prices usually mean uncounted work.</p>
         <InlineQuestions items={[
           { question: "How much should I pay for SEO services in Denver?", answer: "Printed starts $250 to $2,499. Established local programs $1,500 to $4,000." },
           { question: "Are Denver SEO services worth it?", answer: "When customer profit covers the commitment. Count customers needed first." },
@@ -177,11 +177,11 @@ function DenverSeoServices() {
         </div></div>
         <GradientCards cols={4} items={[
           [MapPin, "Profile and Listings", "Business Profile, categories, photos, listings consistency."],
-          [Store, "Neighbourhood Pages", "Service pages for areas buyers actually search."],
+          [Store, "Neighborhood Pages", "Service pages for areas buyers actually search."],
           [ClipboardList, "Content and Reviews", "Counted pieces, claims checked, review process."],
           [BadgeCheck, "Reporting Against Calls", "Calls and forms beside rankings, monthly."],
         ]} />
-        <SplitPanel goodTitle="Denver program done right" good={["Counted deliverables every month", "Profile and accounts in your name", "Call and form tracking from month one", "Neighbourhood scope written down", "Recent reviews you can verify"]} badTitle="Denver red flags" bad={["Guaranteed page one in the map pack", "5.0 stars with no counted scope", "Agency owns your profile or site", "Twelve-month lock-in, vague deliverables", "Ranking reports, no calls mentioned"]} />
+        <SplitPanel goodTitle="Denver program done right" good={["Counted deliverables every month", "Profile and accounts in your name", "Call and form tracking from month one", "Neighborhood scope written down", "Recent reviews you can verify"]} badTitle="Denver red flags" bad={["Guaranteed page one in the map pack", "5.0 stars with no counted scope", "Agency owns your profile or site", "Twelve-month lock-in, vague deliverables", "Ranking reports, no calls mentioned"]} />
       </section>
 
       <section className="container section" id="risk">
@@ -191,7 +191,7 @@ function DenverSeoServices() {
           <p>Google hiring guidance is blunt: no one can guarantee a number one ranking, and map positions move with the searcher location. Denver best-company lists need the same care, because directories and agencies rank themselves and each other.</p>
         </div></div>
         <div className="hub-two-cards copy-gap">
-          <article className="glass hub-check-card"><h3>Read the Pitch</h3><p>Three agencies promising page one in one month is a Denver owner staple. Ask which searches, which neighbourhoods, what ships monthly and what happens if calls do not move.</p></article>
+          <article className="glass hub-check-card"><h3>Read the Pitch</h3><p>Three agencies promising page one in one month is a Denver owner staple. Ask which searches, which neighborhoods, what ships monthly and what happens if calls do not move.</p></article>
           <article className="glass hub-check-card"><h3>Check the Address</h3><p>Some Denver pages belong to firms with no Denver office. A local page is marketing; a verifiable address, team and recent local reviews are evidence.</p></article>
         </div>
         <FlowSteps title="A safe Denver hire" note="Scope first, contract second" steps={[[Compass, "Pick your scope", "One area or metro"], [Search, "Shortlist three", "Reviews and referrals"], [ClipboardList, "Count scope", "Written deliverables"], [CalendarClock, "Short start", "Judge shipped work"], [Scale, "Scale or exit", "Accounts already yours"]]} caption="Judge work monthly, inquiries over a quarter. Keep exit short." />
@@ -207,7 +207,7 @@ function DenverSeoServices() {
           <h2>How to Choose <span>Denver SEO Services</span> Providers</h2>
           <p>Ask every candidate the same questions and compare written answers. Denver seo company reviews help only beside counted scope, contract totals and inquiry reporting.</p>
         </div></div>
-        <ChecklistPanel title="Questions to ask before you sign" items={["Which neighbourhoods and searches does this price cover?", "What ships each month, counted how?", "Who edits the website and Business Profile?", "What is the total commitment and notice period?", "Which accounts do I own, and how is access removed?", "What calls and forms appear in the monthly report?", "Are you actually based in Denver, and who does the work?", "What do your most recent reviews complain about?"]} />
+        <ChecklistPanel title="Questions to ask before you sign" items={["Which neighborhoods and searches does this price cover?", "What ships each month, counted how?", "Who edits the website and Business Profile?", "What is the total commitment and notice period?", "Which accounts do I own, and how is access removed?", "What calls and forms appear in the monthly report?", "Are you actually based in Denver, and who does the work?", "What do your most recent reviews complain about?"]} />
         <GradientCards cols={3} items={[[Wallet, "Tight Budget", "$500 to $999 starters with counted basics and easy exit."], [MapPin, "One Location", "$1,500 to $2,000 established local programs."], [Store, "Metro or Competitive", "$2,499 and up when content, links and areas grow."]]} />
       </section>
 

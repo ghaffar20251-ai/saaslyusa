@@ -21,7 +21,7 @@ const faqs = [
   { question: "What are the three types of SEO services?", answer: "The classic three are technical SEO, on-page SEO and off-page SEO. Local SEO and AI search visibility now sit beside them for most businesses, because map results and AI answers send real customers too." },
   { question: "What are the typical services included in SEO services?", answer: "An audit, keyword and page mapping, technical fixes, service and location pages, internal linking, Google Business Profile work, citations and reviews, authority links and brand mentions, plus reporting tied to leads. Ask for counted deliverables, not activity words." },
   { question: "How much should I pay for SEO services?", answer: "The Ahrefs survey of 439 providers puts the average at $2,917 a month, agencies at $3,209 and freelancers near $1,349, while the most common retainer is $501 to $1,000. Local work averages $1,557. Scope and competition move the real quote." },
-  { question: "What is the best SEO service?", answer: "Best depends on market and budget. Coalition Technologies publishes average prices by campaign type from $1,000 a month for neighbourhood local work, Thrive starts at $500 month to month, and GoDaddy bundles a basic SEO tool from $21.99 a month. SaaSly USA has not bought these services." },
+  { question: "What is the best SEO service?", answer: "Best depends on market and budget. Coalition Technologies publishes average prices by campaign type from $1,000 a month for neighborhood local work, Thrive starts at $500 month to month, and GoDaddy bundles a basic SEO tool from $21.99 a month. SaaSly USA has not bought these services." },
   { question: "What are the best SEO services in the USA?", answer: "Compare published pricing, counted deliverables, contract terms and lead reporting before brand size. A national agency suits competitive national or ecommerce markets. A local specialist or freelancer often fits one city better and costs less." },
   { question: "Can ChatGPT do my SEO?", answer: "AI can draft content, summarize audits and speed research, but it cannot own your accounts, verify facts, earn real links or answer for a ranking drop. Unchecked bulk AI content is a common reason owners fire agencies. Human checking stays essential." },
   { question: "Is SEO dead or evolving in 2027?", answer: "Evolving. Search engines still send buyers, and AI answers now sit above many results, so pages must be crawlable, clear, cited and useful enough to be quoted. The work widened from keywords alone to entities, reviews, brand mentions and direct answers." },
@@ -230,7 +230,7 @@ function ServicesSeo() {
           <span className="section-eyebrow">SOURCED COSTS</span>
           <h2>How Much Does <span>Services SEO</span> Cost?</h2>
           <p>
-            Surveys disagree because scope disagrees. A neighbourhood
+            Published prices differ because scope differs. A neighborhood
             local program and a national ecommerce campaign are
             different products sharing one label, so compare your
             market band, not a headline average.
@@ -246,24 +246,24 @@ function ServicesSeo() {
             { label: "Agency average, Ahrefs survey", value: 3209, display: "$3,209" },
             { label: "Coalition ecommerce average", value: 3800, display: "$3,800" },
           ]}
-          caption="Ahrefs survey of 439 providers, published December 2023, article updated August 2024, re-read December 2026; treat figures as survey data from publication, not a 2026 poll. Coalition Technologies figures are published campaign averages, not quotes."
+          caption="Ahrefs survey of 439 providers, published December 2023, article updated August 2024, checked again December 2026; treat figures as survey data from publication, not a 2026 poll. Coalition Technologies figures are published campaign averages, not quotes."
         />
         <div className="hub-table-wrap">
           <table className="hub-table">
-            <caption className="hub-table-caption">What named sources say, with disagreement shown</caption>
+            <caption className="hub-table-caption">What named sources say, with price differences shown</caption>
             <thead><tr><th>Source</th><th>Figure</th><th>What it means</th></tr></thead>
             <tbody>
               <tr><td>Ahrefs survey, 439 providers, updated Aug 2024</td><td>Average $2,917/mo; most common $501 to $1,000; hourly average $111; project $2,501 to $5,000</td><td>Sellers reporting their own prices, averages pulled up by large agencies</td></tr>
-              <tr><td>Backlinko survey, 300+ professionals, updated 29 Dec 2025</td><td>Average retainer $1,000 to $2,500/mo; largest US/UK/Australia tier $2,501 to $5,000 at 34 percent</td><td>Scope differs by sample; both ranges shown</td></tr>
+              <tr><td>Backlinko survey, 300+ professionals, updated Dec 29, 2025</td><td>Average retainer $1,000 to $2,500/mo; largest US/UK/Australia tier $2,501 to $5,000 at 34 percent</td><td>Scope differs by sample; both ranges shown</td></tr>
               <tr><td>Coalition Technologies pricing page, Dec 2026</td><td>Averages $1,000 local to $4,700 restricted industries</td><td>Campaign averages by type, final scope quoted</td></tr>
               <tr><td>Thrive and Boostability, checked Dec 2026</td><td>From $500 month to month; local starter $299</td><td>Packaged entry scope, counted deliverables decide value</td></tr>
-              <tr><td>GoDaddy, Dec 2026 reads</td><td>SEO tool bundled from $21.99/mo; managed service quoted, no flat price</td><td>Tool access is not a managed program. Older $4.99 to $19.99 package reads look stale</td></tr>
+              <tr><td>GoDaddy, December 2026 prices</td><td>SEO tool bundled from $21.99/mo; managed service quoted, no flat price</td><td>Tool access is not a managed program. Older $4.99 to $19.99 package prices look stale</td></tr>
             </tbody>
           </table>
         </div>
         <p className="copy-body">
           Freelancer averages sit near $1,349 a month in the same Ahrefs
-          survey, with guides disagreeing by a dollar on rounding, and
+          survey, with guides differing by a dollar on rounding, and
           consultants near $3,250. Pay for counted scope in your market,
           not for the average of everybody else.
         </p>

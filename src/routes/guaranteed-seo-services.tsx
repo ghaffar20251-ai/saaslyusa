@@ -124,7 +124,7 @@ function GuaranteedSeoServices() {
             <tr><td>Guaranteed SEO Services</td><td>EUR 750 test; EUR 1,500-5,000/mo ex VAT</td><td>Full refund if agreed written results miss</td><td>Malta terms, remedy only as written</td><td>Vendor packages and terms, Dec 2026</td></tr>
             <tr><td>Qtonix</td><td>Plan prices vary; audit $39 one-time</td><td>30-day money back on SEO plans</td><td>Valid reason needed, exclusions listed</td><td>Vendor terms, Dec 2026</td></tr>
             <tr><td>MentionAgent</td><td>$99/mo</td><td>None, cancel any time</td><td>Sells SEO too, interest declared</td><td>Vendor guarantee read, Sep 2026</td></tr>
-            <tr><td>WebFX</td><td>$2,900-$9,200/mo</td><td>No ranking guarantee</td><td>Six-month commitment on SEO plans</td><td>Pricing read, 28 Dec 2026</td></tr>
+            <tr><td>WebFX</td><td>$2,900-$9,200/mo</td><td>No ranking guarantee</td><td>Six-month commitment on SEO plans</td><td>Pricing read, Dec 28, 2026</td></tr>
           </tbody></table></div>
         <InlineQuestions items={[
           { question: "Can guaranteed SEO services promise first place?", answer: "No. Google says find someone else if first place is promised." },
@@ -137,7 +137,7 @@ function GuaranteedSeoServices() {
         <div className="hub-section-head"><div>
           <span className="section-eyebrow">SOURCED PRICES</span>
           <h2>How Much Do <span>Guaranteed SEO Services</span> Cost?</h2>
-          <p>Sources disagree because the guarantee itself differs: a 30-day refund window, a written-result refund and no guarantee at all are different products. The disagreement is shown, not averaged away. Euro prices stay in euros.</p>
+          <p>Published sources differ because the guarantee itself differs: a 30-day refund window, a written-result refund and no guarantee at all are different products. The disagreement is shown, not averaged away. Euro prices stay in euros.</p>
         </div></div>
         <BarChart title="Published entry prices checked December 2026" note="Monthly entry price in US dollars where printed in dollars" rows={[
           { label: "MentionAgent, no guarantee", value: 99, display: "$99" },

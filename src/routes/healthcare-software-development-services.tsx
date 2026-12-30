@@ -237,7 +237,7 @@ function HealthcareSoftware() {
             <tbody>
               <tr><td>Directory guides, Dec 2026</td><td>$25 to $99 an hour across most listed firms</td><td>Guide bands and minimums, final price quoted per project</td></tr>
               <tr><td>MindStack Labs, Dec 2026</td><td>Compliant minimum viable product $45,000 to $120,000</td><td>Compliance engineering 15 to 25 percent before patient screens</td></tr>
-              <tr><td>ScienceSoft pricing samples, read 23 Dec 2026</td><td>Telemedicine $150,000 to $400,000</td><td>Complete product scope, not a 300 hour pilot</td></tr>
+              <tr><td>ScienceSoft pricing samples, read Dec 23, 2026</td><td>Telemedicine $150,000 to $400,000</td><td>Complete product scope, not a 300 hour pilot</td></tr>
               <tr><td>Space-O guide, Dec 2026</td><td>Missing validation and support cause 20 to 40 percent overruns</td><td>Vendor guide claim, use it as a quote checklist</td></tr>
               <tr><td>Itransition guides, Dec 2026</td><td>$25 to $49 in three guides, $50 to $99 in one</td><td>Disagreement shown, written rate card settles it</td></tr>
             </tbody>

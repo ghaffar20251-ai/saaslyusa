@@ -55,7 +55,7 @@ const faqs = [
   {
     question: "How much do SEO copywriting services cost?",
     answer:
-      "Tekenza, vendor pages read 20 December 2026, put the low per word floor at $0.04 a word for blog posts, with a flat $0.30 a word at the top published end. AEOLists, December 2026, put fixed price posts at $50 to $110 a post. Per page figures need care: Embarque, November 2026, lists ContentWriters from $99 a piece, which is not a page price, and WebFX expert pages at $300 to $450 a page, while AEOLists, December 2026, lists WebFX expert copy from $550 a page, so $550 is a starting price, not a ceiling. Managed programs are $640 to $2,500 or more a month in Embarque, November 2026, and $900 to $10,000 a month in AEOLists, December 2026. Sources disagree on the same vendors, so treat these as market signals, not quotes, and confirm current pricing and scope with each vendor.",
+      "Tekenza, vendor pages checked December 20, 2026, put the low per word floor at $0.04 a word for blog posts, with a flat $0.30 a word at the top published end. AEOLists, December 2026, put fixed price posts at $50 to $110 a post. Per page figures need care: Embarque, November 2026, lists ContentWriters from $99 a piece, which is not a page price, and WebFX expert pages at $300 to $450 a page, while AEOLists, December 2026, lists WebFX expert copy from $550 a page, so $550 is a starting price, not a ceiling. Managed programs are $640 to $2,500 or more a month in Embarque, November 2026, and $900 to $10,000 a month in AEOLists, December 2026. Published sources differ on the same vendors, so treat these as market signals, not quotes, and confirm current pricing and scope with each vendor.",
   },
   {
     question: "How do I choose SEO copywriting services?",
@@ -100,7 +100,7 @@ const faqs = [
   {
     question: "How much does SEO copywriting cost per word?",
     answer:
-      "Tekenza, vendor pages read 20 December 2026, reports $0.04 a word for blog posts and a flat $0.30 a word at the top published end. AEOLists and BacklinkPrice, December 2026, report a $0.05 floor, and Embarque, November 2026, reports a $0.06 floor. Specialist writers in law, medicine or software can cost more. Always add platform fees, research, editing and revisions before you compare totals.",
+      "Tekenza, vendor pages checked December 20, 2026, reports $0.04 a word for blog posts and a flat $0.30 a word at the top published end. AEOLists and BacklinkPrice, December 2026, report a $0.05 floor, and Embarque, November 2026, reports a $0.06 floor. Specialist writers in law, medicine or software can cost more. Always add platform fees, research, editing and revisions before you compare totals.",
   },
   {
     question: "Can ChatGPT do SEO?",
@@ -295,15 +295,15 @@ const providerRows = [
 ];
 
 const costRows = [
-  ["Per word", "About $0.04 to $0.06 a word at the low published end", "Flat $0.30 a word at the top published end", <><a href="https://tekenza.com/blog/best-seo-copywriting-services/" className="text-link">Tekenza</a>, vendor pages read 20 December 2026. <a href="https://www.aeolists.com/blog/best-seo-copywriting-services/" className="text-link">AEOLists</a> and <a href="https://backlinkprice.com/blog/best-seo-copywriting-services" className="text-link">BacklinkPrice</a>, December 2026. <a href="https://www.embarque.io/post/best-seo-copywriting-agencies" className="text-link">Embarque</a>, November 2026. Check vendor</>],
+  ["Per word", "About $0.04 to $0.06 a word at the low published end", "Flat $0.30 a word at the top published end", <><a href="https://tekenza.com/blog/best-seo-copywriting-services/" className="text-link">Tekenza</a>, vendor pages checked December 20, 2026. <a href="https://www.aeolists.com/blog/best-seo-copywriting-services/" className="text-link">AEOLists</a> and <a href="https://backlinkprice.com/blog/best-seo-copywriting-services" className="text-link">BacklinkPrice</a>, December 2026. <a href="https://www.embarque.io/post/best-seo-copywriting-agencies" className="text-link">Embarque</a>, November 2026. Check vendor</>],
   ["Per post or page", "$50 a post at the low published end", "$99 a piece to $110 a post. Expert pages $300 to $450 a page in Embarque, from $550 a page in AEOLists", <><a href="https://www.aeolists.com/blog/best-seo-copywriting-services/" className="text-link">AEOLists</a>, December 2026. <a href="https://www.embarque.io/post/best-seo-copywriting-agencies" className="text-link">Embarque</a>, November 2026. Check vendor</>],
   ["Managed monthly program", "From about $640 a month in Embarque, from $900 a month in AEOLists", "$640 to $2,500 or more a month in Embarque. $900 to $10,000 a month in AEOLists", <><a href="https://www.embarque.io/post/best-seo-copywriting-agencies" className="text-link">Embarque</a>, November 2026. <a href="https://www.aeolists.com/blog/best-seo-copywriting-services/" className="text-link">AEOLists</a>, December 2026. Check vendor</>],
-  ["Hourly SEO consulting, WebFX", "$75 an hour at the low end", "$75 to $200 an hour", <><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026. Check vendor</>],
-  ["Hourly SEO rate, Ahrefs global survey", "$75 to $100 an hour, 24 percent of respondents", "$111 an hour average, with $100 to $150 at 25 percent, two near equal top bands. In the United States and Canada, 66.7 percent pay $75 to $200 an hour", <><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026. Check vendor</>],
-  ["SEO services retainer, WebFX", "$1,000 a month at the low end", "Retainers $1,000 to $5,000 a month. Small business SEO $1,500 to $3,500 a month", <><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026. Check vendor</>],
-  ["SEO services retainer, Ahrefs global survey", "Most common retainer $501 to $1,000 a month", "$2,917 a month average. Most businesses, 63 percent, pay $500 to $5,000 a month. In the United States and Canada, 79.1 percent pay at least $1,001 a month", <><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026. Check vendor</>],
-  ["SEO project, WebFX", "$500 per project at the low end", "$500 to $5,000 per project", <><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked 29 December 2026. Check vendor</>],
-  ["SEO project fee, Ahrefs global survey (wider SEO context, not a copywriting price)", "50.6 percent charge $2,000 or less per SEO project", "Most popular band $2,501 to $5,000, at 21.2 percent of respondents", <><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published 17 December 2023, checked 29 December 2026. Check vendor</>],
+  ["Hourly SEO consulting, WebFX", "$75 an hour at the low end", "$75 to $200 an hour", <><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026. Check vendor</>],
+  ["Hourly SEO rate, Ahrefs global survey", "$75 to $100 an hour, 24 percent of respondents", "$111 an hour average, with $100 to $150 at 25 percent, two near equal top bands. In the United States and Canada, 66.7 percent pay $75 to $200 an hour", <><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026. Check vendor</>],
+  ["SEO services retainer, WebFX", "$1,000 a month at the low end", "Retainers $1,000 to $5,000 a month. Small business SEO $1,500 to $3,500 a month", <><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026. Check vendor</>],
+  ["SEO services retainer, Ahrefs global survey", "Most common retainer $501 to $1,000 a month", "$2,917 a month average. Most businesses, 63 percent, pay $500 to $5,000 a month. In the United States and Canada, 79.1 percent pay at least $1,001 a month", <><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026. Check vendor</>],
+  ["SEO project, WebFX", "$500 per project at the low end", "$500 to $5,000 per project", <><a href="https://www.webfx.com/seo/pricing/" className="text-link">WebFX SEO pricing</a>, checked December 29, 2026. Check vendor</>],
+  ["SEO project fee, Ahrefs global survey (wider SEO context, not a copywriting price)", "50.6 percent charge $2,000 or less per SEO project", "Most popular band $2,501 to $5,000, at 21.2 percent of respondents", <><a href="https://ahrefs.com/blog/seo-pricing" className="text-link">Ahrefs survey of 439 SEO providers</a>, published December 17, 2023, checked December 29, 2026. Check vendor</>],
 ];
 
 const toolRows = [
@@ -320,12 +320,12 @@ const toolRows = [
 ];
 
 const namedModelRows = [
-  ["Get A Copywriter", "On demand and white label production", "No verified price figure is shown here. Check the vendor for current per deliverable pricing, checked 26 December 2026 at getacopywriter.com/seo-copywriting-services", "Briefs already done and steady volume needed, including agency white label work", "Check whether research, briefs and publishing are in your order or extras"],
-  ["Toptal", "Vetted freelance marketplace", "No per page price published in the sources checked 26 December 2026. Ask for the freelancer hourly rate and marketplace terms before you compare totals", "A named freelancer hourly, part time or full time, matched for refreshes, local pages or link worthy assets", "Ask the hourly rate, marketplace terms, trial terms and who edits"],
-  ["uSERP", "Managed SEO, content and link program", "Managed program from $10,000 a month on a six month term, link building from $5,000 a month, not sold per word or per article. Source: userp.io/content-marketing/seo-copywriting-services, read 26 December 2026", "B2B and SaaS brands buying content, authority and pipeline reporting together", "A high monthly floor. Confirm fit, term and deliverables before a call"],
-  ["Salted Pages", "Boutique website copywriting studio", "No verified price figure is shown here. Check the vendor for current package pricing, checked 26 December 2026 at saltedpages.com/website-copywriting-services", "A small website where positioning and page copy matter more than volume", "Check page count, messaging scope, design scope and revision rounds"],
-  ["Nathan Ojaokomo", "B2B SaaS specialist copywriter", "No price published in the sources checked 26 December 2026. Check the vendor at nathanojaokomo.com/seo-copywriter", "Comparison and alternatives pages, and rewrites of pages that rank but do not bring demos", "Ask for SaaS samples, demo focused proof and who owns keyword research"],
-  ["OrynVision", "SEO copywriting guide and list", "No provider price published in the sources checked 26 December 2026. Check the vendor at orynvision.com", "A starting list of companies to research, not proof of quality by itself", "Treat any best list as a shortlist. Verify samples, scope and prices yourself"],
+  ["Get A Copywriter", "On demand and white label production", "No verified price figure is shown here. Check the vendor for current per deliverable pricing, checked December 26, 2026 at getacopywriter.com/seo-copywriting-services", "Briefs already done and steady volume needed, including agency white label work", "Check whether research, briefs and publishing are in your order or extras"],
+  ["Toptal", "Vetted freelance marketplace", "No per page price published in the sources checked December 26, 2026. Ask for the freelancer hourly rate and marketplace terms before you compare totals", "A named freelancer hourly, part time or full time, matched for refreshes, local pages or link worthy assets", "Ask the hourly rate, marketplace terms, trial terms and who edits"],
+  ["uSERP", "Managed SEO, content and link program", "Managed program from $10,000 a month on a six month term, link building from $5,000 a month, not sold per word or per article. Source: userp.io/content-marketing/seo-copywriting-services, read December 26, 2026", "B2B and SaaS brands buying content, authority and pipeline reporting together", "A high monthly floor. Confirm fit, term and deliverables before a call"],
+  ["Salted Pages", "Boutique website copywriting studio", "No verified price figure is shown here. Check the vendor for current package pricing, checked December 26, 2026 at saltedpages.com/website-copywriting-services", "A small website where positioning and page copy matter more than volume", "Check page count, messaging scope, design scope and revision rounds"],
+  ["Nathan Ojaokomo", "B2B SaaS specialist copywriter", "No price published in the sources checked December 26, 2026. Check the vendor at nathanojaokomo.com/seo-copywriter", "Comparison and alternatives pages, and rewrites of pages that rank but do not bring demos", "Ask for SaaS samples, demo focused proof and who owns keyword research"],
+  ["OrynVision", "SEO copywriting guide and list", "No provider price published in the sources checked December 26, 2026. Check the vendor at orynvision.com", "A starting list of companies to research, not proof of quality by itself", "Treat any best list as a shortlist. Verify samples, scope and prices yourself"],
 ];
 
 const measureRows = [
@@ -533,7 +533,7 @@ function SeoCopywritingServices() {
             { label: "Embarque low end", value: 6, display: "$0.06 a word" },
             { label: "Flat rate top published end", value: 30, display: "$0.30 a word" },
           ]}
-          caption="Sources disagree on the same market: Tekenza, vendor pages read 20 December 2026, AEOLists and BacklinkPrice, December 2026, and Embarque, November 2026, publish different floors. These are market signals, not quotes. Check each vendor for current pricing, platform fees and scope."
+          caption="Published sources differ on the same market: Tekenza, vendor pages checked December 20, 2026, AEOLists and BacklinkPrice, December 2026, and Embarque, November 2026, publish different floors. These are market signals, not quotes. Check each vendor for current pricing, platform fees and scope."
         />
         <div className="table-wrap hub-table-wrap glass">
           <table className="comparison-table hub-table">
@@ -562,8 +562,8 @@ function SeoCopywritingServices() {
         </div>
         <p className="copy-body">
           Where sources conflict, believe the conflict. The low per word floor
-          is reported as $0.04 for blog posts by Tekenza, vendor pages read
-          20 December 2026, $0.05 by AEOLists and BacklinkPrice, December
+          is reported as $0.04 for blog posts by Tekenza, vendor pages checked
+          December 20, 2026, $0.05 by AEOLists and BacklinkPrice, December
           2026, and $0.06 by Embarque, November 2026. ContentWriters appears
           from $99 a piece in Embarque, November 2026, and from $110 a post
           in AEOLists, December 2026. WebFX expert pages appear at $300 to

@@ -9,7 +9,7 @@ import { DisclosureNote } from "@/components/saasly/site";
 import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catalog";
 
 // Primary keyword: what are free ai tools for students.
-// Free limits and prices checked on vendor pages 30 Dec 2026, never a quote.
+// Free limits and prices checked on vendor pages Dec 30, 2026, never a quote.
 const faqs = [
   { question: "What are free AI tools for students?", answer: "They are AI tools with a genuinely usable free tier for study jobs: Gemini Notebook for your own notes and readings, Perplexity for research with cited sources, ChatGPT or Claude for explaining concepts, Quizlet for flashcards, Otter for lecture transcription, GitHub Copilot Student for coding, and Canva Free for slides. Free usually means caps, not unlimited." },
   { question: "What AI tool is totally free?", answer: "Gemini Notebook, formerly NotebookLM, is closest: free with a Google account, 100 notebooks and 50 sources per notebook, checked December 2026. Khan Academy lessons are fully free too. Most other tools ration the best features by day, month or credits." },
@@ -17,7 +17,7 @@ const faqs = [
   { question: "What are some free AI study tools for students?", answer: "Gemini Notebook turns notes into summaries, quizzes and flashcards. Quizlet makes flashcard sets and limited practice tests free. Khan Academy gives free lessons and practice, though its Khanmigo AI tutor costs $4 a month for learners. ChatGPT and Claude explain concepts on free tiers with usage limits." },
   { question: "Is there a free AI better than ChatGPT?", answer: "Better depends on the job. Gemini Notebook beats it for answers grounded in your own course files. Perplexity beats it for quick cited web research. Claude is strong for long readings and essay feedback. ChatGPT free is the broad all rounder with generous text chat." },
   { question: "What AI has no limits for free?", answer: "None is truly unlimited. ChatGPT free lists unlimited everyday text chat within abuse rules, but uploads, images and deep research are limited. Perplexity basic search is practically unlimited, with 3 Pro Searches a day. Every free tier rations something, so plan around the cap that hits your job." },
-  { question: "Can I get free AI as a student?", answer: "Yes. Verified students get GitHub Copilot Student free. US college students aged 18 or older could claim Google AI Pro free for 12 months if redeemed by 31 December 2026, then $19.99 a month. Perplexity Education Pro is discounted, not free, at $10 a month. Always check the current offer page." },
+  { question: "Can I get free AI as a student?", answer: "Yes. Verified students get GitHub Copilot Student free. US college students aged 18 or older could claim Google AI Pro free for 12 months if redeemed by December 31, 2026, then $19.99 a month. Perplexity Education Pro is discounted, not free, at $10 a month. Always check the current offer page." },
   { question: "Which AI app is best for beginners?", answer: "Start with one tool for your biggest bottleneck. Drowning in readings: Gemini Notebook. Stuck on concepts: ChatGPT. Research with sources: Perplexity. Memorizing: Quizlet. Two or three tools used daily beat ten apps you never open." },
   { question: "What are the best free AI tools in 2027?", answer: "The strongest free stack in 2027 is Gemini Notebook for your own material, Perplexity for cited research, ChatGPT or Claude for explanations and drafts, Quizlet for recall practice, Otter within its 300 free minutes a month, and Copilot Student for code. Check limits before exam week, they change." },
   { question: "Is there a free AI tool for school?", answer: "Yes. Canva Education is free for K-12 students through a teacher invite, but not for college students. Khan Academy is free for school subjects. Quizlet flashcard sets are free, and teacher class sets unlock unlimited Learn and Test on those sets." },
@@ -128,7 +128,7 @@ function FreeAiToolsStudents() {
         secondary={{ label: "Check Free Limits", href: "#helper" }}
         trust={["Independent guide", "No affiliate links on this page", "Limits checked Dec 2026"]}
         caption="Two or three tools used daily beat ten apps you never open."
-        chip={{ label: "Free limits", detail: "Vendor pages, 30 Dec 2026" }}
+        chip={{ label: "Free limits", detail: "Vendor pages, Dec 30, 2026" }}
       />
       <PageTools title="What Are Free AI Tools for Students" summary="Free AI tools for students compared by job and exact free limits: Gemini Notebook, Perplexity, ChatGPT, Quizlet, Otter and Copilot Student." pdfHref="/pdf/what-are-free-ai-tools-for-students-guide.pdf" pdfLabel="Free PDF: Free AI Tools for Students" />
 
@@ -242,14 +242,14 @@ function FreeAiToolsStudents() {
         <p className="copy-body">
           One date sensitive offer: US college students aged 18 or
           older could claim Google AI Pro free for 12 months if
-          redeemed by 31 December 2026, with student verification, a
+          redeemed by December 31, 2026, with student verification, a
           personal Google account and a payment method, renewing at
           $19.99 a month unless canceled. If that date has passed,
           treat the offer as closed until Google publishes a new one.
         </p>
         <InlineQuestions items={[
           { question: "What AI has no limits for free?", answer: "None. ChatGPT text and Perplexity basic search are the most generous, everything else rations by time, credits or minutes." },
-          { question: "Can I get free AI as a student?", answer: "Copilot Student is free for verified students. Google AI Pro had a free student year with a 31 December 2026 redeem deadline. Check current pages." },
+          { question: "Can I get free AI as a student?", answer: "Copilot Student is free for verified students. Google AI Pro had a free student year with a December 31, 2026 redeem deadline. Check current pages." },
         ]} />
       </section>
 

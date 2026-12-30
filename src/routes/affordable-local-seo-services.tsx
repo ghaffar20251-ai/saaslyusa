@@ -15,7 +15,7 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: affordable local seo services. SaaSly USA does not sell
 // local SEO. Independent budget-tier guide. Every price is a named vendor
-// figure checked 30 December 2026, never a quote and never from a search
+// figure checked December 30, 2026, never a quote and never from a search
 // summary.
 const faqs = [
   { question: "How much should I pay for local SEO?", answer: "For one location, the December 30, 2026 rate cards on this page run $49 a month for Boostability listings alone, $195 for SEO Bubbles Starter and $499 per location for BrightLocal Essentials. WebFX puts fuller local retainers at $500 to $3,000. Price the first twelve months, setup included, before you commit." },
@@ -138,7 +138,7 @@ function AffordableLocalSeoServices() {
         secondary={{ label: "Check Your Budget", href: "#budget" }}
         trust={["Independent guide", "SaaSly USA does not sell local SEO", "No affiliate links on this page"]}
         caption="Right-sized for one location beats cheap and vague."
-        chip={{ label: "Prices checked", detail: "Named vendors, 30 December 2026" }}
+        chip={{ label: "Prices checked", detail: "Named vendors, December 30, 2026" }}
       />
       <PageTools title="Affordable Local SEO Services" summary="Affordable local SEO services compared by budget tier, published monthly cost, exact work included, contract terms and red flags, with a budget helper." pdfHref="/pdf/affordable-local-seo-services-guide.pdf" pdfLabel="Free PDF: Affordable Local SEO Guide" />
 
@@ -207,12 +207,12 @@ function AffordableLocalSeoServices() {
             <caption className="hub-table-caption">Each local tier, what it covers and where it stops</caption>
             <thead><tr><th>Published tier</th><th>Monthly figure</th><th>What it can buy</th><th>What it cannot buy</th><th>Source and date</th></tr></thead>
             <tbody>
-              <tr><td>Boostability listings management</td><td>$49</td><td>Consistent business listings across directories</td><td>Pages, reviews strategy, links or ranking work</td><td>Boostability pricing, checked 30 Dec 2026</td></tr>
-              <tr><td>SEO Bubbles Starter</td><td>$195, month to month</td><td>Starter local basics from a named local agency</td><td>Enterprise scope; confirm exact monthly deliverables</td><td><a href="https://seobubbles.com/affordable-local-seo-services/" rel="nofollow noopener" target="_blank">SEO Bubbles affordable local SEO</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>Boostability starter SEO</td><td>From $299</td><td>Listings plus starter on-page basics</td><td>Written pages and earned links at entry level</td><td>Boostability pricing, checked 30 Dec 2026</td></tr>
-              <tr><td>SEO Bubbles Pioneer</td><td>$495, month to month</td><td>Broader monthly local work than Starter</td><td>Guaranteed rankings; interrogate the refund claim</td><td>SEO Bubbles plan page, checked 30 Dec 2026</td></tr>
-              <tr><td>BrightLocal Essentials</td><td>$499 per location</td><td>Managed strategy, profile, listings, reporting, templates</td><td>Page building; your web team does that work</td><td><a href="https://www.brightlocal.com/local-seo-services/" rel="nofollow noopener" target="_blank">BrightLocal local SEO services</a>, checked 30 Dec 2026</td></tr>
-              <tr><td>SEO Bubbles Blast Off</td><td>$995, month to month</td><td>Top tier monthly scope from one agency</td><td>Multi location depth at one flat fee; confirm locations</td><td>SEO Bubbles plan page, checked 30 Dec 2026</td></tr>
+              <tr><td>Boostability listings management</td><td>$49</td><td>Consistent business listings across directories</td><td>Pages, reviews strategy, links or ranking work</td><td>Boostability pricing, checked Dec 30, 2026</td></tr>
+              <tr><td>SEO Bubbles Starter</td><td>$195, month to month</td><td>Starter local basics from a named local agency</td><td>Enterprise scope; confirm exact monthly deliverables</td><td><a href="https://seobubbles.com/affordable-local-seo-services/" rel="nofollow noopener" target="_blank">SEO Bubbles affordable local SEO</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>Boostability starter SEO</td><td>From $299</td><td>Listings plus starter on-page basics</td><td>Written pages and earned links at entry level</td><td>Boostability pricing, checked Dec 30, 2026</td></tr>
+              <tr><td>SEO Bubbles Pioneer</td><td>$495, month to month</td><td>Broader monthly local work than Starter</td><td>Guaranteed rankings; interrogate the refund claim</td><td>SEO Bubbles plan page, checked Dec 30, 2026</td></tr>
+              <tr><td>BrightLocal Essentials</td><td>$499 per location</td><td>Managed strategy, profile, listings, reporting, templates</td><td>Page building; your web team does that work</td><td><a href="https://www.brightlocal.com/local-seo-services/" rel="nofollow noopener" target="_blank">BrightLocal local SEO services</a>, checked Dec 30, 2026</td></tr>
+              <tr><td>SEO Bubbles Blast Off</td><td>$995, month to month</td><td>Top tier monthly scope from one agency</td><td>Multi location depth at one flat fee; confirm locations</td><td>SEO Bubbles plan page, checked Dec 30, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -236,7 +236,7 @@ function AffordableLocalSeoServices() {
         </div></div>
         <BarChart
           title="Published affordable local SEO tiers"
-          note="Monthly, checked 30 December 2026"
+          note="Monthly, checked December 30, 2026"
           rows={[
             { label: "Boostability listings only", value: 49, display: "$49" },
             { label: "SEO Bubbles Starter", value: 195, display: "$195" },

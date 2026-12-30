@@ -15,10 +15,10 @@ import { breadcrumbSchema, faqSchema, jsonLdScript, pageHead } from "@/lib/catal
 
 // Primary keyword: swiss fadp vs eu gdpr ai services comparison.
 // Independent comparison, not legal advice. Figures checked against the
-// statute summaries named on the page, 30 December 2026, never from a
+// statute summaries named on the page, December 30, 2026, never from a
 // search summary alone.
 const faqs = [
-  { question: "What is the Swiss equivalent of GDPR?", answer: "The revised Federal Act on Data Protection, the FADP, in force since 1 September 2023. It follows GDPR principles closely, but fines fall on responsible individuals, breach notice has no fixed hour count, and a data protection adviser is optional for private companies." },
+  { question: "What is the Swiss equivalent of GDPR?", answer: "The revised Federal Act on Data Protection, the FADP, in force since September 1, 2023. It follows GDPR principles closely, but fines fall on responsible individuals, breach notice has no fixed hour count, and a data protection adviser is optional for private companies." },
   { question: "Does EU GDPR apply to Switzerland?", answer: "Switzerland is outside the EU, so GDPR does not apply automatically. It applies to a Swiss company that offers goods or services to people in the EU or monitors their behavior there, under Article 3. A website merely reachable from the EU is not enough on its own." },
   { question: "Who needs to comply with the FADP?", answer: "Any private controller or processor whose processing has an effect in Switzerland, under Article 3, including foreign AI services serving Swiss users. There is no headcount or turnover threshold, and sole traders are covered like large groups." },
   { question: "Do American companies need to comply with GDPR and FADP?", answer: "Yes when they target the markets. A US AI service offering subscriptions to people in the EU falls under GDPR Article 3, and serving users in Switzerland brings the FADP with it. Each market can also require its own representative." },
@@ -27,7 +27,7 @@ const faqs = [
   { question: "How fast must an AI service report a data breach?", answer: "Under GDPR Article 33, notify the supervisory authority without undue delay and where feasible within 72 hours unless risk is unlikely. Under FADP Article 24, notify the FDPIC as quickly as possible when a breach is likely to cause high risk. Run one 72 hour clock and apply both tests." },
   { question: "Are automated AI decisions allowed under FADP and GDPR?", answer: "Under FADP Article 21 they are allowed with duties: inform the person, let them express their view, and provide human review on request. GDPR Article 22 gives a right not to be subject to a solely automated decision with legal or similar significant effect, unless an exception applies." },
   { question: "Does Switzerland have an AI act like the EU?", answer: "No standalone Swiss AI act was in force in December 2026. AI is governed through the FADP and sector rules, with a draft federal act in preparation and consultation expected in 2027. The EU AI Act already bans some practices and phases in transparency and high-risk duties." },
-  { question: "When do EU AI Act high-risk duties apply?", answer: "After the Digital Omnibus Regulation (EU) 2026/1744, Annex III high-risk duties apply from 2 December 2027 and Annex I product duties from 2 August 2028. Prohibited practices and Article 50 transparency duties already apply, so older pages saying high-risk started in August 2026 are stale." },
+  { question: "When do EU AI Act high-risk duties apply?", answer: "After the Digital Omnibus Regulation (EU) 2026/1744, Annex III high-risk duties apply from December 2, 2027 and Annex I product duties from August 2, 2028. Prohibited practices and Article 50 transparency duties already apply, so older pages saying high-risk started in August 2026 are stale." },
   { question: "Do I need a representative in both Switzerland and the EU?", answer: "Often yes. FADP Article 14 requires a Swiss representative when four cumulative conditions are met, and GDPR Article 27 requires an EU representative for most non-EU controllers in scope. An EU representative does not satisfy the Swiss duty, and the reverse is also true." },
   { question: "Is a data protection officer mandatory under FADP?", answer: "No. Private controllers may appoint a data protection adviser under FADP Article 10, and a qualifying adviser can replace FDPIC consultation after an impact assessment. Under GDPR Article 37 a DPO is mandatory for large-scale regular monitoring or large-scale sensitive data processing." },
   { question: "Does GDPR compliance cover FADP compliance?", answer: "Mostly, not completely. One vendor estimate puts GDPR operations at about 85 percent of FADP requirements, and that figure is a vendor claim, not a legal test. The gaps are the Swiss annex: representative, breach test, automated decision notice, and personal fine exposure." },
@@ -124,7 +124,7 @@ function SwissFadpVsEuGdpr() {
         secondary={{ label: "Check Fine Ceilings", href: "#budget" }}
         trust={["Independent comparison", "Not legal advice", "No affiliate links on this page"]}
         caption="One baseline, two annexes, both breach tests."
-        chip={{ label: "Rules checked", detail: "Statute summaries, 30 Dec 2026" }}
+        chip={{ label: "Rules checked", detail: "Statute summaries, Dec 30, 2026" }}
       />
       <PageTools title="Swiss FADP vs EU GDPR AI Services Comparison" summary="Swiss FADP vs EU GDPR for AI services compared: fines, breach clocks, automated decisions, representatives, transfers and the EU AI Act layer." pdfHref="/pdf/swiss-fadp-vs-eu-gdpr-ai-services-comparison-guide.pdf" pdfLabel="Free PDF: FADP vs GDPR AI Guide" />
 
@@ -167,15 +167,15 @@ function SwissFadpVsEuGdpr() {
           <span className="section-eyebrow">SIDE BY SIDE</span>
           <h2>Swiss Data Protection Law vs GDPR: <span>Key Differences</span></h2>
           <p>
-            The FADP has applied since 1 September 2023 and the GDPR
-            since 25 May 2018. Both reach AI training data, prompts,
+            The FADP has applied since September 1, 2023 and the GDPR
+            since May 25, 2018. Both reach AI training data, prompts,
             logs and outputs whenever personal data is involved. The
             table uses the statute articles named in each row.
           </p>
         </div></div>
         <VividCarousel
           title="Where the two laws pull apart for AI teams"
-          caption="Checked 30 December 2026 against FADP SR 235.1, GDPR Regulation (EU) 2016/679 and EU AI Act Regulation (EU) 2024/1689 summaries."
+          caption="Checked December 30, 2026 against FADP SR 235.1, GDPR Regulation (EU) 2016/679 and EU AI Act Regulation (EU) 2024/1689 summaries."
           items={[
             { name: "Who Is Fined", tag: "Person vs company", text: "FADP up to CHF 250,000 on the responsible individual. GDPR up to EUR 20 million or 4 percent of worldwide turnover on the organization." },
             { name: "Legal Basis", tag: "Principles vs basis", text: "GDPR Article 6 needs a legal basis for every processing operation. FADP lets private companies process while principles hold, with justification where personality rights are breached." },
@@ -206,7 +206,7 @@ function SwissFadpVsEuGdpr() {
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "What is the Swiss equivalent of GDPR?", answer: "The revised FADP, in force since 1 September 2023, close in principles but different on fines, breach timing and officers." },
+          { question: "What is the Swiss equivalent of GDPR?", answer: "The revised FADP, in force since September 1, 2023, close in principles but different on fines, breach timing and officers." },
           { question: "Does EU GDPR apply to Switzerland?", answer: "Not automatically. It applies when a Swiss company offers services to or monitors people in the EU under Article 3." },
           { question: "Who needs to comply with the FADP?", answer: "Any controller or processor whose processing has an effect in Switzerland, with no size threshold." },
         ]} />
@@ -226,7 +226,7 @@ function SwissFadpVsEuGdpr() {
         </div></div>
         <BarChart
           title="Statutory fine ceilings compared"
-          note="Maximums, checked 30 Dec 2026"
+          note="Maximums, checked Dec 30, 2026"
           rows={[
             { label: "FADP personal fine ceiling", value: 250000, display: "CHF 250,000" },
             { label: "GDPR lower tier ceiling", value: 10000000, display: "EUR 10m or 2%" },
@@ -240,10 +240,10 @@ function SwissFadpVsEuGdpr() {
             <caption className="hub-table-caption">Enforcement compared, with source disagreement shown</caption>
             <thead><tr><th>Source</th><th>What it says</th><th>How this page uses it</th></tr></thead>
             <tbody>
-              <tr><td>FADP Articles 60 to 65, summaries checked 30 Dec 2026</td><td>Criminal fines to CHF 250,000 on individuals; FDPIC orders but cannot fine; business fined only up to CHF 50,000 where identifying the person is disproportionate</td><td>Statutory position used in the table and helper</td></tr>
+              <tr><td>FADP Articles 60 to 65, summaries checked Dec 30, 2026</td><td>Criminal fines to CHF 250,000 on individuals; FDPIC orders but cannot fine; business fined only up to CHF 50,000 where identifying the person is disproportionate</td><td>Statutory position used in the table and helper</td></tr>
               <tr><td>GDPR Articles 58 and 83</td><td>Authorities fine organizations to EUR 20m or 4% of worldwide turnover, lower tier EUR 10m or 2%</td><td>Statutory position used in the table and helper</td></tr>
               <tr><td>Teamazing guide, Apr 2026</td><td>GDPR-compliant operations cover roughly 85% of revFADP requirements</td><td>Shown as a vendor estimate, not a legal test</td></tr>
-              <tr><td>AI Act timeline pages, Dec 2026</td><td>One page still says high-risk duties started 2 Aug 2026; Omnibus pages say Annex III moved to 2 Dec 2027</td><td>Omnibus dates used; the stale date is flagged, not repeated as fact</td></tr>
+              <tr><td>AI Act timeline pages, Dec 2026</td><td>One page still says high-risk duties started Aug 2, 2026; Omnibus pages say Annex III moved to Dec 2, 2027</td><td>Omnibus dates used; the stale date is flagged, not repeated as fact</td></tr>
             </tbody>
           </table>
         </div>
@@ -341,11 +341,11 @@ function SwissFadpVsEuGdpr() {
             <caption className="hub-table-caption">EU AI Act dates that matter, after the Digital Omnibus</caption>
             <thead><tr><th>Date</th><th>What applies</th><th>Who feels it</th></tr></thead>
             <tbody>
-              <tr><td>2 Feb 2025</td><td>Prohibited practices and AI literacy duties</td><td>Every provider and deployer</td></tr>
-              <tr><td>2 Aug 2025</td><td>General-purpose AI model duties and governance</td><td>Foundation model providers</td></tr>
-              <tr><td>2 Aug 2026</td><td>Article 50 transparency for chatbots and generated content</td><td>Chatbot and generative AI providers and deployers</td></tr>
-              <tr><td>2 Dec 2027</td><td>Annex III high-risk duties, moved by the Digital Omnibus</td><td>Recruitment, credit, education and similar systems</td></tr>
-              <tr><td>2 Aug 2028</td><td>Annex I product-embedded high-risk duties</td><td>Product manufacturers</td></tr>
+              <tr><td>Feb 2, 2025</td><td>Prohibited practices and AI literacy duties</td><td>Every provider and deployer</td></tr>
+              <tr><td>Aug 2, 2025</td><td>General-purpose AI model duties and governance</td><td>Foundation model providers</td></tr>
+              <tr><td>Aug 2, 2026</td><td>Article 50 transparency for chatbots and generated content</td><td>Chatbot and generative AI providers and deployers</td></tr>
+              <tr><td>Dec 2, 2027</td><td>Annex III high-risk duties, moved by the Digital Omnibus</td><td>Recruitment, credit, education and similar systems</td></tr>
+              <tr><td>Aug 2, 2028</td><td>Annex I product-embedded high-risk duties</td><td>Product manufacturers</td></tr>
               <tr><td>2027, expected</td><td>Swiss draft AI act consultation; sources differ on the exact season</td><td>Swiss AI providers watching the FADP meanwhile</td></tr>
             </tbody>
           </table>
