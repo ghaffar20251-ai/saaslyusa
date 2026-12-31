@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList,
   Compass, FileText, MapPin, PiggyBank, Scale, Search, ShieldCheck,
@@ -98,7 +99,7 @@ function BudgetHelper() {
       <p>Enter a total test budget. The helper shows how many whole months each published starting price would cover, and the first year cost at that price. Starting prices checked December 30, 2026; confirm scope and current price with each vendor.</p>
       <label>
         Total test budget in dollars
-        <input {...numericFieldProps(budgetText, setBudgetText)} />
+        <input {...numericFieldProps(budgetText, setBudgetText)} /><NumericFieldNote text={budgetText} min={0} max={10000000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

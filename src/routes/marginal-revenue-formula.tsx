@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import {
   ArrowRight,
   Calculator,
@@ -194,21 +195,37 @@ function MarginalRevenueCalculator() {
         errors.push("Enter old price per unit of zero or more.");
       if (newPrice.trim() === "" || !Number.isFinite(newP) || newP < 0)
         errors.push("Enter new price per unit of zero or more.");
+      if (oldP > 1000000000000 || newP > 1000000000000)
+        errors.push("Price per unit is above the maximum of $1,000,000,000,000 this calculator accepts.");
       if (!errors.length) {
         // Total revenue at each level: TR = P × Q, using the price that
         // applies to every unit at that level.
         oldTr = oldP * oldQ;
         newTr = newP * newQ;
+        if (!Number.isFinite(oldTr) || !Number.isFinite(newTr))
+          errors.push("Price times quantity is too large to calculate. Enter smaller price or quantity values.");
       }
     }
     if (oldQuantity.trim() === "" || !Number.isFinite(oldQ) || oldQ < 0)
-      errors.push("Enter old quantity sold of zero or more.");
+      errors.push("Enter old quantity sold of zero or more. Negative quantities are not accepted.");
     if (newQuantity.trim() === "" || !Number.isFinite(newQ) || newQ < 0)
-      errors.push("Enter new quantity sold of zero or more.");
+      errors.push("Enter new quantity sold of zero or more. Negative quantities are not accepted.");
+    if (Number.isFinite(oldQ) && !Number.isInteger(oldQ))
+      errors.push("Old quantity sold is a count of units, so enter a whole number.");
+    if (Number.isFinite(newQ) && !Number.isInteger(newQ))
+      errors.push("New quantity sold is a count of units, so enter a whole number.");
+    // Overflow guards: caps keep price x quantity and the division inside
+    // finite, readable figures instead of Infinity or unreadable totals.
+    if (oldQ > 1000000000 || newQ > 1000000000)
+      errors.push("Quantity is above the maximum of 1,000,000,000 units this calculator accepts.");
+    if (oldTr > 1000000000000 || newTr > 1000000000000)
+      errors.push("Revenue or price is above the maximum of $1,000,000,000,000 this calculator accepts.");
     const hasMc = marginalCost.trim() !== "";
     const mc = Number(marginalCost);
     if (hasMc && (!Number.isFinite(mc) || mc < 0))
       errors.push("Marginal cost is optional. Leave it blank, or enter zero or more.");
+    if (hasMc && mc > 1000000000)
+      errors.push("Marginal cost is above the maximum of $1,000,000,000 per unit this calculator accepts.");
     if (errors.length) return { errors };
     const changeRevenue = newTr - oldTr;
     const changeQuantity = newQ - oldQ;
@@ -225,6 +242,10 @@ function MarginalRevenueCalculator() {
       return { errors };
     }
     const mr = changeRevenue / changeQuantity;
+    if (!Number.isFinite(mr) || !Number.isFinite(changeRevenue)) {
+      errors.push("Those values are too large to calculate. Enter smaller revenue, price or quantity values.");
+      return { errors };
+    }
     const verdict =
       mr > 0
         ? "Positive marginal revenue. Total revenue rose as quantity rose. Compare this figure with marginal cost before you produce more, because revenue alone does not prove the extra units are profitable."
@@ -284,12 +305,12 @@ function MarginalRevenueCalculator() {
             <>
               <label>
                 Old total revenue in dollars
-                <input {...numericFieldProps(oldRevenue, setOldRevenue)} />
+                <input {...numericFieldProps(oldRevenue, setOldRevenue)} /><NumericFieldNote text={oldRevenue} min={0} max={1000000000000} reject />
                 <span>Total revenue before the change, price times quantity at the old level.</span>
               </label>
               <label>
                 New total revenue in dollars
-                <input {...numericFieldProps(newRevenue, setNewRevenue)} />
+                <input {...numericFieldProps(newRevenue, setNewRevenue)} /><NumericFieldNote text={newRevenue} min={0} max={1000000000000} reject />
                 <span>Total revenue after the change, at the new price and quantity.</span>
               </label>
             </>
@@ -297,7 +318,7 @@ function MarginalRevenueCalculator() {
             <>
               <label>
                 Old price per unit in dollars
-                <input {...numericFieldProps(oldPrice, setOldPrice)} />
+                <input {...numericFieldProps(oldPrice, setOldPrice)} /><NumericFieldNote text={oldPrice} min={0} max={1000000000000} reject />
                 <span>
                   Price charged at the old quantity. The calculator works out total revenue as price
                   times quantity.
@@ -305,7 +326,7 @@ function MarginalRevenueCalculator() {
               </label>
               <label>
                 New price per unit in dollars
-                <input {...numericFieldProps(newPrice, setNewPrice)} />
+                <input {...numericFieldProps(newPrice, setNewPrice)} /><NumericFieldNote text={newPrice} min={0} max={1000000000000} reject />
                 <span>
                   Price charged at the new quantity, applied to every unit, so a price cut shows up
                   in marginal revenue.
@@ -315,19 +336,19 @@ function MarginalRevenueCalculator() {
           )}
           <label>
             Old quantity sold
-            <input {...numericFieldProps(oldQuantity, setOldQuantity)} />
+            <input {...numericFieldProps(oldQuantity, setOldQuantity, { integer: true })} /><NumericFieldNote text={oldQuantity} min={0} max={1000000000} integer reject />
             <span>
               Units sold at the old level. Zero is fine if you are starting from no sales.
             </span>
           </label>
           <label>
             New quantity sold
-            <input {...numericFieldProps(newQuantity, setNewQuantity)} />
+            <input {...numericFieldProps(newQuantity, setNewQuantity, { integer: true })} /><NumericFieldNote text={newQuantity} min={0} max={1000000000} integer reject />
             <span>Units sold at the new level. It must be higher than the old quantity.</span>
           </label>
           <label>
             Marginal cost per unit in dollars (optional)
-            <input {...numericFieldProps(marginalCost, setMarginalCost)} />
+            <input {...numericFieldProps(marginalCost, setMarginalCost)} /><NumericFieldNote text={marginalCost} min={0} max={1000000000} optional reject />
             <span>
               Cost of producing one more unit. Add it to get the produce or stop verdict, marginal
               revenue against marginal cost.

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, Coins, Eye, Gauge, MousePointerClick, Percent, Scale, ShieldCheck, TriangleAlert, Users } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -75,21 +76,34 @@ function whole(n: number) { return Math.round(n).toLocaleString("en-US"); }
 function Solver() {
   const [mode, setMode] = useState("cpm");
   const [costText, setCostText] = useState("500"); const cost = parseNumericField(costText, 0, 100000000);
-  const [impressionsText, setImpressionsText] = useState("50000"); const impressions = parseNumericField(impressionsText, 0, 1000000000);
+  const [impressionsText, setImpressionsText] = useState("50000"); const impressions = parseNumericField(impressionsText, 0, 1000000000, { integer: true });
   const [cpmText, setCpmText] = useState("10"); const cpm = parseNumericField(cpmText, 0, 100000);
-  const [clicksText, setClicksText] = useState("500"); const clicks = parseNumericField(clicksText, 0, 1000000000);
+  const [clicksText, setClicksText] = useState("500"); const clicks = parseNumericField(clicksText, 0, 1000000000, { integer: true });
   const [frequencyText, setFrequencyText] = useState("2.5"); const frequency = parseNumericField(frequencyText, 0, 100);
+  // Optional fields: blank means "not entered", so CTR, CPC, eCPM and
+  // reach stay blank instead of computing from a forced zero.
+  const hasClicks = clicksText.trim() !== "";
+  const hasFrequency = frequencyText.trim() !== "";
   const r = useMemo(() => {
     let outCost = cost, outImp = impressions, outCpm = cpm;
     if (mode === "cpm") outCpm = impressions > 0 ? (cost / impressions) * 1000 : 0;
     if (mode === "cost") outCost = (cpm * impressions) / 1000;
     if (mode === "impressions") outImp = cpm > 0 ? (cost / cpm) * 1000 : 0;
-    const ctr = outImp > 0 ? (clicks / outImp) * 100 : 0;
-    const cpc = clicks > 0 ? outCost / clicks : 0;
-    const ecpm = cpc * (ctr / 100) * 1000;
-    const reach = frequency > 0 ? outImp / frequency : 0;
-    return { outCost, outImp, outCpm, ctr, cpc, ecpm, reach };
-  }, [mode, cost, impressions, cpm, clicks, frequency]);
+    const ctr = hasClicks && outImp > 0 ? (clicks / outImp) * 100 : null;
+    const cpc = hasClicks && clicks > 0 ? outCost / clicks : null;
+    const ecpm = cpc !== null && ctr !== null ? cpc * (ctr / 100) * 1000 : null;
+    const reach = hasFrequency && frequency > 0 ? outImp / frequency : null;
+    // Impossible combinations are named, not silently computed.
+    const warnings: string[] = [];
+    if (mode === "cpm" && impressions === 0) warnings.push("Impressions are zero, so CPM cannot be calculated. Enter impressions above zero.");
+    if (mode === "impressions" && cpm === 0) warnings.push("CPM is zero, so impressions cannot be calculated. Enter a CPM above zero.");
+    if (mode === "cost" && (cpm === 0 || impressions === 0)) warnings.push("With a CPM or impressions of zero, total cost is $0. Enter both values above zero for a real quote.");
+    if (hasClicks && clicks > outImp && outImp > 0) warnings.push("Clicks are higher than impressions, which cannot happen: one impression can produce at most one click in this count, so CTR above 100 percent means one of the two numbers is wrong.");
+    if (hasClicks && clicks > 0 && outImp === 0) warnings.push("Clicks with zero impressions cannot happen. Enter the impressions those clicks came from.");
+    if (hasFrequency && frequency > 0 && frequency < 1) warnings.push("Average frequency below 1 cannot happen for people reached: everyone reached saw the ad at least once, so frequency is 1 or more.");
+    if (hasFrequency && frequency > outImp && outImp > 0) warnings.push("Frequency is higher than impressions, so reach would be under one person. Check both numbers.");
+    return { outCost, outImp, outCpm, ctr, cpc, ecpm, reach, warnings };
+  }, [mode, cost, impressions, cpm, clicks, frequency, hasClicks, hasFrequency]);
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">CPM, Cost and Impressions Calculator</h3>
@@ -103,32 +117,33 @@ function Solver() {
       </label>
       {mode !== "cost" && (
         <label>Total cost or budget in dollars
-          <input {...numericFieldProps(costText, setCostText)} />
+          <input {...numericFieldProps(costText, setCostText)} /><NumericFieldNote text={costText} min={0} max={100000000} />
         </label>
       )}
       {mode !== "impressions" && (
         <label>Impressions
-          <input {...numericFieldProps(impressionsText, setImpressionsText)} />
+          <input {...numericFieldProps(impressionsText, setImpressionsText, { integer: true })} /><NumericFieldNote text={impressionsText} min={0} max={1000000000} integer />
         </label>
       )}
       {mode !== "cpm" && (
         <label>CPM in dollars per 1,000 impressions
-          <input {...numericFieldProps(cpmText, setCpmText)} />
+          <input {...numericFieldProps(cpmText, setCpmText)} /><NumericFieldNote text={cpmText} min={0} max={100000} />
         </label>
       )}
       <label>Clicks, optional for CTR and CPC
-        <input {...numericFieldProps(clicksText, setClicksText)} />
+        <input {...numericFieldProps(clicksText, setClicksText, { integer: true })} /><NumericFieldNote text={clicksText} min={0} max={1000000000} integer optional />
       </label>
       <label>Average frequency, optional for reach
-        <input {...numericFieldProps(frequencyText, setFrequencyText)} />
+        <input {...numericFieldProps(frequencyText, setFrequencyText)} /><NumericFieldNote text={frequencyText} min={0} max={100} optional />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your CPM result</caption>
           <thead><tr><th>CPM</th><th>Total cost</th><th>Impressions</th><th>CTR</th><th>CPC</th><th>eCPM</th><th>Reach</th></tr></thead>
-          <tbody><tr><td>{money(r.outCpm)}</td><td>{money(r.outCost)}</td><td>{whole(r.outImp)}</td><td>{r.ctr.toFixed(2)}%</td><td>{money(r.cpc)}</td><td>{money(r.ecpm)}</td><td>{whole(r.reach)}</td></tr></tbody>
+          <tbody><tr><td>{money(r.outCpm)}</td><td>{money(r.outCost)}</td><td>{whole(r.outImp)}</td><td>{r.ctr === null ? "—" : `${r.ctr.toFixed(2)}%`}</td><td>{r.cpc === null ? "—" : money(r.cpc)}</td><td>{r.ecpm === null ? "—" : money(r.ecpm)}</td><td>{r.reach === null ? "—" : whole(r.reach)}</td></tr></tbody>
         </table>
       </div>
+      {r.warnings.map((w) => <p className="numeric-note numeric-note-block" role="alert" key={w}>{w}</p>)}
       <p className="tool-note">Worked check: $500 cost and 50,000 impressions give a $10.00 CPM. With 500 clicks, click through rate is 1.00 percent and cost per click is $1.00. At frequency 2.5, reach is about 20,000 people.</p>
     </div>
   );

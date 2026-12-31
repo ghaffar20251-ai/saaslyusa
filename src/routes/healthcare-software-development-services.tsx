@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, HeartPulse,
@@ -93,7 +94,7 @@ function CostHelper() {
       <h3 className="copy-widget-title">Healthcare Build Cost Helper</h3>
       <p>Enter estimated engineering hours. Bands are directory guide rates checked December 2026, not quotes. Compliance, integration access, validation and support can move the real price.</p>
       <label>Estimated hours
-        <input {...numericFieldProps(hoursText, setHoursText)} />
+        <input {...numericFieldProps(hoursText, setHoursText)} /><NumericFieldNote text={hoursText} min={10} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

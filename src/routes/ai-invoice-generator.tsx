@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, FileText, Landmark, MessageSquareText, ReceiptText, Scale, ShieldCheck, Sparkles, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -91,16 +92,16 @@ function InvoiceHelper() {
       <h3 className="copy-widget-title">Invoice Total Helper</h3>
       <p>Enter quantity or hours, your rate, any discount percent and the sales tax rate that actually applies to this client. The helper shows each line so you can check an AI draft against your own math.</p>
       <label>Quantity or hours
-        <input {...numericFieldProps(hoursText, setHoursText)} />
+        <input {...numericFieldProps(hoursText, setHoursText)} /><NumericFieldNote text={hoursText} min={0} max={100000} />
       </label>
       <label>Rate in dollars
-        <input {...numericFieldProps(rateText, setRateText)} />
+        <input {...numericFieldProps(rateText, setRateText)} /><NumericFieldNote text={rateText} min={0} max={1000000} />
       </label>
       <label>Discount percent
-        <input {...numericFieldProps(discountText, setDiscountText)} />
+        <input {...numericFieldProps(discountText, setDiscountText)} /><NumericFieldNote text={discountText} min={0} max={100} />
       </label>
       <label>Sales tax percent
-        <input {...numericFieldProps(taxText, setTaxText)} />
+        <input {...numericFieldProps(taxText, setTaxText)} /><NumericFieldNote text={taxText} min={0} max={30} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

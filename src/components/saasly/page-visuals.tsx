@@ -1,6 +1,7 @@
 import { useState, type ComponentType } from "react";
 import { ArrowRight, Check, ChevronLeft, ChevronRight, X } from "lucide-react";
 import { CardVisual } from "@/components/saasly/home-visuals";
+import { usePerView } from "@/lib/use-per-view";
 
 /* Shared vivid visuals for sample pages, home standard. Example numbers labeled. */
 export type Icon = ComponentType<{ size?: number }>;
@@ -47,20 +48,21 @@ export function VividCarousel({ title, caption, items }: {
   items: readonly { name: string; tag: string; text: string; href?: string }[];
 }) {
   const [index, setIndex] = useState(0);
-  const perView = 3;
+  const perView = usePerView();
   const max = Math.max(0, items.length - perView);
+  const current = Math.min(index, max);
   const go = (n: number) => setIndex(Math.max(0, Math.min(max, n)));
   return (
     <div className="pv-panel pv-carousel" aria-label={title}>
       <div className="pv-head">
         <strong>{title}</strong>
         <div className="pv-carousel-btns">
-          <button type="button" aria-label="Previous" onClick={() => go(index - 1)} disabled={index === 0}><ChevronLeft size={18} /></button>
-          <button type="button" aria-label="Next" onClick={() => go(index + 1)} disabled={index === max}><ChevronRight size={18} /></button>
+          <button type="button" aria-label="Previous" onClick={() => go(current - 1)} disabled={current === 0}><ChevronLeft size={18} /></button>
+          <button type="button" aria-label="Next" onClick={() => go(current + 1)} disabled={current === max}><ChevronRight size={18} /></button>
         </div>
       </div>
       <div className="pv-carousel-viewport">
-        <div className="pv-carousel-track" style={{ transform: `translateX(-${index * (100 / perView)}%)` }}>
+        <div className="pv-carousel-track" style={{ transform: `translateX(-${current * (100 / perView)}%)` }}>
           {items.map((it, i) => {
             const inner = (<>
               <CardVisual seed={i + 3} label={it.tag} />
@@ -75,7 +77,7 @@ export function VividCarousel({ title, caption, items }: {
       </div>
       <div className="pv-dots">
         {Array.from({ length: max + 1 }).map((_, i) => (
-          <button key={i} type="button" aria-label={`Go to slide ${i + 1}`} className={i === index ? "pv-dot pv-dot-on" : "pv-dot"} onClick={() => go(i)} />
+          <button key={i} type="button" aria-label={`Go to slide ${i + 1}`} className={i === current ? "pv-dot pv-dot-on" : "pv-dot"} aria-current={i === current ? "true" : undefined} onClick={() => go(i)} />
         ))}
       </div>
       {caption && <p className="pv-caption">{caption}</p>}

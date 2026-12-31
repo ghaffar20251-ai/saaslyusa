@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { usePerView } from "@/lib/use-per-view";
 import {
   ArrowRight, Building2, Check, ChevronLeft, ChevronRight, Cloud, CreditCard,
   Database, Globe, KeyRound, Laptop, Lock, Mail, RefreshCw, Server, ShieldCheck,
@@ -103,20 +104,21 @@ const products = [
 
 export function ProductCarousel() {
   const [index, setIndex] = useState(0);
-  const perView = 3;
-  const max = products.length - perView;
+  const perView = usePerView();
+  const max = Math.max(0, products.length - perView);
+  const current = Math.min(index, max);
   const go = (next: number) => setIndex(Math.max(0, Math.min(max, next)));
   return (
     <div className="hv-carousel" aria-label="Top SaaS products carousel">
       <div className="hv-carousel-head">
         <strong>Well-known SaaS products, by job</strong>
         <div className="hv-carousel-btns">
-          <button type="button" aria-label="Previous products" onClick={() => go(index - 1)} disabled={index === 0}><ChevronLeft size={18} /></button>
-          <button type="button" aria-label="Next products" onClick={() => go(index + 1)} disabled={index === max}><ChevronRight size={18} /></button>
+          <button type="button" aria-label="Previous products" onClick={() => go(current - 1)} disabled={current === 0}><ChevronLeft size={18} /></button>
+          <button type="button" aria-label="Next products" onClick={() => go(current + 1)} disabled={current === max}><ChevronRight size={18} /></button>
         </div>
       </div>
       <div className="hv-carousel-viewport">
-        <div className="hv-carousel-track" style={{ transform: `translateX(-${index * (100 / perView)}%)` }}>
+        <div className="hv-carousel-track" style={{ transform: `translateX(-${current * (100 / perView)}%)` }}>
           {products.map(([name, initials, job, check, tone], pi) => (
             <article className="hv-product-card" key={name}>
               <CardVisual seed={pi + 2} label={job} />
@@ -130,7 +132,7 @@ export function ProductCarousel() {
       </div>
       <div className="hv-dots">
         {Array.from({ length: max + 1 }).map((_, i) => (
-          <button key={i} type="button" aria-label={`Go to product slide ${i + 1}`} className={i === index ? "hv-dot hv-dot-on" : "hv-dot"} onClick={() => go(i)} />
+          <button key={i} type="button" aria-label={`Go to product slide ${i + 1}`} className={i === current ? "hv-dot hv-dot-on" : "hv-dot"} aria-current={i === current ? "true" : undefined} onClick={() => go(i)} />
         ))}
       </div>
       <p className="hv-caption">A coverage list, not a ranking. Confirm current plans and limits on the vendor site.</p>

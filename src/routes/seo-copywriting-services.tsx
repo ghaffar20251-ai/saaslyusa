@@ -201,10 +201,10 @@ function BriefBuilder() {
   const brief = useMemo(
     () =>
       [
-        `Page job: ${service || "(name the service)"}`,
-        `Reader: ${audience || "(name the buyer)"}`,
-        `Main search: ${keyword || "(one main search term)"}`,
-        `Next step: ${cta || "(one clear action)"}`,
+        `Page job: ${service.trim() || "(name the service)"}`,
+        `Reader: ${audience.trim() || "(name the buyer)"}`,
+        `Main search: ${keyword.trim() || "(one main search term)"}`,
+        `Next step: ${cta.trim() || "(one clear action)"}`,
         `Brief inputs ready: ${done.length} of ${briefChecks.length}`,
         done.length === briefChecks.length
           ? "Status: ready to send to a provider. Ask for the brief back for approval before drafting."
@@ -232,28 +232,28 @@ function BriefBuilder() {
         >
           <label>
             Service or page job
-            <input value={service} onChange={(e) => setService(e.target.value)} />
+            <input value={service} maxLength={200} onChange={(e) => setService(e.target.value)} />
             <span>One page, one job. Split different services onto different pages.</span>
           </label>
           <label>
             Who reads this page
-            <input value={audience} onChange={(e) => setAudience(e.target.value)} />
+            <input value={audience} maxLength={200} onChange={(e) => setAudience(e.target.value)} />
             <span>Name the buyer and the problem they typed into Google.</span>
           </label>
           <label>
             Main search term
-            <input value={keyword} onChange={(e) => setKeyword(e.target.value)} />
+            <input value={keyword} maxLength={200} onChange={(e) => { setKeyword(e.target.value); if (!e.target.value.trim()) setDone((prev) => prev.filter((x) => x !== "keyword")); }} />
             <span>One main term per page. Related terms support it, they do not compete.</span>
           </label>
           <label>
             Next step for the reader
-            <input value={cta} onChange={(e) => setCta(e.target.value)} />
+            <input value={cta} maxLength={200} onChange={(e) => { setCta(e.target.value); if (!e.target.value.trim()) setDone((prev) => prev.filter((x) => x !== "cta")); }} />
             <span>Call, book, buy or request a quote. Pick one primary action.</span>
           </label>
         </form>
         <div>
           <h3 className="copy-widget-title">Brief inputs checklist</h3>
-          <div className="copy-progress" aria-hidden="true">
+          <div className="copy-progress" role="progressbar" aria-label="Brief inputs ready" aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent}>
             <span style={{ width: `${percent}%` }} />
           </div>
           <p className="copy-progress-label" aria-live="polite">
@@ -278,8 +278,9 @@ function BriefBuilder() {
           </ul>
           <label className="copy-brief-label">
             Your brief summary, ready to copy
-            <textarea value={brief} readOnly rows={7} aria-label="Brief summary" />
+            <textarea value={brief} readOnly rows={7} aria-label="Brief summary" onFocus={(e) => e.currentTarget.select()} />
           </label>
+          <button type="button" className="button primary" onClick={async (e) => { const btn = e.currentTarget; try { await navigator.clipboard.writeText(brief); btn.textContent = "Brief Copied"; } catch { btn.textContent = "Copy blocked: select the text above"; } window.setTimeout(() => { btn.textContent = "Copy the Brief"; }, 2500); }}>Copy the Brief</button>
         </div>
       </div>
     </div>

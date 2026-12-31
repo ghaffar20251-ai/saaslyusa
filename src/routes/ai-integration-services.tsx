@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, Database,
@@ -79,7 +80,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [systemsText, setSystemsText] = useState("3"); const systems = parseNumericField(systemsText, 1, 50);
+  const [systemsText, setSystemsText] = useState("3"); const systems = parseNumericField(systemsText, 1, 50, { integer: true });
   const [buildText, setBuildText] = useState("40000"); const build = parseNumericField(buildText, 1000, 5000000);
   const rows = useMemo(() => ({
     krishaLow: 20000 + (systems - 1) * 5000,
@@ -92,10 +93,10 @@ function CostHelper() {
       <h3 className="copy-widget-title">Systems and Care Cost Helper</h3>
       <p>Enter how many systems the AI must connect and a build price. System math uses the KrishaWeb published December 2026 range. Care uses its 15 to 25 percent of build cost a year. Model and hosting fees sit on top.</p>
       <label>Systems to connect
-        <input {...numericFieldProps(systemsText, setSystemsText)} />
+        <input {...numericFieldProps(systemsText, setSystemsText, { integer: true })} /><NumericFieldNote text={systemsText} min={1} max={50} integer />
       </label>
       <label>Build price for care math ($)
-        <input {...numericFieldProps(buildText, setBuildText)} />
+        <input {...numericFieldProps(buildText, setBuildText)} /><NumericFieldNote text={buildText} min={1000} max={5000000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

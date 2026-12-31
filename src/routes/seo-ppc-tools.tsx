@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import {
   ArrowRight,
   Calculator,
@@ -202,6 +203,19 @@ function BudgetCalculator() {
       errors.push("Enter a conversion rate between 0 and 100 percent.");
     if (!Number.isFinite(o) || o < 0)
       errors.push("Enter estimated organic clicks of zero or more.");
+    if (Number.isFinite(o) && !Number.isInteger(o))
+      errors.push("Organic clicks are a count, so enter a whole number.");
+    // Overflow guards: caps plus a finite check on the derived clicks, so
+    // a huge budget or a near-zero CPC cannot print Infinity or unreadable
+    // totals.
+    if (b > 1000000000)
+      errors.push("Budget is above the maximum of $1,000,000,000 this calculator accepts.");
+    if (c > 1000000)
+      errors.push("Cost per click is above the maximum of $1,000,000 this calculator accepts.");
+    if (o > 1000000000)
+      errors.push("Organic clicks are above the maximum of 1,000,000,000 this calculator accepts.");
+    if (!errors.length && (!Number.isFinite(b / c) || b / c > 1000000000000))
+      errors.push("That budget and cost per click imply over a trillion clicks, too large to calculate. Raise the cost per click or lower the budget.");
     if (errors.length) return { errors, scenarios: [], suggested: 50, why: "" };
 
     const scenarios = [30, 50, 70].map((share) => {
@@ -269,22 +283,22 @@ function BudgetCalculator() {
         >
           <label>
             Monthly budget in dollars
-            <input {...numericFieldProps(budget, setBudget)} />
+            <input {...numericFieldProps(budget, setBudget)} /><NumericFieldNote text={budget} min={0} max={1000000000} reject />
             <span>Everything you can spend on ads, tools and content help this month.</span>
           </label>
           <label>
             Average cost per click in dollars
-            <input {...numericFieldProps(cpc, setCpc)} />
+            <input {...numericFieldProps(cpc, setCpc)} /><NumericFieldNote text={cpc} min={0} max={1000000} reject />
             <span>Use Keyword Planner bid ranges for your terms, or your last month average.</span>
           </label>
           <label>
             Conversion rate in percent
-            <input {...numericFieldProps(rate, setRate)} />
+            <input {...numericFieldProps(rate, setRate)} /><NumericFieldNote text={rate} min={0} max={100} reject />
             <span>Share of clicks that become a lead or sale. Check your analytics, do not guess high.</span>
           </label>
           <label>
             Estimated organic clicks per month
-            <input {...numericFieldProps(organic, setOrganic)} />
+            <input {...numericFieldProps(organic, setOrganic, { integer: true })} /><NumericFieldNote text={organic} min={0} max={1000000000} integer reject />
             <span>From Google Search Console for the last full month. Zero is fine if you are starting.</span>
           </label>
           <label>
@@ -357,6 +371,7 @@ function BudgetCalculator() {
             onChange={(e) => setKeywords(e.target.value)}
             rows={6}
             aria-label="Keywords to group, one per line"
+            maxLength={10000}
           />
         </div>
         <div className="tool-group-results" aria-live="polite">

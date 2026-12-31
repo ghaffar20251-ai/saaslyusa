@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText, MapPin, PhoneCall, Scale, Search, ShieldCheck, Star, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -75,7 +76,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 function MarginHelper() {
   const [wholesaleText, setWholesaleText] = useState("299"); const wholesale = parseNumericField(wholesaleText, 1, 100000);
   const [retailText, setRetailText] = useState("799"); const retail = parseNumericField(retailText, 1, 100000);
-  const [clientsText, setClientsText] = useState("10"); const clients = parseNumericField(clientsText, 1, 10000);
+  const [clientsText, setClientsText] = useState("10"); const clients = parseNumericField(clientsText, 1, 10000, { integer: true });
   const result = useMemo(() => {
     const cost = wholesale * clients;
     const revenue = retail * clients;
@@ -88,13 +89,13 @@ function MarginHelper() {
       <h3 className="copy-widget-title">White Label Local SEO Margin Helper</h3>
       <p>Enter the wholesale price you pay per client, the retail price you charge and how many clients you place. The helper shows monthly cost, revenue, gross margin and margin percent before your own account management time and software.</p>
       <label>Wholesale cost per client in dollars
-        <input {...numericFieldProps(wholesaleText, setWholesaleText)} />
+        <input {...numericFieldProps(wholesaleText, setWholesaleText)} /><NumericFieldNote text={wholesaleText} min={1} max={100000} />
       </label>
       <label>Retail price per client in dollars
-        <input {...numericFieldProps(retailText, setRetailText)} />
+        <input {...numericFieldProps(retailText, setRetailText)} /><NumericFieldNote text={retailText} min={1} max={100000} />
       </label>
       <label>Clients placed
-        <input {...numericFieldProps(clientsText, setClientsText)} />
+        <input {...numericFieldProps(clientsText, setClientsText, { integer: true })} /><NumericFieldNote text={clientsText} min={1} max={10000} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
@@ -106,6 +107,7 @@ function MarginHelper() {
           </tbody>
         </table>
       </div>
+      {retail < wholesale ? <p className="numeric-note numeric-note-block" role="alert">Retail price is below wholesale price, so the margin above is negative: you would lose money on every client. Raise retail or lower wholesale.</p> : null}
       <p className="tool-note">Worked check: buy at $299, sell at $799, ten clients. Cost $2,990, revenue $7,990, gross margin $5,000 a month, which is 62.6% before your time.</p>
     </div>
   );

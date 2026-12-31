@@ -627,7 +627,7 @@ export const guideSources: Record<string,{name:string;url:string}[]> = {
     },
     {
       "name": "Locofy",
-      "url": "https://www.locofy.ai/pricing/"
+      "url": "https://www.locofy.ai/"
     }
   ],
   "/national-seo-services": [
@@ -717,7 +717,7 @@ export const guideSources: Record<string,{name:string;url:string}[]> = {
     },
     {
       "name": "Perplexity",
-      "url": "https://www.perplexity.ai/help-center/en/articles/12590157"
+      "url": "https://www.perplexity.ai/help-center"
     },
     {
       "name": "Quizlet",

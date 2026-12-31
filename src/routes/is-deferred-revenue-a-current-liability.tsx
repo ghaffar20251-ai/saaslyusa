@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import {
   ArrowRight, Calculator, CalendarClock, ClipboardList, FileText,
   Landmark, Scale, Sigma, Table2, TriangleAlert, Wallet,
@@ -71,8 +72,8 @@ const money = (n: number) =>
 
 function CurrentSplitHelper() {
   const [amountText, setAmountText] = useState("24000"); const amount = parseNumericField(amountText, 0, 100000000);
-  const [termText, setTermText] = useState("24"); const term = parseNumericField(termText, 0, 120);
-  const [doneText, setDoneText] = useState("6"); const done = parseNumericField(doneText, 0, 120);
+  const [termText, setTermText] = useState("24"); const term = parseNumericField(termText, 0, 120, { integer: true });
+  const [doneText, setDoneText] = useState("6"); const done = parseNumericField(doneText, 0, 120, { integer: true });
   const r = useMemo(() => {
     const months = Math.max(1, term);
     const delivered = Math.min(months, Math.max(0, done));
@@ -83,18 +84,16 @@ function CurrentSplitHelper() {
     const noncurrent = remaining - current;
     return { monthly, recognized, remaining, current, noncurrent };
   }, [amount, term, done]);
-  const field = (label: string, value: string, set: (s: string) => void) => (
-    <label>{label}
-      <input {...numericFieldProps(value, set)} />
-    </label>
+  const field = (label: string, value: string, set: (s: string) => void, min: number, max: number, integer = false) => (
+    <label>{label}<input {...numericFieldProps(value, set, { integer })} /><NumericFieldNote text={value} min={min} max={max} integer={integer} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Current vs Noncurrent Split Helper</h3>
       <p>Enter the amount paid in advance, the full term in months, and how many months you have already delivered. The helper assumes even delivery each month. Current is the next 12 months of delivery, noncurrent is everything after that.</p>
-      {field("Amount paid in advance, in dollars", amountText, setAmountText)}
-      {field("Full term, in months", termText, setTermText)}
-      {field("Months already delivered", doneText, setDoneText)}
+      {field("Amount paid in advance, in dollars", amountText, setAmountText, 0, 100000000)}
+      {field("Full term, in months", termText, setTermText, 0, 120, true)}
+      {field("Months already delivered", doneText, setDoneText, 0, 120, true)}
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your current and noncurrent split</caption>
@@ -107,6 +106,7 @@ function CurrentSplitHelper() {
           </tbody>
         </table>
       </div>
+      {done > term ? <p className="numeric-note numeric-note-block" role="alert">Months already delivered are more than the full term, so nothing should remain deferred. Check both month counts.</p> : null}
       <p className="tool-note">Worked check: $24,000 over 24 months is $1,000 a month. After 6 months, $6,000 is earned, $18,000 remains, split $12,000 current and $6,000 noncurrent. Try $2,400 over 24 months with 3 delivered: $2,100 remains, $1,200 current and $900 noncurrent.</p>
     </div>
   );

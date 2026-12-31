@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText, MapPin, PhoneCall, Scale, Search, ShieldCheck, Star, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -94,7 +95,7 @@ function CustomersHelper() {
       <h3 className="copy-widget-title">Houston SEO Services Customers Helper</h3>
       <p>Enter profit per new customer. The helper shows each published plan, its twelve month total before any setup or strategy fee, and extra customers a month needed to cover the monthly fee. Published December 2026 prices, with OuterBox Enterprise starting at $7,000+ a month; the helper uses that $7,000 starting figure, so its twelve month total is a floor. Confirm scope and current price with each provider.</p>
       <label>Profit per new customer in dollars
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

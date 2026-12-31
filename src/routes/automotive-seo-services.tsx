@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Car, ClipboardList, Compass, FileText, MapPin,
@@ -93,7 +94,7 @@ const tiers = [
 
 function RooftopHelper() {
   const [profitText, setProfitText] = useState("1500"); const profit = parseNumericField(profitText, 1, 100000);
-  const [rooftopsText, setRooftopsText] = useState("1"); const rooftops = parseNumericField(rooftopsText, 1, 50);
+  const [rooftopsText, setRooftopsText] = useState("1"); const rooftops = parseNumericField(rooftopsText, 1, 50, { integer: true });
   const rows = useMemo(() => tiers.map((t) => ({
     ...t,
     monthly: t.price * rooftops,
@@ -105,10 +106,10 @@ function RooftopHelper() {
       <h3 className="copy-widget-title">Automotive SEO Rooftop Helper</h3>
       <p>Enter profit from one extra sale and your rooftop count. Prices are per rooftop before group discounts, checked November to December 2026. Confirm scope, platform limits and current price with each company.</p>
       <label>Profit from one extra sale in dollars
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={100000} />
       </label>
       <label>Rooftops
-        <input {...numericFieldProps(rooftopsText, setRooftopsText)} />
+        <input {...numericFieldProps(rooftopsText, setRooftopsText, { integer: true })} /><NumericFieldNote text={rooftopsText} min={1} max={50} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

@@ -32,6 +32,17 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    const onResize = () => { if (window.innerWidth > 800) setOpen(false); };
+    document.addEventListener("keydown", onKey);
+    window.addEventListener("resize", onResize);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", onResize);
+    };
+  }, [open]);
   return (
     <header className="site-header">
       <div className="container nav-row">
@@ -39,6 +50,7 @@ export function Header() {
           <Brand />
         </Link>
         <nav
+          id="main-navigation"
           aria-label="Main navigation"
           className={open ? "main-nav is-open" : "main-nav"}
           onClick={() => setOpen(false)}
@@ -63,6 +75,7 @@ export function Header() {
             className="icon-button mobile-toggle"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
+            aria-controls="main-navigation"
             data-testid={ready ? "navigation-ready" : "navigation-loading"}
             onClick={() => setOpen(!open)}
           >
@@ -134,6 +147,7 @@ export function SearchBar({
   const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState(initialCategory);
   const [focused, setFocused] = useState(false);
+  const [highlight, setHighlight] = useState(-1);
   useEffect(() => {
     setQuery(initialQuery);
     setCategory(initialCategory);
@@ -149,18 +163,37 @@ export function SearchBar({
   }, [category, query]);
   return (
     <div className="search-shell">
-    <form action="/" className="search-bar" role="search" onSubmit={(e) => e.preventDefault()}>
+    <form action="/" className="search-bar" role="search" onSubmit={(e) => {
+      e.preventDefault();
+      const target = suggestions[highlight] ?? suggestions[0];
+      if (target) window.location.href = target.href;
+    }}>
       <Search size={22} className="search-leading" />
       <input
         aria-label="Search software and guides"
         name="q"
         placeholder="Search SaaSly USA guides…"
         value={query}
-        onChange={(e) => setQuery(e.target.value)}
+        maxLength={120}
+        role="combobox"
+        aria-expanded={focused && query.trim() !== ""}
+        aria-controls="search-suggestions"
+        aria-activedescendant={highlight >= 0 ? `search-suggestion-${highlight}` : undefined}
+        onChange={(e) => { setQuery(e.target.value); setHighlight(-1); }}
         onFocus={() => setFocused(true)}
         onBlur={() => window.setTimeout(() => setFocused(false), 140)}
+        onKeyDown={(e) => {
+          if (e.key === "Escape") { setFocused(false); setHighlight(-1); e.currentTarget.blur(); }
+          if (e.key === "ArrowDown") { e.preventDefault(); setFocused(true); setHighlight((h) => Math.min(suggestions.length - 1, h + 1)); }
+          if (e.key === "ArrowUp") { e.preventDefault(); setHighlight((h) => Math.max(-1, h - 1)); }
+        }}
         autoComplete="off"
       />
+      {query ? (
+        <button type="button" className="search-clear" aria-label="Clear search" onClick={() => { setQuery(""); setHighlight(-1); }}>
+          <X size={16} />
+        </button>
+      ) : null}
       <div className="category-select">
         <select
           name="category"
@@ -180,9 +213,9 @@ export function SearchBar({
       </button>
     </form>
     {focused && query.trim() ? (
-      <div className="search-results glass" role="listbox" aria-label="Search suggestions">
-        {suggestions.length ? suggestions.map((entry) => (
-          <a key={entry.href} href={entry.href} role="option" aria-selected="false">
+      <div className="search-results glass" role="listbox" id="search-suggestions" aria-label="Search suggestions">
+        {suggestions.length ? suggestions.map((entry, i) => (
+          <a key={entry.href} id={`search-suggestion-${i}`} href={entry.href} role="option" aria-selected={i === highlight} className={i === highlight ? "is-highlighted" : undefined} onMouseEnter={() => setHighlight(i)}>
             <span><strong>{entry.title}</strong><small>{entry.description}</small></span>
             <em>{entry.type}</em>
           </a>

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, Camera, ClipboardList, Coins, FileText, Image as ImageIcon, Network, Scale, ScanLine, ShieldCheck, TriangleAlert, Wallet, Wand2, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -46,9 +47,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CreditHelper() {
-  const [photosText, setPhotosText] = useState("100"); const photos = parseNumericField(photosText, 0, 100000);
+  const [photosText, setPhotosText] = useState("100"); const photos = parseNumericField(photosText, 0, 100000, { integer: true });
   const [perPhotoText, setPerPhotoText] = useState("4"); const perPhoto = parseNumericField(perPhotoText, 0, 1000);
-  const [packCreditsText, setPackCreditsText] = useState("260"); const packCredits = parseNumericField(packCreditsText, 1, 1000000);
+  const [packCreditsText, setPackCreditsText] = useState("260"); const packCredits = parseNumericField(packCreditsText, 1, 1000000, { integer: true });
   const [packPriceText, setPackPriceText] = useState("15"); const packPrice = parseNumericField(packPriceText, 0, 10000);
   const r = useMemo(() => {
     const p = Math.max(0, photos); const c = Math.max(0, perPhoto);
@@ -62,10 +63,10 @@ function CreditHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Restoration Credit Helper</h3>
       <p>Estimate only. Enter photos to restore, credits charged per photo, and one pack or monthly plan with its credits. Defaults use VanceAI pricing checked December 30, 2026: 4 credits a restoration and a 260 credit Starter month at $15 a month billed annually, $180 upfront. Unused subscription credits roll over while you stay subscribed, so the helper shows monthly equivalent cost, not the upfront annual payment.</p>
-      <label>Photos to restore<input {...numericFieldProps(photosText, setPhotosText)} /></label>
-      <label>Credits per photo<input {...numericFieldProps(perPhotoText, setPerPhotoText)} /></label>
-      <label>Credits in one pack or month<input {...numericFieldProps(packCreditsText, setPackCreditsText)} /></label>
-      <label>Pack or month price in dollars<input {...numericFieldProps(packPriceText, setPackPriceText)} /></label>
+      <label>Photos to restore<input {...numericFieldProps(photosText, setPhotosText, { integer: true })} /><NumericFieldNote text={photosText} min={0} max={100000} integer /></label>
+      <label>Credits per photo<input {...numericFieldProps(perPhotoText, setPerPhotoText)} /><NumericFieldNote text={perPhotoText} min={0} max={1000} /></label>
+      <label>Credits in one pack or month<input {...numericFieldProps(packCreditsText, setPackCreditsText, { integer: true })} /><NumericFieldNote text={packCreditsText} min={1} max={1000000} integer /></label>
+      <label>Pack or month price in dollars<input {...numericFieldProps(packPriceText, setPackPriceText)} /><NumericFieldNote text={packPriceText} min={0} max={10000} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Credit and cost estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

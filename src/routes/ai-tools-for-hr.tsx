@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, FileText,
@@ -79,7 +80,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [employeesText, setEmployeesText] = useState("200"); const employees = parseNumericField(employeesText, 1, 1000000);
+  const [employeesText, setEmployeesText] = useState("200"); const employees = parseNumericField(employeesText, 1, 1000000, { integer: true });
   const [perEmployeeText, setPerEmployeeText] = useState("8"); const perEmployee = parseNumericField(perEmployeeText, 0, 10000);
   const [hoursSavedText, setHoursSavedText] = useState("40"); const hoursSaved = parseNumericField(hoursSavedText, 0, 100000);
   const [hourlyText, setHourlyText] = useState("50"); const hourly = parseNumericField(hourlyText, 1, 10000);
@@ -99,16 +100,16 @@ function CostHelper() {
       <h3 className="copy-widget-title">HR AI Cost Helper</h3>
       <p>Enter headcount, price per employee a month, HR hours saved a month and the loaded cost of an HR hour. The helper counts cost against time value. It does not predict hiring quality or legal risk.</p>
       <label>Employees covered
-        <input {...numericFieldProps(employeesText, setEmployeesText)} />
+        <input {...numericFieldProps(employeesText, setEmployeesText, { integer: true })} /><NumericFieldNote text={employeesText} min={1} max={1000000} integer />
       </label>
       <label>Price per employee a month ($)
-        <input {...numericFieldProps(perEmployeeText, setPerEmployeeText)} />
+        <input {...numericFieldProps(perEmployeeText, setPerEmployeeText)} /><NumericFieldNote text={perEmployeeText} min={0} max={10000} />
       </label>
       <label>HR hours saved a month
-        <input {...numericFieldProps(hoursSavedText, setHoursSavedText)} />
+        <input {...numericFieldProps(hoursSavedText, setHoursSavedText)} /><NumericFieldNote text={hoursSavedText} min={0} max={100000} />
       </label>
       <label>Loaded cost per HR hour ($)
-        <input {...numericFieldProps(hourlyText, setHourlyText)} />
+        <input {...numericFieldProps(hourlyText, setHourlyText)} /><NumericFieldNote text={hourlyText} min={1} max={10000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

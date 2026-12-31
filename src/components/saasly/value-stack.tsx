@@ -10,8 +10,11 @@ import { guides, guideSources } from "@/lib/guides";
 
 export type PageFaq = { question: string; answer: string };
 
+export function speechSupported(): boolean {
+  return typeof window !== "undefined" && "speechSynthesis" in window;
+}
 function speak(text: string, onEnd?: () => void) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) { onEnd?.(); return; }
+  if (!speechSupported()) { onEnd?.(); return; }
   window.speechSynthesis.cancel();
   const chunks = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [text];
   chunks.forEach((chunk, i) => {
@@ -30,24 +33,14 @@ function pageText(title: string, summary: string) {
   return unique.length > 5 ? unique.join(". ") : `${title}. ${summary}`;
 }
 export function RelatedGuides() {
+  // Sources only. Every guide page already renders its own Related
+  // section, so this must not render a second Related Guides block.
   const { pathname } = useLocation();
-  const idx = Math.max(0, guides.findIndex((g) => g.href === pathname));
-  const current = guides[idx];
-  const same = guides.filter((g) => g.category === current?.category && g.href !== pathname);
-  const picks: typeof guides[number][] = [];
-  const add = (g?: typeof guides[number]) => { if (g && g.href !== pathname && !picks.includes(g)) picks.push(g); };
-  add(guides[(idx + 1) % guides.length]); add(guides[(idx + guides.length - 1) % guides.length]);
-  add(same[idx % Math.max(1, same.length)]); add(same[(idx + 3) % Math.max(1, same.length)]);
   const sources = guideSources[pathname] ?? [];
+  if (!sources.length) return null;
   return (
-    <section className="container section related-guides" aria-label="Related guides and sources">
-      <div className="hub-section-head"><div><span className="section-eyebrow">KEEP READING</span><h2>Related <span>Guides</span></h2></div></div>
-      <div className="related-guides-grid">
-        {picks.slice(0, 4).map((g) => (
-          <a key={g.href} href={g.href} className="glass related-guide-card"><h3>{g.title}</h3><p>{g.summary}</p><span className="text-link">Read the guide</span></a>
-        ))}
-      </div>
-      {sources.length ? (<div className="related-sources"><h3>Sources checked for this guide</h3><p>Vendor and official pages behind the named figures. Confirm current pricing and terms before you buy.</p><div className="source-links">{sources.map((x) => <a key={x.url} href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a>)}</div></div>) : null}
+    <section className="container section related-guides" aria-label="Sources checked for this guide">
+      <div className="related-sources"><h2>Sources checked for this guide</h2><p>Vendor and official pages behind the named figures. Confirm current pricing and terms before you buy.</p><div className="source-links">{sources.map((x) => <a key={x.url} href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a>)}</div></div>
     </section>
   );
 }
@@ -65,6 +58,7 @@ export function PageTools({
 }) {
   const [note, setNote] = useState("");
   const [speaking, setSpeaking] = useState(false);
+  useEffect(() => () => { if (speechSupported()) window.speechSynthesis.cancel(); }, []);
   async function share() {
     const url = window.location.href;
     if (navigator.share) {
@@ -72,8 +66,10 @@ export function PageTools({
         await navigator.share({ title, text: summary, url });
         setNote("Shared.");
         return;
-      } catch {
-        // fall through to copy
+      } catch (err) {
+        // User cancelled the share sheet: do not silently copy instead.
+        if (err instanceof DOMException && err.name === "AbortError") { setNote(""); return; }
+        // other failures fall through to copy
       }
     }
     try {
@@ -99,7 +95,10 @@ export function PageTools({
           <Square size={15} /> Stop
         </button>
       ) : (
-        <button type="button" className="page-tool" onClick={() => { setSpeaking(true); speak(pageText(title, summary), () => setSpeaking(false)); }}>
+        <button type="button" className="page-tool" onClick={() => {
+          if (!speechSupported()) { setNote("Listen is not supported in this browser."); return; }
+          setSpeaking(true); speak(pageText(title, summary), () => setSpeaking(false));
+        }}>
           <Volume2 size={15} /> Listen
         </button>
       )}
@@ -334,17 +333,35 @@ export function MascotChat({
     },
   ]);
   const listRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const [listening, setListening] = useState<number | null>(null);
 
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight });
   }, [messages, open]);
+
+  useEffect(() => {
+    if (!open) return;
+    inputRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+        buttonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  useEffect(() => () => { if (speechSupported()) window.speechSynthesis.cancel(); }, []);
 
   function ask(question: string) {
     const q = question.trim();
     if (!q) return;
     const hit = answerQuestion(q, faqs, typeof document === "undefined" ? [] : collectPageEntries(document));
     const answer = hit ?? `I do not have that on this page yet; this page covers ${summary.replace(/\.$/, "")}, so try one of the suggested questions or read the FAQ section below.`;
-    setMessages((m) => [...m, { from: "visitor", text: q }, { from: "mascot", text: answer }]);
+    setMessages((m) => { const next: ChatMessage[] = [...m, { from: "visitor", text: q }, { from: "mascot", text: answer }]; return next.slice(-30); });
     setInput("");
   }
 
@@ -353,7 +370,7 @@ export function MascotChat({
     <RelatedGuides />
     <div className="mascot-wrap">
       {open ? (
-        <div className="mascot-panel glass" role="dialog" aria-label="SaaSly mascot chat">
+        <div className="mascot-panel glass" role="dialog" aria-modal="false" aria-label="SaaSly mascot chat">
           <div className="mascot-head">
             <MascotFace />
             <div>
@@ -364,13 +381,17 @@ export function MascotChat({
               <X size={16} />
             </button>
           </div>
-          <div className="mascot-messages" ref={listRef}>
+          <div className="mascot-messages" ref={listRef} aria-live="polite">
             {messages.map((m, i) => (
               <div key={i} className={`mascot-msg ${m.from}`}>
                 <p>{m.text}</p>
                 {m.from === "mascot" ? (
-                  <button type="button" className="mascot-listen" onClick={() => speak(m.text)}>
-                    <Volume2 size={13} /> Listen
+                  <button type="button" className="mascot-listen" aria-pressed={listening === i} onClick={() => {
+                    if (listening === i) { window.speechSynthesis?.cancel(); setListening(null); return; }
+                    if (!speechSupported()) return;
+                    setListening(i); speak(m.text, () => setListening(null));
+                  }}>
+                    {listening === i ? <><Square size={13} /> Stop</> : <><Volume2 size={13} /> Listen</>}
                   </button>
                 ) : null}
               </div>
@@ -395,7 +416,9 @@ export function MascotChat({
             </label>
             <input
               id="mascot-input"
+              ref={inputRef}
               value={input}
+              maxLength={300}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask about this page"
             />
@@ -407,6 +430,7 @@ export function MascotChat({
       ) : null}
       <button
         type="button"
+        ref={buttonRef}
         className="mascot-button"
         aria-label={open ? "Close SaaSly chat" : "Open SaaSly chat"}
         aria-expanded={open}

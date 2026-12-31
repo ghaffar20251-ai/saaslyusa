@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText, Globe2, MapPin, PhoneCall, Scale, Search, ShieldCheck, Star, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -74,7 +75,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 
 function BudgetHelper() {
   const [monthlyText, setMonthlyText] = useState("3000"); const monthly = parseNumericField(monthlyText, 1, 200000);
-  const [monthsText, setMonthsText] = useState("12"); const months = parseNumericField(monthsText, 1, 60);
+  const [monthsText, setMonthsText] = useState("12"); const months = parseNumericField(monthsText, 1, 60, { integer: true });
   const [profitText, setProfitText] = useState("1000"); const profit = parseNumericField(profitText, 1, 1000000);
   const result = useMemo(() => {
     const total = monthly * months;
@@ -87,13 +88,13 @@ function BudgetHelper() {
       <h3 className="copy-widget-title">National SEO Budget Helper</h3>
       <p>Set the monthly retainer, the judging window in months and the profit each new customer carries. The helper totals the spend and shows how many extra customers must arrive to cover it.</p>
       <label>Monthly retainer in dollars
-        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} /><NumericFieldNote text={monthlyText} min={1} max={200000} />
       </label>
       <label>Months you will judge over
-        <input {...numericFieldProps(monthsText, setMonthsText)} />
+        <input {...numericFieldProps(monthsText, setMonthsText, { integer: true })} /><NumericFieldNote text={monthsText} min={1} max={60} integer />
       </label>
       <label>Profit per new customer in dollars
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={1000000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

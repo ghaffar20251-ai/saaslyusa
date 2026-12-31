@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, FileText, Globe2,
@@ -94,7 +95,7 @@ function FineHelper() {
       <h3 className="copy-widget-title">Fine Ceiling Helper</h3>
       <p>Enter worldwide annual turnover in millions of euros. The helper shows the statutory ceiling under each regime. Ceilings are maximums, not predictions, and this page is not legal advice.</p>
       <label>Worldwide annual turnover in EUR millions
-        <input {...numericFieldProps(turnoverText, setTurnoverText)} />
+        <input {...numericFieldProps(turnoverText, setTurnoverText)} /><NumericFieldNote text={turnoverText} min={0} max={1000000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

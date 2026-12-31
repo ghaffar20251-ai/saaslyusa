@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText,
@@ -107,10 +108,10 @@ function BudgetHelper() {
       <h3 className="copy-widget-title">Small Business SEO Break-Even Helper</h3>
       <p>Enter the monthly budget and the profit one new customer brings. Every published tier then shows its year-one total and the extra monthly customers needed to cover it. Prices were checked November to December 2026; reconfirm scope and today's figure.</p>
       <label>Monthly budget in dollars
-        <input {...numericFieldProps(budgetText, setBudgetText)} />
+        <input {...numericFieldProps(budgetText, setBudgetText)} /><NumericFieldNote text={budgetText} min={0} max={10000} />
       </label>
       <label>Profit from one new customer in dollars
-        <input {...numericFieldProps(valueText, setValueText)} />
+        <input {...numericFieldProps(valueText, setValueText)} /><NumericFieldNote text={valueText} min={1} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

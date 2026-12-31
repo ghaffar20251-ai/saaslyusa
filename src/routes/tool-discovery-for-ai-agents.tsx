@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, Database,
@@ -79,9 +80,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function ContextEstimator() {
-  const [toolsText, setToolsText] = useState("58"); const tools = parseNumericField(toolsText, 1, 10000);
-  const [avgTokensText, setAvgTokensText] = useState("950"); const avgTokens = parseNumericField(avgTokensText, 10, 10000);
-  const [shortlistText, setShortlistText] = useState("5"); const shortlist = parseNumericField(shortlistText, 1, 50);
+  const [toolsText, setToolsText] = useState("58"); const tools = parseNumericField(toolsText, 1, 10000, { integer: true });
+  const [avgTokensText, setAvgTokensText] = useState("950"); const avgTokens = parseNumericField(avgTokensText, 10, 10000, { integer: true });
+  const [shortlistText, setShortlistText] = useState("5"); const shortlist = parseNumericField(shortlistText, 1, 50, { integer: true });
   const result = useMemo(() => {
     const t = Math.max(1, tools);
     const a = Math.max(1, avgTokens);
@@ -98,15 +99,15 @@ function ContextEstimator() {
       <p>Estimate only. Enter your catalog size and average tool definition size. Discovery load assumes a 500 token search tool plus your shortlist, the shape Anthropic describes for its Tool Search Tool. Measure your real schemas before budgeting.</p>
       <label>
         Tools in catalog
-        <input {...numericFieldProps(toolsText, setToolsText)} />
+        <input {...numericFieldProps(toolsText, setToolsText, { integer: true })} /><NumericFieldNote text={toolsText} min={1} max={10000} integer />
       </label>
       <label>
         Average tokens per tool definition
-        <input {...numericFieldProps(avgTokensText, setAvgTokensText)} />
+        <input {...numericFieldProps(avgTokensText, setAvgTokensText, { integer: true })} /><NumericFieldNote text={avgTokensText} min={10} max={10000} integer />
       </label>
       <label>
         Tools loaded per task
-        <input {...numericFieldProps(shortlistText, setShortlistText)} />
+        <input {...numericFieldProps(shortlistText, setShortlistText, { integer: true })} /><NumericFieldNote text={shortlistText} min={1} max={50} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
@@ -118,6 +119,7 @@ function ContextEstimator() {
           </tbody>
         </table>
       </div>
+      {shortlist > tools ? <p className="numeric-note numeric-note-block" role="alert">Shortlist size is larger than the number of tools, so it cannot be filled. Lower the shortlist or raise the tool count.</p> : null}
       <p className="tool-note">Worked check: 58 tools at 950 tokens load 55,100 tokens upfront. Discovery loads 500 plus 5 times 950, which is 5,250 tokens, saving 49,850 tokens or 90.5%.</p>
     </div>
   );

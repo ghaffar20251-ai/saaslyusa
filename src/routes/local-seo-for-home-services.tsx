@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, MapPin, PhoneCall, Scale, ShieldCheck, Star, TriangleAlert, Wallet, Wrench } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -87,13 +88,13 @@ function JobHelper() {
       <h3 className="copy-widget-title">Cost per Booked Job Helper</h3>
       <p>Enter the monthly local SEO spend, the profit one booked job brings, and the share of leads you close. The helper shows how many extra jobs and leads must arrive each month to break even.</p>
       <label>Monthly spend in dollars
-        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} /><NumericFieldNote text={monthlyText} min={1} max={100000} />
       </label>
       <label>Profit per booked job in dollars
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={1000000} />
       </label>
       <label>Lead close rate in percent
-        <input {...numericFieldProps(closeRateText, setCloseRateText)} />
+        <input {...numericFieldProps(closeRateText, setCloseRateText)} /><NumericFieldNote text={closeRateText} min={1} max={100} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

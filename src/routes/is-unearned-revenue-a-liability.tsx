@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import {
   ArrowRight, Calculator, ClipboardList, FileText, Landmark,
   Scale, Sigma, Table2, TriangleAlert, Wallet,
@@ -71,8 +72,8 @@ const money = (n: number) =>
 
 function UnearnedHelper() {
   const [amountText, setAmountText] = useState("6000"); const amount = parseNumericField(amountText, 0, 100000000);
-  const [unitsText, setUnitsText] = useState("20"); const units = parseNumericField(unitsText, 0, 100000);
-  const [doneText, setDoneText] = useState("5"); const done = parseNumericField(doneText, 0, 100000);
+  const [unitsText, setUnitsText] = useState("20"); const units = parseNumericField(unitsText, 0, 100000, { integer: true });
+  const [doneText, setDoneText] = useState("5"); const done = parseNumericField(doneText, 0, 100000, { integer: true });
   const r = useMemo(() => {
     const total = Math.max(1, units);
     const delivered = Math.min(total, Math.max(0, done));
@@ -81,18 +82,16 @@ function UnearnedHelper() {
     const remaining = amount - earned;
     return { perUnit, earned, remaining };
   }, [amount, units, done]);
-  const field = (label: string, value: string, set: (s: string) => void) => (
-    <label>{label}
-      <input {...numericFieldProps(value, set)} />
-    </label>
+  const field = (label: string, value: string, set: (s: string) => void, min: number, max: number, integer = false) => (
+    <label>{label}<input {...numericFieldProps(value, set, { integer })} /><NumericFieldNote text={value} min={min} max={max} integer={integer} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Unearned Service Revenue Helper</h3>
       <p>Enter the amount paid in advance, the total sessions, lessons or units sold, and how many you have already delivered. The helper assumes each unit is worth the same and shows what is earned, what is still unearned, and the refund if the customer cancels now.</p>
-      {field("Amount paid in advance, in dollars", amountText, setAmountText)}
-      {field("Total sessions or units sold", unitsText, setUnitsText)}
-      {field("Sessions or units already delivered", doneText, setDoneText)}
+      {field("Amount paid in advance, in dollars", amountText, setAmountText, 0, 100000000)}
+      {field("Total sessions or units sold", unitsText, setUnitsText, 0, 100000, true)}
+      {field("Sessions or units already delivered", doneText, setDoneText, 0, 100000, true)}
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your unearned revenue position</caption>
@@ -104,6 +103,7 @@ function UnearnedHelper() {
           </tbody>
         </table>
       </div>
+      {done > units ? <p className="numeric-note numeric-note-block" role="alert">Sessions or units already delivered are more than the total sold, so nothing should remain unearned. Check both counts.</p> : null}
       <p className="tool-note">Worked check: $6,000 for 20 sessions is $300 a session. After 5 sessions, $1,500 is earned and $4,500 stays unearned as a liability. If delivery is by time instead of units, the same math runs by month: $1,200 over 12 months earns $100 a month.</p>
     </div>
   );

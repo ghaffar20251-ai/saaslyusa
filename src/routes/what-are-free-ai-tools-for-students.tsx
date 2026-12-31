@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BookOpen, Brain, ClipboardList, Code2, FileText, GraduationCap, Mic, Presentation, Scale, Search, ShieldCheck, Sparkles, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -72,10 +73,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function StackHelper() {
-  const [subjectsText, setSubjectsText] = useState("6"); const subjects = parseNumericField(subjectsText, 1, 100);
-  const [sourcesText, setSourcesText] = useState("40"); const sources = parseNumericField(sourcesText, 1, 500);
-  const [lectureWeekText, setLectureWeekText] = useState("200"); const lectureWeek = parseNumericField(lectureWeekText, 0, 5000);
-  const [longestText, setLongestText] = useState("50"); const longest = parseNumericField(longestText, 1, 600);
+  const [subjectsText, setSubjectsText] = useState("6"); const subjects = parseNumericField(subjectsText, 1, 100, { integer: true });
+  const [sourcesText, setSourcesText] = useState("40"); const sources = parseNumericField(sourcesText, 1, 500, { integer: true });
+  const [lectureWeekText, setLectureWeekText] = useState("200"); const lectureWeek = parseNumericField(lectureWeekText, 0, 5000, { integer: true });
+  const [longestText, setLongestText] = useState("50"); const longest = parseNumericField(longestText, 1, 600, { integer: true });
   const r = useMemo(() => ({
     totalSources: subjects * sources,
     notebookFit: sources <= 50 && subjects <= 100,
@@ -88,16 +89,16 @@ function StackHelper() {
       <h3 className="copy-widget-title">Free Stack Limit Helper</h3>
       <p>Enter your subjects, sources per subject and lecture minutes. The helper checks them against the free Gemini Notebook and Otter Basic limits checked in December 2026.</p>
       <label>Subjects this term
-        <input {...numericFieldProps(subjectsText, setSubjectsText)} />
+        <input {...numericFieldProps(subjectsText, setSubjectsText, { integer: true })} /><NumericFieldNote text={subjectsText} min={1} max={100} integer />
       </label>
       <label>Sources per subject
-        <input {...numericFieldProps(sourcesText, setSourcesText)} />
+        <input {...numericFieldProps(sourcesText, setSourcesText, { integer: true })} /><NumericFieldNote text={sourcesText} min={1} max={500} integer />
       </label>
       <label>Lecture minutes per week
-        <input {...numericFieldProps(lectureWeekText, setLectureWeekText)} />
+        <input {...numericFieldProps(lectureWeekText, setLectureWeekText, { integer: true })} /><NumericFieldNote text={lectureWeekText} min={0} max={5000} integer />
       </label>
       <label>Longest lecture, minutes
-        <input {...numericFieldProps(longestText, setLongestText)} />
+        <input {...numericFieldProps(longestText, setLongestText, { integer: true })} /><NumericFieldNote text={longestText} min={1} max={600} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
@@ -112,6 +113,7 @@ function StackHelper() {
           </tr></tbody>
         </table>
       </div>
+      {longest > lectureWeek && lectureWeek > 0 ? <p className="numeric-note numeric-note-block" role="alert">Longest lecture is longer than all lecture minutes in the week, which cannot happen. Check both minute counts.</p> : null}
       <p className="tool-note">Worked check: 6 subjects at 40 sources is 240 sources, inside 50 per notebook. Lectures at 200 minutes a week is 800 minutes over 4 weeks, over the 300 free Otter minutes, and a 50 minute lecture needs 2 recordings at the 30 minute cap. Record only the lectures you will actually review.</p>
     </div>
   );

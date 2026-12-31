@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, HeartPulse,
@@ -81,7 +82,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 function CostHelper() {
   const [retainerText, setRetainerText] = useState("1500"); const retainer = parseNumericField(retainerText, 100, 100000);
   const [profitText, setProfitText] = useState("300"); const profit = parseNumericField(profitText, 10, 100000);
-  const [locationsText, setLocationsText] = useState("1"); const locations = parseNumericField(locationsText, 1, 100);
+  const [locationsText, setLocationsText] = useState("1"); const locations = parseNumericField(locationsText, 1, 100, { integer: true });
   const rows = useMemo(() => ({
     patients: Math.ceil(retainer / Math.max(1, profit)),
     yearly: retainer * 12,
@@ -92,13 +93,13 @@ function CostHelper() {
       <h3 className="copy-widget-title">New Patient Break Even Helper</h3>
       <p>Enter a monthly retainer and the profit one new patient brings after care costs. The helper counts patients needed to cover the fee. It does not predict rankings or bookings.</p>
       <label>Monthly retainer ($)
-        <input {...numericFieldProps(retainerText, setRetainerText)} />
+        <input {...numericFieldProps(retainerText, setRetainerText)} /><NumericFieldNote text={retainerText} min={100} max={100000} />
       </label>
       <label>Profit per new patient ($)
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={10} max={100000} />
       </label>
       <label>Locations at this retainer
-        <input {...numericFieldProps(locationsText, setLocationsText)} />
+        <input {...numericFieldProps(locationsText, setLocationsText, { integer: true })} /><NumericFieldNote text={locationsText} min={1} max={100} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

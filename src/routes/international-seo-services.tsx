@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText, Globe2, Languages, MapPin, PhoneCall, Scale, Search, ShieldCheck, Star, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -73,7 +74,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function MarketHelper() {
-  const [marketsText, setMarketsText] = useState("3"); const markets = parseNumericField(marketsText, 1, 50);
+  const [marketsText, setMarketsText] = useState("3"); const markets = parseNumericField(marketsText, 1, 50, { integer: true });
   const [monthlyText, setMonthlyText] = useState("2000"); const monthly = parseNumericField(monthlyText, 1, 100000);
   const [setupText, setSetupText] = useState("9000"); const setup = parseNumericField(setupText, 0, 500000);
   const [profitText, setProfitText] = useState("1500"); const profit = parseNumericField(profitText, 1, 1000000);
@@ -89,16 +90,16 @@ function MarketHelper() {
       <h3 className="copy-widget-title">International SEO Market Helper</h3>
       <p>Enter how many markets you will enter, the monthly cost per market, one-time setup, and profit per new customer. The helper shows year-one spend and how many extra customers must arrive to break even.</p>
       <label>Markets you will enter
-        <input {...numericFieldProps(marketsText, setMarketsText)} />
+        <input {...numericFieldProps(marketsText, setMarketsText, { integer: true })} /><NumericFieldNote text={marketsText} min={1} max={50} integer />
       </label>
       <label>Monthly cost per market in dollars
-        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} /><NumericFieldNote text={monthlyText} min={1} max={100000} />
       </label>
       <label>One-time setup in dollars
-        <input {...numericFieldProps(setupText, setSetupText)} />
+        <input {...numericFieldProps(setupText, setSetupText)} /><NumericFieldNote text={setupText} min={0} max={500000} />
       </label>
       <label>Profit per new customer in dollars
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={1000000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

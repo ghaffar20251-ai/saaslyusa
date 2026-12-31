@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, Globe,
@@ -96,13 +97,13 @@ function CostHelper() {
       <h3 className="copy-widget-title">Website and SEO Break Even Helper</h3>
       <p>Enter the one time build price, the monthly SEO and care fee, and profit per new customer. The helper counts first year cost and customers needed. It does not predict rankings or sales.</p>
       <label>Build price, one time ($)
-        <input {...numericFieldProps(buildText, setBuildText)} />
+        <input {...numericFieldProps(buildText, setBuildText)} /><NumericFieldNote text={buildText} min={0} max={500000} />
       </label>
       <label>SEO and care each month ($)
-        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} /><NumericFieldNote text={monthlyText} min={0} max={100000} />
       </label>
       <label>Profit per new customer ($)
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

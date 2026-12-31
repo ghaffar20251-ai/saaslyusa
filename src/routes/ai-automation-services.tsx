@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Database, FileText, Handshake, Network, Scale, Search, ShieldCheck, TriangleAlert, Wallet, Wrench, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -62,10 +63,10 @@ function PaybackHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">AI Automation Services Payback Helper</h3>
       <p>Estimate only. Enter hours saved each week, the loaded hourly cost of that time, the one time build fee and monthly platform, model and maintenance cost. Count only hours that truly disappear or move to revenue work.</p>
-      <label>Hours saved per week<input {...numericFieldProps(hoursText, setHoursText)} /></label>
-      <label>Loaded cost per hour in dollars<input {...numericFieldProps(rateText, setRateText)} /></label>
-      <label>One time build fee in dollars<input {...numericFieldProps(buildText, setBuildText)} /></label>
-      <label>Monthly run and maintenance cost in dollars<input {...numericFieldProps(runText, setRunText)} /></label>
+      <label>Hours saved per week<input {...numericFieldProps(hoursText, setHoursText)} /><NumericFieldNote text={hoursText} min={0} max={500} /></label>
+      <label>Loaded cost per hour in dollars<input {...numericFieldProps(rateText, setRateText)} /><NumericFieldNote text={rateText} min={0} max={1000} /></label>
+      <label>One time build fee in dollars<input {...numericFieldProps(buildText, setBuildText)} /><NumericFieldNote text={buildText} min={0} max={1000000} /></label>
+      <label>Monthly run and maintenance cost in dollars<input {...numericFieldProps(runText, setRunText)} /><NumericFieldNote text={runText} min={0} max={100000} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Payback estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

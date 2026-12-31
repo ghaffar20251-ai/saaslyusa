@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, FileText,
@@ -96,10 +97,10 @@ function CostHelper() {
       <h3 className="copy-widget-title">Chatbot Build and Upkeep Helper</h3>
       <p>Enter estimated build hours and a build price. Bands are directory guide rates checked December 2026, not quotes, and company minimums are shown per company in the table below, not applied to a whole band. Model, hosting and channel fees sit on top.</p>
       <label>Estimated build hours
-        <input {...numericFieldProps(hoursText, setHoursText)} />
+        <input {...numericFieldProps(hoursText, setHoursText)} /><NumericFieldNote text={hoursText} min={10} max={100000} />
       </label>
       <label>Build price for upkeep math ($)
-        <input {...numericFieldProps(buildText, setBuildText)} />
+        <input {...numericFieldProps(buildText, setBuildText)} /><NumericFieldNote text={buildText} min={1000} max={1000000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

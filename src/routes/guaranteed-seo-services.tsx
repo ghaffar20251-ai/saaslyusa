@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { ArrowRight, BadgeCheck, CalendarClock, ClipboardList, Compass, Eye, FileText, KeyRound, Scale, Search, ShieldCheck, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
 import { ImageBand } from "@/components/saasly/home-visuals";
@@ -47,21 +48,21 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 
 function RefundHelper() {
   const [monthlyText, setMonthlyText] = useState("500"); const monthly = parseNumericField(monthlyText, 1, 50000);
-  const [monthsText, setMonthsText] = useState("6"); const months = parseNumericField(monthsText, 1, 36);
-  const [refundMonthsText, setRefundMonthsText] = useState("1"); const refundMonths = parseNumericField(refundMonthsText, 0, 36);
+  const [monthsText, setMonthsText] = useState("6"); const months = parseNumericField(monthsText, 1, 36, { integer: true });
+  const [refundMonthsText, setRefundMonthsText] = useState("1"); const refundMonths = parseNumericField(refundMonthsText, 0, 36, { integer: true });
   const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => { const paid = monthly * months; const refund = monthly * Math.min(refundMonths, months); return { paid, refund, unprotected: paid - refund, share: paid ? (refund / paid) * 100 : 0, customers: Math.ceil(monthly / Math.max(1, profit)) }; }, [monthly, months, refundMonths, profit]);
-  const field = (label: string, value: string, set: (s: string) => void) => (
-    <label>{label}<input {...numericFieldProps(value, set)} /></label>
+  const field = (label: string, value: string, set: (s: string) => void, min: number, max: number, integer = false) => (
+    <label>{label}<input {...numericFieldProps(value, set, { integer })} /><NumericFieldNote text={value} min={min} max={max} integer={integer} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Guarantee Refund Helper</h3>
       <p>Enter monthly price, months you will have paid before claiming, months the refund covers and profit per new customer. The helper counts what the guarantee actually protects. It does not predict rankings.</p>
-      {field("Monthly price ($)", monthlyText, setMonthlyText)}
-      {field("Months paid before claim", monthsText, setMonthsText)}
-      {field("Months refund covers", refundMonthsText, setRefundMonthsText)}
-      {field("Profit per new customer ($)", profitText, setProfitText)}
+      {field("Monthly price ($)", monthlyText, setMonthlyText, 1, 50000)}
+      {field("Months paid before claim", monthsText, setMonthsText, 1, 36, true)}
+      {field("Months refund covers", refundMonthsText, setRefundMonthsText, 0, 36, true)}
+      {field("Profit per new customer ($)", profitText, setProfitText, 1, 100000)}
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">What the guarantee protects</caption>
         <thead><tr><th>Line</th><th>Estimate</th></tr></thead>
         <tbody>

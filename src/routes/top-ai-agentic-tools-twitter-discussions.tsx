@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Database, FileText, Handshake, Network, Scale, Search, ShieldCheck, TriangleAlert, Wallet, Wrench, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -46,8 +47,8 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [postsText, setPostsText] = useState("100"); const posts = parseNumericField(postsText, 0, 100000);
-  const [linksText, setLinksText] = useState("20"); const links = parseNumericField(linksText, 0, 100000);
+  const [postsText, setPostsText] = useState("100"); const posts = parseNumericField(postsText, 0, 100000, { integer: true });
+  const [linksText, setLinksText] = useState("20"); const links = parseNumericField(linksText, 0, 100000, { integer: true });
   const [toolText, setToolText] = useState("29"); const tool = parseNumericField(toolText, 0, 10000);
   const r = useMemo(() => {
     const p = Math.max(0, posts); const l = Math.min(p, Math.max(0, links));
@@ -59,9 +60,9 @@ function CostHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">X Agent Monthly Cost Helper</h3>
       <p>Estimate only, using X API pay per use rates checked December 2026: $0.015 per post and $0.20 per post with a link. Add your tool subscription. Model usage and your review time are extra.</p>
-      <label>Posts per month<input {...numericFieldProps(postsText, setPostsText)} /></label>
-      <label>Posts with links per month<input {...numericFieldProps(linksText, setLinksText)} /></label>
-      <label>Tool subscription per month in dollars<input {...numericFieldProps(toolText, setToolText)} /></label>
+      <label>Posts per month<input {...numericFieldProps(postsText, setPostsText, { integer: true })} /><NumericFieldNote text={postsText} min={0} max={100000} integer /></label>
+      <label>Posts with links per month<input {...numericFieldProps(linksText, setLinksText, { integer: true })} /><NumericFieldNote text={linksText} min={0} max={100000} integer /></label>
+      <label>Tool subscription per month in dollars<input {...numericFieldProps(toolText, setToolText)} /><NumericFieldNote text={toolText} min={0} max={10000} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Monthly cost estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>
@@ -69,6 +70,7 @@ function CostHelper() {
           <tr><td>Total with tool subscription</td><td>{money(r.total)}</td></tr>
           <tr><td>Cost per post</td><td>{money(r.per)}</td></tr>
         </tbody></table></div>
+      {links > posts ? <p className="numeric-note numeric-note-block" role="alert">Posts with links are higher than total posts, which cannot happen. Check both counts.</p> : null}
       <p className="tool-note">Worked check: 100 posts with 20 links is 80 times $0.015 plus 20 times $0.20, which is $1.20 plus $4.00, total $5.20 in API fees. Link posts cost over thirteen times a plain post, so link discipline matters.</p>
     </div>
   );

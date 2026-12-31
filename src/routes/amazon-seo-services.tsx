@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, Package,
@@ -79,7 +80,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 
 function CostHelper() {
   const [retainerText, setRetainerText] = useState("1350"); const retainer = parseNumericField(retainerText, 50, 100000);
-  const [asinsText, setAsinsText] = useState("15"); const asins = parseNumericField(asinsText, 1, 10000);
+  const [asinsText, setAsinsText] = useState("15"); const asins = parseNumericField(asinsText, 1, 10000, { integer: true });
   const [profitText, setProfitText] = useState("15"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => ({
     perAsin: Math.round(retainer / Math.max(1, asins)),
@@ -91,13 +92,13 @@ function CostHelper() {
       <h3 className="copy-widget-title">Amazon SEO Break Even Helper</h3>
       <p>Enter a monthly fee, how many ASINs it covers and profit per unit after Amazon fees and ads. The helper counts cost per ASIN and extra units needed. It does not predict rank or sales.</p>
       <label>Monthly fee ($)
-        <input {...numericFieldProps(retainerText, setRetainerText)} />
+        <input {...numericFieldProps(retainerText, setRetainerText)} /><NumericFieldNote text={retainerText} min={50} max={100000} />
       </label>
       <label>ASINs covered
-        <input {...numericFieldProps(asinsText, setAsinsText)} />
+        <input {...numericFieldProps(asinsText, setAsinsText, { integer: true })} /><NumericFieldNote text={asinsText} min={1} max={10000} integer />
       </label>
       <label>Profit per unit ($)
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

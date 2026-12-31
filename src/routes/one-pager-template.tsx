@@ -79,31 +79,32 @@ function Builder() {
     proof: "42 agencies use it weekly. Average report time fell from 3 hours to 20 minutes in the first month.",
     cta: "Book a 15 minute demo: hello@example.com",
   });
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<"idle" | "done" | "failed">("idle");
   const total = useMemo(() => Object.values(f).reduce((a, v) => a + words(v), 0), [f]);
-  const verdict = total <= 250 ? "Room to add proof or a small chart" : total <= 450 ? "Fits one page comfortably" : total <= 600 ? "Tight: cut before you shrink fonts" : "Over budget: this will not fit one readable page";
-  const outline = `ONE PAGER\nHeadline: ${f.headline}\nProblem: ${f.problem}\nSolution: ${f.solution}\nKey benefits:\n${f.benefits.split("\n").map((b) => "- " + b).join("\n")}\nProof: ${f.proof}\nCall to action: ${f.cta}`;
-  const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setF({ ...f, [k]: e.target.value });
+  const verdict = total === 0 ? "Nothing written yet: add the sections above" : total <= 250 ? "Room to add proof or a small chart" : total <= 450 ? "Fits one page comfortably" : total <= 600 ? "Tight: cut before you shrink fonts" : "Over budget: this will not fit one readable page";
+  const outline = `ONE PAGER\nHeadline: ${f.headline}\nProblem: ${f.problem}\nSolution: ${f.solution}\nKey benefits:\n${f.benefits.split("\n").map((b) => b.trim()).filter(Boolean).map((b) => "- " + b).join("\n")}\nProof: ${f.proof}\nCall to action: ${f.cta}`;
+  const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => { setF({ ...f, [k]: e.target.value }); setCopied("idle"); };
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">One Pager Template Builder</h3>
       <p>Write plain text first, design second. Target 300 to 450 words total. The example below is 97 words, so it leaves room for a chart and contact block.</p>
-      <label>Headline, outcome for a named reader<input value={f.headline} onChange={set("headline")} /></label>
-      <label>Problem, two or three sentences<textarea rows={3} value={f.problem} onChange={set("problem")} /></label>
-      <label>Solution, how it works<textarea rows={3} value={f.solution} onChange={set("solution")} /></label>
-      <label>Key benefits, one per line, three to five<textarea rows={3} value={f.benefits} onChange={set("benefits")} /></label>
-      <label>Proof, numbers, logos or a short quote<textarea rows={2} value={f.proof} onChange={set("proof")} /></label>
-      <label>Call to action and contact<input value={f.cta} onChange={set("cta")} /></label>
+      <label>Headline, outcome for a named reader<input value={f.headline} onChange={set("headline")} maxLength={200} /></label>
+      <label>Problem, two or three sentences<textarea rows={3} value={f.problem} onChange={set("problem")} maxLength={2000} /></label>
+      <label>Solution, how it works<textarea rows={3} value={f.solution} onChange={set("solution")} maxLength={2000} /></label>
+      <label>Key benefits, one per line, three to five<textarea rows={3} value={f.benefits} onChange={set("benefits")} maxLength={2000} /></label>
+      <label>Proof, numbers, logos or a short quote<textarea rows={2} value={f.proof} onChange={set("proof")} maxLength={2000} /></label>
+      <label>Call to action and contact<input value={f.cta} onChange={set("cta")} maxLength={200} /></label>
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your one pager fit check</caption>
           <thead><tr><th>Words</th><th>Target</th><th>Reading time</th><th>Verdict</th></tr></thead>
-          <tbody><tr><td>{total}</td><td>300 to 450</td><td>About {Math.max(1, Math.round(total / 200 * 60))} seconds</td><td>{verdict}</td></tr></tbody>
+          <tbody><tr><td>{total}</td><td>300 to 450</td><td>{total === 0 ? "0 seconds" : `About ${Math.max(1, Math.round(total / 200 * 60))} seconds`}</td><td>{verdict}</td></tr></tbody>
         </table>
       </div>
-      <button type="button" className="button primary" onClick={() => { navigator.clipboard?.writeText(outline); setCopied(true); }}>
-        {copied ? "Outline Copied" : "Copy the Outline"}
+      <button type="button" className="button primary" onClick={async () => { try { await navigator.clipboard.writeText(outline); setCopied("done"); } catch { setCopied("failed"); } }}>
+        {copied === "done" ? "Outline Copied" : "Copy the Outline"}
       </button>
+      {copied === "failed" ? <p className="numeric-note numeric-note-block" role="alert">Copying was blocked by the browser. Select the sections above and copy them manually.</p> : null}
       <p className="tool-note">Worked check: the example sections count 11 + 21 + 21 + 19 + 19 + 6 = 97 words before edits, and the builder recounts live as you type. Paste the outline into Word, Google Docs, Canva or Slides, then export PDF.</p>
     </div>
   );

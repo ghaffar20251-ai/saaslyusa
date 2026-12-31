@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, Clapperboard, ClipboardList, Coins, FileText, Film, Network, Scale, Search, ShieldCheck, TriangleAlert, Wallet, Wand2, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -46,11 +47,11 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function ClipHelper() {
-  const [clipsText, setClipsText] = useState("20"); const clips = parseNumericField(clipsText, 0, 100000);
-  const [takesText, setTakesText] = useState("3"); const takes = parseNumericField(takesText, 1, 100);
-  const [creditsText, setCreditsText] = useState("60"); const credits = parseNumericField(creditsText, 0, 100000);
+  const [clipsText, setClipsText] = useState("20"); const clips = parseNumericField(clipsText, 0, 100000, { integer: true });
+  const [takesText, setTakesText] = useState("3"); const takes = parseNumericField(takesText, 1, 100, { integer: true });
+  const [creditsText, setCreditsText] = useState("60"); const credits = parseNumericField(creditsText, 0, 100000, { integer: true });
   const [priceText, setPriceText] = useState("35"); const price = parseNumericField(priceText, 0, 10000);
-  const [planCreditsText, setPlanCreditsText] = useState("2250"); const planCredits = parseNumericField(planCreditsText, 1, 1000000);
+  const [planCreditsText, setPlanCreditsText] = useState("2250"); const planCredits = parseNumericField(planCreditsText, 1, 1000000, { integer: true });
   const r = useMemo(() => {
     const c = Math.max(0, clips); const t = Math.max(1, takes); const cr = Math.max(0, credits);
     const needed = c * t * cr;
@@ -63,11 +64,11 @@ function ClipHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">AI Video Clip Credit Helper</h3>
       <p>Estimate only. Enter finished clips, takes per clip including retakes, credits per take, and one plan price with its monthly credits. Defaults use Runway Pro at $35 for 2,250 credits and a 60 credit five second take, checked December 2026.</p>
-      <label>Finished clips per month<input {...numericFieldProps(clipsText, setClipsText)} /></label>
-      <label>Takes per finished clip<input {...numericFieldProps(takesText, setTakesText)} /></label>
-      <label>Credits per take<input {...numericFieldProps(creditsText, setCreditsText)} /></label>
-      <label>Plan price per month in dollars<input {...numericFieldProps(priceText, setPriceText)} /></label>
-      <label>Plan credits per month<input {...numericFieldProps(planCreditsText, setPlanCreditsText)} /></label>
+      <label>Finished clips per month<input {...numericFieldProps(clipsText, setClipsText, { integer: true })} /><NumericFieldNote text={clipsText} min={0} max={100000} integer /></label>
+      <label>Takes per finished clip<input {...numericFieldProps(takesText, setTakesText, { integer: true })} /><NumericFieldNote text={takesText} min={1} max={100} integer /></label>
+      <label>Credits per take<input {...numericFieldProps(creditsText, setCreditsText, { integer: true })} /><NumericFieldNote text={creditsText} min={0} max={100000} integer /></label>
+      <label>Plan price per month in dollars<input {...numericFieldProps(priceText, setPriceText)} /><NumericFieldNote text={priceText} min={0} max={10000} /></label>
+      <label>Plan credits per month<input {...numericFieldProps(planCreditsText, setPlanCreditsText, { integer: true })} /><NumericFieldNote text={planCreditsText} min={1} max={1000000} integer /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Credit and cost estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

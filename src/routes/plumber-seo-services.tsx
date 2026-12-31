@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText,
@@ -97,7 +98,7 @@ function JobsHelper() {
       <h3 className="copy-widget-title">Plumber SEO Services Jobs Helper</h3>
       <p>Enter what one booked job earns you. Each published plan then shows its year-one total with stated setup included and the extra monthly jobs needed to cover the fee. Prices were checked in December 2026; reconfirm scope, setup and today's figure.</p>
       <label>Profit per booked job in dollars
-        <input {...numericFieldProps(profitText, setProfitText)} />
+        <input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Coins, FileText, Megaphone, MousePointerClick, Scale, Search, ShieldCheck, Star, Target, TriangleAlert, Wallet, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -49,7 +50,7 @@ function BudgetHelper() {
   const [feeText, setFeeText] = useState("2999"); const fee = parseNumericField(feeText, 0, 100000);
   const [spendText, setSpendText] = useState("3000"); const spend = parseNumericField(spendText, 0, 100000);
   const [profitText, setProfitText] = useState("500"); const profit = parseNumericField(profitText, 1, 100000);
-  const [monthsText, setMonthsText] = useState("12"); const months = parseNumericField(monthsText, 1, 60);
+  const [monthsText, setMonthsText] = useState("12"); const months = parseNumericField(monthsText, 1, 60, { integer: true });
   const r = useMemo(() => {
     const f = Math.max(0, fee), s = Math.max(0, spend), m = Math.max(0, months);
     const total = f + s;
@@ -65,10 +66,10 @@ function BudgetHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Bundle Budget Helper</h3>
       <p>Estimate only. Defaults use a $2,999 multi channel bundle, $3,000 of ad spend and $500 profit per customer. Use your own customer profit, not revenue.</p>
-      <label>Monthly agency fee in dollars<input {...numericFieldProps(feeText, setFeeText)} /></label>
-      <label>Monthly ad spend in dollars<input {...numericFieldProps(spendText, setSpendText)} /></label>
-      <label>Profit per customer in dollars<input {...numericFieldProps(profitText, setProfitText)} /></label>
-      <label>Contract months<input {...numericFieldProps(monthsText, setMonthsText)} /></label>
+      <label>Monthly agency fee in dollars<input {...numericFieldProps(feeText, setFeeText)} /><NumericFieldNote text={feeText} min={0} max={100000} /></label>
+      <label>Monthly ad spend in dollars<input {...numericFieldProps(spendText, setSpendText)} /><NumericFieldNote text={spendText} min={0} max={100000} /></label>
+      <label>Profit per customer in dollars<input {...numericFieldProps(profitText, setProfitText)} /><NumericFieldNote text={profitText} min={1} max={100000} /></label>
+      <label>Contract months<input {...numericFieldProps(monthsText, setMonthsText, { integer: true })} /><NumericFieldNote text={monthsText} min={1} max={60} integer /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Customers needed to cover fee and spend</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

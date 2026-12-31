@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { ArrowRight, BadgeCheck, CalendarClock, ClipboardList, Compass, Eye, FileText, KeyRound, MapPin, Scale, Search, ShieldCheck, Store, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
 import { ImageBand } from "@/components/saasly/home-visuals";
@@ -47,21 +48,21 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 
 function CommitmentHelper() {
   const [monthlyText, setMonthlyText] = useState("1000"); const monthly = parseNumericField(monthlyText, 1, 50000);
-  const [monthsText, setMonthsText] = useState("6"); const months = parseNumericField(monthsText, 1, 36);
+  const [monthsText, setMonthsText] = useState("6"); const months = parseNumericField(monthsText, 1, 36, { integer: true });
   const [setupText, setSetupText] = useState("0"); const setup = parseNumericField(setupText, 0, 50000);
   const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => { const total = monthly * months + setup; return { total, yearly: monthly * 12 + setup, customers: Math.ceil(monthly / Math.max(1, profit)), exact: monthly / Math.max(1, profit) }; }, [monthly, months, setup, profit]);
-  const field = (label: string, value: string, set: (s: string) => void) => (
-    <label>{label}<input {...numericFieldProps(value, set)} /></label>
+  const field = (label: string, value: string, set: (s: string) => void, min: number, max: number, integer = false) => (
+    <label>{label}<input {...numericFieldProps(value, set, { integer })} /><NumericFieldNote text={value} min={min} max={max} integer={integer} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Small Business SEO Commitment Helper</h3>
       <p>Enter monthly price, commitment months, setup fee and profit per new customer. The helper counts the real commitment and customers needed. It does not predict rankings or sales.</p>
-      {field("Monthly price ($)", monthlyText, setMonthlyText)}
-      {field("Commitment (months)", monthsText, setMonthsText)}
-      {field("Setup fee ($)", setupText, setSetupText)}
-      {field("Profit per new customer ($)", profitText, setProfitText)}
+      {field("Monthly price ($)", monthlyText, setMonthlyText, 1, 50000)}
+      {field("Commitment (months)", monthsText, setMonthsText, 1, 36, true)}
+      {field("Setup fee ($)", setupText, setSetupText, 0, 50000)}
+      {field("Profit per new customer ($)", profitText, setProfitText, 1, 100000)}
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Your commitment estimate</caption>
         <thead><tr><th>Line</th><th>Estimate</th></tr></thead>
         <tbody>

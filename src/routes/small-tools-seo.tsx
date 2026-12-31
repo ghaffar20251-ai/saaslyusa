@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, ClipboardList, FileText, Image as ImageIcon, Link2, Scale, Search, ShieldCheck, TriangleAlert, Wallet, Wrench } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -73,8 +74,8 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function WordHelper() {
-  const [docsText, setDocsText] = useState("5"); const docs = parseNumericField(docsText, 1, 10000);
-  const [wordsText, setWordsText] = useState("1800"); const words = parseNumericField(wordsText, 1, 1000000);
+  const [docsText, setDocsText] = useState("5"); const docs = parseNumericField(docsText, 1, 10000, { integer: true });
+  const [wordsText, setWordsText] = useState("1800"); const words = parseNumericField(wordsText, 1, 1000000, { integer: true });
   const result = useMemo(() => {
     const total = docs * words;
     const freeScans = docs * Math.max(1, Math.ceil(words / 1000));
@@ -86,10 +87,10 @@ function WordHelper() {
       <h3 className="copy-widget-title">Plagiarism Word Budget Helper</h3>
       <p>Enter how many documents you check each month and the average words in each. The helper shows total words, how many free 1,000 word scans splitting would take, and whether the listed monthly allowance covers you.</p>
       <label>Documents per month
-        <input {...numericFieldProps(docsText, setDocsText)} />
+        <input {...numericFieldProps(docsText, setDocsText, { integer: true })} /><NumericFieldNote text={docsText} min={1} max={10000} integer />
       </label>
       <label>Average words per document
-        <input {...numericFieldProps(wordsText, setWordsText)} />
+        <input {...numericFieldProps(wordsText, setWordsText, { integer: true })} /><NumericFieldNote text={wordsText} min={1} max={1000000} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

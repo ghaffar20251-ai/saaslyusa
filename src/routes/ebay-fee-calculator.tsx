@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, Coins, Gauge, Package, Percent, Scale, ShieldCheck, ShoppingBag, TriangleAlert, Truck } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -105,7 +106,8 @@ function FeeCalculator() {
       ? Math.min(total, 1000) * 0.15 + Math.max(0, Math.min(total, 7500) - 1000) * 0.065 + Math.max(0, total - 7500) * 0.03
       : wholeSale ? total * over / 100
       : Math.min(total, cap) * rate / 100 + Math.max(0, total - cap) * over / 100;
-    const perOrder = sneakersDeal ? 0 : total <= 10 ? 0.3 : 0.4;
+    // No sale, no fee: a $0 total must not attract the per order fee.
+    const perOrder = total === 0 || sneakersDeal ? 0 : total <= 10 ? 0.3 : 0.4;
     const promoFee = total * promo / 100;
     const fees = fvf + perOrder + promoFee;
     const payout = price + shipCharged - fees;
@@ -117,13 +119,13 @@ function FeeCalculator() {
       <h3 className="copy-widget-title">eBay Fee and Profit Calculator</h3>
       <p>US rates without a Store, checked December 30, 2026. The percentage applies to the total amount of the sale: item price plus shipping charged plus sales tax.</p>
       <label>Item price in dollars
-        <input {...numericFieldProps(priceText, setPriceText)} />
+        <input {...numericFieldProps(priceText, setPriceText)} /><NumericFieldNote text={priceText} min={0} max={1000000} />
       </label>
       <label>Shipping charged to buyer
-        <input {...numericFieldProps(shipChargedText, setShipChargedText)} />
+        <input {...numericFieldProps(shipChargedText, setShipChargedText)} /><NumericFieldNote text={shipChargedText} min={0} max={100000} />
       </label>
       <label>Sales tax collected
-        <input {...numericFieldProps(taxText, setTaxText)} />
+        <input {...numericFieldProps(taxText, setTaxText)} /><NumericFieldNote text={taxText} min={0} max={100000} />
       </label>
       <label>Category
         <select value={catId} onChange={(e) => setCatId(e.target.value)} aria-label="eBay category">
@@ -131,13 +133,13 @@ function FeeCalculator() {
         </select>
       </label>
       <label>Promoted Listings ad rate percent
-        <input {...numericFieldProps(promoText, setPromoText)} />
+        <input {...numericFieldProps(promoText, setPromoText)} /><NumericFieldNote text={promoText} min={0} max={50} />
       </label>
       <label>Your item cost
-        <input {...numericFieldProps(itemCostText, setItemCostText)} />
+        <input {...numericFieldProps(itemCostText, setItemCostText)} /><NumericFieldNote text={itemCostText} min={0} max={1000000} />
       </label>
       <label>Your shipping label cost
-        <input {...numericFieldProps(shipCostText, setShipCostText)} />
+        <input {...numericFieldProps(shipCostText, setShipCostText)} /><NumericFieldNote text={shipCostText} min={0} max={100000} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
@@ -146,6 +148,7 @@ function FeeCalculator() {
           <tbody><tr><td>{money(r.total)}</td><td>{money(r.fvf)}</td><td>{money(r.perOrder)}</td><td>{money(r.promoFee)}</td><td>{money(r.fees)}</td><td>{money(r.payout)}</td><td>{money(r.profit)}</td></tr></tbody>
         </table>
       </div>
+      {r.total === 0 ? <p className="numeric-note numeric-note-block" role="status">Total sale is $0, so eBay fees are $0. Enter an item price, shipping charged or tax above zero to see fees.</p> : null}
       <p className="tool-note">Worked check: $100 item, no shipping or tax, most categories. Final value fee 13.6 percent is $13.60, per order fee $0.40, total fees $14.00, payout $86.00. With $40 item cost and $8 shipping, profit is $38.00. Add shipping charged or tax and the percentage base grows.</p>
     </div>
   );

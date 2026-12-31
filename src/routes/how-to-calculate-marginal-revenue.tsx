@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import {
   ArrowRight, Calculator, ClipboardList, Compass, FileText,
   Scale, Sigma, Table2, TriangleAlert, TrendingDown, Wallet,
@@ -80,9 +81,9 @@ const money = (n: number) =>
 
 function MrCalculator() {
   const [oldPriceText, setOldPriceText] = useState("50"); const oldPrice = parseNumericField(oldPriceText, 0, 10000000);
-  const [oldQtyText, setOldQtyText] = useState("1000"); const oldQty = parseNumericField(oldQtyText, 0, 10000000);
+  const [oldQtyText, setOldQtyText] = useState("1000"); const oldQty = parseNumericField(oldQtyText, 0, 10000000, { integer: true });
   const [newPriceText, setNewPriceText] = useState("48"); const newPrice = parseNumericField(newPriceText, 0, 10000000);
-  const [newQtyText, setNewQtyText] = useState("1100"); const newQty = parseNumericField(newQtyText, 0, 10000000);
+  const [newQtyText, setNewQtyText] = useState("1100"); const newQty = parseNumericField(newQtyText, 0, 10000000, { integer: true });
   const [mcText, setMcText] = useState("20"); const mc = parseNumericField(mcText, 0, 10000000);
   const r = useMemo(() => {
     const oldTr = oldPrice * oldQty;
@@ -92,20 +93,18 @@ function MrCalculator() {
     const mr = dQ === 0 ? null : dTr / dQ;
     return { oldTr, newTr, dTr, dQ, mr };
   }, [oldPrice, oldQty, newPrice, newQty]);
-  const field = (label: string, value: string, set: (s: string) => void) => (
-    <label>{label}
-      <input {...numericFieldProps(value, set)} />
-    </label>
+  const field = (label: string, value: string, set: (s: string) => void, min: number, max: number, integer = false) => (
+    <label>{label}<input {...numericFieldProps(value, set, { integer })} /><NumericFieldNote text={value} min={min} max={max} integer={integer} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Marginal Revenue Calculator</h3>
       <p>Enter price and quantity before and after the change. The calculator shows both total revenues, the two changes, marginal revenue per extra unit, and how it compares with marginal cost.</p>
-      {field("Price before, in dollars", oldPriceText, setOldPriceText)}
-      {field("Quantity before, in units", oldQtyText, setOldQtyText)}
-      {field("Price after, in dollars", newPriceText, setNewPriceText)}
-      {field("Quantity after, in units", newQtyText, setNewQtyText)}
-      {field("Marginal cost per extra unit, in dollars", mcText, setMcText)}
+      {field("Price before, in dollars", oldPriceText, setOldPriceText, 0, 10000000)}
+      {field("Quantity before, in units", oldQtyText, setOldQtyText, 0, 10000000, true)}
+      {field("Price after, in dollars", newPriceText, setNewPriceText, 0, 10000000)}
+      {field("Quantity after, in units", newQtyText, setNewQtyText, 0, 10000000, true)}
+      {field("Marginal cost per extra unit, in dollars", mcText, setMcText, 0, 10000000)}
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your marginal revenue, step by step</caption>

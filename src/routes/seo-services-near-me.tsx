@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList,
@@ -86,7 +87,7 @@ const plans = [
 ];
 
 function BudgetHelper() {
-  const [locationsText, setLocationsText] = useState("2"); const locations = parseNumericField(locationsText, 1, 50);
+  const [locationsText, setLocationsText] = useState("2"); const locations = parseNumericField(locationsText, 1, 50, { integer: true });
   const rows = useMemo(() => plans.map((p) => ({
     ...p,
     monthly: p.unit === "per location" ? p.price * Math.max(1, locations) : p.price,
@@ -98,7 +99,7 @@ function BudgetHelper() {
       <p>Enter your number of locations. The helper multiplies only figures published per location; monthly averages stay flat, because nearby SEO is usually priced per profile and area. Figures checked December 30, 2026; confirm scope, contract and current price with each provider.</p>
       <label>
         Number of locations
-        <input {...numericFieldProps(locationsText, setLocationsText)} />
+        <input {...numericFieldProps(locationsText, setLocationsText, { integer: true })} /><NumericFieldNote text={locationsText} min={1} max={50} integer />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

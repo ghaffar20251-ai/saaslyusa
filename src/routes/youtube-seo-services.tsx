@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { ArrowRight, BadgeCheck, CalendarClock, ClipboardList, Compass, Eye, FileText, KeyRound, Play, Scale, Search, ShieldCheck, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
 import { ImageBand } from "@/components/saasly/home-visuals";
@@ -47,21 +48,21 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 
 function CostHelper() {
   const [monthlyText, setMonthlyText] = useState("1490"); const monthly = parseNumericField(monthlyText, 0, 100000);
-  const [monthsText, setMonthsText] = useState("3"); const months = parseNumericField(monthsText, 1, 60);
-  const [videosText, setVideosText] = useState("10"); const videos = parseNumericField(videosText, 1, 500);
+  const [monthsText, setMonthsText] = useState("3"); const months = parseNumericField(monthsText, 1, 60, { integer: true });
+  const [videosText, setVideosText] = useState("10"); const videos = parseNumericField(videosText, 1, 500, { integer: true });
   const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => ({ commitment: monthly * months, perVideo: monthly / Math.max(1, videos), customers: Math.ceil(monthly / Math.max(1, profit)) }), [monthly, months, videos, profit]);
-  const field = (label: string, value: string, set: (s: string) => void) => (
-    <label>{label}<input {...numericFieldProps(value, set)} /></label>
+  const field = (label: string, value: string, set: (s: string) => void, min: number, max: number, integer = false) => (
+    <label>{label}<input {...numericFieldProps(value, set, { integer })} /><NumericFieldNote text={value} min={min} max={max} integer={integer} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">YouTube SEO Commitment Helper</h3>
       <p>Enter monthly price, minimum term, videos covered each month and profit per new customer. The helper counts commitment and cost per video. It does not predict views or sales.</p>
-      {field("Monthly price ($)", monthlyText, setMonthlyText)}
-      {field("Minimum term (months)", monthsText, setMonthsText)}
-      {field("Videos covered per month", videosText, setVideosText)}
-      {field("Profit per new customer ($)", profitText, setProfitText)}
+      {field("Monthly price ($)", monthlyText, setMonthlyText, 0, 100000)}
+      {field("Minimum term (months)", monthsText, setMonthsText, 1, 60, true)}
+      {field("Videos covered per month", videosText, setVideosText, 1, 500, true)}
+      {field("Profit per new customer ($)", profitText, setProfitText, 1, 100000)}
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Your commitment estimate</caption>
         <thead><tr><th>Line</th><th>Estimate</th></tr></thead>
         <tbody>

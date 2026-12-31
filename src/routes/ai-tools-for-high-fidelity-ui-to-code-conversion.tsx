@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
+import { NumericFieldNote } from "@/components/saasly/numeric-note";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Code2, Coins, Component, FileText, Layers, Network, Palette, Scale, ShieldCheck, TriangleAlert, Wallet, Wand2, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -46,7 +47,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CleanupHelper() {
-  const [screensText, setScreensText] = useState("20"); const screens = parseNumericField(screensText, 0, 10000);
+  const [screensText, setScreensText] = useState("20"); const screens = parseNumericField(screensText, 0, 10000, { integer: true });
   const [handHoursText, setHandHoursText] = useState("2"); const handHours = parseNumericField(handHoursText, 0, 100);
   const [savingPctText, setSavingPctText] = useState("50"); const savingPct = parseNumericField(savingPctText, 0, 100);
   const [cleanupText, setCleanupText] = useState("0.5"); const cleanup = parseNumericField(cleanupText, 0, 100);
@@ -67,12 +68,12 @@ function CleanupHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">UI to Code Cleanup Helper</h3>
       <p>Estimate only. Enter screens per month, hand coding hours per screen, the share an AI draft saves, cleanup hours per screen, your hourly rate and monthly tool cost. Cleanup is where fidelity is won or lost, so measure it on real screens.</p>
-      <label>Screens converted per month<input {...numericFieldProps(screensText, setScreensText)} /></label>
-      <label>Hand coding hours per screen<input {...numericFieldProps(handHoursText, setHandHoursText)} /></label>
-      <label>Draft time saved in percent<input {...numericFieldProps(savingPctText, setSavingPctText)} /></label>
-      <label>Cleanup hours per screen<input {...numericFieldProps(cleanupText, setCleanupText)} /></label>
-      <label>Developer rate per hour in dollars<input {...numericFieldProps(rateText, setRateText)} /></label>
-      <label>Tool cost per month in dollars<input {...numericFieldProps(toolCostText, setToolCostText)} /></label>
+      <label>Screens converted per month<input {...numericFieldProps(screensText, setScreensText, { integer: true })} /><NumericFieldNote text={screensText} min={0} max={10000} integer /></label>
+      <label>Hand coding hours per screen<input {...numericFieldProps(handHoursText, setHandHoursText)} /><NumericFieldNote text={handHoursText} min={0} max={100} /></label>
+      <label>Draft time saved in percent<input {...numericFieldProps(savingPctText, setSavingPctText)} /><NumericFieldNote text={savingPctText} min={0} max={100} /></label>
+      <label>Cleanup hours per screen<input {...numericFieldProps(cleanupText, setCleanupText)} /><NumericFieldNote text={cleanupText} min={0} max={100} /></label>
+      <label>Developer rate per hour in dollars<input {...numericFieldProps(rateText, setRateText)} /><NumericFieldNote text={rateText} min={0} max={1000} /></label>
+      <label>Tool cost per month in dollars<input {...numericFieldProps(toolCostText, setToolCostText)} /><NumericFieldNote text={toolCostText} min={0} max={100000} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Time and value estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

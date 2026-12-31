@@ -35,6 +35,7 @@ import {
   SearchBar,
   ToolLogo,
 } from "./site";
+import { MascotChat } from "./value-stack";
 
 type Tool = (typeof tools)[number];
 type Comparison = (typeof comparisons)[number];
@@ -574,6 +575,11 @@ export function Methodology() {
           <Link to="/legal/$page" params={{ page: "affiliate-disclosure" }} className="text-link">Read affiliate disclosure <ArrowRight size={15} /></Link>
         </div>
       </div>
+      <MascotChat pageTitle="How We Review" summary="how SaaSly USA reviews software and services" faqs={[
+        { question: "How do you review software and services?", answer: "We start with the workflow, team size, budget shape and must-have integrations. Where a guide states pricing, limits or terms, it names the source and date checked, or tells you to check the vendor for current figures." },
+        { question: "Do you accept paid rankings?", answer: "No. Affiliate links are disclosed before outbound links. We do not accept guest posts, sponsored articles or paid links, and rankings are not for sale." },
+        { question: "Did you trial every product?", answer: "Guides state what was not tested. Where we have not bought or trialed a product or service, the page says so instead of implying hands on testing." },
+      ]} />
     </main>
   );
 }
@@ -669,11 +675,11 @@ function ContactForm() {
   return (
     <form className="contact-form" onSubmit={onSubmit}>
       <input type="checkbox" name="botcheck" className="contact-honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
-      <label>Your name<input name="name" required autoComplete="name" /></label>
-      <label>Your email<input name="email" type="email" required autoComplete="email" /></label>
+      <label>Your name<input name="name" required autoComplete="name" maxLength={120} /></label>
+      <label>Your email<input name="email" type="email" required autoComplete="email" maxLength={200} /></label>
       <label>Topic<select name="topic" required defaultValue="Correction"><option>Correction</option><option>Question about a guide</option><option>Other</option></select></label>
-      <label>Page address (for corrections)<input name="page" inputMode="url" placeholder="https://saaslyusa.com/..." /></label>
-      <label>Message<textarea name="message" required rows={6} /></label>
+      <label>Page address (for corrections)<input name="page" inputMode="url" autoComplete="url" maxLength={500} placeholder="https://saaslyusa.vercel.app/..." /></label>
+      <label>Message<textarea name="message" required rows={6} maxLength={5000} /></label>
       <button type="submit" className="button primary" disabled={status === "sending"}>{status === "sending" ? "Sending..." : "Send message"}</button>
       {status === "sent" && <p role="status">Thank you. Your message has been sent.</p>}
       {status === "error" && <p role="alert">Sorry, your message could not be sent. Please try again in a few minutes.</p>}
@@ -702,6 +708,11 @@ export function Contact() {
           </div>
         </div>
       </div>
+      <MascotChat pageTitle="Contact SaaSly USA" summary="contacting SaaSly USA about corrections and questions" faqs={[
+        { question: "How do I contact SaaSly USA?", answer: "Use the form on this page for corrections and questions. For a correction, add the page address and the line that needs fixing. We do not publish an email address on this site." },
+        { question: "Do you accept guest posts or paid links?", answer: "No. We do not accept guest posts, sponsored articles, paid links or paid rankings. Offers to buy coverage are declined." },
+        { question: "Where do I check a figure in a guide?", answer: "Each guide names its sources and shows its working, so start with the sources and FAQ on that page." },
+      ]} />
     </main>
   );
 }
@@ -717,6 +728,11 @@ export function WriteForUs() {
           <div className="glass info-card"><h2>No paid rankings</h2><p>Positions in our guides follow the criteria on the page. Commercial relationships do not buy rankings or conclusions.</p></div>
         </div>
       </div>
+      <MascotChat pageTitle="Editorial Policy" summary="the SaaSly USA editorial policy on guest posts, paid links and paid rankings" faqs={[
+        { question: "Do you accept guest posts?", answer: "No. Articles are written by our own editorial team. We do not publish guest posts, with or without payment." },
+        { question: "Can I buy a link?", answer: "No. Outbound links are editorial or disclosed affiliate links. Links are never sold." },
+        { question: "Can I buy a ranking?", answer: "No. Positions in our guides follow the criteria on the page. Commercial relationships do not buy rankings or conclusions." },
+      ]} />
     </main>
   );
 }
@@ -742,6 +758,11 @@ export function About() {
         </div>
       </section>
       </div>
+      <MascotChat pageTitle="About SaaSly USA" summary="what SaaSly USA publishes and how it earns" faqs={[
+        { question: "What does SaaSly USA publish?", answer: "Independent guides to SaaS, SEO services, SEO tools and SaaS revenue metrics, with sources named and working shown." },
+        { question: "How does SaaSly USA earn money?", answer: "Any affiliate links will be disclosed on the page. We do not accept guest posts, sponsored articles or paid links." },
+        { question: "What will you not sell?", answer: "Rankings, ratings, links or conclusions. Coverage cannot be bought." },
+      ]} />
     </main>
   );
 }
@@ -763,6 +784,11 @@ export function LegalPage({ info }: { info: { title: string; page: string } }) {
           <Link to="/how-we-review" className="text-link">How we review <ArrowRight size={15} /></Link>
         </div>
       </div>
+      <MascotChat pageTitle={info.title} summary="SaaSly USA transparency, privacy and terms" faqs={[
+        { question: "Where is the privacy policy?", answer: "The Privacy Policy is linked in the footer under Transparency. It explains the contact form, the chatbot and cookies in plain words." },
+        { question: "Do you accept sponsored articles?", answer: "No. SaaSly USA does not accept guest posts, sponsored articles, paid links or paid rankings." },
+        { question: "Are affiliate links disclosed?", answer: "Some links may be affiliate links. If affiliate programs are live on a page, SaaSly USA may earn a commission if you buy through them, at no extra cost to you. Affiliate relationships do not buy rankings or conclusions." },
+      ]} />
     </main>
   );
 }
