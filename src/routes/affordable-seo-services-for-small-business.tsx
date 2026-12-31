@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText,
@@ -93,8 +94,8 @@ const tiers = [
 ];
 
 function BudgetHelper() {
-  const [budget, setBudget] = useState(300);
-  const [value, setValue] = useState(250);
+  const [budgetText, setBudgetText] = useState("300"); const budget = parseNumericField(budgetText, 0, 10000);
+  const [valueText, setValueText] = useState("250"); const value = parseNumericField(valueText, 1, 100000);
   const rows = useMemo(() => tiers.map((t) => ({
     ...t,
     year: t.price * 12,
@@ -106,12 +107,10 @@ function BudgetHelper() {
       <h3 className="copy-widget-title">Small Business SEO Break-Even Helper</h3>
       <p>Enter the monthly budget and the profit one new customer brings. Every published tier then shows its year-one total and the extra monthly customers needed to cover it. Prices were checked November to December 2026; reconfirm scope and today's figure.</p>
       <label>Monthly budget in dollars
-        <input type="number" min={0} max={10000} value={budget}
-          onChange={(e) => setBudget(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(budgetText, setBudgetText)} />
       </label>
       <label>Profit from one new customer in dollars
-        <input type="number" min={1} max={100000} value={value}
-          onChange={(e) => setValue(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(valueText, setValueText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

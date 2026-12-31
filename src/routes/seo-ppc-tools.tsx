@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { numericFieldProps } from "@/lib/numeric-field";
 import {
   ArrowRight,
   Calculator,
@@ -268,22 +269,22 @@ function BudgetCalculator() {
         >
           <label>
             Monthly budget in dollars
-            <input inputMode="decimal" value={budget} onChange={(e) => setBudget(e.target.value)} />
+            <input {...numericFieldProps(budget, setBudget)} />
             <span>Everything you can spend on ads, tools and content help this month.</span>
           </label>
           <label>
             Average cost per click in dollars
-            <input inputMode="decimal" value={cpc} onChange={(e) => setCpc(e.target.value)} />
+            <input {...numericFieldProps(cpc, setCpc)} />
             <span>Use Keyword Planner bid ranges for your terms, or your last month average.</span>
           </label>
           <label>
             Conversion rate in percent
-            <input inputMode="decimal" value={rate} onChange={(e) => setRate(e.target.value)} />
+            <input {...numericFieldProps(rate, setRate)} />
             <span>Share of clicks that become a lead or sale. Check your analytics, do not guess high.</span>
           </label>
           <label>
             Estimated organic clicks per month
-            <input inputMode="numeric" value={organic} onChange={(e) => setOrganic(e.target.value)} />
+            <input {...numericFieldProps(organic, setOrganic)} />
             <span>From Google Search Console for the last full month. Zero is fine if you are starting.</span>
           </label>
           <label>

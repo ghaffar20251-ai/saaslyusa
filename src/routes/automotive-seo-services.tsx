@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Car, ClipboardList, Compass, FileText, MapPin,
@@ -91,8 +92,8 @@ const tiers = [
 ];
 
 function RooftopHelper() {
-  const [profit, setProfit] = useState(1500);
-  const [rooftops, setRooftops] = useState(1);
+  const [profitText, setProfitText] = useState("1500"); const profit = parseNumericField(profitText, 1, 100000);
+  const [rooftopsText, setRooftopsText] = useState("1"); const rooftops = parseNumericField(rooftopsText, 1, 50);
   const rows = useMemo(() => tiers.map((t) => ({
     ...t,
     monthly: t.price * rooftops,
@@ -104,12 +105,10 @@ function RooftopHelper() {
       <h3 className="copy-widget-title">Automotive SEO Rooftop Helper</h3>
       <p>Enter profit from one extra sale and your rooftop count. Prices are per rooftop before group discounts, checked November to December 2026. Confirm scope, platform limits and current price with each company.</p>
       <label>Profit from one extra sale in dollars
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <label>Rooftops
-        <input type="number" min={1} max={50} value={rooftops}
-          onChange={(e) => setRooftops(Math.min(50, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(rooftopsText, setRooftopsText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

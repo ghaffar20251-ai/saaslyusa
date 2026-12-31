@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, HeartPulse,
@@ -83,7 +84,7 @@ const bands = [
 ];
 
 function CostHelper() {
-  const [hours, setHours] = useState(1000);
+  const [hoursText, setHoursText] = useState("1000"); const hours = parseNumericField(hoursText, 10, 100000);
   const rows = useMemo(() => bands.map((b) => ({
     ...b, lowTotal: b.low * hours, highTotal: b.high * hours,
   })), [hours]);
@@ -92,8 +93,7 @@ function CostHelper() {
       <h3 className="copy-widget-title">Healthcare Build Cost Helper</h3>
       <p>Enter estimated engineering hours. Bands are directory guide rates checked December 2026, not quotes. Compliance, integration access, validation and support can move the real price.</p>
       <label>Estimated hours
-        <input type="number" min={10} max={100000} value={hours}
-          onChange={(e) => setHours(Math.min(100000, Math.max(10, Number(e.target.value) || 10)))} />
+        <input {...numericFieldProps(hoursText, setHoursText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

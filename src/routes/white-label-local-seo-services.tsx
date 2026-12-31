@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText, MapPin, PhoneCall, Scale, Search, ShieldCheck, Star, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -72,9 +73,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function MarginHelper() {
-  const [wholesale, setWholesale] = useState(299);
-  const [retail, setRetail] = useState(799);
-  const [clients, setClients] = useState(10);
+  const [wholesaleText, setWholesaleText] = useState("299"); const wholesale = parseNumericField(wholesaleText, 1, 100000);
+  const [retailText, setRetailText] = useState("799"); const retail = parseNumericField(retailText, 1, 100000);
+  const [clientsText, setClientsText] = useState("10"); const clients = parseNumericField(clientsText, 1, 10000);
   const result = useMemo(() => {
     const cost = wholesale * clients;
     const revenue = retail * clients;
@@ -87,16 +88,13 @@ function MarginHelper() {
       <h3 className="copy-widget-title">White Label Local SEO Margin Helper</h3>
       <p>Enter the wholesale price you pay per client, the retail price you charge and how many clients you place. The helper shows monthly cost, revenue, gross margin and margin percent before your own account management time and software.</p>
       <label>Wholesale cost per client in dollars
-        <input type="number" min={1} max={100000} value={wholesale}
-          onChange={(e) => setWholesale(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(wholesaleText, setWholesaleText)} />
       </label>
       <label>Retail price per client in dollars
-        <input type="number" min={1} max={100000} value={retail}
-          onChange={(e) => setRetail(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(retailText, setRetailText)} />
       </label>
       <label>Clients placed
-        <input type="number" min={1} max={10000} value={clients}
-          onChange={(e) => setClients(Math.min(10000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(clientsText, setClientsText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

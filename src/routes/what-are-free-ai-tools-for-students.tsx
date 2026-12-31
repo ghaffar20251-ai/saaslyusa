@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BookOpen, Brain, ClipboardList, Code2, FileText, GraduationCap, Mic, Presentation, Scale, Search, ShieldCheck, Sparkles, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -71,10 +72,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function StackHelper() {
-  const [subjects, setSubjects] = useState(6);
-  const [sources, setSources] = useState(40);
-  const [lectureWeek, setLectureWeek] = useState(200);
-  const [longest, setLongest] = useState(50);
+  const [subjectsText, setSubjectsText] = useState("6"); const subjects = parseNumericField(subjectsText, 1, 100);
+  const [sourcesText, setSourcesText] = useState("40"); const sources = parseNumericField(sourcesText, 1, 500);
+  const [lectureWeekText, setLectureWeekText] = useState("200"); const lectureWeek = parseNumericField(lectureWeekText, 0, 5000);
+  const [longestText, setLongestText] = useState("50"); const longest = parseNumericField(longestText, 1, 600);
   const r = useMemo(() => ({
     totalSources: subjects * sources,
     notebookFit: sources <= 50 && subjects <= 100,
@@ -87,16 +88,16 @@ function StackHelper() {
       <h3 className="copy-widget-title">Free Stack Limit Helper</h3>
       <p>Enter your subjects, sources per subject and lecture minutes. The helper checks them against the free Gemini Notebook and Otter Basic limits checked in December 2026.</p>
       <label>Subjects this term
-        <input type="number" min={1} max={100} value={subjects} onChange={(e) => setSubjects(Math.min(100, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(subjectsText, setSubjectsText)} />
       </label>
       <label>Sources per subject
-        <input type="number" min={1} max={500} value={sources} onChange={(e) => setSources(Math.min(500, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(sourcesText, setSourcesText)} />
       </label>
       <label>Lecture minutes per week
-        <input type="number" min={0} max={5000} value={lectureWeek} onChange={(e) => setLectureWeek(Math.min(5000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(lectureWeekText, setLectureWeekText)} />
       </label>
       <label>Longest lecture, minutes
-        <input type="number" min={1} max={600} value={longest} onChange={(e) => setLongest(Math.min(600, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(longestText, setLongestText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

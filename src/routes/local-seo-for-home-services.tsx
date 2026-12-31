@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, MapPin, PhoneCall, Scale, ShieldCheck, Star, TriangleAlert, Wallet, Wrench } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -73,9 +74,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function JobHelper() {
-  const [monthly, setMonthly] = useState(750);
-  const [profit, setProfit] = useState(450);
-  const [closeRate, setCloseRate] = useState(25);
+  const [monthlyText, setMonthlyText] = useState("750"); const monthly = parseNumericField(monthlyText, 1, 100000);
+  const [profitText, setProfitText] = useState("450"); const profit = parseNumericField(profitText, 1, 1000000);
+  const [closeRateText, setCloseRateText] = useState("25"); const closeRate = parseNumericField(closeRateText, 1, 100);
   const result = useMemo(() => {
     const jobs = profit > 0 ? monthly / profit : 0;
     const leads = closeRate > 0 ? jobs / (closeRate / 100) : 0;
@@ -86,16 +87,13 @@ function JobHelper() {
       <h3 className="copy-widget-title">Cost per Booked Job Helper</h3>
       <p>Enter the monthly local SEO spend, the profit one booked job brings, and the share of leads you close. The helper shows how many extra jobs and leads must arrive each month to break even.</p>
       <label>Monthly spend in dollars
-        <input type="number" min={1} max={100000} value={monthly}
-          onChange={(e) => setMonthly(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
       </label>
       <label>Profit per booked job in dollars
-        <input type="number" min={1} max={1000000} value={profit}
-          onChange={(e) => setProfit(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <label>Lead close rate in percent
-        <input type="number" min={1} max={100} value={closeRate}
-          onChange={(e) => setCloseRate(Math.min(100, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(closeRateText, setCloseRateText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

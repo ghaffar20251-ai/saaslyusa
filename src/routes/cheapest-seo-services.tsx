@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList,
   Compass, FileText, MapPin, PiggyBank, Scale, Search, ShieldCheck,
@@ -85,7 +86,7 @@ const plans = [
 ];
 
 function BudgetHelper() {
-  const [budget, setBudget] = useState(600);
+  const [budgetText, setBudgetText] = useState("600"); const budget = parseNumericField(budgetText, 0, 10000000);
   const rows = useMemo(() => plans.map((p) => ({
     ...p,
     months: budget > 0 ? Math.floor(budget / p.price) : 0,
@@ -97,8 +98,7 @@ function BudgetHelper() {
       <p>Enter a total test budget. The helper shows how many whole months each published starting price would cover, and the first year cost at that price. Starting prices checked December 30, 2026; confirm scope and current price with each vendor.</p>
       <label>
         Total test budget in dollars
-        <input type="number" min={0} value={budget}
-          onChange={(e) => setBudget(Math.max(0, Number(e.target.value) || 0))} />
+        <input {...numericFieldProps(budgetText, setBudgetText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

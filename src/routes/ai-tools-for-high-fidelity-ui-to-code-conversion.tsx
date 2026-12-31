@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Code2, Coins, Component, FileText, Layers, Network, Palette, Scale, ShieldCheck, TriangleAlert, Wallet, Wand2, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -45,12 +46,12 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CleanupHelper() {
-  const [screens, setScreens] = useState(20);
-  const [handHours, setHandHours] = useState(2);
-  const [savingPct, setSavingPct] = useState(50);
-  const [cleanup, setCleanup] = useState(0.5);
-  const [rate, setRate] = useState(50);
-  const [toolCost, setToolCost] = useState(100);
+  const [screensText, setScreensText] = useState("20"); const screens = parseNumericField(screensText, 0, 10000);
+  const [handHoursText, setHandHoursText] = useState("2"); const handHours = parseNumericField(handHoursText, 0, 100);
+  const [savingPctText, setSavingPctText] = useState("50"); const savingPct = parseNumericField(savingPctText, 0, 100);
+  const [cleanupText, setCleanupText] = useState("0.5"); const cleanup = parseNumericField(cleanupText, 0, 100);
+  const [rateText, setRateText] = useState("50"); const rate = parseNumericField(rateText, 0, 1000);
+  const [toolCostText, setToolCostText] = useState("100"); const toolCost = parseNumericField(toolCostText, 0, 100000);
   const r = useMemo(() => {
     const s = Math.max(0, screens);
     const hand = s * Math.max(0, handHours);
@@ -66,12 +67,12 @@ function CleanupHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">UI to Code Cleanup Helper</h3>
       <p>Estimate only. Enter screens per month, hand coding hours per screen, the share an AI draft saves, cleanup hours per screen, your hourly rate and monthly tool cost. Cleanup is where fidelity is won or lost, so measure it on real screens.</p>
-      <label>Screens converted per month<input type="number" min={0} max={10000} value={screens} onChange={(e) => setScreens(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Hand coding hours per screen<input type="number" min={0} max={100} step={0.5} value={handHours} onChange={(e) => setHandHours(Math.min(100, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Draft time saved in percent<input type="number" min={0} max={100} value={savingPct} onChange={(e) => setSavingPct(Math.min(100, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Cleanup hours per screen<input type="number" min={0} max={100} step={0.25} value={cleanup} onChange={(e) => setCleanup(Math.min(100, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Developer rate per hour in dollars<input type="number" min={0} max={1000} value={rate} onChange={(e) => setRate(Math.min(1000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Tool cost per month in dollars<input type="number" min={0} max={100000} value={toolCost} onChange={(e) => setToolCost(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
+      <label>Screens converted per month<input {...numericFieldProps(screensText, setScreensText)} /></label>
+      <label>Hand coding hours per screen<input {...numericFieldProps(handHoursText, setHandHoursText)} /></label>
+      <label>Draft time saved in percent<input {...numericFieldProps(savingPctText, setSavingPctText)} /></label>
+      <label>Cleanup hours per screen<input {...numericFieldProps(cleanupText, setCleanupText)} /></label>
+      <label>Developer rate per hour in dollars<input {...numericFieldProps(rateText, setRateText)} /></label>
+      <label>Tool cost per month in dollars<input {...numericFieldProps(toolCostText, setToolCostText)} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Time and value estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

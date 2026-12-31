@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Coins, FileText, Megaphone, MousePointerClick, Scale, Search, ShieldCheck, Star, Target, TriangleAlert, Wallet, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -45,10 +46,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function BudgetHelper() {
-  const [fee, setFee] = useState(2999);
-  const [spend, setSpend] = useState(3000);
-  const [profit, setProfit] = useState(500);
-  const [months, setMonths] = useState(12);
+  const [feeText, setFeeText] = useState("2999"); const fee = parseNumericField(feeText, 0, 100000);
+  const [spendText, setSpendText] = useState("3000"); const spend = parseNumericField(spendText, 0, 100000);
+  const [profitText, setProfitText] = useState("500"); const profit = parseNumericField(profitText, 1, 100000);
+  const [monthsText, setMonthsText] = useState("12"); const months = parseNumericField(monthsText, 1, 60);
   const r = useMemo(() => {
     const f = Math.max(0, fee), s = Math.max(0, spend), m = Math.max(0, months);
     const total = f + s;
@@ -64,10 +65,10 @@ function BudgetHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Bundle Budget Helper</h3>
       <p>Estimate only. Defaults use a $2,999 multi channel bundle, $3,000 of ad spend and $500 profit per customer. Use your own customer profit, not revenue.</p>
-      <label>Monthly agency fee in dollars<input type="number" min={0} max={100000} value={fee} onChange={(e) => setFee(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Monthly ad spend in dollars<input type="number" min={0} max={100000} value={spend} onChange={(e) => setSpend(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Profit per customer in dollars<input type="number" min={1} max={100000} value={profit} onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} /></label>
-      <label>Contract months<input type="number" min={1} max={60} value={months} onChange={(e) => setMonths(Math.min(60, Math.max(1, Number(e.target.value) || 1)))} /></label>
+      <label>Monthly agency fee in dollars<input {...numericFieldProps(feeText, setFeeText)} /></label>
+      <label>Monthly ad spend in dollars<input {...numericFieldProps(spendText, setSpendText)} /></label>
+      <label>Profit per customer in dollars<input {...numericFieldProps(profitText, setProfitText)} /></label>
+      <label>Contract months<input {...numericFieldProps(monthsText, setMonthsText)} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Customers needed to cover fee and spend</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

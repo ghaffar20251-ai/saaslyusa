@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, Link2,
@@ -77,8 +78,8 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function BudgetHelper() {
-  const [fee, setFee] = useState(1000);
-  const [profit, setProfit] = useState(250);
+  const [feeText, setFeeText] = useState("1000"); const fee = parseNumericField(feeText, 0, 100000);
+  const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const result = useMemo(() => {
     const exact = profit > 0 ? fee / profit : 0;
     return { exact, customers: Math.ceil(exact), yearly: fee * 12 };
@@ -88,12 +89,10 @@ function BudgetHelper() {
       <h3 className="copy-widget-title">SEO Break-Even Helper</h3>
       <p>Enter a monthly fee and profit per new customer. The helper shows how many extra customers a month must come from search for the fee to pay for itself.</p>
       <label>Monthly fee in dollars
-        <input type="number" min={0} max={100000} value={fee}
-          onChange={(e) => setFee(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(feeText, setFeeText)} />
       </label>
       <label>Profit per customer in dollars
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <p className="tool-note">
         At ${fee.toLocaleString("en-US")} a month and ${profit.toLocaleString("en-US")} profit per customer,

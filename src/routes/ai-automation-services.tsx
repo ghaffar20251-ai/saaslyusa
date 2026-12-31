@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, ClipboardList, Database, FileText, Handshake, Network, Scale, Search, ShieldCheck, TriangleAlert, Wallet, Wrench, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -46,10 +47,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function PaybackHelper() {
-  const [hours, setHours] = useState(10);
-  const [rate, setRate] = useState(35);
-  const [build, setBuild] = useState(3500);
-  const [run, setRun] = useState(300);
+  const [hoursText, setHoursText] = useState("10"); const hours = parseNumericField(hoursText, 0, 500);
+  const [rateText, setRateText] = useState("35"); const rate = parseNumericField(rateText, 0, 1000);
+  const [buildText, setBuildText] = useState("3500"); const build = parseNumericField(buildText, 0, 1000000);
+  const [runText, setRunText] = useState("300"); const run = parseNumericField(runText, 0, 100000);
   const r = useMemo(() => {
     const monthlySaving = (Math.max(0, hours) * Math.max(0, rate) * 52) / 12;
     const net = monthlySaving - Math.max(0, run);
@@ -61,10 +62,10 @@ function PaybackHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">AI Automation Services Payback Helper</h3>
       <p>Estimate only. Enter hours saved each week, the loaded hourly cost of that time, the one time build fee and monthly platform, model and maintenance cost. Count only hours that truly disappear or move to revenue work.</p>
-      <label>Hours saved per week<input type="number" min={0} max={500} value={hours} onChange={(e) => setHours(Math.min(500, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Loaded cost per hour in dollars<input type="number" min={0} max={1000} value={rate} onChange={(e) => setRate(Math.min(1000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>One time build fee in dollars<input type="number" min={0} max={1000000} value={build} onChange={(e) => setBuild(Math.min(1000000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Monthly run and maintenance cost in dollars<input type="number" min={0} max={100000} value={run} onChange={(e) => setRun(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
+      <label>Hours saved per week<input {...numericFieldProps(hoursText, setHoursText)} /></label>
+      <label>Loaded cost per hour in dollars<input {...numericFieldProps(rateText, setRateText)} /></label>
+      <label>One time build fee in dollars<input {...numericFieldProps(buildText, setBuildText)} /></label>
+      <label>Monthly run and maintenance cost in dollars<input {...numericFieldProps(runText, setRunText)} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Payback estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

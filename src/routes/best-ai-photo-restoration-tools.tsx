@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, Camera, ClipboardList, Coins, FileText, Image as ImageIcon, Network, Scale, ScanLine, ShieldCheck, TriangleAlert, Wallet, Wand2, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -45,10 +46,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CreditHelper() {
-  const [photos, setPhotos] = useState(100);
-  const [perPhoto, setPerPhoto] = useState(4);
-  const [packCredits, setPackCredits] = useState(260);
-  const [packPrice, setPackPrice] = useState(15);
+  const [photosText, setPhotosText] = useState("100"); const photos = parseNumericField(photosText, 0, 100000);
+  const [perPhotoText, setPerPhotoText] = useState("4"); const perPhoto = parseNumericField(perPhotoText, 0, 1000);
+  const [packCreditsText, setPackCreditsText] = useState("260"); const packCredits = parseNumericField(packCreditsText, 1, 1000000);
+  const [packPriceText, setPackPriceText] = useState("15"); const packPrice = parseNumericField(packPriceText, 0, 10000);
   const r = useMemo(() => {
     const p = Math.max(0, photos); const c = Math.max(0, perPhoto);
     const needed = p * c;
@@ -61,10 +62,10 @@ function CreditHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Restoration Credit Helper</h3>
       <p>Estimate only. Enter photos to restore, credits charged per photo, and one pack or monthly plan with its credits. Defaults use VanceAI pricing checked December 30, 2026: 4 credits a restoration and a 260 credit Starter month at $15 a month billed annually, $180 upfront. Unused subscription credits roll over while you stay subscribed, so the helper shows monthly equivalent cost, not the upfront annual payment.</p>
-      <label>Photos to restore<input type="number" min={0} max={100000} value={photos} onChange={(e) => setPhotos(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Credits per photo<input type="number" min={0} max={1000} value={perPhoto} onChange={(e) => setPerPhoto(Math.min(1000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Credits in one pack or month<input type="number" min={1} max={1000000} value={packCredits} onChange={(e) => setPackCredits(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} /></label>
-      <label>Pack or month price in dollars<input type="number" min={0} max={10000} value={packPrice} onChange={(e) => setPackPrice(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} /></label>
+      <label>Photos to restore<input {...numericFieldProps(photosText, setPhotosText)} /></label>
+      <label>Credits per photo<input {...numericFieldProps(perPhotoText, setPerPhotoText)} /></label>
+      <label>Credits in one pack or month<input {...numericFieldProps(packCreditsText, setPackCreditsText)} /></label>
+      <label>Pack or month price in dollars<input {...numericFieldProps(packPriceText, setPackPriceText)} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Credit and cost estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

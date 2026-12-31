@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, Globe,
@@ -77,10 +78,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [hours, setHours] = useState(10);
-  const [rate, setRate] = useState(75);
-  const [fee, setFee] = useState(5);
-  const [profit, setProfit] = useState(250);
+  const [hoursText, setHoursText] = useState("10"); const hours = parseNumericField(hoursText, 0, 500);
+  const [rateText, setRateText] = useState("75"); const rate = parseNumericField(rateText, 0, 1000);
+  const [feeText, setFeeText] = useState("5"); const fee = parseNumericField(feeText, 0, 50);
+  const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => {
     const base = hours * rate;
     const total = base * (1 + fee / 100);
@@ -96,20 +97,16 @@ function CostHelper() {
       <h3 className="copy-widget-title">Freelance SEO Break Even Helper</h3>
       <p>Enter hours a month, the hourly rate, the marketplace fee percent and profit per new customer. The helper counts true monthly cost and customers needed. It does not predict rankings or sales.</p>
       <label>Hours each month
-        <input type="number" min={0} max={500} value={hours}
-          onChange={(e) => setHours(Math.min(500, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(hoursText, setHoursText)} />
       </label>
       <label>Hourly rate ($)
-        <input type="number" min={0} max={1000} value={rate}
-          onChange={(e) => setRate(Math.min(1000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(rateText, setRateText)} />
       </label>
       <label>Marketplace fee (%)
-        <input type="number" min={0} max={50} value={fee}
-          onChange={(e) => setFee(Math.min(50, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(feeText, setFeeText)} />
       </label>
       <label>Profit per new customer ($)
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

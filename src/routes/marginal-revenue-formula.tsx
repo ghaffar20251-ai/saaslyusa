@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { numericFieldProps } from "@/lib/numeric-field";
 import {
   ArrowRight,
   Calculator,
@@ -283,20 +284,12 @@ function MarginalRevenueCalculator() {
             <>
               <label>
                 Old total revenue in dollars
-                <input
-                  inputMode="decimal"
-                  value={oldRevenue}
-                  onChange={(e) => setOldRevenue(e.target.value)}
-                />
+                <input {...numericFieldProps(oldRevenue, setOldRevenue)} />
                 <span>Total revenue before the change, price times quantity at the old level.</span>
               </label>
               <label>
                 New total revenue in dollars
-                <input
-                  inputMode="decimal"
-                  value={newRevenue}
-                  onChange={(e) => setNewRevenue(e.target.value)}
-                />
+                <input {...numericFieldProps(newRevenue, setNewRevenue)} />
                 <span>Total revenue after the change, at the new price and quantity.</span>
               </label>
             </>
@@ -304,11 +297,7 @@ function MarginalRevenueCalculator() {
             <>
               <label>
                 Old price per unit in dollars
-                <input
-                  inputMode="decimal"
-                  value={oldPrice}
-                  onChange={(e) => setOldPrice(e.target.value)}
-                />
+                <input {...numericFieldProps(oldPrice, setOldPrice)} />
                 <span>
                   Price charged at the old quantity. The calculator works out total revenue as price
                   times quantity.
@@ -316,11 +305,7 @@ function MarginalRevenueCalculator() {
               </label>
               <label>
                 New price per unit in dollars
-                <input
-                  inputMode="decimal"
-                  value={newPrice}
-                  onChange={(e) => setNewPrice(e.target.value)}
-                />
+                <input {...numericFieldProps(newPrice, setNewPrice)} />
                 <span>
                   Price charged at the new quantity, applied to every unit, so a price cut shows up
                   in marginal revenue.
@@ -330,32 +315,19 @@ function MarginalRevenueCalculator() {
           )}
           <label>
             Old quantity sold
-            <input
-              inputMode="decimal"
-              value={oldQuantity}
-              onChange={(e) => setOldQuantity(e.target.value)}
-            />
+            <input {...numericFieldProps(oldQuantity, setOldQuantity)} />
             <span>
               Units sold at the old level. Zero is fine if you are starting from no sales.
             </span>
           </label>
           <label>
             New quantity sold
-            <input
-              inputMode="decimal"
-              value={newQuantity}
-              onChange={(e) => setNewQuantity(e.target.value)}
-            />
+            <input {...numericFieldProps(newQuantity, setNewQuantity)} />
             <span>Units sold at the new level. It must be higher than the old quantity.</span>
           </label>
           <label>
             Marginal cost per unit in dollars (optional)
-            <input
-              inputMode="decimal"
-              value={marginalCost}
-              onChange={(e) => setMarginalCost(e.target.value)}
-              placeholder="Leave blank to skip"
-            />
+            <input {...numericFieldProps(marginalCost, setMarginalCost)} />
             <span>
               Cost of producing one more unit. Add it to get the produce or stop verdict, marginal
               revenue against marginal cost.

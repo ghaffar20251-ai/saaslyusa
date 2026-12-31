@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, FileText,
@@ -83,8 +84,8 @@ const bands = [
 ];
 
 function CostHelper() {
-  const [hours, setHours] = useState(300);
-  const [build, setBuild] = useState(50000);
+  const [hoursText, setHoursText] = useState("300"); const hours = parseNumericField(hoursText, 10, 100000);
+  const [buildText, setBuildText] = useState("50000"); const build = parseNumericField(buildText, 1000, 1000000);
   const rows = useMemo(() => bands.map((b) => ({
     ...b,
     lowTotal: Math.max(b.minimum, b.low * hours),
@@ -95,12 +96,10 @@ function CostHelper() {
       <h3 className="copy-widget-title">Chatbot Build and Upkeep Helper</h3>
       <p>Enter estimated build hours and a build price. Bands are directory guide rates checked December 2026, not quotes, and company minimums are shown per company in the table below, not applied to a whole band. Model, hosting and channel fees sit on top.</p>
       <label>Estimated build hours
-        <input type="number" min={10} max={100000} value={hours}
-          onChange={(e) => setHours(Math.min(100000, Math.max(10, Number(e.target.value) || 10)))} />
+        <input {...numericFieldProps(hoursText, setHoursText)} />
       </label>
       <label>Build price for upkeep math ($)
-        <input type="number" min={1000} max={1000000} value={build}
-          onChange={(e) => setBuild(Math.min(1000000, Math.max(1000, Number(e.target.value) || 1000)))} />
+        <input {...numericFieldProps(buildText, setBuildText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

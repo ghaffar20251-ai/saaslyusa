@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import {
   ArrowRight, Calculator, ClipboardList, FileText, Landmark,
   Scale, Sigma, Table2, TriangleAlert, Wallet,
@@ -69,9 +70,9 @@ const money = (n: number) =>
   "$" + n.toLocaleString("en-US", { maximumFractionDigits: 2 });
 
 function DeferredHelper() {
-  const [amount, setAmount] = useState(12000);
-  const [term, setTerm] = useState(12);
-  const [done, setDone] = useState(3);
+  const [amountText, setAmountText] = useState("12000"); const amount = parseNumericField(amountText, 0, 100000000);
+  const [termText, setTermText] = useState("12"); const term = parseNumericField(termText, 0, 120);
+  const [doneText, setDoneText] = useState("3"); const done = parseNumericField(doneText, 0, 120);
   const r = useMemo(() => {
     const months = Math.max(1, term);
     const delivered = Math.min(months, Math.max(0, done));
@@ -82,19 +83,18 @@ function DeferredHelper() {
     const noncurrent = remaining - current;
     return { monthly, recognized, remaining, current, noncurrent };
   }, [amount, term, done]);
-  const field = (label: string, value: number, set: (n: number) => void, max: number) => (
+  const field = (label: string, value: string, set: (s: string) => void) => (
     <label>{label}
-      <input type="number" min={0} max={max} value={value}
-        onChange={(e) => set(Math.min(max, Math.max(0, Number(e.target.value) || 0)))} />
+      <input {...numericFieldProps(value, set)} />
     </label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Deferred Revenue Split Helper</h3>
       <p>Enter the amount paid in advance, the full term in months, and how many months you have already delivered. The helper assumes even delivery each month and shows what is earned, what is still owed, and the current and noncurrent split.</p>
-      {field("Amount paid in advance, in dollars", amount, setAmount, 100000000)}
-      {field("Full term, in months", term, setTerm, 120)}
-      {field("Months already delivered", done, setDone, 120)}
+      {field("Amount paid in advance, in dollars", amountText, setAmountText)}
+      {field("Full term, in months", termText, setTermText)}
+      {field("Months already delivered", doneText, setDoneText)}
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your deferred revenue position</caption>

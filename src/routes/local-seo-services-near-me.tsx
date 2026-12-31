@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList,
@@ -85,7 +86,7 @@ const plans = [
 ];
 
 function BudgetHelper() {
-  const [locations, setLocations] = useState(2);
+  const [locationsText, setLocationsText] = useState("2"); const locations = parseNumericField(locationsText, 1, 50);
   const rows = useMemo(() => plans.map((p) => ({
     ...p,
     monthly: p.name.startsWith("Vertical Web") ? (locations <= 1 ? 1000 : 1500 + (locations - 1) * 500) : p.unit === "per location" ? p.price * Math.max(1, locations) : p.price,
@@ -97,8 +98,7 @@ function BudgetHelper() {
       <p>Type how many locations you run. Each published figure is scaled per profile or service area, since that is how local work is normally priced. Figures were checked December 30, 2026; confirm scope, term and today's price with the provider.</p>
       <label>
         Number of locations
-        <input type="number" min={1} max={50} value={locations}
-          onChange={(e) => setLocations(Math.min(50, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(locationsText, setLocationsText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

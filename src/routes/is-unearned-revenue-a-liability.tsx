@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import {
   ArrowRight, Calculator, ClipboardList, FileText, Landmark,
   Scale, Sigma, Table2, TriangleAlert, Wallet,
@@ -69,9 +70,9 @@ const money = (n: number) =>
   "$" + n.toLocaleString("en-US", { maximumFractionDigits: 2 });
 
 function UnearnedHelper() {
-  const [amount, setAmount] = useState(6000);
-  const [units, setUnits] = useState(20);
-  const [done, setDone] = useState(5);
+  const [amountText, setAmountText] = useState("6000"); const amount = parseNumericField(amountText, 0, 100000000);
+  const [unitsText, setUnitsText] = useState("20"); const units = parseNumericField(unitsText, 0, 100000);
+  const [doneText, setDoneText] = useState("5"); const done = parseNumericField(doneText, 0, 100000);
   const r = useMemo(() => {
     const total = Math.max(1, units);
     const delivered = Math.min(total, Math.max(0, done));
@@ -80,19 +81,18 @@ function UnearnedHelper() {
     const remaining = amount - earned;
     return { perUnit, earned, remaining };
   }, [amount, units, done]);
-  const field = (label: string, value: number, set: (n: number) => void, max: number) => (
+  const field = (label: string, value: string, set: (s: string) => void) => (
     <label>{label}
-      <input type="number" min={0} max={max} value={value}
-        onChange={(e) => set(Math.min(max, Math.max(0, Number(e.target.value) || 0)))} />
+      <input {...numericFieldProps(value, set)} />
     </label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Unearned Service Revenue Helper</h3>
       <p>Enter the amount paid in advance, the total sessions, lessons or units sold, and how many you have already delivered. The helper assumes each unit is worth the same and shows what is earned, what is still unearned, and the refund if the customer cancels now.</p>
-      {field("Amount paid in advance, in dollars", amount, setAmount, 100000000)}
-      {field("Total sessions or units sold", units, setUnits, 100000)}
-      {field("Sessions or units already delivered", done, setDone, 100000)}
+      {field("Amount paid in advance, in dollars", amountText, setAmountText)}
+      {field("Total sessions or units sold", unitsText, setUnitsText)}
+      {field("Sessions or units already delivered", doneText, setDoneText)}
       <div className="hub-table-wrap">
         <table className="hub-table">
           <caption className="hub-table-caption">Your unearned revenue position</caption>

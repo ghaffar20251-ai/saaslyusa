@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, CalendarClock, ClipboardList, Compass, FileText,
@@ -77,10 +78,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [monthly, setMonthly] = useState(995);
-  const [months, setMonths] = useState(12);
-  const [setup, setSetup] = useState(0);
-  const [profit, setProfit] = useState(250);
+  const [monthlyText, setMonthlyText] = useState("995"); const monthly = parseNumericField(monthlyText, 0, 100000);
+  const [monthsText, setMonthsText] = useState("12"); const months = parseNumericField(monthsText, 1, 60);
+  const [setupText, setSetupText] = useState("0"); const setup = parseNumericField(setupText, 0, 100000);
+  const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => {
     const commitment = monthly * months + setup;
     return {
@@ -94,20 +95,16 @@ function CostHelper() {
       <h3 className="copy-widget-title">Monthly SEO Commitment Helper</h3>
       <p>Enter the monthly price, minimum term in months, any setup fee and profit per new customer. The helper counts the true commitment and customers needed. It does not predict rankings or sales.</p>
       <label>Monthly price ($)
-        <input type="number" min={0} max={100000} value={monthly}
-          onChange={(e) => setMonthly(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
       </label>
       <label>Minimum term (months)
-        <input type="number" min={1} max={60} value={months}
-          onChange={(e) => setMonths(Math.min(60, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(monthsText, setMonthsText)} />
       </label>
       <label>Setup fee ($)
-        <input type="number" min={0} max={100000} value={setup}
-          onChange={(e) => setSetup(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(setupText, setSetupText)} />
       </label>
       <label>Profit per new customer ($)
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { ArrowRight, BadgeCheck, CalendarClock, ClipboardList, Compass, Eye, FileText, KeyRound, Play, Scale, Search, ShieldCheck, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
 import { ImageBand } from "@/components/saasly/home-visuals";
@@ -45,22 +46,22 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [monthly, setMonthly] = useState(1490);
-  const [months, setMonths] = useState(3);
-  const [videos, setVideos] = useState(10);
-  const [profit, setProfit] = useState(250);
+  const [monthlyText, setMonthlyText] = useState("1490"); const monthly = parseNumericField(monthlyText, 0, 100000);
+  const [monthsText, setMonthsText] = useState("3"); const months = parseNumericField(monthsText, 1, 60);
+  const [videosText, setVideosText] = useState("10"); const videos = parseNumericField(videosText, 1, 500);
+  const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => ({ commitment: monthly * months, perVideo: monthly / Math.max(1, videos), customers: Math.ceil(monthly / Math.max(1, profit)) }), [monthly, months, videos, profit]);
-  const field = (label: string, value: number, set: (n: number) => void, min: number, max: number) => (
-    <label>{label}<input type="number" min={min} max={max} value={value} onChange={(e) => set(Math.min(max, Math.max(min, Number(e.target.value) || min)))} /></label>
+  const field = (label: string, value: string, set: (s: string) => void) => (
+    <label>{label}<input {...numericFieldProps(value, set)} /></label>
   );
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">YouTube SEO Commitment Helper</h3>
       <p>Enter monthly price, minimum term, videos covered each month and profit per new customer. The helper counts commitment and cost per video. It does not predict views or sales.</p>
-      {field("Monthly price ($)", monthly, setMonthly, 0, 100000)}
-      {field("Minimum term (months)", months, setMonths, 1, 60)}
-      {field("Videos covered per month", videos, setVideos, 1, 500)}
-      {field("Profit per new customer ($)", profit, setProfit, 1, 100000)}
+      {field("Monthly price ($)", monthlyText, setMonthlyText)}
+      {field("Minimum term (months)", monthsText, setMonthsText)}
+      {field("Videos covered per month", videosText, setVideosText)}
+      {field("Profit per new customer ($)", profitText, setProfitText)}
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Your commitment estimate</caption>
         <thead><tr><th>Line</th><th>Estimate</th></tr></thead>
         <tbody>

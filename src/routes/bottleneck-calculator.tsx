@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, Cpu, Gauge, MemoryStick, Monitor, Scale, ShieldCheck, TriangleAlert, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -69,9 +70,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CeilingCalculator() {
-  const [cpu, setCpu] = useState(110);
-  const [gpu, setGpu] = useState(180);
-  const [target, setTarget] = useState(144);
+  const [cpuText, setCpuText] = useState("110"); const cpu = parseNumericField(cpuText, 1, 2000);
+  const [gpuText, setGpuText] = useState("180"); const gpu = parseNumericField(gpuText, 1, 2000);
+  const [targetText, setTargetText] = useState("144"); const target = parseNumericField(targetText, 1, 1000);
   const result = useMemo(() => {
     const delivered = Math.min(cpu, gpu);
     const faster = Math.max(cpu, gpu);
@@ -85,16 +86,13 @@ function CeilingCalculator() {
       <h3 className="copy-widget-title">CPU and GPU Ceiling Calculator</h3>
       <p>Enter frame rate ceilings from benchmarks at your resolution: the CPU figure from CPU tests with a very fast graphics card, the GPU figure from GPU tests with a very fast processor. No hidden scores, the formula is below.</p>
       <label>CPU ceiling in frames per second
-        <input type="number" min={1} max={2000} step="1" value={cpu}
-          onChange={(e) => setCpu(Math.min(2000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(cpuText, setCpuText)} />
       </label>
       <label>GPU ceiling in frames per second
-        <input type="number" min={1} max={2000} step="1" value={gpu}
-          onChange={(e) => setGpu(Math.min(2000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(gpuText, setGpuText)} />
       </label>
       <label>Your target frame rate
-        <input type="number" min={1} max={1000} step="1" value={target}
-          onChange={(e) => setTarget(Math.min(1000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(targetText, setTargetText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

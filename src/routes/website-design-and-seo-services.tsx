@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, Globe,
@@ -78,9 +79,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [build, setBuild] = useState(1500);
-  const [monthly, setMonthly] = useState(500);
-  const [profit, setProfit] = useState(250);
+  const [buildText, setBuildText] = useState("1500"); const build = parseNumericField(buildText, 0, 500000);
+  const [monthlyText, setMonthlyText] = useState("500"); const monthly = parseNumericField(monthlyText, 0, 100000);
+  const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => {
     const yearOne = build + monthly * 12;
     return {
@@ -95,16 +96,13 @@ function CostHelper() {
       <h3 className="copy-widget-title">Website and SEO Break Even Helper</h3>
       <p>Enter the one time build price, the monthly SEO and care fee, and profit per new customer. The helper counts first year cost and customers needed. It does not predict rankings or sales.</p>
       <label>Build price, one time ($)
-        <input type="number" min={0} max={500000} value={build}
-          onChange={(e) => setBuild(Math.min(500000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(buildText, setBuildText)} />
       </label>
       <label>SEO and care each month ($)
-        <input type="number" min={0} max={100000} value={monthly}
-          onChange={(e) => setMonthly(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
       </label>
       <label>Profit per new customer ($)
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

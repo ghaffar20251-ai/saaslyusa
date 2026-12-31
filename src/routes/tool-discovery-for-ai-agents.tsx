@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, Database,
@@ -78,9 +79,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function ContextEstimator() {
-  const [tools, setTools] = useState(58);
-  const [avgTokens, setAvgTokens] = useState(950);
-  const [shortlist, setShortlist] = useState(5);
+  const [toolsText, setToolsText] = useState("58"); const tools = parseNumericField(toolsText, 1, 10000);
+  const [avgTokensText, setAvgTokensText] = useState("950"); const avgTokens = parseNumericField(avgTokensText, 10, 10000);
+  const [shortlistText, setShortlistText] = useState("5"); const shortlist = parseNumericField(shortlistText, 1, 50);
   const result = useMemo(() => {
     const t = Math.max(1, tools);
     const a = Math.max(1, avgTokens);
@@ -97,18 +98,15 @@ function ContextEstimator() {
       <p>Estimate only. Enter your catalog size and average tool definition size. Discovery load assumes a 500 token search tool plus your shortlist, the shape Anthropic describes for its Tool Search Tool. Measure your real schemas before budgeting.</p>
       <label>
         Tools in catalog
-        <input type="number" min={1} max={10000} value={tools}
-          onChange={(e) => setTools(Math.min(10000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(toolsText, setToolsText)} />
       </label>
       <label>
         Average tokens per tool definition
-        <input type="number" min={10} max={10000} value={avgTokens}
-          onChange={(e) => setAvgTokens(Math.min(10000, Math.max(10, Number(e.target.value) || 10)))} />
+        <input {...numericFieldProps(avgTokensText, setAvgTokensText)} />
       </label>
       <label>
         Tools loaded per task
-        <input type="number" min={1} max={50} value={shortlist}
-          onChange={(e) => setShortlist(Math.min(50, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(shortlistText, setShortlistText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, Coins, Eye, Gauge, MousePointerClick, Percent, Scale, ShieldCheck, TriangleAlert, Users } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -73,11 +74,11 @@ function whole(n: number) { return Math.round(n).toLocaleString("en-US"); }
 
 function Solver() {
   const [mode, setMode] = useState("cpm");
-  const [cost, setCost] = useState(500);
-  const [impressions, setImpressions] = useState(50000);
-  const [cpm, setCpm] = useState(10);
-  const [clicks, setClicks] = useState(500);
-  const [frequency, setFrequency] = useState(2.5);
+  const [costText, setCostText] = useState("500"); const cost = parseNumericField(costText, 0, 100000000);
+  const [impressionsText, setImpressionsText] = useState("50000"); const impressions = parseNumericField(impressionsText, 0, 1000000000);
+  const [cpmText, setCpmText] = useState("10"); const cpm = parseNumericField(cpmText, 0, 100000);
+  const [clicksText, setClicksText] = useState("500"); const clicks = parseNumericField(clicksText, 0, 1000000000);
+  const [frequencyText, setFrequencyText] = useState("2.5"); const frequency = parseNumericField(frequencyText, 0, 100);
   const r = useMemo(() => {
     let outCost = cost, outImp = impressions, outCpm = cpm;
     if (mode === "cpm") outCpm = impressions > 0 ? (cost / impressions) * 1000 : 0;
@@ -89,7 +90,6 @@ function Solver() {
     const reach = frequency > 0 ? outImp / frequency : 0;
     return { outCost, outImp, outCpm, ctr, cpc, ecpm, reach };
   }, [mode, cost, impressions, cpm, clicks, frequency]);
-  const num = (v: string, max: number) => Math.min(max, Math.max(0, Number(v) || 0));
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">CPM, Cost and Impressions Calculator</h3>
@@ -103,24 +103,24 @@ function Solver() {
       </label>
       {mode !== "cost" && (
         <label>Total cost or budget in dollars
-          <input type="number" min={0} max={100000000} step="0.01" value={cost} onChange={(e) => setCost(num(e.target.value, 100000000))} />
+          <input {...numericFieldProps(costText, setCostText)} />
         </label>
       )}
       {mode !== "impressions" && (
         <label>Impressions
-          <input type="number" min={0} max={1000000000} step="1" value={impressions} onChange={(e) => setImpressions(num(e.target.value, 1000000000))} />
+          <input {...numericFieldProps(impressionsText, setImpressionsText)} />
         </label>
       )}
       {mode !== "cpm" && (
         <label>CPM in dollars per 1,000 impressions
-          <input type="number" min={0} max={100000} step="0.01" value={cpm} onChange={(e) => setCpm(num(e.target.value, 100000))} />
+          <input {...numericFieldProps(cpmText, setCpmText)} />
         </label>
       )}
       <label>Clicks, optional for CTR and CPC
-        <input type="number" min={0} max={1000000000} step="1" value={clicks} onChange={(e) => setClicks(num(e.target.value, 1000000000))} />
+        <input {...numericFieldProps(clicksText, setClicksText)} />
       </label>
       <label>Average frequency, optional for reach
-        <input type="number" min={0} max={100} step="0.1" value={frequency} onChange={(e) => setFrequency(num(e.target.value, 100))} />
+        <input {...numericFieldProps(frequencyText, setFrequencyText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

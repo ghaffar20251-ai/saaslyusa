@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, Coins, Gauge, Package, Percent, Scale, ShieldCheck, ShoppingBag, TriangleAlert, Truck } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -85,13 +86,13 @@ const categories = [
 function money(n: number) { return `$${n.toFixed(2)}`; }
 
 function FeeCalculator() {
-  const [price, setPrice] = useState(100);
-  const [shipCharged, setShipCharged] = useState(0);
-  const [tax, setTax] = useState(0);
+  const [priceText, setPriceText] = useState("100"); const price = parseNumericField(priceText, 0, 1000000);
+  const [shipChargedText, setShipChargedText] = useState("0"); const shipCharged = parseNumericField(shipChargedText, 0, 100000);
+  const [taxText, setTaxText] = useState("0"); const tax = parseNumericField(taxText, 0, 100000);
   const [catId, setCatId] = useState("most");
-  const [promo, setPromo] = useState(0);
-  const [itemCost, setItemCost] = useState(40);
-  const [shipCost, setShipCost] = useState(8);
+  const [promoText, setPromoText] = useState("0"); const promo = parseNumericField(promoText, 0, 50);
+  const [itemCostText, setItemCostText] = useState("40"); const itemCost = parseNumericField(itemCostText, 0, 1000000);
+  const [shipCostText, setShipCostText] = useState("8"); const shipCost = parseNumericField(shipCostText, 0, 100000);
   const r = useMemo(() => {
     const cat = categories.find((c) => c.id === catId) ?? { id: "most", label: "Most categories, 13.6%", rate: 13.6, cap: 7500, over: 2.35 };
     const total = price + shipCharged + tax;
@@ -111,19 +112,18 @@ function FeeCalculator() {
     const profit = payout - itemCost - shipCost;
     return { total, fvf, perOrder, promoFee, fees, payout, profit, rate };
   }, [price, shipCharged, tax, catId, promo, itemCost, shipCost]);
-  const num = (v: string, max: number) => Math.min(max, Math.max(0, Number(v) || 0));
   return (
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">eBay Fee and Profit Calculator</h3>
       <p>US rates without a Store, checked December 30, 2026. The percentage applies to the total amount of the sale: item price plus shipping charged plus sales tax.</p>
       <label>Item price in dollars
-        <input type="number" min={0} max={1000000} step="0.01" value={price} onChange={(e) => setPrice(num(e.target.value, 1000000))} />
+        <input {...numericFieldProps(priceText, setPriceText)} />
       </label>
       <label>Shipping charged to buyer
-        <input type="number" min={0} max={100000} step="0.01" value={shipCharged} onChange={(e) => setShipCharged(num(e.target.value, 100000))} />
+        <input {...numericFieldProps(shipChargedText, setShipChargedText)} />
       </label>
       <label>Sales tax collected
-        <input type="number" min={0} max={100000} step="0.01" value={tax} onChange={(e) => setTax(num(e.target.value, 100000))} />
+        <input {...numericFieldProps(taxText, setTaxText)} />
       </label>
       <label>Category
         <select value={catId} onChange={(e) => setCatId(e.target.value)} aria-label="eBay category">
@@ -131,13 +131,13 @@ function FeeCalculator() {
         </select>
       </label>
       <label>Promoted Listings ad rate percent
-        <input type="number" min={0} max={50} step="0.1" value={promo} onChange={(e) => setPromo(num(e.target.value, 50))} />
+        <input {...numericFieldProps(promoText, setPromoText)} />
       </label>
       <label>Your item cost
-        <input type="number" min={0} max={1000000} step="0.01" value={itemCost} onChange={(e) => setItemCost(num(e.target.value, 1000000))} />
+        <input {...numericFieldProps(itemCostText, setItemCostText)} />
       </label>
       <label>Your shipping label cost
-        <input type="number" min={0} max={100000} step="0.01" value={shipCost} onChange={(e) => setShipCost(num(e.target.value, 100000))} />
+        <input {...numericFieldProps(shipCostText, setShipCostText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

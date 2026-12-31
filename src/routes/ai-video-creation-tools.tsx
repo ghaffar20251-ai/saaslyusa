@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Bot, Camera, Clapperboard, ClipboardList, Coins, FileText, Film, Network, Scale, ShieldCheck, TriangleAlert, UserRound, Wallet, Wand2, Zap } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -45,12 +46,12 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CreditHelper() {
-  const [finished, setFinished] = useState(60);
-  const [clip, setClip] = useState(5);
-  const [attempts, setAttempts] = useState(3);
-  const [perClip, setPerClip] = useState(60);
-  const [planCredits, setPlanCredits] = useState(2250);
-  const [planPrice, setPlanPrice] = useState(35);
+  const [finishedText, setFinishedText] = useState("60"); const finished = parseNumericField(finishedText, 0, 100000);
+  const [clipText, setClipText] = useState("5"); const clip = parseNumericField(clipText, 1, 120);
+  const [attemptsText, setAttemptsText] = useState("3"); const attempts = parseNumericField(attemptsText, 1, 50);
+  const [perClipText, setPerClipText] = useState("60"); const perClip = parseNumericField(perClipText, 0, 100000);
+  const [planCreditsText, setPlanCreditsText] = useState("2250"); const planCredits = parseNumericField(planCreditsText, 1, 1000000);
+  const [planPriceText, setPlanPriceText] = useState("35"); const planPrice = parseNumericField(planPriceText, 0, 10000);
   const r = useMemo(() => {
     const shots = clip > 0 ? Math.ceil(Math.max(0, finished) / clip) : 0;
     const gens = shots * Math.max(0, attempts);
@@ -64,12 +65,12 @@ function CreditHelper() {
     <div className="glass copy-widget">
       <h3 className="copy-widget-title">Finished Minute Credit Helper</h3>
       <p>Estimate only. Defaults use Runway December 2026 prices: Gen-4.5 at 12 credits a second makes a 5 second clip 60 credits, and Pro gives 2,250 credits for $35 monthly. Change credits per clip for your model.</p>
-      <label>Finished seconds needed<input type="number" min={0} max={100000} value={finished} onChange={(e) => setFinished(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Seconds per generated clip<input type="number" min={1} max={120} value={clip} onChange={(e) => setClip(Math.min(120, Math.max(1, Number(e.target.value) || 1)))} /></label>
-      <label>Attempts per usable shot<input type="number" min={1} max={50} value={attempts} onChange={(e) => setAttempts(Math.min(50, Math.max(1, Number(e.target.value) || 1)))} /></label>
-      <label>Credits per generated clip<input type="number" min={0} max={100000} value={perClip} onChange={(e) => setPerClip(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} /></label>
-      <label>Credits in one plan month<input type="number" min={1} max={1000000} value={planCredits} onChange={(e) => setPlanCredits(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} /></label>
-      <label>Plan price in dollars<input type="number" min={0} max={10000} value={planPrice} onChange={(e) => setPlanPrice(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} /></label>
+      <label>Finished seconds needed<input {...numericFieldProps(finishedText, setFinishedText)} /></label>
+      <label>Seconds per generated clip<input {...numericFieldProps(clipText, setClipText)} /></label>
+      <label>Attempts per usable shot<input {...numericFieldProps(attemptsText, setAttemptsText)} /></label>
+      <label>Credits per generated clip<input {...numericFieldProps(perClipText, setPerClipText)} /></label>
+      <label>Credits in one plan month<input {...numericFieldProps(planCreditsText, setPlanCreditsText)} /></label>
+      <label>Plan price in dollars<input {...numericFieldProps(planPriceText, setPlanPriceText)} /></label>
       <div className="hub-table-wrap"><table className="hub-table"><caption className="hub-table-caption">Credit and cost estimate from your inputs</caption>
         <thead><tr><th>Measure</th><th>Estimate</th></tr></thead>
         <tbody>

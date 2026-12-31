@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText, MapPin, PhoneCall, Scale, Search, ShieldCheck, Star, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -73,9 +74,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function BudgetHelper() {
-  const [monthly, setMonthly] = useState(1500);
-  const [months, setMonths] = useState(6);
-  const [profit, setProfit] = useState(500);
+  const [monthlyText, setMonthlyText] = useState("1500"); const monthly = parseNumericField(monthlyText, 1, 100000);
+  const [monthsText, setMonthsText] = useState("6"); const months = parseNumericField(monthsText, 1, 60);
+  const [profitText, setProfitText] = useState("500"); const profit = parseNumericField(profitText, 1, 1000000);
   const result = useMemo(() => {
     const total = monthly * months;
     const perMonth = profit > 0 ? monthly / profit : 0;
@@ -87,16 +88,13 @@ function BudgetHelper() {
       <h3 className="copy-widget-title">White Hat SEO Budget Helper</h3>
       <p>Enter the monthly retainer, how many months you will judge it over, and the profit one new customer brings. The helper shows total spend and how many extra customers must arrive to break even.</p>
       <label>Monthly retainer in dollars
-        <input type="number" min={1} max={100000} value={monthly}
-          onChange={(e) => setMonthly(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(monthlyText, setMonthlyText)} />
       </label>
       <label>Months you will judge over
-        <input type="number" min={1} max={60} value={months}
-          onChange={(e) => setMonths(Math.min(60, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(monthsText, setMonthsText)} />
       </label>
       <label>Profit per new customer in dollars
-        <input type="number" min={1} max={1000000} value={profit}
-          onChange={(e) => setProfit(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

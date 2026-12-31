@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileText, Package,
@@ -77,9 +78,9 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [retainer, setRetainer] = useState(1350);
-  const [asins, setAsins] = useState(15);
-  const [profit, setProfit] = useState(15);
+  const [retainerText, setRetainerText] = useState("1350"); const retainer = parseNumericField(retainerText, 50, 100000);
+  const [asinsText, setAsinsText] = useState("15"); const asins = parseNumericField(asinsText, 1, 10000);
+  const [profitText, setProfitText] = useState("15"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => ({
     perAsin: Math.round(retainer / Math.max(1, asins)),
     units: Math.ceil(retainer / Math.max(1, profit)),
@@ -90,16 +91,13 @@ function CostHelper() {
       <h3 className="copy-widget-title">Amazon SEO Break Even Helper</h3>
       <p>Enter a monthly fee, how many ASINs it covers and profit per unit after Amazon fees and ads. The helper counts cost per ASIN and extra units needed. It does not predict rank or sales.</p>
       <label>Monthly fee ($)
-        <input type="number" min={50} max={100000} value={retainer}
-          onChange={(e) => setRetainer(Math.min(100000, Math.max(50, Number(e.target.value) || 50)))} />
+        <input {...numericFieldProps(retainerText, setRetainerText)} />
       </label>
       <label>ASINs covered
-        <input type="number" min={1} max={10000} value={asins}
-          onChange={(e) => setAsins(Math.min(10000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(asinsText, setAsinsText)} />
       </label>
       <label>Profit per unit ($)
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

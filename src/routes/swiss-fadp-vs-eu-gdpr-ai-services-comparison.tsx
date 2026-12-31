@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, FileText, Globe2,
@@ -77,7 +78,7 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function FineHelper() {
-  const [turnover, setTurnover] = useState(100);
+  const [turnoverText, setTurnoverText] = useState("100"); const turnover = parseNumericField(turnoverText, 0, 1000000);
   const rows = useMemo(() => {
     const t = Math.max(0, turnover) * 1_000_000;
     const eur = (v: number) => "EUR " + Math.round(v).toLocaleString("en-US");
@@ -93,8 +94,7 @@ function FineHelper() {
       <h3 className="copy-widget-title">Fine Ceiling Helper</h3>
       <p>Enter worldwide annual turnover in millions of euros. The helper shows the statutory ceiling under each regime. Ceilings are maximums, not predictions, and this page is not legal advice.</p>
       <label>Worldwide annual turnover in EUR millions
-        <input type="number" min={0} max={1000000} value={turnover}
-          onChange={(e) => setTurnover(Math.min(1000000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(turnoverText, setTurnoverText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, Calculator, ClipboardList, FileText, Landmark, MessageSquareText, ReceiptText, Scale, ShieldCheck, Sparkles, TriangleAlert, Wallet } from "lucide-react";
 import { SampleHero } from "@/components/saasly/hero";
@@ -73,10 +74,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function InvoiceHelper() {
-  const [hours, setHours] = useState(12);
-  const [rate, setRate] = useState(75);
-  const [discount, setDiscount] = useState(10);
-  const [tax, setTax] = useState(8.25);
+  const [hoursText, setHoursText] = useState("12"); const hours = parseNumericField(hoursText, 0, 100000);
+  const [rateText, setRateText] = useState("75"); const rate = parseNumericField(rateText, 0, 1000000);
+  const [discountText, setDiscountText] = useState("10"); const discount = parseNumericField(discountText, 0, 100);
+  const [taxText, setTaxText] = useState("8.25"); const tax = parseNumericField(taxText, 0, 30);
   const result = useMemo(() => {
     const subtotal = hours * rate;
     const discountAmount = subtotal * (discount / 100);
@@ -90,20 +91,16 @@ function InvoiceHelper() {
       <h3 className="copy-widget-title">Invoice Total Helper</h3>
       <p>Enter quantity or hours, your rate, any discount percent and the sales tax rate that actually applies to this client. The helper shows each line so you can check an AI draft against your own math.</p>
       <label>Quantity or hours
-        <input type="number" min={0} max={100000} step="0.25" value={hours}
-          onChange={(e) => setHours(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(hoursText, setHoursText)} />
       </label>
       <label>Rate in dollars
-        <input type="number" min={0} max={1000000} step="0.01" value={rate}
-          onChange={(e) => setRate(Math.min(1000000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(rateText, setRateText)} />
       </label>
       <label>Discount percent
-        <input type="number" min={0} max={100} step="0.1" value={discount}
-          onChange={(e) => setDiscount(Math.min(100, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(discountText, setDiscountText)} />
       </label>
       <label>Sales tax percent
-        <input type="number" min={0} max={30} step="0.01" value={tax}
-          onChange={(e) => setTax(Math.min(30, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(taxText, setTaxText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

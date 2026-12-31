@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Bot, ClipboardList, Compass, FileText,
@@ -78,10 +79,10 @@ function InlineQuestions({ items }: { items: { question: string; answer: string 
 }
 
 function CostHelper() {
-  const [employees, setEmployees] = useState(200);
-  const [perEmployee, setPerEmployee] = useState(8);
-  const [hoursSaved, setHoursSaved] = useState(40);
-  const [hourly, setHourly] = useState(50);
+  const [employeesText, setEmployeesText] = useState("200"); const employees = parseNumericField(employeesText, 1, 1000000);
+  const [perEmployeeText, setPerEmployeeText] = useState("8"); const perEmployee = parseNumericField(perEmployeeText, 0, 10000);
+  const [hoursSavedText, setHoursSavedText] = useState("40"); const hoursSaved = parseNumericField(hoursSavedText, 0, 100000);
+  const [hourlyText, setHourlyText] = useState("50"); const hourly = parseNumericField(hourlyText, 1, 10000);
   const rows = useMemo(() => {
     const monthlyCost = employees * perEmployee;
     const monthlyValue = hoursSaved * hourly;
@@ -98,20 +99,16 @@ function CostHelper() {
       <h3 className="copy-widget-title">HR AI Cost Helper</h3>
       <p>Enter headcount, price per employee a month, HR hours saved a month and the loaded cost of an HR hour. The helper counts cost against time value. It does not predict hiring quality or legal risk.</p>
       <label>Employees covered
-        <input type="number" min={1} max={1000000} value={employees}
-          onChange={(e) => setEmployees(Math.min(1000000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(employeesText, setEmployeesText)} />
       </label>
       <label>Price per employee a month ($)
-        <input type="number" min={0} max={10000} value={perEmployee}
-          onChange={(e) => setPerEmployee(Math.min(10000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(perEmployeeText, setPerEmployeeText)} />
       </label>
       <label>HR hours saved a month
-        <input type="number" min={0} max={100000} value={hoursSaved}
-          onChange={(e) => setHoursSaved(Math.min(100000, Math.max(0, Number(e.target.value) || 0)))} />
+        <input {...numericFieldProps(hoursSavedText, setHoursSavedText)} />
       </label>
       <label>Loaded cost per HR hour ($)
-        <input type="number" min={1} max={10000} value={hourly}
-          onChange={(e) => setHourly(Math.min(10000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(hourlyText, setHourlyText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

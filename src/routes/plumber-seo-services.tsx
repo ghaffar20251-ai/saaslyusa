@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, Building2, ClipboardList, Compass, FileText,
@@ -85,7 +86,7 @@ const plans = [
 ];
 
 function JobsHelper() {
-  const [profit, setProfit] = useState(250);
+  const [profitText, setProfitText] = useState("250"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => plans.map((p) => ({
     ...p,
     year: p.price * 12 + p.setup,
@@ -96,8 +97,7 @@ function JobsHelper() {
       <h3 className="copy-widget-title">Plumber SEO Services Jobs Helper</h3>
       <p>Enter what one booked job earns you. Each published plan then shows its year-one total with stated setup included and the extra monthly jobs needed to cover the fee. Prices were checked in December 2026; reconfirm scope, setup and today's figure.</p>
       <label>Profit per booked job in dollars
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">

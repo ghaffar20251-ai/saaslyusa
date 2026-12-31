@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { numericFieldProps, parseNumericField } from "@/lib/numeric-field";
 import { useMemo, useState } from "react";
 import {
   ArrowRight, BadgeCheck, ClipboardList, Compass, FileSearch, GraduationCap,
@@ -91,7 +92,7 @@ const tiers = [
 ];
 
 function BudgetHelper() {
-  const [profit, setProfit] = useState(500);
+  const [profitText, setProfitText] = useState("500"); const profit = parseNumericField(profitText, 1, 100000);
   const rows = useMemo(() => tiers.map((t) => ({
     ...t,
     year: t.price * 12,
@@ -102,8 +103,7 @@ function BudgetHelper() {
       <h3 className="copy-widget-title">SEO Consultant Budget Helper</h3>
       <p>Enter profit from one extra customer. Figures are published tiers, averages and survey means checked December 2026, not quotes for your site. Confirm who ships the work before you compare price.</p>
       <label>Profit from one extra customer in dollars
-        <input type="number" min={1} max={100000} value={profit}
-          onChange={(e) => setProfit(Math.min(100000, Math.max(1, Number(e.target.value) || 1)))} />
+        <input {...numericFieldProps(profitText, setProfitText)} />
       </label>
       <div className="hub-table-wrap">
         <table className="hub-table">
