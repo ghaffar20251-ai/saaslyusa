@@ -186,8 +186,14 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
   let best: PageEntry | null = null;
   let bestScore = 0;
   let bestCoverage = 0;
+  // A bare "cost" or "price" asks for the page's main cost answer, which a
+  // single provider row cannot give (final re-audit: it landed on a
+  // "Monthly cost" row on white hat, Houston and plumber, missing the
+  // entry price). Only FAQs and sections may answer it.
+  const genericPriceOnly = words.every((w) => ["cost", "price", "pricing", "fee", "charge", "rate"].includes(w));
   for (const entry of all) {
     if (worthIt && entry.kind === "table") continue;
+    if (genericPriceOnly && entry.kind === "table") continue;
     const titleTokens = tokens(entry.title);
     const textTokens = tokens(entry.text);
     let score = entry.kind === "faq" ? 1.5 : 0;
@@ -210,6 +216,18 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
     if (words.length >= 2) {
       if (matchedWords.length < 2) continue;
       if (!matchedWords.some((w) => w !== "cost" && w !== "price" && w !== "best")) continue;
+      // Final re-audit: "best phone price" still answered on 12 pages where
+      // "phone" appeared only in body text (phone calls). For a price
+      // question, a topic word other than best/cost/price must match the
+      // entry title or row name, as "Footbridge" and "Synthesia" do.
+      if (priceIntent) {
+        const nameTokens = tokens(entry.name ?? "");
+        const topicInTitle = words.some(
+          (w) => w !== "cost" && w !== "price" && w !== "best" &&
+            (titleTokens.has(w) || nameTokens.has(w)),
+        );
+        if (!topicInTitle) continue;
+      }
     }
     // A table row whose name starts with a query word outranks a row that
     // only contains it, so "watches fee" lands on the watches row, not on
@@ -227,7 +245,7 @@ export function answerQuestion(input: string, faqs: PageFaq[], entries: PageEntr
     if (
       priceIntent && entry.kind === "table" && entry.name &&
       `${entry.text} ${entry.answer}`.includes("$") &&
-      words.some((w) => tokens(entry.name ?? "").has(w))
+      words.some((w) => w !== "cost" && w !== "price" && tokens(entry.name ?? "").has(w))
     ) score += 6;
     const coverage = matchedWords.length / words.length;
     if (score > bestScore) { best = entry; bestScore = score; bestCoverage = coverage; }

@@ -139,6 +139,8 @@ function WhiteLabelLocalSeoServices() {
             brand. Published December 2026 prices start at $299 a
             month per client for done-for-you plans. SaaSly USA does not
             sell fulfillment; this guide helps agencies choose well.
+            Reports, dashboards and client communication should always
+            carry your agency name, never the provider name.
           </p>
         </div></div>
         <ImageBand

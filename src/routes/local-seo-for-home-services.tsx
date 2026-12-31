@@ -176,7 +176,7 @@ function LocalSeoHomeServices() {
         </div></div>
         <VividCarousel
           title="Published local SEO options on this page"
-          caption="Published figures from November to December 2026. Managed tiers start at $399 a month per location; home services agencies in the table below run $499 to $10,000+. Confirm current price, scope, term and cancellation with each provider."
+          caption="Published figures from November to December 2026, from owner software to full agency programs in the table below. Confirm current price, scope, term and cancellation with each provider."
           items={[
             { name: "BrightLocal software", tag: "$41 to $65 a month, owner run", text: "Rank tracking, citation monitoring, profile posts and review requests by plan on monthly billing. You do the work; the tool keeps it organized." },
             { name: "BizIQ", tag: "From $399 a month plus $999 setup", text: "Month-to-month local package with listings on Google and 100 plus directories, as listed in December 2026. Count the setup fee in year one." },
@@ -204,7 +204,7 @@ function LocalSeoHomeServices() {
           </table>
         </div>
         <InlineQuestions items={[
-          { question: "How much should I pay for local SEO?", answer: "Managed tiers start at $399 a month per location; home services agencies run $499 to $10,000+ a month; owner software runs $41 to $65. Match price to exact monthly work." },
+          { question: "How much should I pay for local SEO?", answer: "Owner software runs $41 to $65 a month, managed help sits in the hundreds per location, and full agency programs reach five figures. Match price to exact monthly work, not the headline." },
           { question: "What does local SEO for home services include?", answer: "Profile and categories, service area, reviews with replies, service and town pages, citations, trade schema and booked job reporting." },
           { question: "Can I do local SEO myself?", answer: "Yes, foundations are owner friendly. Hire when content, citations and tracking outgrow your week." },
         ]} />
@@ -216,9 +216,8 @@ function LocalSeoHomeServices() {
           <h2>Local SEO for Home Services <span>Cost</span> Compared</h2>
           <p>
             Price follows who writes the pages and how competitive your
-            metro is. Managed tiers start at $399 a month per location;
-            home services agencies run $499 to $10,000+ a month. A floor is an asking price, not proof
-            of scope.
+            metro is. A floor is an asking price, not proof of scope, so
+            compare counted deliverables before you compare totals.
           </p>
         </div></div>
         <BarChart
@@ -252,7 +251,7 @@ function LocalSeoHomeServices() {
           work, plus term, ownership and cancellation, in writing.
         </p>
         <InlineQuestions items={[
-          { question: "What is the average cost of local SEO?", answer: "Managed tiers start at $399 a month per location; home services agencies run $499 to $10,000+ a month. Compare scope, not averages." },
+          { question: "What is the average cost of local SEO?", answer: "There is no honest single average: a narrow managed tier and a full agency program buy different work. Compare scope, term and ownership, not averages." },
           { question: "Is doing local SEO worth it?", answer: "At $750 a month and $450 profit per job, about 1.7 extra jobs a month break even. Run your numbers in the helper below." },
         ]} />
       </section>

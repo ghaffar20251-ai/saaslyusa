@@ -205,3 +205,44 @@ describe("SaaSly mascot matching (re-audit 3)", () => {
     expect(answerQuestion("is it worth it", faqs, entries)).toContain("two extra jobs a month");
   });
 });
+
+// Final re-audit small items: bare "cost" landed on a "Monthly cost" table
+// row, and "best phone price" answered where "phone" was only in body text.
+describe("SaaSly mascot matching (final re-audit)", () => {
+  it("answers bare cost from the cost FAQ, not a Monthly cost row", () => {
+    document.body.innerHTML = `
+      <main>
+        <section class="container section hv-light" id="cost">
+          <h2>White Hat SEO Services Cost Compared</h2>
+          <div class="hub-table-wrap"><table class="hub-table">
+            <caption class="hub-table-caption">Entry figures only</caption>
+            <thead><tr><th>Measure</th><th>Figure</th></tr></thead>
+            <tbody>
+              <tr><td>Monthly cost</td><td>$500 to $1,500 entry plans</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </main>`;
+    const entries = collectPageEntries(document);
+    const whiteHatFaqs = [{
+      question: "How much do white hat SEO services cost?",
+      answer: "Published figures range from $399 a month for a local plan to $9,200 large packages.",
+    }];
+    expect(answerQuestion("cost", whiteHatFaqs, entries)).toContain("$399 a month");
+    expect(answerQuestion("price", whiteHatFaqs, entries)).toContain("$399 a month");
+  });
+  it("refuses best phone price even when phone is in body text", () => {
+    const entries = [{
+      kind: "section" as const,
+      title: "Best Plumber SEO Services Compared",
+      text: "Best plans turn phone calls into booked jobs. Prices run from $249 a month.",
+      answer: "Best plans turn phone calls into booked jobs. Prices run from $249 a month.",
+    }];
+    expect(answerQuestion("best phone price", [], entries)).toBeNull();
+    expect(answerQuestion("best phone price", faqs, pageEntries())).toBeNull();
+  });
+  it("still answers named price questions", () => {
+    expect(answerQuestion("Footbridge price", faqs, pageEntries())).toContain("$249 a month, $0 setup, no contract");
+    expect(answerQuestion("plumber seo cost", faqs, pageEntries())).toContain("$249 a month at Footbridge Media");
+  });
+});
