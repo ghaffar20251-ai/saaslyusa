@@ -631,7 +631,8 @@ export function ServiceDetail({ slug }: { slug: string }) {
   );
 }
 
-const WEB3FORMS_ACCESS_KEY = (import.meta.env['VITE_WEB3FORMS_ACCESS_KEY'] as string | undefined)?.trim();
+// Web3Forms access keys are public form identifiers, safe in browser code.
+const WEB3FORMS_ACCESS_KEY = (import.meta.env['VITE_WEB3FORMS_ACCESS_KEY'] as string | undefined)?.trim() || "463dc7f2-34b7-46fe-a160-372ce9e93a28";
 
 function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
