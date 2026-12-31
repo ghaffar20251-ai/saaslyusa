@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -630,6 +631,55 @@ export function ServiceDetail({ slug }: { slug: string }) {
   );
 }
 
+const WEB3FORMS_ACCESS_KEY = (import.meta.env['VITE_WEB3FORMS_ACCESS_KEY'] as string | undefined)?.trim();
+
+function ContactForm() {
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    if (data.get("botcheck")) return;
+    if (!WEB3FORMS_ACCESS_KEY) { setStatus("error"); return; }
+    setStatus("sending");
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: "SaaSly USA contact form",
+          from_name: "SaaSly USA website",
+          name: data.get("name"),
+          email: data.get("email"),
+          topic: data.get("topic"),
+          page: data.get("page"),
+          message: data.get("message"),
+        }),
+      });
+      const result = await response.json().catch(() => null);
+      if (response.ok && result?.success) { setStatus("sent"); form.reset(); }
+      else setStatus("error");
+    } catch { setStatus("error"); }
+  }
+  if (!WEB3FORMS_ACCESS_KEY) {
+    return <p>The contact form is being set up and is not accepting messages yet. Please check back soon. No email address is published on this site.</p>;
+  }
+  return (
+    <form className="contact-form" onSubmit={onSubmit}>
+      <input type="checkbox" name="botcheck" className="contact-honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <label>Your name<input name="name" required autoComplete="name" /></label>
+      <label>Your email<input name="email" type="email" required autoComplete="email" /></label>
+      <label>Topic<select name="topic" required defaultValue="Correction"><option>Correction</option><option>Question about a guide</option><option>Other</option></select></label>
+      <label>Page address (for corrections)<input name="page" inputMode="url" placeholder="https://saaslyusa.com/..." /></label>
+      <label>Message<textarea name="message" required rows={6} /></label>
+      <button type="submit" className="button primary" disabled={status === "sending"}>{status === "sending" ? "Sending..." : "Send message"}</button>
+      {status === "sent" && <p role="status">Thank you. Your message has been sent.</p>}
+      {status === "error" && <p role="alert">Sorry, your message could not be sent. Please try again in a few minutes.</p>}
+    </form>
+  );
+}
+
 export function Contact() {
   return (
     <main>
@@ -637,8 +687,9 @@ export function Contact() {
       <div className="container page-body narrow-body">
         <div className="info-cards">
           <div className="glass info-card">
-            <h2>Corrections</h2>
-            <p>A contact address is coming. Until it is published here, there is no way to send a correction through this site, and no form is running. When the address appears on this page, corrections can be sent to it with the page address and the line that needs fixing.</p>
+            <h2>Send a message</h2>
+            <p>Use this form for corrections and questions. For a correction, add the page address and the line that needs fixing. We do not publish an email address on this site.</p>
+            <ContactForm />
           </div>
           <div className="glass info-card">
             <h2>Questions about a guide</h2>
@@ -696,7 +747,7 @@ export function About() {
 
 export function LegalPage({ info }: { info: { title: string; page: string } }) {
   const copy: Record<string, string[]> = {
-    privacy: ["Effective date: December 30, 2026. SaaSly USA does not run accounts or a contact form on this site, and no contact address is published yet. Standard technical data your browser sends when you visit may be logged by our hosting provider.", "The Ask SaaSly chatbot runs in your browser and answers only from the page you are reading. Questions you type into it are not sent to SaaSly USA and are not stored by us. The Listen button uses your browser speech service; text is read aloud on your device and the voice may be provided by your browser or operating system.", "This site does not set advertising or analytics cookies. Your browser or hosting provider may use strictly necessary technical storage to deliver pages securely. If analytics or advertising is added later, this policy will be updated and consent will be requested where required before non-essential cookies are used.", "When a contact address is published, this page will say what happens to messages sent to it. Until then, there is no channel here for sending personal information to SaaSly USA."],
+    privacy: ["Effective date: December 31, 2026. SaaSly USA does not run accounts on this site, and no email address is published. The contact form sends your name, email address, topic, optional page address and message through Web3Forms, a form delivery service, to our inbox so we can reply. Do not send passwords or other secrets through the form. Standard technical data your browser sends when you visit may be logged by our hosting provider.", "The Ask SaaSly chatbot runs in your browser and answers only from the page you are reading. Questions you type into it are not sent to SaaSly USA and are not stored by us. The Listen button uses your browser speech service; text is read aloud on your device and the voice may be provided by your browser or operating system.", "This site does not set advertising or analytics cookies. Your browser or hosting provider may use strictly necessary technical storage to deliver pages securely. If analytics or advertising is added later, this policy will be updated and consent will be requested where required before non-essential cookies are used.", "Messages sent through the contact form are used only to answer your correction or question. Web3Forms processes the submission to deliver it; see the Web3Forms privacy policy for how it handles form data."],
     terms: ["Effective date: December 30, 2026. By using SaaSly USA you agree to use its guides for general information when comparing software and services.", "Content is general information, not professional advice. Verify pricing, features and contract terms with the vendor before buying."],
     "affiliate-disclosure": ["Some links may be affiliate links. If affiliate programs are live on a page, SaaSly USA may earn a commission if you buy through them, at no extra cost to you.", "Affiliate relationships do not buy rankings or conclusions."],
     "advertising-disclosure": ["SaaSly USA does not accept guest posts, sponsored articles, paid links or paid rankings.", "Some outbound links may be affiliate links; where they are used, they will be disclosed as such. If display advertising ever runs on this site, it will be labeled as advertising and kept separate from editorial content."],

@@ -2427,3 +2427,9 @@ details p {
 .copy-widget td,.copy-widget th,.tool-widget td,.tool-widget th{padding-right:8px}
 /* Low: Sources heading clears the Related Guides cards */
 .related-guides .related-sources{margin-top:32px}
+
+.contact-form{display:grid;gap:14px;margin-top:18px;text-align:left}
+.contact-form label{display:grid;gap:6px;font-size:13px;font-weight:600}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;max-width:100%;min-height:44px;border:1px solid #b9b3d9;border-radius:10px;background:#fff;color:#17123d;padding:10px 12px;font:inherit}
+.contact-form textarea{min-height:120px}
+.contact-honeypot{position:absolute!important;left:-9999px;width:1px!important;height:1px!important;min-height:0!important;opacity:0}
